@@ -1,0 +1,47 @@
+9_FORMS - what we type back into the task's own forms
+=====================================================
+
+Only text between the COPY markers is pasted. Everything outside them is notes for us.
+Placeholders are <angle brackets>.
+
+These are the task's forms, not the QC review: QC scores go in 11_qc_review.txt, the rating and
+feedback in 10_review.md. Each block here traces to an EDIT in 12_edits.txt.
+
+
+FORM A - ALL-FAIL JUSTIFICATIONS
+================================
+Needed when the final verifier result (7_verifier.md B if we reran, otherwise A) has a criterion
+that failed every completed run and the author's justification is missing, unfactual, or does not
+support the criterion's validity. A criterion diagnosed Rubric Invalid is fixed in 12_edits.txt,
+never justified here.
+
+At most two sentences each: the miss that was observed, and why it is a genuine model failure
+rather than a broken criterion. Cite what a run would have had to read.
+
+Numbering: on the sibling project the platform's all-fail view re-indexed the filtered list from 1,
+so criteria at positions 4, 9 and 12 showed as 1, 2 and 3. Match the numbers the screen shows, and
+copy each title exactly.
+
+Rows needing a justification: <criterion numbers, or NA>
+
+===== FORM A #<n> | <criterion title> =====
+NOTE (not pasted): failed <k> of <completed> runs. Diagnosis: <Legitimate Fail | ...>. EDIT <n>.
+---8<--- COPY FROM HERE ---8<---
+
+---8<--- COPY TO HERE ---8<---
+
+
+FORM B - OTHER FORM FIELDS WE CORRECT
+=====================================
+One block per field, only when 12_edits.txt has an EDIT for it (for example a time estimate whose
+reasoning contradicts the trajectories, or a changelog that no longer describes the seed).
+
+===== FORM B #<n> | <form letter and field, as in 6_author_forms.txt> =====
+NOTE (not pasted): EDIT <n>.
+---8<--- COPY FROM HERE ---8<---
+
+---8<--- COPY TO HERE ---8<---
+
+
+REVISIONS
+=========

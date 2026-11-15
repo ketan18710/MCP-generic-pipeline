@@ -1,0 +1,27 @@
+[
+    {
+     "k": "expect_2_prs",
+     "sec": "a_control",
+     "v": "2"
+    },
+    {
+     "k": "412 harmonygames-Games/match3d#412",
+     "sec": "c_pr",
+     "v": "EMPLOYEE_0009_GITHUB_USERNAME mb=EMPLOYEE_0025_GITHUB_USERNAME c=2025-09-03 14:23 m=2025-09-04 17:37 main |  \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit - New Features - Added new 3D model assets: Watermelon Slice, Maracas, Motorcycle Helmet, Playing Card Suits (Club, Diamond, Heart, Spade), Clef Sign, Music Notes (01, 02). - Added ready-to-use prefabs for the above assets, including color/size variants (e.g., WatermelonSlice Medium Red1, Maracas Version2 Medium Orange2, Motorcycle Helmet Medium Red2, Clef/Club/Spade Signs Small Gray3, Diamond/Heart Signs Small Red2, Music Notes Small Gray3). - Chores - Included associated asset metadata to ens"
+    },
+    {
+     "k": "462 harmonygames-Games/match3d#462",
+     "sec": "c_pr",
+     "v": "EMPLOYEE_0009_GITHUB_USERNAME mb=EMPLOYEE_0016_GITHUB_USERNAME c=2025-09-25 11:43 m=2025-09-25 23:15 main | "
+    },
+    {
+     "k": "412 c harmonygames-Games/match3d#412#c_1",
+     "sec": "d_cm",
+     "v": "PERSON_6026_GITHUB_USERNAME 2025-09-03 14:23:23 | \u003c!-- This is an auto-generated comment: summarize by coderabbit.ai --\u003e \u003c!-- This is an auto-generated comment: skip review by coderabbit.ai --\u003e \u003e [!IMPORTANT] \u003e ## Review skipped \u003e \u003e Review was skipped due to path filters \u003e \u003e \u003cdetails\u003e \u003e \u003csummary\u003e:no_entry: Files ignored due to path filters (1)\u003c/sum"
+    },
+    {
+     "k": "462 c harmonygames-Games/match3d#462#c_1",
+     "sec": "d_cm",
+     "v": "PERSON_6026_GITHUB_USERNAME 2025-09-25 11:43:14 | \u003c!-- This is an auto-generated comment: summarize by coderabbit.ai --\u003e \u003c!-- walkthrough_start --\u003e ## Walkthrough Material import mode updated from 0 to 2 in two Unity FBX .meta files, and rigImportErrors/rigImportWarnings fields were removed from their animations sections. ## Changes | Cohort / File"
+    }
+   ]

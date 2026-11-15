@@ -1,0 +1,14 @@
+{"stages": [
+ {"id": "0", "name": "Intake", "checks": [
+  {"id": "0.1", "who": "AGENT", "kind": "file", "what": "the assignment is recorded: persona, mode, universe date, platform id", "paths": ["{task}/1_assignment.md"]},
+  {"id": "0.2", "who": "AGENT", "kind": "grep", "what": "the platform's eval texts on disk match the live release (release hash recorded)", "path": "{task}/0_STATUS.md", "regex": "EVAL RELEASE: \\S+ matches"}]},
+ {"id": "1", "name": "Explore", "checks": [
+  {"id": "1.1", "who": "AGENT", "kind": "file", "what": "persona recon saved (containers, people, voices, hours, volume)", "paths": ["{task}/findings/recon.md"]}]},
+ {"id": "2", "name": "Design", "checks": [
+  {"id": "2.1", "who": "AGENT", "kind": "cmd", "what": "design check: traps priced from measured rates; at most one partial trap per access path; walls at most a third of the planned loss", "cmd": "{py} {core}/checks/design_check.py {task}/design.json", "pass": "DESIGN CHECK: PASS"}]},
+ {"id": "3", "name": "Seed and prompt", "checks": [
+  {"id": "3.1", "who": "AGENT", "kind": "file", "what": "seed, prompt and rubric drafted", "paths": ["{task}/{seed}", "{task}/{prompt}", "{task}/{rubric}"]},
+  {"id": "3.9m", "who": "AGENT", "kind": "grep", "what": "local measure PASS on the current seed (core/sim/measure_task.py: band, spread, tier)", "path": "{task}/evidence/local_measure/REPORT_*.md", "regex": "LOCAL MEASURE: PASS {seed8}"}]},
+ {"id": "4", "name": "Validate on the platform", "checks": [
+  {"id": "4.1", "who": "USER", "kind": "file", "what": "the platform's first review saved verbatim (add one check per platform eval)", "paths": ["{task}/evidence/evals/first_review.md"]}]}
+]}

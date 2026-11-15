@@ -1,0 +1,446 @@
+QC REVIEW FORMS - QC spec V17, one block per sub-dimension
+========================================================================
+
+Last updated on Oct 23, 2026 (V17 Ops Hub export) · 30 sub-dimensions · row numbers are V17's own
+
+Only text between the COPY markers is pasted. Everything else is notes for us.
+
+Rows are grouped by family, in the order each family first appears on the source page, and every row number is the page's own. So the numbers do not always ascend: row 15 (Prompt) comes before row 14 (Trajectory). docs/qc/qc_spec.json keeps the page's row order.
+
+Each block lists that row's options with the score each one awards and its label exactly as the source spells it. Put the chosen label on the SELECT EXACTLY line, byte for byte, and write the justification between the markers. The descriptive text for every option, and the notes for auditors, are in docs/qc/QC_SPEC.md - read the row there before scoring it here.
+
+A row scoring 5 needs no label and usually no justification. Leave its block empty rather than deleting it, so the roll-up below stays aligned with the blocks.
+
+Two flags come from the spec's own option sets, not from judgement:
+  no 3 – 4    no option in the 3 – 4 column: the row awards 2 or 5
+  cannot fail no option in the 1 – 2 column: 3 is the worst this row can award
+
+
+SCORE ROLL-UP
+=============
+Fill the score column as you go. The QC page states no rule for combining row scores; how our rating is set from them is in docs/REVIEW.md.
+
+  #   score  flags         sub-dimension
+  -- Prompt ----------------------------------------
+  1   [ ]    no3-4         Unique Ground Truth (UGT)
+  2   [ ]                  Feasibility
+  3   [ ]                  Explicit Tool Mention
+  4   [ ]                  Prompt Clarity and Specificity
+  5   [ ]                  Contrived / Unnatural Prompts
+  6   [ ]                  Truthfulness
+  7   [ ]    no3-4         Tool Use and Cross-Service Requirement
+  8   [ ]    no3-4         Investigation
+  9   [ ]    no3-4         Coherence
+  10  [ ]                  Persona
+  11  [ ]    safe          Business Function
+  12  [ ]    safe          Competency
+  13  [ ]    safe          Task Skill
+  15  [ ]    safe          Alignment with Today’s Date
+  -- Trajectory ------------------------------------
+  14  [ ]                  Task Type & Horizon
+  27  [ ]    no3-4         Agent Failure Rate (pass@1)
+  28  [ ]    no3-4         Average Weighted Rubric Pass Rate
+  29  [ ]    no3-4         Failure Signature Concentration
+  30  [ ]    no3-4         Error Rate
+  -- Universe --------------------------------------
+  16  [ ]    no3-4         Universe Feasibility (Data Exists)
+  17  [ ]                  Cross-service Coherence
+  -- Oracle Events ---------------------------------
+  18  [ ]    safe          Completeness
+  19  [ ]    safe          Accuracy
+  -- Rubrics ---------------------------------------
+  20  [ ]                  Overall Rubric Quality
+  21  [ ]                  Criteria Weights
+  22  [ ]                  All-Failing Rubrics
+  23  [ ]    no3-4         Rubric Category Balance
+  24  [ ]                  Process Criteria
+  25  [ ]                  Agent Centric Phrasing
+  26  [ ]    no3-4         Negative Criteria
+
+  LOWEST SCORE:            at row #:
+  OVERALL SCORE SUBMITTED:
+
+
+
+PROMPT
+========
+
+----- QC.01 | Unique Ground Truth (UGT) | no 3 – 4 option -----
+  (Rate the Prompt's UGT)
+OPTIONS:
+  [2] [Fail - Multiple Valid Answers]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.02 | Feasibility -----
+  (Rate the Prompt's Feasibility)
+OPTIONS:
+  [2] [Fail - Prompt Impractical Request]
+  [2] [Fail - Prompt Impossible Request]
+  [2] [Fail - Prompt Conflicting Instructions]
+  [2] [Fail - Prompt Feasibility with Tools]
+  [3] [Non-Fail - Prompt Impractical Secondary Request]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.03 | Explicit Tool Mention -----
+  (Rate if the Prompt has any Explicit Tool Mentions)
+OPTIONS:
+  [2] [Fail - Explicit Tool Mention]
+  [3] [Non-Fail - Tool/MCP Server Mentioned]
+  [3] [Non-Fail - Tool/MCP Server Mentioned]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.04 | Prompt Clarity and Specificity -----
+  (Rate the Prompt's Clarity and Specificity)
+OPTIONS:
+  [2] [Fail - Major Clarity / Specificity Issues]
+  [2] [Fail - Major Clarity / Specificity Issues]
+  [2] [Fail - Action Decision Ambiguity]
+  [3] [Non-Fail Minor Clarity / Specificity Issues]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.05 | Contrived / Unnatural Prompts -----
+  (Rate the Prompt's Naturalness)
+OPTIONS:
+  [2] [Fail - Contrived / Unnatural Prompt]
+  [3] [Non-Fail - Somewhat Contrived / Unnatural Prompt]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.06 | Truthfulness -----
+  (Rate the Prompt's Truthfulness)
+OPTIONS:
+  [2] [Fail - Major Factual Errors]
+  [2] [Fail - Minor Factual Errors]
+  [3] [Non-Fail - Minor Factual Errors]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.07 | Tool Use and Cross-Service Requirement | no 3 – 4 option -----
+  (Prompt Tool Use and Cross-Service Requirement)
+OPTIONS:
+  [2] [Fail - Tool Dependence]
+  [2] [Fail - Cross-service Requirement]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.08 | Investigation | no 3 – 4 option -----
+  (Rate the Prompt's Detail for Investigation)
+OPTIONS:
+  [2] [Fail - Pre-solved]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.09 | Coherence | no 3 – 4 option -----
+  (Rate the Prompt's Coherence)
+OPTIONS:
+  [2] [Fail - Bolt-on requests]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.10 | Persona -----
+  (Rate the Prompt's Persona)
+OPTIONS:
+  [2] [Fail - Persona Mismatch]
+  [3] [Non-Fail - Persona Mismatch]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.11 | Business Function | cannot fail -----
+  (Rate the Prompt's Business Function)
+OPTIONS:
+  [3] [Non-Fail - Business Function Mismatch]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.12 | Competency | cannot fail -----
+  (Rate the Prompt's Competancy)
+OPTIONS:
+  [3] [Non-Fail - Competency Mismatch]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.13 | Task Skill | cannot fail -----
+  (Rate the Prompt's Task Skill)
+OPTIONS:
+  [3] [Non-Fail - Task Skill Weak]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.15 | Alignment with Today’s Date | cannot fail -----
+  (Rate the Date Alignment)
+OPTIONS:
+  [3] [Non-Fail - Prompt Misaligned with Today]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+TRAJECTORY
+==========
+
+----- QC.14 | Task Type & Horizon -----
+  (Rate the Trajectory Task Type & Horizon)
+OPTIONS:
+  [2] [Fail - Wrong Horizon]
+  [3] [Non-Fail - Borderline Horizon]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.27 | Agent Failure Rate (pass@1) | no 3 – 4 option -----
+  (Rate pass@1)
+OPTIONS:
+  [2] [Fail - Too Easy]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.28 | Average Weighted Rubric Pass Rate | no 3 – 4 option -----
+  (Rate Avg Weighted Pass Rate)
+OPTIONS:
+  [2] [Fail - Avg Pass Rate Too High]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.29 | Failure Signature Concentration | no 3 – 4 option -----
+  (Rate Failure Concentration)
+OPTIONS:
+  [2] [Fail - Too Few Signatures]
+  [2] [Fail - Signature Over-Concentrated]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.30 | Error Rate | no 3 – 4 option -----
+  (Rate the trajectories' error rates)
+OPTIONS:
+  [2] [Fail - Too Many Erroneous Runs]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+UNIVERSE
+========
+
+----- QC.16 | Universe Feasibility (Data Exists) | no 3 – 4 option -----
+  (Rate the Universe's Feasibility)
+OPTIONS:
+  [2] [Fail - Missing Universe Data]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.17 | Cross-service Coherence -----
+  (Rate the Universe's Cross-service Coherence)
+OPTIONS:
+  [2] [Fail – Temporal Field Inconsistency]
+  [2] [Fail – Semantic / Category Inconsistency]
+  [2] [Fail – Cross-service Referential Inconsistency]
+  [2] [Fail – Quantitative / Reconciliation Inconsistency]
+  [2] [Fail – State / Lifecycle Inconsistency]
+  [2] [Fail – Identifier / Uniqueness / Format Inconsistency]
+  [2] [Fail – Other Universe Inconsistency]
+  [3] [Non-Fail – Minor Universe Inconsistency]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+ORACLE EVENTS
+=============
+
+----- QC.18 | Completeness | cannot fail -----
+  (Rate the Completeness of the Oracle Events)
+OPTIONS:
+  [3] [Non-Fail - Incomplete Oracle Events]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.19 | Accuracy | cannot fail -----
+  (Rate the Completeness of the Oracle Events)
+OPTIONS:
+  [3] [Non-Fail - Minor Oracle Event Inaccuracies]
+  [3] [Non-Fail - Inaccurate Oracle Event]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+RUBRICS
+========
+
+----- QC.20 | Overall Rubric Quality -----
+  (Rate the Overall Rubric Quality)
+OPTIONS:
+  [2] [Fail - 10%+ Major Rubric Errors]
+  [2] [Fail - 15%+ Moderate Rubric Errors]
+  [2] [Fail - 20%+ Minor Rubric Errors]
+  [3] [Non-Fail - Up to 10% Major Errors]
+  [3] [Non-Fail - Up to 15% Moderate Errors]
+  [3] [Non-Fail - 5-20% Minor Errors]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.21 | Criteria Weights -----
+  (Rate the Criteria Weights)
+OPTIONS:
+  [2] [Fail - Major Criteria Weight Disagreement]
+  [4] [Non-Fail - Minor Criteria Weight Disagreement]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.22 | All-Failing Rubrics -----
+  (Rate any "All-Failing" Rubrics)
+OPTIONS:
+  [2] [Fail - 2+ Invalid All-Fail Rubrics]
+  [3] [Non-Fail - Poor All-Fail Rubric Justification]
+  [3] [Non-Fail - One Invalid All-Fail Rubric]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.23 | Rubric Category Balance | no 3 – 4 option -----
+  (Rate the Category Balance of the Rubric)
+OPTIONS:
+  [2] [Fail - No Outcome Rubrics]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.24 | Process Criteria -----
+  (Rate the Process Rubrics/Criteria)
+OPTIONS:
+  [2] [Fail - Process Rubric Not Needed]
+  [3] [Non-Fail - Missing Process Rubric]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.25 | Agent Centric Phrasing -----
+  (Rate the criteria's phrasing)
+OPTIONS:
+  [2] [Fail - Rubric is not written as an action performed by the agent]
+  [3] [Non-Fail - Rubric is agent-centric but does not follow the pattern]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+----- QC.26 | Negative Criteria | no 3 – 4 option -----
+  (Rate the criteria's phrasing)
+OPTIONS:
+  [2] [Fail - Criteria Framing]
+  [5] (no label on this option — just select the 5)
+SCORE:
+SELECT EXACTLY:
+---8<--- JUSTIFICATION FROM HERE ---8<---
+
+---8<--- JUSTIFICATION TO HERE ---8<---
+
+
+REVISIONS
+=========

@@ -1,0 +1,1 @@
+No error or async configuration: this task has no killed functions, forced errors or async waits.

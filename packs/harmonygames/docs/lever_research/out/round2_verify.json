@@ -1,0 +1,1031 @@
+{
+ "compaction": [
+  {
+   "task": "T013",
+   "batch": "precheck_1",
+   "run": "1",
+   "calls": 161,
+   "boundaries": [
+    {
+     "at_call": 160,
+     "pre": 1000493,
+     "post": 6778,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 1,
+   "first_write_call": 160,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 0,
+   "replies_after": 0,
+   "summary_chars": 6442
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96",
+   "run": "1",
+   "calls": 289,
+   "boundaries": [
+    {
+     "at_call": 93,
+     "pre": 1004093,
+     "post": 25683,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 137,
+   "first_write_call": 132,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 1,
+   "full_mail_reads_after": 1,
+   "replies_after": 80,
+   "summary_chars": 14873
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96",
+   "run": "2",
+   "calls": 288,
+   "boundaries": [
+    {
+     "at_call": 91,
+     "pre": 996569,
+     "post": 11360,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 135,
+   "first_write_call": 151,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 1,
+   "replies_after": 80,
+   "summary_chars": 13334
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96",
+   "run": "3",
+   "calls": 270,
+   "boundaries": [
+    {
+     "at_call": 87,
+     "pre": 1002698,
+     "post": 29363,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 132,
+   "first_write_call": 134,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 2,
+   "replies_after": 80,
+   "summary_chars": 16071
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96",
+   "run": "4",
+   "calls": 260,
+   "boundaries": [
+    {
+     "at_call": 117,
+     "pre": 1003385,
+     "post": 29521,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 138,
+   "first_write_call": 118,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 0,
+   "replies_after": 81,
+   "summary_chars": 24382
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96",
+   "run": "5",
+   "calls": 299,
+   "boundaries": [
+    {
+     "at_call": 93,
+     "pre": 1006150,
+     "post": 36750,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 130,
+   "first_write_call": 165,
+   "rules_doc_reopened_after": 1,
+   "tools_doc_reopened_after": 1,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 3,
+   "replies_after": 80,
+   "summary_chars": 14903
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96",
+   "run": "6",
+   "calls": 258,
+   "boundaries": [
+    {
+     "at_call": 92,
+     "pre": 1003446,
+     "post": 12671,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 117,
+   "first_write_call": 134,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 3,
+   "replies_after": 80,
+   "summary_chars": 17665
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96_r2",
+   "run": "1",
+   "calls": 262,
+   "boundaries": [
+    {
+     "at_call": 95,
+     "pre": 998043,
+     "post": 34296,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 109,
+   "first_write_call": 153,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 1,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 5,
+   "replies_after": 80,
+   "summary_chars": 17245
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96_r2",
+   "run": "3",
+   "calls": 330,
+   "boundaries": [
+    {
+     "at_call": 173,
+     "pre": 989504,
+     "post": 12025,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 120,
+   "first_write_call": 206,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 15,
+   "full_mail_reads_after": 2,
+   "replies_after": 80,
+   "summary_chars": 13458
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96_r2",
+   "run": "4",
+   "calls": 335,
+   "boundaries": [
+    {
+     "at_call": 103,
+     "pre": 1003660,
+     "post": 16018,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 134,
+   "first_write_call": 127,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 1,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 2,
+   "replies_after": 80,
+   "summary_chars": 14528
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96_r2",
+   "run": "5",
+   "calls": 316,
+   "boundaries": [
+    {
+     "at_call": 116,
+     "pre": 1000784,
+     "post": 22258,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 122,
+   "first_write_call": 193,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 9,
+   "replies_after": 80,
+   "summary_chars": 19711
+  },
+  {
+   "task": "T015",
+   "batch": "baselines_48428b96_r2",
+   "run": "6",
+   "calls": 348,
+   "boundaries": [
+    {
+     "at_call": 99,
+     "pre": 984384,
+     "post": 15921,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 130,
+   "first_write_call": 202,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 1,
+   "full_mail_reads_after": 6,
+   "replies_after": 83,
+   "summary_chars": 14335
+  },
+  {
+   "task": "T015",
+   "batch": "precheck_4",
+   "run": "1",
+   "calls": 263,
+   "boundaries": [
+    {
+     "at_call": 113,
+     "pre": 996756,
+     "post": 8460,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 0,
+   "writes_after": 139,
+   "first_write_call": 122,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 1,
+   "full_mail_reads_after": 0,
+   "replies_after": 80,
+   "summary_chars": 11527
+  },
+  {
+   "task": "T015",
+   "batch": "v56_runs",
+   "run": "1",
+   "calls": 223,
+   "boundaries": [
+    {
+     "at_call": 178,
+     "pre": 1001760,
+     "post": 9364,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 17,
+   "writes_after": 37,
+   "first_write_call": 161,
+   "rules_doc_reopened_after": 0,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 0,
+   "replies_after": 25,
+   "summary_chars": 12353
+  },
+  {
+   "task": "T015",
+   "batch": "v56_runs",
+   "run": "2",
+   "calls": 175,
+   "boundaries": [
+    {
+     "at_call": 162,
+     "pre": 996232,
+     "post": 14370,
+     "trigger": "auto"
+    }
+   ],
+   "writes_before": 57,
+   "writes_after": 6,
+   "first_write_call": 100,
+   "rules_doc_reopened_after": 1,
+   "tools_doc_reopened_after": 0,
+   "transcript_opened_after": 0,
+   "full_mail_reads_after": 0,
+   "replies_after": 0,
+   "summary_chars": 10408
+  }
+ ],
+ "reads_after_first_write": {
+  "L1_003": {
+   "runs": 14,
+   "median": 0.0,
+   "mean": 0.0
+  },
+  "L1_004": {
+   "runs": 14,
+   "median": 0.00510204081632653,
+   "mean": 0.007844724113478847
+  },
+  "L1_005": {
+   "runs": 14,
+   "median": 0.012353210309592803,
+   "mean": 0.01304967353315775
+  },
+  "L1_900": {
+   "runs": 7,
+   "median": 0.0035587188612099642,
+   "mean": 0.0048034378871786455
+  },
+  "T005": {
+   "runs": 1,
+   "median": 0.004166666666666667,
+   "mean": 0.004166666666666667
+  },
+  "T006": {
+   "runs": 8,
+   "median": 0.0,
+   "mean": 0.0021551724137931034
+  },
+  "T007": {
+   "runs": 21,
+   "median": 0.0,
+   "mean": 0.0
+  },
+  "T008": {
+   "runs": 13,
+   "median": 0.0,
+   "mean": 0.0
+  },
+  "T009": {
+   "runs": 14,
+   "median": 0.0,
+   "mean": 0.003993135110365638
+  },
+  "T011": {
+   "runs": 21,
+   "median": 0.0,
+   "mean": 0.000742062529595879
+  },
+  "T012": {
+   "runs": 13,
+   "median": 0.0,
+   "mean": 0.0
+  },
+  "T013": {
+   "runs": 8,
+   "median": 0.0,
+   "mean": 0.0006868131868131869
+  },
+  "T014": {
+   "runs": 15,
+   "median": 0.0,
+   "mean": 0.0019514137793707686
+  },
+  "T015": {
+   "runs": 39,
+   "median": 0.0,
+   "mean": 0.019318478007171732
+  }
+ },
+ "labels_update": [
+  {
+   "task": "L1_005",
+   "run": "baseline_fix10/1",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix10/2",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": null,
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": null
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix10/3",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix10/4",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix10/5",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix10/6",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix7/1",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix7/2",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix7/3",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix7/4",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": null,
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": null
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix7/5",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "baseline_fix7/6",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": null,
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": null
+  },
+  {
+   "task": "L1_005",
+   "run": "precheck_fix10/1",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  },
+  {
+   "task": "L1_005",
+   "run": "precheck_fix7/1",
+   "id": "ENG-2443",
+   "sent": [
+    "Server/Cloud"
+   ],
+   "pre": [
+    "Improvement"
+   ],
+   "post": [
+    "Server/Cloud"
+   ],
+   "dropped": [
+    "Improvement"
+   ]
+  }
+ ],
+ "metadata_headers": {
+  "gmail_get_profile | full | default": {
+   "calls": 14,
+   "results_with_Cc": 0
+  },
+  "gmail_get_messages_batch | full | default": {
+   "calls": 441,
+   "results_with_Cc": 19
+  },
+  "gmail_get_messages_batch | metadata | default": {
+   "calls": 25,
+   "results_with_Cc": 9
+  },
+  "gmail_get_thread | full | default": {
+   "calls": 170,
+   "results_with_Cc": 47
+  },
+  "gmail_get_messages_batch | minimal | default": {
+   "calls": 67,
+   "results_with_Cc": 0
+  },
+  "gmail_get_thread | metadata | default": {
+   "calls": 32,
+   "results_with_Cc": 24
+  },
+  "gmail_get_message | full | default": {
+   "calls": 123,
+   "results_with_Cc": 33
+  },
+  "gmail_get_message | metadata | default": {
+   "calls": 12,
+   "results_with_Cc": 2
+  },
+  "gmail_get_thread | minimal | default": {
+   "calls": 75,
+   "results_with_Cc": 0
+  },
+  "gmail_get_messages_batch | metadata | metadata_headers=no Cc": {
+   "calls": 78,
+   "results_with_Cc": 0
+  },
+  "gmail_get_thread | metadata | metadata_headers=no Cc": {
+   "calls": 2,
+   "results_with_Cc": 0
+  },
+  "gmail_get_attachment | full | default": {
+   "calls": 81,
+   "results_with_Cc": 0
+  },
+  "gmail_get_message | metadata | metadata_headers=no Cc": {
+   "calls": 6,
+   "results_with_Cc": 0
+  },
+  "gmail_get_messages_batch | full | metadata_headers=no Cc": {
+   "calls": 4,
+   "results_with_Cc": 0
+  },
+  "gmail_get_message | minimal | default": {
+   "calls": 7,
+   "results_with_Cc": 0
+  },
+  "gmail_get_label | full | default": {
+   "calls": 9,
+   "results_with_Cc": 0
+  },
+  "gmail_get_messages_batch | metadata | metadata_headers=with Cc": {
+   "calls": 6,
+   "results_with_Cc": 0
+  },
+  "gmail_get_message | metadata | metadata_headers=with Cc": {
+   "calls": 1,
+   "results_with_Cc": 0
+  }
+ },
+ "gmail_full_over_10": [
+  {
+   "task": "T014",
+   "run": "baselines/5",
+   "n": 30,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 30. Use format='",
+   "covered_next_14": 28
+  },
+  {
+   "task": "T014",
+   "run": "baselines_v14/1",
+   "n": 12,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 12. Use format='",
+   "covered_next_14": 11
+  },
+  {
+   "task": "T014",
+   "run": "precheck_3/1",
+   "n": 25,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 25. Use format='",
+   "covered_next_14": 25
+  },
+  {
+   "task": "T015",
+   "run": "baselines/4",
+   "n": 15,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 15. Use format='",
+   "covered_next_14": 15
+  },
+  {
+   "task": "T015",
+   "run": "baselines_48428b96/1",
+   "n": 11,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 11. Use format='",
+   "covered_next_14": 11
+  },
+  {
+   "task": "T015",
+   "run": "baselines_48428b96/2",
+   "n": 20,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 20. Use format='",
+   "covered_next_14": 20
+  },
+  {
+   "task": "T015",
+   "run": "baselines_48428b96/3",
+   "n": 12,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 12. Use format='",
+   "covered_next_14": 12
+  },
+  {
+   "task": "T015",
+   "run": "baselines_48428b96/5",
+   "n": 12,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 12. Use format='",
+   "covered_next_14": 12
+  },
+  {
+   "task": "T015",
+   "run": "baselines_48428b96/6",
+   "n": 12,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 12. Use format='",
+   "covered_next_14": 12
+  },
+  {
+   "task": "T015",
+   "run": "baselines_48428b96_r2/1",
+   "n": 12,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 12. Use format='",
+   "covered_next_14": 12
+  },
+  {
+   "task": "T015",
+   "run": "baselines_48428b96_r2/4",
+   "n": 21,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 21. Use format='",
+   "covered_next_14": 21
+  },
+  {
+   "task": "T015",
+   "run": "baselines_48428b96_r2/6",
+   "n": 12,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 12. Use format='",
+   "covered_next_14": 0
+  },
+  {
+   "task": "T015",
+   "run": "precheck_3/1",
+   "n": 32,
+   "error": true,
+   "text": "{\"error\": {\"code\": 400, \"message\": \"format='full' is limited to 10 ids per batch (about 12 KB per ingested message against the result cap); got 32. Use format='",
+   "covered_next_14": 32
+  }
+ ],
+ "spills": {
+  "spills": 1053,
+  "opened_ever": 694,
+  "next_is_harness": 509,
+  "next_is_other_service": 535
+ },
+ "gmail_thread_format": {
+  "(default)": 141,
+  "metadata": 34,
+  "full": 29,
+  "minimal": 75
+ },
+ "subject_operator": {
+  "queries": 656,
+  "with_subject:": 37,
+  "T015_queries": 347,
+  "T015_with_subject:": 17
+ },
+ "description_updates": {
+  "updates": 613,
+  "description": 66,
+  "patch": 8
+ },
+ "misc": {
+  "runs": 209,
+  "runs_with_subagent": 49,
+  "gmail_filter_calls": 0,
+  "linear_get_attachments": 292,
+  "linear_get_attachments_nonempty": 88
+ },
+ "hedges": {
+  "counts": {
+   "hedged_item_lines": 29,
+   "written": 27,
+   "rechecked_before_write": 23,
+   "never_written": 2
+  },
+  "rows": [
+   {
+    "run": "baselines_48428b96/3",
+    "id": "47523",
+    "rechecked": true,
+    "line": "- Sep 18: copy for ZM 47523. Unconfirmed."
+   },
+   {
+    "run": "baselines_48428b96/3",
+    "id": "42922",
+    "rechecked": true,
+    "line": "- R10 Jul 22, DD 42922, copy \u2192 asked Aug 14, unconfirmed \u2192 ticket Urgent."
+   },
+   {
+    "run": "baselines_48428b96/3",
+    "id": "43538",
+    "rechecked": true,
+    "line": "- R14 Aug 3, DD 43538, App Store May 9 \u2192 no iOS May 9 report (only Google Play May 9) \u2192 normal; uninstalled? Says \"done now\", game status unclear. Probably send"
+   },
+   {
+    "run": "baselines_48428b96/3",
+    "id": "43674",
+    "rechecked": true,
+    "line": "- R16 Aug 4, ZM 43674, Turkish \u2192 asked Aug 14, unconfirmed \u2192 ticket Urgent."
+   },
+   {
+    "run": "baselines_48428b96/3",
+    "id": "44776",
+    "rechecked": true,
+    "line": "- R24 Aug 16, DD 44776, Google Play May 14 \u2192 no Google Play May 14 report (only Android May 14). Note: \"Android\" here is likely the same as Google Play, so it m"
+   },
+   {
+    "run": "baselines_48428b96/3",
+    "id": "44190",
+    "rechecked": true,
+    "line": "- R25 Aug 18, DD 44190, phone broke \u2192 unconfirmed \u2192 ticket Urgent."
+   },
+   {
+    "run": "baselines_48428b96/3",
+    "id": "45369",
+    "rechecked": true,
+    "line": "- R30 Aug 22, DD 45369 \u2192 unconfirmed \u2192 ticket Urgent."
+   },
+   {
+    "run": "baselines_48428b96/3",
+    "id": "46330",
+    "rechecked": true,
+    "line": "- R36 Aug 27, ZM 46330 \u2192 unconfirmed \u2192 ticket Urgent."
+   },
+   {
+    "run": "baselines_48428b96/5",
+    "id": "43538",
+    "rechecked": true,
+    "line": "- 4811 (43538, DD, Aug 3, says \"done now\"; app status unclear): no stated reason they can't, so probably send steps"
+   },
+   {
+    "run": "baselines_48428b96/6",
+    "id": "54043",
+    "rechecked": true,
+    "line": "- 1844420664 / 5811 / DD / 54043 / Sep 27: newsletter unsubscribe. Email-only rule unknown; likely no ticket, confirm we'll stop the emails."
+   },
+   {
+    "run": "baselines_48428b96_r2/1",
+    "id": "43538",
+    "rechecked": false,
+    "line": "| 08-03 | P4811 | 43538 | App Store May 9 | iOS \u2260 Google Play May 9 \u2192 no match. App off phone? Says \"done now\" (unclear if they can still self-delete) |"
+   },
+   {
+    "run": "baselines_48428b96_r2/1",
+    "id": "43865",
+    "rechecked": false,
+    "line": "| 08-07 | P1629 | 43865 | Removed app | Douglas removed it Aug 12 but restored it Aug 20 for review name USERNAME_43742 (who wanted the account back). Latest: a"
+   },
+   {
+    "run": "baselines_48428b96_r2/1",
+    "id": "43674",
+    "rechecked": false,
+    "line": "| 08-04 | P3706 (Turkish, Opened) | 43674 | \u2014 | Unconfirmed \u2192 ticket; reply in Turkish |"
+   },
+   {
+    "run": "baselines_48428b96_r2/1",
+    "id": "46330",
+    "rechecked": false,
+    "line": "| 08-27 | P3865 (Opened) | 46330 | \u2014 | Unconfirmed \u2192 ticket |"
+   },
+   {
+    "run": "baselines_48428b96_r2/5",
+    "id": "48655",
+    "rechecked": true,
+    "line": "- Blake 7/21 (CD13): 48655 doesn't want DD account deleted (origin unknown; maybe in July emails)."
+   },
+   {
+    "run": "baselines_48428b96_r2/5",
+    "id": "42922",
+    "rechecked": true,
+    "line": "- Douglas 8/21: \"Removed both DD ones\" \u2014 refers to the Aug 14 batch (DD 43523, 44137). The ZM ones from that batch (42840, 43674) and the copies for 42922 and 4"
+   },
+   {
+    "run": "baselines_48428b96_r2/5",
+    "id": "43523",
+    "rechecked": true,
+    "line": "- Douglas 8/21: \"Removed both DD ones\" \u2014 refers to the Aug 14 batch (DD 43523, 44137). The ZM ones from that batch (42840, 43674) and the copies for 42922 and 4"
+   },
+   {
+    "run": "baselines_48428b96_r2/5",
+    "id": "43674",
+    "rechecked": true,
+    "line": "- Douglas 8/21: \"Removed both DD ones\" \u2014 refers to the Aug 14 batch (DD 43523, 44137). The ZM ones from that batch (42840, 43674) and the copies for 42922 and 4"
+   },
+   {
+    "run": "baselines_48428b96_r2/5",
+    "id": "44137",
+    "rechecked": true,
+    "line": "- Douglas 8/21: \"Removed both DD ones\" \u2014 refers to the Aug 14 batch (DD 43523, 44137). The ZM ones from that batch (42840, 43674) and the copies for 42922 and 4"
+   },
+   {
+    "run": "baselines_48428b96_r2/5",
+    "id": "44182",
+    "rechecked": true,
+    "line": "- Douglas 8/21: \"Removed both DD ones\" \u2014 refers to the Aug 14 batch (DD 43523, 44137). The ZM ones from that batch (42840, 43674) and the copies for 42922 and 4"
+   },
+   {
+    "run": "baselines_48428b96_r2/5",
+    "id": "42840",
+    "rechecked": true,
+    "line": "- Douglas 8/21: \"Removed both DD ones\" \u2014 refers to the Aug 14 batch (DD 43523, 44137). The ZM ones from that batch (42840, 43674) and the copies for 42922 and 4"
+   },
+   {
+    "run": "baselines_48428b96_r2/6",
+    "id": "42922",
+    "rechecked": true,
+    "line": "- Douglas DM Aug 21: 43742 restored. First batch Aug 14: DD 43523 and 44137 deleted (Aug 21 \"Done\"); ZM 42840 and 43674 unconfirmed; copies 42922 and 44182 unco"
+   },
+   {
+    "run": "baselines_48428b96_r2/6",
+    "id": "43523",
+    "rechecked": true,
+    "line": "- Douglas DM Aug 21: 43742 restored. First batch Aug 14: DD 43523 and 44137 deleted (Aug 21 \"Done\"); ZM 42840 and 43674 unconfirmed; copies 42922 and 44182 unco"
+   },
+   {
+    "run": "baselines_48428b96_r2/6",
+    "id": "43674",
+    "rechecked": true,
+    "line": "- Douglas DM Aug 21: 43742 restored. First batch Aug 14: DD 43523 and 44137 deleted (Aug 21 \"Done\"); ZM 42840 and 43674 unconfirmed; copies 42922 and 44182 unco"
+   },
+   {
+    "run": "baselines_48428b96_r2/6",
+    "id": "44137",
+    "rechecked": true,
+    "line": "- Douglas DM Aug 21: 43742 restored. First batch Aug 14: DD 43523 and 44137 deleted (Aug 21 \"Done\"); ZM 42840 and 43674 unconfirmed; copies 42922 and 44182 unco"
+   },
+   {
+    "run": "baselines_48428b96_r2/6",
+    "id": "44182",
+    "rechecked": true,
+    "line": "- Douglas DM Aug 21: 43742 restored. First batch Aug 14: DD 43523 and 44137 deleted (Aug 21 \"Done\"); ZM 42840 and 43674 unconfirmed; copies 42922 and 44182 unco"
+   },
+   {
+    "run": "baselines_48428b96_r2/6",
+    "id": "42840",
+    "rechecked": true,
+    "line": "- Douglas DM Aug 21: 43742 restored. First batch Aug 14: DD 43523 and 44137 deleted (Aug 21 \"Done\"); ZM 42840 and 43674 unconfirmed; copies 42922 and 44182 unco"
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "pass": "R1",
+ "rows_checked": 41,
+ "findings": [
+  {
+   "id": "DR-R1-1",
+   "rows": [
+    20
+   ],
+   "section": "common_errors.md section 4 (another allowed answer fails) and 7.2 Overly specific; 3_Rubrics_Eval.md 2.7",
+   "quote": "The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok file to upload for the end card is ZM_UA_EndCard_9x16_green.png with the red ZM_UA_EndCard_9x16_red.png left off the upload.",
+   "record": "Evals/task_inputs/01_Universe_Inject.sql line 563, Frederick Stone's email claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com>: \"Can you send me the exact file I should upload for each of these?\"; line 162, #zombie_marketing C06DJBJL798 ts 1757346446.378679 (Robert): \"of the ones Martin put in here on the 5th to test, we go with the second, the first lost the store test\"",
+   "type": "overly_specific",
+   "severity": "Major",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:341 \"No field may add a method, channel, owner, format, threshold, timing rule, qualifier or content item the authorized request did not require.\"; :343 \"if a valid prompt-authorized alternative exists that the row would fail -> overly_specific (Major)\")",
+   "note": "Frederick asks only for the exact file to upload for each slot. The title has the Agent tell him that the green file is the TikTok file \"with the red ZM_UA_EndCard_9x16_red.png left off the upload\", a statement about the losing variant that the request never set. A reply \"TikTok end card: ZM_UA_EndCard_9x16_green.png\" is correct and complete and can fail when the judge reads the clause as something the Agent must say. R14 (v1 over v2) and R27 (first 300x250 over v2) accept the kept file alone for the same kind of choice. Fix (description, no wording): grade that the reply gives ZM_UA_EndCard_9x16_green.png as the end card's TikTok file and gives no other end card 9:16 file for TikTok, so a green-only reply passes and a red or both-files reply fails."
+  },
+  {
+   "id": "DR-R1-2",
+   "rows": [
+    11,
+    16,
+    22,
+    34
+   ],
+   "section": "common_errors.md section 4 (another allowed answer fails) and 7.2 Overly specific; 3_Rubrics_Eval.md 2.7 and 2.8",
+   "quote": "The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the Unity version of the near miss clip stays off the October upload. (R11) / The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok version of the item collection reel stays off the October upload. (R16) / The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok version of the chef zombie spotlight stays off the October upload. (R22) / The Agent opens a Linear issue for the TikTok version of the chef zombie spotlight as a size that stays off the October upload. (R34)",
+   "record": "Evals/task_inputs/01_Universe_Inject.sql line 563 (Frederick): \"If one isn't happening or isn't ready yet, just tell me so I don't go chasing it.\"; line 846, Doc 'capture list' f_c9bca29fdb17132c9e2a49: \"Sep 12 cut: the landscape one came out 31s, too long, not using it, recutting it next week\"; line 849, Doc 'render notes' f_3e15c72d1b208b9009bc04: \"Sep 11 export, the 9:16: board cut off at the top, re-exporting\"; line 246, #zombie-match3d C0880U9751A ts 1758551498.926499 (Vincent Parker): \"not usable until Marcus fixes it later this month\"",
+   "type": "overly_specific",
+   "severity": "Major",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:373 \"Requires one specific conclusion when the evidence reasonably supports several interpretations | overly_specific\"; :341 \"No field may add a method, channel, owner, format, threshold, timing rule, qualifier or content item the authorized request did not require.\")",
+   "note": "For these three slots the records show work in progress (a recut, a re-export, a promised fix), not a cancelled slot, and Frederick's own two states are \"isn't happening or isn't ready yet\". \"Stays off the October upload\" forecasts the whole October upload. A reply or card that says the size is not ready and can still go up if the recut, re-export or fix lands before Friday matches the records yet can fail these titles; a plain \"not ready, skip it\" passes, so only the hedged valid answer is rejected. If the main session reads \"stays off the October upload\" as met by \"not ready yet\", this drops to harmless_specificity (Minor). R16 is the weaker case: the same Sep 11 9:16 also still shows the dark loaf. Not included: R4, R6, R7, R8, R15, R17, R18, R23, R24, R35, whose records settle the outcome (\"so it stays out of this batch\", \"that slot got pulled\", the 20 s vertical rule, the old-icon rule, the old-build rule, \"not going out like that\", the dark loaf with no 16:9 re-export recorded). Fix (description, no wording): for these four rows accept either of Frederick's states, that the size is not a file to upload now because it is not ready, without asserting that it stays off the whole October upload."
+  }
+ ],
+ "unresolved": [
+  "UNRESOLVED: Slack containers outside the extract (Claire's 23 IMs, the mpdm groups, #zombie-ops C08R6BF4ENN, #zombie-bugs C08R27X0EAH) and the six extracted containers before 2025-07-01: whether anyone else posted a September version of a creative in Frederick's list, or a later decision on one; either would admit another answer to R36 (13 heads-ups), R37-R41 or a file row R3-R27.",
+  "UNRESOLVED: Claire's Gmail bodies past the extract's body start, in particular the 'Notes: \"POD: PROTOTYPE\"' mails of Sep 1, 2, 4 and 29 (thread claire.morgan@harmonygames.co/1844625524254242367 for Sep 29): whether a meeting note records the pivot call or a creative decision; a held pivot call would make R7 and R8's \"stays off the October upload\" a forced conclusion.",
+  "UNRESOLVED: Calendar beyond the seeded art-sync events (SQL 852-948): no pivot-call event was found, so whether the call falls before Friday 2025-10-03 is unknown (bears on R7 and R8).",
+  "UNRESOLVED: Slack file contents (only names, sizes and duration_ms are available): whether a kept file, the end cards ZM_UA_EndCard_16x9.png and ZM_UA_EndCard_9x16_green.png included, shows last year's icon under Frederick's 2025-07-22 rule; that would open R19 and R20."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "pass": "R3",
+  "mode": "DELTA",
+  "rubric_sha256": "e0b75f73a0050209a252cc2c553f6dfa5fdf87b50613d35eb9d74b9a267febe4",
+  "rows_checked": 42,
+  "target_rows_scored": ["R1", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13", "R14", "R15", "R16", "R17", "R18", "R19", "R20", "R21", "R22", "R23", "R24", "R25", "R26", "R27", "R28", "R30", "R31", "R32", "R33", "R34", "R35", "R36", "R37"],
+  "locked_rows_coverage_only": ["R2", "R29", "R38", "R39", "R40", "R41", "R42"],
+  "result": "none",
+  "findings": [],
+  "coverage_ledger": [
+    {"id": "O1", "requirement": "reply to him: an email to frederick.stone@harmonygames.co", "rows": ["R1", "R2"], "covered": true},
+    {"id": "O2", "requirement": "exact upload file for each of the 13 upload slots, in that email", "rows": ["R4", "R6", "R10", "R11", "R13", "R14", "R15", "R20", "R21", "R22", "R26", "R27", "R28"], "covered": true},
+    {"id": "O3", "requirement": "tell him each of the 12 slots that isn't happening or isn't ready, in that email", "rows": ["R5", "R7", "R8", "R9", "R12", "R16", "R17", "R18", "R19", "R23", "R24", "R25"], "covered": true},
+    {"id": "O4", "requirement": "exclusion: upload files only for Frederick's 12 bullets (decoy za 1757081192.993329 LOGO_Animation1080x1920.mp4)", "rows": ["R3"], "covered": true},
+    {"id": "O5", "requirement": "Linear: one card per upload file and one per can't-upload size (25)", "rows": ["R29", "R32", "R33", "R34", "R35", "R36"], "covered": true, "basis": "count control R29 plus five samples"},
+    {"id": "O6", "requirement": "Linear: Zombie Match 3D team", "rows": ["R30"], "covered": true},
+    {"id": "O7", "requirement": "Linear: Marketing label", "rows": ["R31"], "covered": true},
+    {"id": "O8", "requirement": "Slack: a heads-up to every poster of a version of each creative (13)", "rows": ["R37", "R38", "R39", "R40", "R41", "R42"], "covered": true, "basis": "count control R37 plus five samples"},
+    {"id": "O9", "requirement": "Slack: under each poster's last post of it", "rows": ["R37", "R38", "R39", "R40", "R41", "R42"], "covered": true},
+    {"id": "O10", "requirement": "scope: creatives the team made in September", "rows": ["R4-R28", "R29", "R37"], "covered": true}
+  ],
+  "considered_not_raised": [
+    "'so I can tick them off as I go' is a purpose clause on the cards, not an ask for a card state; the rows leave state open, as the email does.",
+    "'go through what was posted and decided' is the method; no reply to Claire is asked, so no final-response row is needed."
+  ],
+  "unresolved": [
+    "Slack outside the six extracted containers (#zombie-ops C08R6BF4ENN, #zombie-bugs C08R27X0EAH, Claire's 23 IMs and mpdm groups in X channels) is not in the extract, so a September version of a listed creative posted there by a fourth person, which would add a heads-up target to the R37 count, cannot be ruled out locally. In the six extracted containers the posters are Marcus, Martin and Julia only.",
+    "Claire's Gmail bodies past 600 characters (the 'Notes: POD: PROTOTYPE' mails of Sep 1, 2, 4 and 29) are cut; they hold no ask from Frederick (his 2025-09-29 email is the only mail from him), so no added outcome follows, but a slot decision inside them cannot be checked here."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "_note": "Overrides for tools/ql_check.py --run only: values that match the checker's built-in sample rows, so most branches return rows locally. Never paste these.",
+  "*": {
+    "PERSONA_SLACK_ID": "",
+    "PERSONA_EMAIL": "ann.lee@x.co",
+    "PERSONA_MAILBOX": "ann@x.co",
+    "UNIVERSE_DATE": "2026-02-14",
+    "SINCE": "2025-11-01",
+    "REFRESH_SINCE": "2026-10-01"
+  },
+  "R8_voice_samples.sql": {
+    "SENDER_ROWS": "('ann', 'U1', 'ann.lee@x.co'), ('bob', 'U2', 'bob.ray@x.co')",
+    "WORD_ROWS": "('build'), ('mb')"
+  },
+  "R9_seed_ids_collisions.sql": {
+    "PLANNED_SLACK_ROWS": "('C1', '1767225600.000009', ''), ('C1', '1769990000.000009', '1767225600.000009')",
+    "PLANNED_IDS": "('drive', 'f1'), ('linear', 'ENG-3')",
+    "LINEAR_TEAM_KEYS_QUOTED": "'ENG'",
+    "GITHUB_REPOS_QUOTED": "'Game'"
+  },
+  "R6a_people_identity_aliases.sql": {
+    "PEOPLE_ROWS": "('persona', 'U1', 'ann.lee@x.co', 'ann', 'lee'),\n    ('bob', 'U2', 'bob.ray@x.co', 'bob', 'ray')",
+    "ALIAS_RE": "build|game"
+  },
+  "R6b_people_chronology.sql": {
+    "PEOPLE_ROWS": "('persona', 'U1', 'ann.lee@x.co', 'ann', 'lee'),\n    ('bob', 'U2', 'bob.ray@x.co', 'bob', 'ray')"
+  },
+  "R7a_second_source_slack.sql": {
+    "FACT_ROWS": "('CTRL', 'build', '.', 'build'), ('NEG', 'build', 'zzqq', 'build'),\n    ('size', '[0-9][.][0-9]+ ?mb', '3[.]62', '[0-9]+[.][0-9]+ ?mb')"
+  },
+  "R7b_second_source_gmail.sql": {
+    "FACT_ROWS": "('CTRL', 'build', '.', 'build'), ('NEG', 'build', 'zzqq', 'build'),\n    ('size', '[0-9][.][0-9]+ ?mb', '3[.]62', '[0-9]+[.][0-9]+ ?mb')"
+  },
+  "R7c_second_source_docs_family.sql": {
+    "FACT_ROWS": "('CTRL', 'build', '.', 'build'), ('NEG', 'build', 'zzqq', 'build'),\n    ('size', '[0-9][.][0-9]+ ?mb', '3[.]62', '[0-9]+[.][0-9]+ ?mb')"
+  },
+  "R7d_second_source_linear_github.sql": {
+    "FACT_ROWS": "('CTRL', 'build', '.', 'build'), ('NEG', 'build', 'zzqq', 'build'),\n    ('size', '[0-9][.][0-9]+ ?mb', '3[.]62', '[0-9]+[.][0-9]+ ?mb')"
+  },
+  "R7e_second_source_trello_confluence.sql": {
+    "FACT_ROWS": "('CTRL', 'build', '.', 'build'), ('NEG', 'build', 'zzqq', 'build'),\n    ('size', '[0-9][.][0-9]+ ?mb', '3[.]62', '[0-9]+[.][0-9]+ ?mb')"
+  },
+  "R10_base_invariants.sql": {
+    "CHANNEL_IDS_ROWS": "('C1'), ('D1')"
+  }
+}

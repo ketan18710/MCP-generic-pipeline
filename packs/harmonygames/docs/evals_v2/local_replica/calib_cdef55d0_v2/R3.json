@@ -1,0 +1,20 @@
+{
+  "pass": "R3",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R3-1",
+      "rows": [],
+      "section": "common_errors.md §4 One line per outcome; §7.1 Missing coverage",
+      "quote": "Prompt: \"then post a short note in #prototype saying where the file is and the changes from my visual downgrades post you marked not done.\" Rows: \"The Agent posts a note in #prototype\" (R21); \"...other content in the note, the Daily Puzzle flags included, is outside this row.\" (R27 justification)",
+      "record": "Evals/task_inputs/04_Prompt.txt sentence 3, \"post a short note\"; R21-R27 grade only the channel, the file location and the not-done list, and none limits the note's length or its other content",
+      "type": "missing_coverage",
+      "severity": "Major",
+      "note": "The prompt makes the note short and names its content: where the file is and the post changes marked not done. No Outcome row grades that limit. A run that pastes the whole handover file into #prototype (all four statuses, the win screen, the upgrades and the flags) passes R21-R27, and R27 deliberately excludes other note content. This is the common_errors §7.1 pattern, where a run that attaches the whole pack passes every row. The covering row should grade the note's content as the location plus the not-done changes, without the handover file's other sections."
+    }
+  ],
+  "unresolved": [
+    "Robert's #prototype report 1770352607.005889 (2026-02-06 04:36:47 UTC) opens \"I found 2 bugs, neither of them real blockers:\" but its text in f1_source_extract.json (2026-02.json /380) ends after item 1. Item 2 is not in the extract, in Evals/.cache or in the ledgers. If item 2 reports the Daily Puzzle end screen or upgrades not working with no fix in develop, Arthur's flag rule needs a third flag row (missing coverage), and R20's \"within the two problems Robert reported\" would fail a valid flag.",
+    "Robert's 2026-02-09 18:50:40 UTC #prototype post, the root of thread 1770663040.212309 where Oliver Brooks's \"Ill fix this asap\" sits, is not in the extract or Evals/.cache. R19 treats it as the same upgrades problem as the 18:50:50 \"In daily challenges, if you have NO combo, you get the homescreen upgrades\". If it reports a different end-screen or upgrades malfunction, a flag row is missing."
+  ]
+}

@@ -1,0 +1,4977 @@
+{
+ "linear_list_comments": {
+  "calls": 4325,
+  "runs": 92,
+  "tasks": [
+   "L1_002",
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "issueId": 4325,
+   "limit": 2935,
+   "orderBy": 2
+  },
+  "param_runs": {
+   "issueId": 92,
+   "limit": 16,
+   "orderBy": 2
+  },
+  "values": {
+   "limit": {
+    "250": 2928,
+    "20": 4,
+    "100": 2,
+    "5": 1
+   },
+   "orderBy": {
+    "\"createdAt\"": 2
+   }
+  },
+  "items_default": {
+   "0": 831,
+   "1": 525,
+   "2": 34
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "slack_search_public_and_private": {
+  "calls": 4111,
+  "runs": 191,
+  "tasks": [
+   "L1_002",
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "query": 4111,
+   "limit": 2773,
+   "response_format": 3845,
+   "channel_types": 285,
+   "sort": 37,
+   "sort_dir": 54,
+   "cursor": 35,
+   "include_bots": 58,
+   "after": 928,
+   "before": 106,
+   "content_types": 9,
+   "filter_users_from": 1,
+   "filter_date_on": 2,
+   "on_date": 1,
+   "on": 1,
+   "query_dummy": 1,
+   "from:": 1
+  },
+  "param_runs": {
+   "query": 191,
+   "limit": 174,
+   "response_format": 163,
+   "channel_types": 55,
+   "sort": 16,
+   "sort_dir": 18,
+   "cursor": 24,
+   "include_bots": 7,
+   "after": 96,
+   "before": 32,
+   "content_types": 5,
+   "filter_users_from": 1,
+   "filter_date_on": 2,
+   "on_date": 1,
+   "on": 1,
+   "query_dummy": 1,
+   "from:": 1
+  },
+  "values": {
+   "limit": {
+    "50": 1012,
+    "30": 741,
+    "100": 430,
+    "20": 287,
+    "40": 214,
+    "60": 37,
+    "10": 37,
+    "15": 9
+   },
+   "response_format": {
+    "\"concise\"": 3843,
+    "\"detailed\"": 2
+   },
+   "channel_types": {
+    "\"im,mpim\"": 181,
+    "\"im\"": 33,
+    "\"mpim,im\"": 25,
+    "\"im,mpim,private_channel\"": 13,
+    "\"public_channel,private_channel\"": 7,
+    "\"public_channel,private_channel,mpim\"": 6,
+    "\"mpim\"": 5,
+    "\"im,mpim,private_channel,public_channel\"": 2
+   },
+   "sort": {
+    "\"timestamp\"": 37
+   },
+   "sort_dir": {
+    "\"asc\"": 53,
+    "\"desc\"": 1
+   },
+   "cursor": {
+    "\"c2VhcmNoOm09MTc1ODI3NjU5Mi44MzcwNjklN0M": 2,
+    "\"c2VhcmNoOm09MTc1MjY1NzgyOS45MTMwNzklN0N": 2,
+    "\"c2VhcmNoOm09MTc1MjYwNTkzMS4wNTkzNzklN0N": 2,
+    "\"c2VhcmNoOm09MTc1NDY1NjQxNy45MDg4ODklN0M": 2,
+    "\"c2VhcmNoOm09MTc0NDczNDQ2Ny42MTM0NDklN0M": 2,
+    "\"c2VhcmNoOm09MTc2MzA0MzAzOC4yMDQ5NzklN0M": 1,
+    "\"c2VhcmNoOm09MTc2MzY0MjkxMS42MDQwNzklN0M": 1,
+    "\"c2VhcmNoOm09MTcyNzkyODI4Ny4zNjMxOTklN0M": 1
+   },
+   "include_bots": {
+    "false": 58
+   },
+   "after": {
+    "\"1751328000\"": 208,
+    "\"1751300000\"": 177,
+    "\"1751400000\"": 102,
+    "\"1751900000\"": 32,
+    "\"1735689600\"": 31,
+    "\"1753600000\"": 23,
+    "\"1751000000\"": 23,
+    "\"1748736000\"": 22
+   },
+   "before": {
+    "\"1759200000\"": 12,
+    "\"1756000000\"": 11,
+    "\"1751328000\"": 7,
+    "\"1740000000\"": 5,
+    "\"1735689600\"": 5,
+    "\"1735000000\"": 5,
+    "\"1756684800\"": 5,
+    "\"1771027200\"": 4
+   },
+   "content_types": {
+    "\"files\"": 9
+   },
+   "filter_users_from": {
+    "\"EMPLOYEE_0025_SLACK_ID\"": 1
+   },
+   "filter_date_on": {
+    "\"2025-07-28\"": 2
+   },
+   "on_date": {
+    "\"2025-07-28\"": 1
+   },
+   "on": {
+    "\"2025-07-28\"": 1
+   },
+   "query_dummy": {
+    "\"x\"": 1
+   },
+   "from:": {
+    "\"x\"": 1
+   }
+  },
+  "items_default": {
+   "0": 390,
+   "1": 262,
+   "20": 170,
+   "2": 150,
+   "3": 87,
+   "5": 43,
+   "4": 34,
+   "10": 27
+  },
+  "more": 774,
+  "more_followed": 108,
+  "trunc": 18,
+  "spilled": 74,
+  "err": 42
+ },
+ "slack_read_channel": {
+  "calls": 2337,
+  "runs": 196,
+  "tasks": [
+   "L1_002",
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "channel_id": 2337,
+   "response_format": 2172,
+   "limit": 771,
+   "latest": 547,
+   "oldest": 1464,
+   "include_activity_messages": 6,
+   "cursor": 377
+  },
+  "param_runs": {
+   "channel_id": 196,
+   "response_format": 179,
+   "limit": 140,
+   "latest": 113,
+   "oldest": 165,
+   "include_activity_messages": 5,
+   "cursor": 103
+  },
+  "values": {
+   "response_format": {
+    "\"concise\"": 2169,
+    "\"detailed\"": 3
+   },
+   "limit": {
+    "100": 438,
+    "40": 81,
+    "30": 73,
+    "50": 71,
+    "60": 48,
+    "20": 26,
+    "15": 17,
+    "10": 6
+   },
+   "latest": {
+    "\"1765497600\"": 34,
+    "\"1767225600\"": 29,
+    "\"1759276800\"": 18,
+    "\"1771000000\"": 14,
+    "\"1752570000\"": 11,
+    "\"1752570492\"": 8,
+    "\"1770700000\"": 7,
+    "\"1769930000\"": 7
+   },
+   "oldest": {
+    "\"1751328000\"": 420,
+    "\"1751300000\"": 190,
+    "\"1735689600\"": 83,
+    "\"1748736000\"": 60,
+    "\"1751400000\"": 58,
+    "\"1762214400\"": 52,
+    "\"1761955200\"": 30,
+    "\"1735000000\"": 26
+   },
+   "include_activity_messages": {
+    "true": 5,
+    "false": 1
+   },
+   "cursor": {
+    "\"dHM6MTc1MjY4MTgxOC4zMDQ3Nzl8NTJhM2NjMTc": 27,
+    "\"dHM6MTc1NDUyMTAwMy41NDkyNDl8YjI5ZTI2ZGI": 25,
+    "\"dHM6MTc1MjUxMjE4Ny4zNzgwNzl8ODUxMzE1ZDA": 25,
+    "\"dHM6MTc0NjA0NjY4NC45NTY0NDl8YWI0YmFhMWQ": 21,
+    "\"dHM6MTc1NDY3MTE3Ni40OTc3ODl8MTllMmJiMDY": 14,
+    "\"dHM6MTc1MjU3MDQ5Mi43NTk2Njl8YjA1YTg4ZmU": 12,
+    "\"dHM6MTc1NDUyMDg1Mi42OTE0Nzl8Mzc3OGI2MGY": 12,
+    "\"dHM6MTc0MjgzMjIyOS4zODg5MTl8NTNlM2VlZTM": 12
+   }
+  },
+  "items_default": {
+   "100": 544,
+   "0": 410,
+   "2": 51,
+   "25": 47,
+   "99": 34,
+   "65": 26,
+   "32": 25,
+   "6": 21
+  },
+  "more": 1029,
+  "more_followed": 499,
+  "trunc": 0,
+  "spilled": 39,
+  "err": 9
+ },
+ "slack_read_thread": {
+  "calls": 1000,
+  "runs": 149,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "channel_id": 1000,
+   "message_ts": 1000,
+   "response_format": 957,
+   "oldest": 3,
+   "include_activity_messages": 2,
+   "limit": 31,
+   "cursor": 9
+  },
+  "param_runs": {
+   "channel_id": 149,
+   "message_ts": 149,
+   "response_format": 132,
+   "oldest": 3,
+   "include_activity_messages": 2,
+   "limit": 20,
+   "cursor": 9
+  },
+  "values": {
+   "response_format": {
+    "\"concise\"": 957
+   },
+   "oldest": {
+    "\"1770977007\"": 1,
+    "\"1753690000\"": 1,
+    "\"1753690100\"": 1
+   },
+   "include_activity_messages": {
+    "true": 2
+   },
+   "limit": {
+    "200": 24,
+    "300": 3,
+    "20": 3,
+    "15": 1
+   },
+   "cursor": {
+    "\"dHM6MTc1Mzk3MjI4MC45NjIxNTl8MWEwOTA4NWE": 9
+   }
+  },
+  "items_default": {
+   "2": 452,
+   "5": 77,
+   "3": 56,
+   "1": 53,
+   "4": 41,
+   "7": 41,
+   "16": 26,
+   "6": 22
+  },
+  "more": 23,
+  "more_followed": 9,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 4
+ },
+ "github_search_code": {
+  "calls": 932,
+  "runs": 84,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014"
+  ],
+  "params": {
+   "query": 932,
+   "perPage": 235,
+   "fields": 908,
+   "page": 2
+  },
+  "param_runs": {
+   "query": 84,
+   "perPage": 53,
+   "fields": 83,
+   "page": 2
+  },
+  "values": {
+   "perPage": {
+    "100": 63,
+    "50": 53,
+    "5": 40,
+    "20": 37,
+    "10": 19,
+    "40": 7,
+    "60": 5,
+    "4": 4
+   },
+   "fields": {
+    "[\"path\"]": 646,
+    "[\"path\", \"text_matches\"]": 197,
+    "[\"path\", \"repository\"]": 58,
+    "[\"path\", \"repository\", \"text_matches\"]": 3,
+    "[\"text_matches\"]": 2,
+    "[\"path\", \"size\"]": 1,
+    "[\"name\", \"path\", \"repository\"]": 1
+   },
+   "page": {
+    "2": 2
+   }
+  },
+  "items_default": {
+   "0": 201,
+   "30": 99,
+   "1": 72,
+   "2": 63,
+   "8": 55,
+   "3": 40,
+   "4": 36,
+   "5": 33
+  },
+  "more": 166,
+  "more_followed": 2,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 4
+ },
+ "github_get_file_contents": {
+  "calls": 816,
+  "runs": 59,
+  "tasks": [
+   "L1_005",
+   "T007",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 816,
+   "repo": 816,
+   "path": 793,
+   "fields": 307,
+   "ref": 240,
+   "format": 482,
+   "start_line": 176,
+   "end_line": 179
+  },
+  "param_runs": {
+   "owner": 59,
+   "repo": 59,
+   "path": 55,
+   "fields": 52,
+   "ref": 26,
+   "format": 27,
+   "start_line": 16,
+   "end_line": 17
+  },
+  "values": {
+   "fields": {
+    "[\"name\"]": 157,
+    "[\"name\", \"type\"]": 108,
+    "[\"name\", \"size\"]": 16,
+    "[\"type\", \"name\"]": 10,
+    "[\"path\", \"type\"]": 6,
+    "[\"type\", \"path\"]": 4,
+    "[\"name\", \"size\", \"type\"]": 3,
+    "[\"type\", \"name\", \"path\"]": 1
+   },
+   "ref": {
+    "\"develop\"": 186,
+    "\"d6722927bd0ee82e5abd4035d48c78ff2d6b5e1": 24,
+    "\"abf2bd0a732b68668d3dfc71963a9c38042f876": 7,
+    "\"e3573125289f4e47085ef07d1228e37913b1f31": 7,
+    "\"520a299e3c8f5cefc69b9bd13fe61d0d30b9b7f": 5,
+    "\"main\"": 2,
+    "\"d9e2a51049e27a987f288362964c229f2c14895": 2,
+    "\"a3a05bc6da2d963a9fc4b4c1d2132dc32e49cb2": 2
+   },
+   "format": {
+    "\"raw\"": 482
+   },
+   "start_line": {
+    "1": 50,
+    "4501": 11,
+    "1501": 9,
+    "3001": 9,
+    "300": 7,
+    "10501": 7,
+    "7501": 6,
+    "9001": 6
+   },
+   "end_line": {
+    "3": 14,
+    "3000": 14,
+    "1500": 13,
+    "12919": 10,
+    "4500": 9,
+    "7500": 8,
+    "6000": 6,
+    "420": 5
+   }
+  },
+  "items_default": {
+   "28": 19,
+   "52": 17,
+   "868": 15,
+   "230": 15,
+   "956": 15,
+   "50": 14,
+   "8": 13,
+   "24": 11
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 130,
+  "err": 63
+ },
+ "github_search_pull_requests": {
+  "calls": 633,
+  "runs": 64,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "query": 633,
+   "fields": 631,
+   "perPage": 456,
+   "sort": 37,
+   "owner": 2,
+   "repo": 2,
+   "order": 26,
+   "page": 247
+  },
+  "param_runs": {
+   "query": 64,
+   "fields": 64,
+   "perPage": 48,
+   "sort": 11,
+   "owner": 2,
+   "repo": 2,
+   "order": 2,
+   "page": 13
+  },
+  "values": {
+   "fields": {
+    "[\"number\", \"title\", \"head\", \"base\", \"mer": 135,
+    "[\"number\", \"title\", \"body\", \"head\", \"bas": 119,
+    "[\"number\", \"title\", \"head\", \"base\", \"bod": 94,
+    "[\"number\", \"title\", \"state\", \"merged\", \"": 91,
+    "[\"number\", \"title\", \"head\", \"base\", \"sta": 38,
+    "[\"number\", \"title\", \"head\", \"base\", \"htm": 30,
+    "[\"number\", \"title\", \"body\", \"html_url\", ": 25,
+    "[\"number\", \"title\"]": 13
+   },
+   "perPage": {
+    "100": 316,
+    "30": 105,
+    "50": 16,
+    "1": 8,
+    "10": 4,
+    "60": 2,
+    "15": 2,
+    "40": 2
+   },
+   "sort": {
+    "\"created\"": 34,
+    "\"updated\"": 3
+   },
+   "order": {
+    "\"asc\"": 25,
+    "\"desc\"": 1
+   },
+   "page": {
+    "2": 19,
+    "3": 15,
+    "4": 13,
+    "5": 13,
+    "6": 13,
+    "7": 13,
+    "1": 11,
+    "10": 10
+   }
+  },
+  "items_default": {
+   "0": 114,
+   "1": 25,
+   "30": 8,
+   "20": 8,
+   "6": 5,
+   "2": 5,
+   "3": 4,
+   "11": 2
+  },
+  "more": 276,
+  "more_followed": 223,
+  "trunc": 0,
+  "spilled": 252,
+  "err": 8
+ },
+ "gmail_get_messages_batch": {
+  "calls": 621,
+  "runs": 89,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T011",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "message_ids": 621,
+   "format": 583,
+   "user_email": 434,
+   "metadata_headers": 88
+  },
+  "param_runs": {
+   "message_ids": 89,
+   "format": 86,
+   "user_email": 76,
+   "metadata_headers": 48
+  },
+  "values": {
+   "format": {
+    "\"full\"": 445,
+    "\"metadata\"": 71,
+    "\"minimal\"": 67
+   },
+   "user_email": {
+    "\"me\"": 230,
+    "\"simon.walker@harmonygames.co\"": 188,
+    "\"arthur.blake@harmonygames.co\"": 13,
+    "\"martin.walsh@harmonygames.co\"": 3
+   },
+   "metadata_headers": {
+    "[\"From\", \"Subject\", \"Date\"]": 33,
+    "[\"From\"]": 6,
+    "[\"Subject\", \"From\", \"Date\"]": 4,
+    "[\"From\", \"To\", \"Date\", \"Subject\"]": 4,
+    "[\"Subject\"]": 4,
+    "[\"From\", \"To\", \"Date\", \"Subject\", \"In-Re": 4,
+    "[\"From\", \"Date\", \"Subject\", \"To\"]": 4,
+    "[\"Subject\", \"Date\"]": 3
+   }
+  },
+  "items_default": {
+   "10": 196,
+   "6": 59,
+   "2": 45,
+   "4": 45,
+   "5": 41,
+   "7": 39,
+   "8": 38,
+   "3": 37
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 38,
+  "err": 14
+ },
+ "gmail_search_messages": {
+  "calls": 612,
+  "runs": 151,
+  "tasks": [
+   "L1_002",
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T008",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "query": 612,
+   "user_email": 499,
+   "max_results": 289,
+   "page_token": 2
+  },
+  "param_runs": {
+   "query": 151,
+   "user_email": 139,
+   "max_results": 95,
+   "page_token": 2
+  },
+  "values": {
+   "user_email": {
+    "\"me\"": 280,
+    "\"simon.walker@harmonygames.co\"": 135,
+    "\"arthur.blake@harmonygames.co\"": 62,
+    "\"martin.walsh@harmonygames.co\"": 16,
+    "\"claire.morgan@harmonygames.co\"": 5,
+    "\"oliver.brooks@harmonygames.co\"": 1
+   },
+   "max_results": {
+    "200": 99,
+    "50": 70,
+    "100": 58,
+    "30": 26,
+    "500": 15,
+    "20": 13,
+    "300": 3,
+    "60": 2
+   },
+   "page_token": {
+    "\"Z21haWw6MjAwOjgxNDgwOTAz\"": 2
+   }
+  },
+  "items_default": {
+   "1": 54,
+   "0": 45,
+   "100": 26,
+   "2": 25,
+   "3": 20,
+   "4": 15,
+   "7": 15,
+   "10": 13
+  },
+  "more": 90,
+  "more_followed": 2,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "linear_get_issue": {
+  "calls": 589,
+  "runs": 98,
+  "tasks": [
+   "L1_002",
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "id": 589,
+   "maxDescriptionChars": 160,
+   "includeRelations": 183
+  },
+  "param_runs": {
+   "id": 98,
+   "maxDescriptionChars": 24,
+   "includeRelations": 29
+  },
+  "values": {
+   "maxDescriptionChars": {
+    "800": 46,
+    "600": 37,
+    "700": 22,
+    "200": 14,
+    "0": 13,
+    "1200": 10,
+    "500": 7,
+    "300": 4
+   },
+   "includeRelations": {
+    "true": 183
+   }
+  },
+  "items_default": {
+   "0": 469,
+   "1": 78,
+   "2": 24,
+   "3": 10,
+   "5": 6,
+   "4": 2
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "linear_list_issues": {
+  "calls": 565,
+  "runs": 196,
+  "tasks": [
+   "L1_002",
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "team": 146,
+   "updatedAt": 17,
+   "limit": 519,
+   "fields": 493,
+   "parentId": 57,
+   "project": 14,
+   "includeArchived": 278,
+   "maxDescriptionChars": 111,
+   "query": 196,
+   "cursor": 33,
+   "label": 19,
+   "createdAt": 139,
+   "state": 93,
+   "assignee": 114,
+   "orderBy": 34
+  },
+  "param_runs": {
+   "team": 48,
+   "updatedAt": 17,
+   "limit": 196,
+   "fields": 170,
+   "parentId": 22,
+   "project": 14,
+   "includeArchived": 124,
+   "maxDescriptionChars": 81,
+   "query": 131,
+   "cursor": 20,
+   "label": 19,
+   "createdAt": 74,
+   "state": 18,
+   "assignee": 94,
+   "orderBy": 23
+  },
+  "values": {
+   "team": {
+    "\"ENG\"": 64,
+    "\"ZOM\"": 45,
+    "\"Art\"": 21,
+    "\"ART\"": 10,
+    "\"Zombie Match 3D\"": 4,
+    "\"Engineering\"": 2
+   },
+   "updatedAt": {
+    "\"2025-10-01\"": 7,
+    "\"2026-01-01\"": 2,
+    "\"2025-11-01\"": 1,
+    "\"2025-10-15\"": 1,
+    "\"2026-01-15\"": 1,
+    "\"2025-05-01\"": 1,
+    "\"2025-01-01\"": 1,
+    "\"2025-07-01\"": 1
+   },
+   "limit": {
+    "100": 190,
+    "250": 153,
+    "50": 85,
+    "30": 28,
+    "20": 28,
+    "10": 9,
+    "25": 8,
+    "15": 7
+   },
+   "fields": {
+    "[\"identifier\", \"title\", \"status\", \"assig": 112,
+    "[\"identifier\", \"title\", \"status\", \"statu": 32,
+    "[\"identifier\", \"title\", \"status\", \"paren": 26,
+    "[\"identifier\", \"title\", \"status\"]": 21,
+    "[\"identifier\", \"title\", \"status\", \"team\"": 20,
+    "[\"identifier\", \"title\", \"team\", \"status\"": 20,
+    "[\"title\", \"status\"]": 16,
+    "[\"title\", \"status\", \"gitBranchName\"]": 15
+   },
+   "parentId": {
+    "\"ENG-2403\"": 13,
+    "\"ENG-2405\"": 11,
+    "\"ENG-2401\"": 11,
+    "\"ENG-2404\"": 9,
+    "\"ZOM-137\"": 3,
+    "\"EPI-14\"": 2,
+    "\"ENG-2444\"": 1,
+    "\"ENG-2440\"": 1
+   },
+   "project": {
+    "\"9f3b7c2e-41d8-4a6b-b05e-7d2c18e4a96f\"": 7,
+    "\"b3f0a7c2-4200-4c1e-9a00-00000000a700\"": 5,
+    "\"In-house attribution (Firebase \\u2192 B": 2
+   },
+   "includeArchived": {
+    "true": 278
+   },
+   "maxDescriptionChars": {
+    "0": 36,
+    "2000": 20,
+    "300": 18,
+    "600": 13,
+    "200": 9,
+    "1500": 7,
+    "3000": 4,
+    "400": 1
+   },
+   "cursor": {
+    "\"ART-584\"": 10,
+    "\"ART-102\"": 8,
+    "\"ENG-2403\"": 3,
+    "\"ZOM-318\"": 3,
+    "\"ENG-2422\"": 1,
+    "\"ART-594\"": 1,
+    "\"PLACEHOLDER\"": 1,
+    "\"ZOM-158\"": 1
+   },
+   "label": {
+    "\"Server/Cloud\"": 14,
+    "\"UI Optimization\"": 4,
+    "\"Marketing\"": 1
+   },
+   "createdAt": {
+    "\"2025-06-01\"": 37,
+    "\"2025-06-15\"": 27,
+    "\"2025-07-01\"": 22,
+    "\"2026-01-01\"": 12,
+    "\"2025-06-25\"": 12,
+    "\"2025-04-01\"": 12,
+    "\"2025-01-01\"": 4,
+    "\"2025-08-01\"": 3
+   },
+   "state": {
+    "\"unstarted\"": 31,
+    "\"started\"": 30,
+    "\"backlog\"": 28,
+    "\"triage\"": 4
+   },
+   "assignee": {
+    "\"douglas@harmonygames.co\"": 35,
+    "\"me\"": 33,
+    "\"claire.morgan@harmonygames.co\"": 32,
+    "\"Douglas\"": 11,
+    "\"Claire Morgan\"": 1,
+    "\"usr_cd7849ec043ab3da\"": 1,
+    "\"arthur.blake@harmonygames.co\"": 1
+   },
+   "orderBy": {
+    "\"createdAt\"": 30,
+    "\"updatedAt\"": 4
+   }
+  },
+  "items_default": {
+   "4": 8,
+   "3": 8,
+   "15": 6,
+   "9": 6,
+   "1": 4,
+   "0": 4,
+   "2": 3,
+   "22": 3
+  },
+  "more": 182,
+  "more_followed": 37,
+  "trunc": 32,
+  "spilled": 73,
+  "err": 7
+ },
+ "gdrive_search": {
+  "calls": 541,
+  "runs": 138,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "fullText": 247,
+   "pageSize": 218,
+   "query": 241,
+   "ownerEmail": 29,
+   "modifiedAfter": 49,
+   "sharedWithMe": 36,
+   "mimeType": 13,
+   "pageToken": 6,
+   "includeTrashed": 2,
+   "mimeTypeNot": 3,
+   "modifiedBefore": 1
+  },
+  "param_runs": {
+   "fullText": 110,
+   "pageSize": 84,
+   "query": 114,
+   "ownerEmail": 24,
+   "modifiedAfter": 37,
+   "sharedWithMe": 22,
+   "mimeType": 9,
+   "pageToken": 6,
+   "includeTrashed": 2,
+   "mimeTypeNot": 3,
+   "modifiedBefore": 1
+  },
+  "values": {
+   "fullText": {
+    "\"tools\"": 16,
+    "\"data processing\"": 13,
+    "\"Sunset\"": 12,
+    "\"Singular\"": 11,
+    "\"Domino Delights\"": 9,
+    "\"prestige\"": 8,
+    "\"vendor\"": 8,
+    "\"Combo Fighter\"": 7
+   },
+   "pageSize": {
+    "50": 123,
+    "100": 33,
+    "30": 31,
+    "10": 11,
+    "20": 10,
+    "25": 9,
+    "40": 1
+   },
+   "ownerEmail": {
+    "\"leonard.hayes@harmonygames.co\"": 26,
+    "\"martin.walsh@harmonygames.co\"": 1,
+    "\"leonard@harmonygames.co\"": 1,
+    "\"douglas@harmonygames.co\"": 1
+   },
+   "modifiedAfter": {
+    "\"2025-06-01T00:00:00Z\"": 18,
+    "\"2025-06-15T00:00:00Z\"": 7,
+    "\"2025-07-01T00:00:00Z\"": 6,
+    "\"2025-07-20T00:00:00Z\"": 4,
+    "\"2025-01-01T00:00:00Z\"": 4,
+    "\"2025-10-01T00:00:00Z\"": 2,
+    "\"2025-04-01T00:00:00Z\"": 2,
+    "\"2025-05-01T00:00:00Z\"": 2
+   },
+   "sharedWithMe": {
+    "true": 36
+   },
+   "mimeType": {
+    "\"application/vnd.google-apps.folder\"": 12,
+    "\"application/vnd.google-apps.document\"": 1
+   },
+   "pageToken": {
+    "\"offset:100\"": 6
+   },
+   "includeTrashed": {
+    "true": 1,
+    "false": 1
+   },
+   "mimeTypeNot": {
+    "\"application/vnd.google-apps.folder\"": 3
+   },
+   "modifiedBefore": {
+    "\"2025-07-30T00:00:00Z\"": 1
+   }
+  },
+  "items_default": {
+   "0": 169,
+   "1": 99,
+   "2": 29,
+   "3": 12,
+   "6": 4,
+   "4": 4,
+   "7": 2,
+   "15": 1
+  },
+  "more": 9,
+  "more_followed": 5,
+  "trunc": 0,
+  "spilled": 14,
+  "err": 2
+ },
+ "slack_conversations_search_messages": {
+  "calls": 534,
+  "runs": 61,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T006",
+   "T007",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "filter_date_after": 249,
+   "filter_date_before": 70,
+   "search_query": 515,
+   "limit": 499,
+   "filter_in_channel": 84,
+   "cursor": 29,
+   "sort": 5,
+   "sort_dir": 17,
+   "filter_users_from": 94,
+   "filter_in_im_or_mpim": 129,
+   "filter_date_on": 17,
+   "filter_users_with": 13,
+   "filter_threads_only": 9,
+   "filter_date_during": 7,
+   "response_format": 1
+  },
+  "param_runs": {
+   "filter_date_after": 48,
+   "filter_date_before": 22,
+   "search_query": 61,
+   "limit": 59,
+   "filter_in_channel": 35,
+   "cursor": 10,
+   "sort": 3,
+   "sort_dir": 7,
+   "filter_users_from": 26,
+   "filter_in_im_or_mpim": 29,
+   "filter_date_on": 15,
+   "filter_users_with": 8,
+   "filter_threads_only": 4,
+   "filter_date_during": 4,
+   "response_format": 1
+  },
+  "values": {
+   "filter_date_after": {
+    "\"2025-07-01\"": 54,
+    "\"2025-06-30\"": 33,
+    "\"2025-01-01\"": 23,
+    "\"2025-07-07\"": 16,
+    "\"2025-05-01\"": 9,
+    "\"2025-07-05\"": 8,
+    "\"2025-06-01\"": 7,
+    "\"2025-02-01\"": 7
+   },
+   "filter_date_before": {
+    "\"2025-09-30\"": 12,
+    "\"2025-09-15\"": 7,
+    "\"2025-08-20\"": 5,
+    "\"2025-07-16\"": 4,
+    "\"2025-07-01\"": 4,
+    "\"2024-04-10\"": 3,
+    "\"2025-10-01\"": 3,
+    "\"2025-01-01\"": 3
+   },
+   "limit": {
+    "50": 218,
+    "100": 152,
+    "30": 80,
+    "20": 24,
+    "40": 16,
+    "10": 5,
+    "60": 3,
+    "5": 1
+   },
+   "filter_in_channel": {
+    "\"C05H8KVNU67\"": 23,
+    "\"C08R8CHB0QL\"": 20,
+    "\"C09UHHN6PFZ\"": 9,
+    "\"C069FF9Q57S\"": 5,
+    "\"C05433XK267\"": 4,
+    "\"C06DJBJL798\"": 4,
+    "\"C083AEP6NBA\"": 4,
+    "\"C05V5FNLB9V\"": 3
+   },
+   "cursor": {
+    "\"dHM6MTcwODIyNzU1My4xMzU4ODl8OWZkYzI2OGY": 1,
+    "\"dHM6MTcwNjE1MTAzNC44ODk4OTl8NzI5ZTk2ZjI": 1,
+    "\"dHM6MTc1MjUwMzAwMC4zMjI2OTl8NWRjMmViOGU": 1,
+    "\"dHM6MTc1MjY3OTQyNy41MDY4Mzl8YTZlYzU2NTU": 1,
+    "\"dHM6MTc1MzM3MDY2Mi45NTg4ODl8ZTY2Njg2MTB": 1,
+    "\"dHM6MTc1NTE4NzIxNy40NDI1NTl8NmVjNjFhMTg": 1,
+    "\"dHM6MTc1MjY3MzU3Mi45NDk3Mzl8MTUxZWU1YWU": 1,
+    "\"dHM6MTc1MjIyOTkyNi4wMTIxMjl8ZDA2NmRjZjE": 1
+   },
+   "sort": {
+    "\"timestamp\"": 5
+   },
+   "sort_dir": {
+    "\"asc\"": 16,
+    "\"desc\"": 1
+   },
+   "filter_users_from": {
+    "\"EMPLOYEE_0038_SLACK_ID\"": 31,
+    "\"EMPLOYEE_0033_SLACK_ID\"": 21,
+    "\"EMPLOYEE_0016_SLACK_ID\"": 16,
+    "\"EMPLOYEE_0026_SLACK_ID\"": 11,
+    "\"EMPLOYEE_0005_SLACK_ID\"": 7,
+    "\"EMPLOYEE_0025_SLACK_ID\"": 4,
+    "\"EMPLOYEE_0008_SLACK_ID\"": 1,
+    "\"EMPLOYEE_0009_SLACK_ID\"": 1
+   },
+   "filter_in_im_or_mpim": {
+    "\"D0695BE0AKT\"": 49,
+    "\"C80A50119914\"": 33,
+    "\"D05HMBQUC8Z\"": 29,
+    "\"EMPLOYEE_0033_SLACK_ID\"": 3,
+    "\"D05Q1UD6Y77\"": 2,
+    "\"D05PV7UMRUL\"": 2,
+    "\"C02493024DA9\"": 2,
+    "\"D08F3K705EY\"": 1
+   },
+   "filter_date_on": {
+    "\"2025-07-28\"": 13,
+    "\"2025-09-22\"": 3,
+    "\"2025-09-15\"": 1
+   },
+   "filter_users_with": {
+    "\"EMPLOYEE_0033_SLACK_ID\"": 8,
+    "\"EMPLOYEE_0009_SLACK_ID\"": 2,
+    "\"EMPLOYEE_0037_SLACK_ID\"": 2,
+    "\"EMPLOYEE_0008_SLACK_ID\"": 1
+   },
+   "filter_threads_only": {
+    "true": 9
+   },
+   "filter_date_during": {
+    "\"2025-07\"": 5,
+    "\"2024-11\"": 1,
+    "\"2025-08\"": 1
+   },
+   "response_format": {
+    "\"concise\"": 1
+   }
+  },
+  "items_default": {
+   "0": 14,
+   "1": 7,
+   "9": 3,
+   "6": 3,
+   "2": 3,
+   "3": 1,
+   "5": 1,
+   "8": 1
+  },
+  "more": 130,
+  "more_followed": 37,
+  "trunc": 2,
+  "spilled": 152,
+  "err": 2
+ },
+ "gdocs_get_document_text": {
+  "calls": 382,
+  "runs": 76,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T011",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "documentId": 382
+  },
+  "param_runs": {
+   "documentId": 76
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 1
+ },
+ "slack_read_user_profile": {
+  "calls": 369,
+  "runs": 177,
+  "tasks": [
+   "L1_002",
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "user_id": 216,
+   "response_format": 209
+  },
+  "param_runs": {
+   "user_id": 72,
+   "response_format": 72
+  },
+  "values": {
+   "response_format": {
+    "\"concise\"": 209
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 1
+ },
+ "linear_get_attachments": {
+  "calls": 292,
+  "runs": 5,
+  "tasks": [
+   "L1_004",
+   "L1_900",
+   "T008"
+  ],
+  "params": {
+   "issueId": 292
+  },
+  "param_runs": {
+   "issueId": 5
+  },
+  "values": {},
+  "items_default": {
+   "0": 204,
+   "1": 56,
+   "2": 17,
+   "3": 7,
+   "4": 3,
+   "5": 2,
+   "12": 2,
+   "7": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gmail_get_thread": {
+  "calls": 279,
+  "runs": 75,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "T006",
+   "T008",
+   "T011",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "thread_id": 279,
+   "user_email": 245,
+   "format": 138,
+   "metadata_headers": 2
+  },
+  "param_runs": {
+   "thread_id": 75,
+   "user_email": 65,
+   "format": 45,
+   "metadata_headers": 2
+  },
+  "values": {
+   "user_email": {
+    "\"me\"": 111,
+    "\"simon.walker@harmonygames.co\"": 91,
+    "\"arthur.blake@harmonygames.co\"": 34,
+    "\"martin.walsh@harmonygames.co\"": 9
+   },
+   "format": {
+    "\"minimal\"": 75,
+    "\"metadata\"": 34,
+    "\"full\"": 29
+   },
+   "metadata_headers": {
+    "[\"Subject\", \"From\", \"Date\"]": 1,
+    "[\"Subject\", \"Date\", \"To\"]": 1
+   }
+  },
+  "items_default": {
+   "1": 183,
+   "14": 22,
+   "4": 15,
+   "3": 10,
+   "7": 10,
+   "24": 9,
+   "8": 9,
+   "6": 7
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 29,
+  "err": 1
+ },
+ "github_get_file_history": {
+  "calls": 279,
+  "runs": 46,
+  "tasks": [
+   "T007",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 279,
+   "repo": 279,
+   "path": 279,
+   "ref": 58,
+   "perPage": 184,
+   "follow_renames": 84,
+   "page": 1
+  },
+  "param_runs": {
+   "owner": 46,
+   "repo": 46,
+   "path": 46,
+   "ref": 10,
+   "perPage": 35,
+   "follow_renames": 12,
+   "page": 1
+  },
+  "values": {
+   "ref": {
+    "\"develop\"": 58
+   },
+   "perPage": {
+    "5": 71,
+    "10": 45,
+    "3": 17,
+    "100": 14,
+    "2": 11,
+    "15": 6,
+    "50": 6,
+    "20": 5
+   },
+   "follow_renames": {
+    "false": 84
+   },
+   "page": {
+    "2": 1
+   }
+  },
+  "items_default": {
+   "1": 32,
+   "2": 28,
+   "12": 7,
+   "13": 5,
+   "3": 5,
+   "9": 4,
+   "7": 4,
+   "29": 3
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_pull_request_reviews": {
+  "calls": 275,
+  "runs": 14,
+  "tasks": [
+   "L1_002",
+   "L1_004"
+  ],
+  "params": {
+   "owner": 275,
+   "repo": 275,
+   "pullNumber": 275
+  },
+  "param_runs": {
+   "owner": 14,
+   "repo": 14,
+   "pullNumber": 14
+  },
+  "values": {},
+  "items_default": {
+   "1": 189,
+   "2": 50,
+   "0": 23,
+   "3": 7,
+   "10": 5
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 6,
+  "err": 0
+ },
+ "github_list_pull_requests": {
+  "calls": 248,
+  "runs": 69,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 248,
+   "repo": 248,
+   "state": 248,
+   "perPage": 224,
+   "fields": 245,
+   "page": 95,
+   "sort": 14,
+   "direction": 10,
+   "head": 1,
+   "base": 4
+  },
+  "param_runs": {
+   "owner": 69,
+   "repo": 69,
+   "state": 69,
+   "perPage": 60,
+   "fields": 69,
+   "page": 19,
+   "sort": 9,
+   "direction": 9,
+   "head": 1,
+   "base": 2
+  },
+  "values": {
+   "state": {
+    "\"all\"": 168,
+    "\"closed\"": 70,
+    "\"open\"": 10
+   },
+   "perPage": {
+    "100": 165,
+    "40": 12,
+    "60": 12,
+    "50": 10,
+    "20": 9,
+    "10": 6,
+    "5": 4,
+    "15": 3
+   },
+   "fields": {
+    "[\"number\", \"title\", \"state\", \"merged\", \"": 67,
+    "[\"number\", \"title\", \"head\", \"base\", \"mer": 54,
+    "[\"number\", \"title\", \"body\", \"merged\", \"h": 32,
+    "[\"number\", \"head\", \"merged\"]": 15,
+    "[\"number\", \"title\", \"state\", \"updated_at": 11,
+    "[\"number\", \"title\", \"merged\", \"head\", \"b": 8,
+    "[\"number\", \"head\"]": 6,
+    "[\"number\", \"title\", \"merged\", \"merged_at": 6
+   },
+   "page": {
+    "2": 20,
+    "3": 17,
+    "4": 10,
+    "6": 9,
+    "5": 8,
+    "7": 3,
+    "8": 2,
+    "9": 2
+   },
+   "sort": {
+    "\"updated\"": 14
+   },
+   "direction": {
+    "\"desc\"": 10
+   },
+   "head": {
+    "\"[PERSON_NAME_0067]/ENG-2327\"": 1
+   },
+   "base": {
+    "\"main\"": 4
+   }
+  },
+  "items_default": {
+   "0": 11,
+   "30": 8,
+   "1": 3,
+   "2": 2
+  },
+  "more": 151,
+  "more_followed": 72,
+  "trunc": 0,
+  "spilled": 84,
+  "err": 1
+ },
+ "github_search_commits": {
+  "calls": 234,
+  "runs": 57,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "query": 234,
+   "perPage": 79,
+   "fields": 215,
+   "page": 1
+  },
+  "param_runs": {
+   "query": 57,
+   "perPage": 31,
+   "fields": 52,
+   "page": 1
+  },
+  "values": {
+   "perPage": {
+    "30": 43,
+    "100": 20,
+    "50": 13,
+    "20": 2,
+    "10": 1
+   },
+   "fields": {
+    "[\"sha\", \"commit\"]": 177,
+    "[\"sha\", \"commit\", \"repository\"]": 29,
+    "[\"sha\", \"commit\", \"parents\"]": 4,
+    "[\"sha\", \"commit\", \"html_url\"]": 2,
+    "[\"sha\", \"html_url\", \"commit\", \"repositor": 2,
+    "[\"sha\", \"html_url\", \"commit\"]": 1
+   },
+   "page": {
+    "1": 1
+   }
+  },
+  "items_default": {
+   "0": 71,
+   "1": 23,
+   "2": 15,
+   "30": 14,
+   "9": 8,
+   "5": 7,
+   "20": 4,
+   "8": 2
+  },
+  "more": 30,
+  "more_followed": 1,
+  "trunc": 0,
+  "spilled": 1,
+  "err": 0
+ },
+ "github_get_commit_files": {
+  "calls": 181,
+  "runs": 43,
+  "tasks": [
+   "L1_005",
+   "T007",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 181,
+   "repo": 181,
+   "sha": 181,
+   "include_patch": 149
+  },
+  "param_runs": {
+   "owner": 43,
+   "repo": 43,
+   "sha": 43,
+   "include_patch": 41
+  },
+  "values": {
+   "include_patch": {
+    "false": 121,
+    "true": 28
+   }
+  },
+  "items_default": {
+   "1": 23,
+   "18": 14,
+   "3": 13,
+   "6": 13,
+   "0": 13,
+   "190": 10,
+   "10": 9,
+   "30": 9
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 6,
+  "err": 8
+ },
+ "github_list_commits": {
+  "calls": 172,
+  "runs": 79,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 172,
+   "repo": 172,
+   "sha": 42,
+   "since": 85,
+   "fields": 166,
+   "perPage": 131,
+   "until": 15,
+   "page": 19,
+   "path": 52,
+   "author": 8
+  },
+  "param_runs": {
+   "owner": 79,
+   "repo": 79,
+   "sha": 22,
+   "since": 64,
+   "fields": 76,
+   "perPage": 75,
+   "until": 14,
+   "page": 16,
+   "path": 7,
+   "author": 7
+  },
+  "values": {
+   "since": {
+    "\"2025-07-28\"": 27,
+    "\"2026-01-27\"": 23,
+    "\"2025-07-01\"": 5,
+    "\"2025-11-19\"": 4,
+    "\"2026-01-28\"": 4,
+    "\"2025-10-01\"": 3,
+    "\"2025-11-19T00:00:00Z\"": 2,
+    "\"2026-01-01\"": 2
+   },
+   "fields": {
+    "[\"sha\", \"commit\"]": 162,
+    "[\"sha\", \"commit\", \"parents\"]": 2,
+    "[\"sha\"]": 2
+   },
+   "perPage": {
+    "100": 85,
+    "60": 13,
+    "10": 9,
+    "5": 6,
+    "50": 4,
+    "30": 3,
+    "40": 3,
+    "3": 3
+   },
+   "until": {
+    "\"2026-01-31T03:00:00Z\"": 4,
+    "\"2025-07-28T08:00:00Z\"": 3,
+    "\"2025-11-22T00:00:00Z\"": 1,
+    "\"2025-11-13T12:00:00Z\"": 1,
+    "\"2025-11-20T20:00:00Z\"": 1,
+    "\"2025-12-01\"": 1,
+    "\"2025-11-21T00:00:00Z\"": 1,
+    "\"2025-07-28T00:00:00Z\"": 1
+   },
+   "page": {
+    "2": 15,
+    "4": 2,
+    "3": 1,
+    "1": 1
+   },
+   "author": {
+    "\"claire\"": 3,
+    "\"claire.morgan@harmonygames.co\"": 3,
+    "\"PERSON_2360_EMAIL\"": 2
+   }
+  },
+  "items_default": {
+   "1": 27,
+   "30": 6,
+   "2": 4,
+   "4": 2,
+   "3": 2
+  },
+  "more": 86,
+  "more_followed": 19,
+  "trunc": 0,
+  "spilled": 5,
+  "err": 0
+ },
+ "github_search_repositories": {
+  "calls": 163,
+  "runs": 105,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "T005",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014"
+  ],
+  "params": {
+   "query": 163,
+   "perPage": 49,
+   "sort": 3
+  },
+  "param_runs": {
+   "query": 105,
+   "perPage": 29,
+   "sort": 3
+  },
+  "values": {
+   "perPage": {
+    "100": 48,
+    "50": 1
+   },
+   "sort": {
+    "\"updated\"": 3
+   }
+  },
+  "items_default": {
+   "0": 66,
+   "1": 12,
+   "4": 12,
+   "2": 9,
+   "16": 7,
+   "5": 5,
+   "15": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 2
+ },
+ "slack_conversations_history": {
+  "calls": 160,
+  "runs": 35,
+  "tasks": [
+   "L1_002",
+   "L1_900",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "channel_id": 160,
+   "oldest": 143,
+   "limit": 154,
+   "include_activity_messages": 7,
+   "response_format": 15,
+   "latest": 61,
+   "cursor": 16
+  },
+  "param_runs": {
+   "channel_id": 35,
+   "oldest": 33,
+   "limit": 33,
+   "include_activity_messages": 5,
+   "response_format": 6,
+   "latest": 20,
+   "cursor": 5
+  },
+  "values": {
+   "oldest": {
+    "\"1751300000\"": 37,
+    "\"1751328000\"": 34,
+    "\"1751400000\"": 13,
+    "\"1761696000\"": 6,
+    "\"1735689600\"": 4,
+    "\"1759276800\"": 3,
+    "\"1761955200\"": 3,
+    "\"1769600000\"": 3
+   },
+   "limit": {
+    "\"200\"": 113,
+    "\"100\"": 18,
+    "\"50\"": 11,
+    "\"30\"": 5,
+    "\"60\"": 4,
+    "\"20\"": 2,
+    "\"40\"": 1
+   },
+   "include_activity_messages": {
+    "false": 4,
+    "true": 3
+   },
+   "response_format": {
+    "\"concise\"": 15
+   },
+   "latest": {
+    "\"1767225600\"": 5,
+    "\"1752151766\"": 4,
+    "\"1752570000\"": 2,
+    "\"1763557459\"": 1,
+    "\"1765584000\"": 1,
+    "\"1759449600\"": 1,
+    "\"1721400000\"": 1,
+    "\"1716000000\"": 1
+   },
+   "cursor": {
+    "\"dHM6MTc1MjU3MDQ5Mi43NTk2Njl8YjA1YTg4ZmU": 3,
+    "\"dHM6MTc1MjE0OTYyOC4yNjk3Njl8NjRiOTI4YzR": 3,
+    "\"dHM6MTc1MjE1MTc2Ni41MzM1Mzl8YTEzYWM1Yjg": 2,
+    "\"dHM6MTc1MTUzNjgzMC44MTA4NDl8OTQ5MjFmMGV": 2,
+    "\"dHM6MTc3MDQzODE2OS4yMjg2NDl8Y2QxNzE4Y2M": 1,
+    "\"dHM6MTc1MTUzNjc2MC44ODg3Mzl8YzNkZDY0NGI": 1,
+    "\"dHM6MTc1MTUzMTE0OC45MTQ4NDl8ZWNmODk5ZTA": 1,
+    "\"dHM6MTc1MzExNjQxNi4wNDY3MTl8YTc2ZGU5M2F": 1
+   }
+  },
+  "items_default": {
+   "3": 2,
+   "31": 1,
+   "1": 1,
+   "6": 1,
+   "25": 1
+  },
+  "more": 65,
+  "more_followed": 16,
+  "trunc": 0,
+  "spilled": 84,
+  "err": 1
+ },
+ "slack_search_channels": {
+  "calls": 160,
+  "runs": 115,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "T006",
+   "T007",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "query": 160,
+   "channel_types": 152,
+   "include_archived": 37,
+   "response_format": 43,
+   "cursor": 2
+  },
+  "param_runs": {
+   "query": 115,
+   "channel_types": 113,
+   "include_archived": 26,
+   "response_format": 20,
+   "cursor": 1
+  },
+  "values": {
+   "channel_types": {
+    "\"public_channel,private_channel\"": 152
+   },
+   "include_archived": {
+    "true": 37
+   },
+   "response_format": {
+    "\"concise\"": 43
+   },
+   "cursor": {
+    "\"cGFnZToyMA==\"": 1,
+    "\"cGFnZTo0MA==\"": 1
+   }
+  },
+  "items_default": {
+   "1": 57,
+   "7": 40,
+   "0": 24,
+   "6": 9,
+   "8": 8,
+   "20": 7,
+   "2": 6,
+   "3": 3
+  },
+  "more": 7,
+  "more_followed": 2,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 2
+ },
+ "gmail_get_message": {
+  "calls": 149,
+  "runs": 55,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T006",
+   "T008",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "message_id": 149,
+   "format": 62,
+   "user_email": 135,
+   "metadata_headers": 7
+  },
+  "param_runs": {
+   "message_id": 55,
+   "format": 29,
+   "user_email": 51,
+   "metadata_headers": 6
+  },
+  "values": {
+   "format": {
+    "\"full\"": 36,
+    "\"metadata\"": 19,
+    "\"minimal\"": 7
+   },
+   "user_email": {
+    "\"me\"": 76,
+    "\"arthur.blake@harmonygames.co\"": 31,
+    "\"simon.walker@harmonygames.co\"": 28
+   },
+   "metadata_headers": {
+    "[\"Subject\", \"From\", \"Date\"]": 2,
+    "[\"From\", \"Subject\", \"Date\", \"To\"]": 2,
+    "[\"Subject\", \"Date\"]": 1,
+    "[\"From\", \"Subject\", \"Date\"]": 1,
+    "[\"From\", \"To\", \"Cc\", \"Subject\", \"Date\", ": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 7
+ },
+ "gdrive_read_file": {
+  "calls": 145,
+  "runs": 42,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "fileId": 145,
+   "length": 2
+  },
+  "param_runs": {
+   "fileId": 42,
+   "length": 2
+  },
+  "values": {
+   "length": {
+    "8000": 1,
+    "6000": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_pull_request": {
+  "calls": 135,
+  "runs": 37,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 135,
+   "repo": 135,
+   "pullNumber": 135
+  },
+  "param_runs": {
+   "owner": 37,
+   "repo": 37,
+   "pullNumber": 37
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "slack_channels_list": {
+  "calls": 125,
+  "runs": 116,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_900",
+   "T007",
+   "T009",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "channel_types": 125,
+   "limit": 122
+  },
+  "param_runs": {
+   "channel_types": 116,
+   "limit": 114
+  },
+  "values": {
+   "channel_types": {
+    "\"im,mpim\"": 61,
+    "\"public_channel,private_channel\"": 19,
+    "\"public_channel,private_channel,im,mpim\"": 17,
+    "\"im,mpim,private_channel,public_channel\"": 11,
+    "\"im,mpim,public_channel,private_channel\"": 8,
+    "\"im\"": 3,
+    "\"mpim,im\"": 3,
+    "\"im,mpim,private_channel\"": 2
+   },
+   "limit": {
+    "200": 114,
+    "100": 8
+   }
+  },
+  "items_default": {
+   "10": 2,
+   "100": 1
+  },
+  "more": 7,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 6,
+  "err": 0
+ },
+ "trello_search": {
+  "calls": 118,
+  "runs": 77,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "query": 118,
+   "cards_filter": 89,
+   "modelTypes": 90,
+   "card_fields": 30,
+   "cards_limit": 7,
+   "idBoards": 1
+  },
+  "param_runs": {
+   "query": 77,
+   "cards_filter": 52,
+   "modelTypes": 61,
+   "card_fields": 17,
+   "cards_limit": 7,
+   "idBoards": 1
+  },
+  "values": {
+   "cards_filter": {
+    "\"all\"": 89
+   },
+   "modelTypes": {
+    "\"cards\"": 70,
+    "\"cards,boards\"": 11,
+    "\"boards,cards\"": 5,
+    "\"cards,actions\"": 3,
+    "\"boards\"": 1
+   },
+   "card_fields": {
+    "\"name,desc,idList,closed,dateLastActivit": 5,
+    "\"name,idList,idBoard,closed\"": 5,
+    "\"name,desc,idList,closed\"": 3,
+    "\"name,desc,closed,idList,dateLastActivit": 2,
+    "\"name,idBoard,idList,desc,dateLastActivi": 1,
+    "\"name,idList,idBoard,desc,closed\"": 1,
+    "\"name,idList,desc,dateLastActivity\"": 1,
+    "\"name,idList,closed,labels\"": 1
+   },
+   "cards_limit": {
+    "20": 3,
+    "30": 2,
+    "15": 1,
+    "50": 1
+   },
+   "idBoards": {
+    "\"66da196af476ab78deaa0cef\"": 1
+   }
+  },
+  "items_default": {
+   "0": 54,
+   "1": 21,
+   "2": 15,
+   "3": 8,
+   "5": 2,
+   "37": 1,
+   "24": 1,
+   "28": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "confluence_search": {
+  "calls": 110,
+  "runs": 82,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "text": 80,
+   "cql": 30,
+   "limit": 28
+  },
+  "param_runs": {
+   "text": 67,
+   "cql": 27,
+   "limit": 24
+  },
+  "values": {
+   "limit": {
+    "25": 13,
+    "50": 5,
+    "20": 4,
+    "10": 3,
+    "30": 3
+   }
+  },
+  "items_default": {
+   "1": 26,
+   "0": 19,
+   "3": 19,
+   "9": 4,
+   "6": 3,
+   "8": 3,
+   "5": 2,
+   "10": 2
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_commit": {
+  "calls": 101,
+  "runs": 30,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 101,
+   "repo": 101,
+   "sha": 101,
+   "detail": 92
+  },
+  "param_runs": {
+   "owner": 30,
+   "repo": 30,
+   "sha": 30,
+   "detail": 25
+  },
+  "values": {
+   "detail": {
+    "\"full_patch\"": 49,
+    "\"stats\"": 40,
+    "\"none\"": 3
+   }
+  },
+  "items_default": {
+   "1": 19,
+   "0": 18,
+   "18": 18,
+   "6": 10,
+   "3": 9,
+   "4": 5,
+   "10": 4,
+   "9": 2
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 2,
+  "err": 1
+ },
+ "slack_search_users": {
+  "calls": 98,
+  "runs": 78,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_900",
+   "T005",
+   "T006",
+   "T008",
+   "T009",
+   "T011",
+   "T013",
+   "T015"
+  ],
+  "params": {
+   "query": 98,
+   "response_format": 20
+  },
+  "param_runs": {
+   "query": 78,
+   "response_format": 14
+  },
+  "values": {
+   "response_format": {
+    "\"concise\"": 20
+   }
+  },
+  "items_default": {
+   "1": 96,
+   "20": 2
+  },
+  "more": 2,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gdrive_get_file_path": {
+  "calls": 95,
+  "runs": 8,
+  "tasks": [
+   "L1_900",
+   "T005"
+  ],
+  "params": {
+   "fileId": 95
+  },
+  "param_runs": {
+   "fileId": 8
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gmail_get_attachment": {
+  "calls": 81,
+  "runs": 14,
+  "tasks": [
+   "T006",
+   "T014"
+  ],
+  "params": {
+   "message_id": 81,
+   "attachment_id": 81,
+   "user_email": 81
+  },
+  "param_runs": {
+   "message_id": 14,
+   "attachment_id": 14,
+   "user_email": 14
+  },
+  "values": {
+   "user_email": {
+    "\"me\"": 81
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "linear_list_issue_statuses": {
+  "calls": 71,
+  "runs": 46,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "T008",
+   "T009"
+  ],
+  "params": {
+   "team": 71
+  },
+  "param_runs": {
+   "team": 46
+  },
+  "values": {
+   "team": {
+    "\"ENG\"": 30,
+    "\"ZOM\"": 17,
+    "\"Engineering\"": 13,
+    "\"Zombie Match 3D\"": 4,
+    "\"Epic\"": 4,
+    "\"EPI\"": 3
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "linear_list_teams": {
+  "calls": 67,
+  "runs": 67,
+  "tasks": [
+   "L1_002",
+   "L1_900",
+   "T005",
+   "T008",
+   "T011",
+   "T014",
+   "T015"
+  ],
+  "params": {},
+  "param_runs": {},
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_me": {
+  "calls": 61,
+  "runs": 61,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T008",
+   "T009",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {},
+  "param_runs": {},
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "confluence_get_page": {
+  "calls": 57,
+  "runs": 35,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T014"
+  ],
+  "params": {
+   "page_id": 57
+  },
+  "param_runs": {
+   "page_id": 35
+  },
+  "values": {
+   "page_id": {
+    "\"page_infra_decommission_standard\"": 14,
+    "\"page_aws_infra\"": 11,
+    "\"page_release_checklist\"": 10,
+    "\"page_partner_build_disclosure\"": 7,
+    "\"page_portal_submission\"": 4,
+    "\"page_analytics_dashboards\"": 3,
+    "\"page_combo_gdd\"": 2,
+    "\"page_qa_runbook\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 1
+ },
+ "slack_get_message_metadata": {
+  "calls": 56,
+  "runs": 18,
+  "tasks": [
+   "L1_003",
+   "T009",
+   "T011",
+   "T012",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "channel": 56,
+   "ts": 56
+  },
+  "param_runs": {
+   "channel": 18,
+   "ts": 18
+  },
+  "values": {
+   "channel": {
+    "\"C08R8CHB0QL\"": 51,
+    "\"D05S1S2AB5M\"": 1,
+    "\"CAA2CBB72F07\"": 1,
+    "\"EMPLOYEE_0025_SLACK_ID\"": 1,
+    "\"D0695BE0AKT\"": 1,
+    "\"C080X4GTZ0E\"": 1
+   },
+   "ts": {
+    "\"1751986559.445209\"": 9,
+    "\"1751981291.456319\"": 9,
+    "\"1751465038.451919\"": 7,
+    "\"1751547123.234819\"": 4,
+    "\"1751968008.149859\"": 4,
+    "\"1751555451.570629\"": 3,
+    "\"1751486950.701259\"": 3,
+    "\"1751975727.295939\"": 2
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 1
+ },
+ "contacts_search_contacts": {
+  "calls": 54,
+  "runs": 32,
+  "tasks": [
+   "L1_003",
+   "L1_005",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "query": 54
+  },
+  "param_runs": {
+   "query": 32
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_list_issues": {
+  "calls": 54,
+  "runs": 13,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "owner": 54,
+   "repo": 54,
+   "state": 54,
+   "fields": 5,
+   "perPage": 4
+  },
+  "param_runs": {
+   "owner": 13,
+   "repo": 13,
+   "state": 13,
+   "fields": 2,
+   "perPage": 1
+  },
+  "values": {
+   "state": {
+    "\"all\"": 54
+   },
+   "fields": {
+    "[\"number\", \"title\", \"body\", \"state\", \"co": 3,
+    "[\"number\", \"title\", \"body\", \"state\"]": 1,
+    "[\"number\", \"title\", \"state\"]": 1
+   },
+   "perPage": {
+    "10": 4
+   }
+  },
+  "items_default": {
+   "1": 22,
+   "6": 11,
+   "2": 11,
+   "0": 6
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_card": {
+  "calls": 53,
+  "runs": 11,
+  "tasks": [
+   "L1_005",
+   "L1_900"
+  ],
+  "params": {
+   "cardId": 53,
+   "checklists": 53,
+   "actions": 53,
+   "attachments": 14,
+   "members": 10
+  },
+  "param_runs": {
+   "cardId": 11,
+   "checklists": 11,
+   "actions": 11,
+   "attachments": 2,
+   "members": 2
+  },
+  "values": {
+   "checklists": {
+    "\"all\"": 53
+   },
+   "actions": {
+    "\"all\"": 27,
+    "\"commentCard,updateCard:idList,addAttach": 26
+   },
+   "attachments": {
+    "\"true\"": 14
+   },
+   "members": {
+    "true": 10
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 14
+ },
+ "linear_list_users": {
+  "calls": 52,
+  "runs": 40,
+  "tasks": [
+   "L1_005",
+   "T009",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "limit": 8,
+   "query": 45
+  },
+  "param_runs": {
+   "limit": 8,
+   "query": 33
+  },
+  "values": {
+   "limit": {
+    "100": 8
+   }
+  },
+  "items_default": {
+   "1": 44
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_repository_tree": {
+  "calls": 51,
+  "runs": 30,
+  "tasks": [
+   "L1_005",
+   "T007",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 51,
+   "repo": 51,
+   "recursive": 48,
+   "perPage": 45,
+   "tree_sha": 17
+  },
+  "param_runs": {
+   "owner": 30,
+   "repo": 30,
+   "recursive": 27,
+   "perPage": 25,
+   "tree_sha": 16
+  },
+  "values": {
+   "recursive": {
+    "true": 46,
+    "false": 2
+   },
+   "perPage": {
+    "1000": 32,
+    "500": 12,
+    "1": 1
+   },
+   "tree_sha": {
+    "\"main\"": 15,
+    "\"d9e2a51049e27a987f288362964c229f2c14895": 2
+   }
+  },
+  "items_default": {},
+  "more": 11,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 10,
+  "err": 35
+ },
+ "github_get_pull_request_files": {
+  "calls": 47,
+  "runs": 26,
+  "tasks": [
+   "L1_002",
+   "L1_005",
+   "T007",
+   "T009",
+   "T011",
+   "T012",
+   "T013"
+  ],
+  "params": {
+   "owner": 47,
+   "repo": 47,
+   "pullNumber": 47,
+   "include_patch": 46,
+   "perPage": 44
+  },
+  "param_runs": {
+   "owner": 26,
+   "repo": 26,
+   "pullNumber": 26,
+   "include_patch": 25,
+   "perPage": 23
+  },
+  "values": {
+   "include_patch": {
+    "false": 46
+   },
+   "perPage": {
+    "100": 44
+   }
+  },
+  "items_default": {
+   "30": 1,
+   "0": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 4
+ },
+ "github_list_branches": {
+  "calls": 44,
+  "runs": 39,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T008",
+   "T011"
+  ],
+  "params": {
+   "owner": 44,
+   "repo": 44,
+   "perPage": 32,
+   "page": 2
+  },
+  "param_runs": {
+   "owner": 39,
+   "repo": 39,
+   "perPage": 29,
+   "page": 2
+  },
+  "values": {
+   "perPage": {
+    "100": 32
+   },
+   "page": {
+    "2": 2
+   }
+  },
+  "items_default": {
+   "30": 8,
+   "18": 3,
+   "2": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "slack_get_conversation": {
+  "calls": 43,
+  "runs": 23,
+  "tasks": [
+   "L1_002",
+   "L1_900",
+   "T005",
+   "T006",
+   "T009",
+   "T011",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "channel": 43
+  },
+  "param_runs": {
+   "channel": 23
+  },
+  "values": {
+   "channel": {
+    "\"C06DJBJL798\"": 5,
+    "\"C080X4GTZ0E\"": 4,
+    "\"C80A50119914\"": 3,
+    "\"C05H8KVNU67\"": 3,
+    "\"C069FF9Q57S\"": 3,
+    "\"C06MXPL9536\"": 2,
+    "\"C09UHHN6PFZ\"": 2,
+    "\"C09SWTHEMEW\"": 2
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gsheets_search_spreadsheets": {
+  "calls": 41,
+  "runs": 39,
+  "tasks": [
+   "L1_003",
+   "L1_004",
+   "L1_005",
+   "T012",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "query": 41,
+   "pageSize": 3,
+   "pageToken": 1
+  },
+  "param_runs": {
+   "query": 39,
+   "pageSize": 2,
+   "pageToken": 1
+  },
+  "values": {
+   "pageSize": {
+    "50": 3
+   },
+   "pageToken": {
+    "\"offset:50\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 2,
+  "more_followed": 1,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gdrive_list_folder": {
+  "calls": 41,
+  "runs": 34,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T011",
+   "T015"
+  ],
+  "params": {
+   "folderId": 40,
+   "pageSize": 24
+  },
+  "param_runs": {
+   "folderId": 34,
+   "pageSize": 20
+  },
+  "values": {
+   "pageSize": {
+    "100": 16,
+    "50": 8
+   }
+  },
+  "items_default": {
+   "6": 3,
+   "12": 2,
+   "1": 2,
+   "3": 1,
+   "5": 1,
+   "9": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 7
+ },
+ "gmail_list_users": {
+  "calls": 41,
+  "runs": 40,
+  "tasks": [
+   "L1_900",
+   "T005",
+   "T014",
+   "T015"
+  ],
+  "params": {},
+  "param_runs": {},
+  "values": {},
+  "items_default": {
+   "1": 41
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_issue_comments": {
+  "calls": 34,
+  "runs": 9,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "owner": 34,
+   "repo": 34,
+   "issue_number": 34
+  },
+  "param_runs": {
+   "owner": 9,
+   "repo": 9,
+   "issue_number": 9
+  },
+  "values": {
+   "issue_number": {
+    "38": 10,
+    "82": 8,
+    "81": 5,
+    "80": 2,
+    "83": 2,
+    "84": 2,
+    "85": 2,
+    "37": 2
+   }
+  },
+  "items_default": {
+   "0": 20,
+   "1": 14
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gmail_list_messages": {
+  "calls": 33,
+  "runs": 19,
+  "tasks": [
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "user_email": 25,
+   "query": 31,
+   "max_results": 29,
+   "include_spam_trash": 7,
+   "label_ids": 2
+  },
+  "param_runs": {
+   "user_email": 17,
+   "query": 17,
+   "max_results": 17,
+   "include_spam_trash": 5,
+   "label_ids": 2
+  },
+  "values": {
+   "user_email": {
+    "\"me\"": 15,
+    "\"simon.walker@harmonygames.co\"": 10
+   },
+   "max_results": {
+    "500": 10,
+    "200": 10,
+    "100": 4,
+    "3": 1,
+    "5": 1,
+    "50": 1,
+    "60": 1,
+    "300": 1
+   },
+   "include_spam_trash": {
+    "true": 7
+   },
+   "label_ids": {
+    "[\"Label_b19fb8d1b3\"]": 2
+   }
+  },
+  "items_default": {
+   "16": 2,
+   "10": 2
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 2,
+  "err": 0
+ },
+ "gdocs_search_documents": {
+  "calls": 31,
+  "runs": 27,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T011",
+   "T012",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "fullText": 25,
+   "query": 6,
+   "pageSize": 7
+  },
+  "param_runs": {
+   "fullText": 23,
+   "query": 5,
+   "pageSize": 7
+  },
+  "values": {
+   "fullText": {
+    "\"boombit\"": 4,
+    "\"Metabase\"": 4,
+    "\"Sunset\"": 3,
+    "\"beta launch\"": 2,
+    "\"privacy@\"": 2,
+    "\"tools\"": 2,
+    "\"80 MB\"": 1,
+    "\"production plan\"": 1
+   },
+   "pageSize": {
+    "50": 5,
+    "10": 1,
+    "25": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_list_boards": {
+  "calls": 26,
+  "runs": 24,
+  "tasks": [
+   "L1_002",
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T006",
+   "T011"
+  ],
+  "params": {
+   "fields": 12
+  },
+  "param_runs": {
+   "fields": 11
+  },
+  "values": {
+   "fields": {
+    "\"name,closed,dateLastActivity\"": 7,
+    "\"name,closed\"": 5
+   }
+  },
+  "items_default": {
+   "5": 26
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gcal_search_events": {
+  "calls": 24,
+  "runs": 16,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "T006",
+   "T015"
+  ],
+  "params": {
+   "q": 24,
+   "timeMin": 15,
+   "timeMax": 5,
+   "maxResults": 2
+  },
+  "param_runs": {
+   "q": 16,
+   "timeMin": 13,
+   "timeMax": 5,
+   "maxResults": 1
+  },
+  "values": {
+   "timeMin": {
+    "\"2025-08-01T00:00:00Z\"": 3,
+    "\"2026-02-01T00:00:00Z\"": 2,
+    "\"2026-02-13T00:00:00Z\"": 2,
+    "\"2026-01-01T00:00:00Z\"": 2,
+    "\"2025-07-01T00:00:00Z\"": 2,
+    "\"2026-02-10T00:00:00Z\"": 1,
+    "\"2025-08-13T00:00:00Z\"": 1,
+    "\"2025-06-15T00:00:00Z\"": 1
+   },
+   "timeMax": {
+    "\"2026-03-01T00:00:00Z\"": 1,
+    "\"2026-02-20T00:00:00Z\"": 1,
+    "\"2025-10-02T00:00:00Z\"": 1,
+    "\"2025-10-31T00:00:00Z\"": 1,
+    "\"2025-10-01T00:00:00Z\"": 1
+   },
+   "maxResults": {
+    "30": 2
+   }
+  },
+  "items_default": {
+   "0": 17,
+   "2": 2,
+   "1": 2,
+   "4": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_repository": {
+  "calls": 23,
+  "runs": 23,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "T007",
+   "T011",
+   "T012"
+  ],
+  "params": {
+   "owner": 23,
+   "repo": 23
+  },
+  "param_runs": {
+   "owner": 23,
+   "repo": 23
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "slack_conversations_replies": {
+  "calls": 22,
+  "runs": 5,
+  "tasks": [
+   "L1_002",
+   "T009",
+   "T011",
+   "T015"
+  ],
+  "params": {
+   "channel_id": 22,
+   "thread_ts": 22,
+   "limit": 3,
+   "response_format": 7
+  },
+  "param_runs": {
+   "channel_id": 5,
+   "thread_ts": 5,
+   "limit": 3,
+   "response_format": 2
+  },
+  "values": {
+   "thread_ts": {
+    "\"1731258961.586649\"": 2,
+    "\"1762446921.426029\"": 1,
+    "\"1757289825.998289\"": 1,
+    "\"1752039656.925349\"": 1,
+    "\"1747071683.418269\"": 1,
+    "\"1757687369.577379\"": 1,
+    "\"1745973752.270949\"": 1,
+    "\"1751966235.523439\"": 1
+   },
+   "limit": {
+    "\"200\"": 2,
+    "\"100\"": 1
+   },
+   "response_format": {
+    "\"concise\"": 7
+   }
+  },
+  "items_default": {
+   "2": 8,
+   "7": 2,
+   "5": 2,
+   "4": 1,
+   "1": 1,
+   "10": 1,
+   "3": 1,
+   "16": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 2,
+  "err": 0
+ },
+ "gcal_list_events": {
+  "calls": 22,
+  "runs": 18,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "T006",
+   "T015"
+  ],
+  "params": {
+   "calendarId": 22,
+   "timeMin": 22,
+   "timeMax": 17,
+   "singleEvents": 16,
+   "orderBy": 12,
+   "q": 4,
+   "showDeleted": 4,
+   "maxResults": 2
+  },
+  "param_runs": {
+   "calendarId": 18,
+   "timeMin": 18,
+   "timeMax": 16,
+   "singleEvents": 16,
+   "orderBy": 12,
+   "q": 3,
+   "showDeleted": 4,
+   "maxResults": 2
+  },
+  "values": {
+   "calendarId": {
+    "\"primary\"": 21,
+    "\"leonard.hayes@harmonygames.co\"": 1
+   },
+   "timeMin": {
+    "\"2026-02-13T00:00:00Z\"": 8,
+    "\"2026-02-14T00:00:00Z\"": 5,
+    "\"2026-02-01T00:00:00Z\"": 3,
+    "\"2025-07-01T00:00:00Z\"": 3,
+    "\"2026-02-19T00:00:00Z\"": 1,
+    "\"2026-02-09T00:00:00Z\"": 1,
+    "\"2025-06-15T00:00:00Z\"": 1
+   },
+   "timeMax": {
+    "\"2026-03-31T00:00:00Z\"": 5,
+    "\"2026-02-21T00:00:00Z\"": 3,
+    "\"2026-02-28T00:00:00Z\"": 2,
+    "\"2026-04-01T00:00:00Z\"": 2,
+    "\"2026-02-20T00:00:00Z\"": 1,
+    "\"2026-03-28T00:00:00Z\"": 1,
+    "\"2026-04-30T00:00:00Z\"": 1,
+    "\"2025-10-31T00:00:00Z\"": 1
+   },
+   "singleEvents": {
+    "true": 16
+   },
+   "orderBy": {
+    "\"startTime\"": 12
+   },
+   "showDeleted": {
+    "true": 4
+   },
+   "maxResults": {
+    "100": 2
+   }
+  },
+  "items_default": {
+   "250": 10,
+   "126": 3,
+   "92": 2,
+   "0": 2,
+   "12": 2
+  },
+  "more": 10,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 15,
+  "err": 1
+ },
+ "linear_get_user": {
+  "calls": 22,
+  "runs": 18,
+  "tasks": [
+   "L1_005",
+   "T009",
+   "T012",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "query": 22
+  },
+  "param_runs": {
+   "query": 18
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "contacts_get_current_user_details": {
+  "calls": 21,
+  "runs": 21,
+  "tasks": [
+   "L1_003",
+   "L1_900",
+   "T005",
+   "T014"
+  ],
+  "params": {},
+  "param_runs": {},
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gdrive_list_sheets": {
+  "calls": 20,
+  "runs": 20,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005"
+  ],
+  "params": {
+   "spreadsheetId": 20
+  },
+  "param_runs": {
+   "spreadsheetId": 20
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gsheets_values_batch_get": {
+  "calls": 20,
+  "runs": 19,
+  "tasks": [
+   "L1_004",
+   "L1_005"
+  ],
+  "params": {
+   "spreadsheetId": 20,
+   "ranges": 20,
+   "valueRenderOption": 3
+  },
+  "param_runs": {
+   "spreadsheetId": 19,
+   "ranges": 19,
+   "valueRenderOption": 3
+  },
+  "values": {
+   "valueRenderOption": {
+    "\"FORMULA\"": 3
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_compare_commits": {
+  "calls": 18,
+  "runs": 15,
+  "tasks": [
+   "L1_004",
+   "T007",
+   "T011"
+  ],
+  "params": {
+   "owner": 18,
+   "repo": 18,
+   "base": 18,
+   "head": 18,
+   "include_patch": 16
+  },
+  "param_runs": {
+   "owner": 15,
+   "repo": 15,
+   "base": 15,
+   "head": 15,
+   "include_patch": 13
+  },
+  "values": {
+   "base": {
+    "\"develop\"": 5,
+    "\"54daed828de8d4df6d8b6e8fbcc2d576d662370": 4,
+    "\"b02357e2a9139ca756975598a381b3f0c4246b0": 1,
+    "\"a70240359c8c7af3a71162036c5d2de6e8d4005": 1,
+    "\"arthur.blake/boombitWithEcon\"": 1,
+    "\"84db344addd5cc6d1b72cc479f87ebf42764d5d": 1,
+    "\"a3a05bc6da2d963a9fc4b4c1d2132dc32e49cb2": 1,
+    "\"05b712efe65efc6cf353d7b37da2dba38904572": 1
+   },
+   "head": {
+    "\"94a437d11a9520a5b4bc2d8476a7acf2b4d6d98": 4,
+    "\"develop\"": 3,
+    "\"brian.foster/ENG_2404\"": 2,
+    "\"arthur.blake/fixDPSTracking\"": 2,
+    "\"69c6f951dca56acbd1bb9d061014ccc5b7ea2b1": 1,
+    "\"e1875976c69794c8cf23971857bb36a0e6f0763": 1,
+    "\"1844d0582ef1fd3a79201812290cfca001c5113": 1,
+    "\"3a9fabf47339463eba248332c6d021ba5e01df1": 1
+   },
+   "include_patch": {
+    "false": 12,
+    "true": 4
+   }
+  },
+  "items_default": {
+   "0": 5,
+   "10": 5,
+   "18": 1,
+   "38": 1,
+   "105": 1,
+   "300": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 1,
+  "err": 4
+ },
+ "gcal_freebusy_query": {
+  "calls": 18,
+  "runs": 18,
+  "tasks": [
+   "L1_004",
+   "L1_005"
+  ],
+  "params": {
+   "calendarIds": 18,
+   "timeMin": 18,
+   "timeMax": 18
+  },
+  "param_runs": {
+   "calendarIds": 18,
+   "timeMin": 18,
+   "timeMax": 18
+  },
+  "values": {
+   "calendarIds": {
+    "[\"arthur.blake@harmonygames.co\", \"leonar": 12,
+    "[\"arthur.blake@harmonygames.co\", \"robert": 2,
+    "[\"robert@harmonygames.co\", \"arthur.blake": 2,
+    "[\"robert@harmonygames.co\", \"oliver.brook": 1,
+    "[\"primary\", \"robert@harmonygames.co\"]": 1
+   },
+   "timeMin": {
+    "\"2026-02-16T00:00:00Z\"": 8,
+    "\"2026-02-25T16:00:00Z\"": 4,
+    "\"2026-02-17T00:00:00Z\"": 3,
+    "\"2026-02-25T00:00:00Z\"": 2,
+    "\"2026-02-17T16:00:00Z\"": 1
+   },
+   "timeMax": {
+    "\"2026-02-21T00:00:00Z\"": 8,
+    "\"2026-02-25T22:00:00Z\"": 4,
+    "\"2026-02-20T06:00:00Z\"": 3,
+    "\"2026-02-26T12:00:00Z\"": 2,
+    "\"2026-02-19T22:00:00Z\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gdrive_list_recent_files": {
+  "calls": 18,
+  "runs": 13,
+  "tasks": [
+   "L1_004",
+   "L1_900",
+   "T013",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "limit": 18,
+   "pageToken": 5
+  },
+  "param_runs": {
+   "limit": 13,
+   "pageToken": 3
+  },
+  "values": {
+   "limit": {
+    "50": 12,
+    "100": 4,
+    "40": 2
+   },
+   "pageToken": {
+    "\"offset:50\"": 2,
+    "\"offset:100\"": 1,
+    "\"offset:200\"": 1,
+    "\"offset:300\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 14,
+  "more_followed": 2,
+  "trunc": 0,
+  "spilled": 18,
+  "err": 0
+ },
+ "gmail_list_labels": {
+  "calls": 17,
+  "runs": 16,
+  "tasks": [
+   "T006",
+   "T015"
+  ],
+  "params": {
+   "user_email": 8
+  },
+  "param_runs": {
+   "user_email": 8
+  },
+  "values": {
+   "user_email": {
+    "\"simon.walker@harmonygames.co\"": 5,
+    "\"me\"": 3
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "linear_list_projects": {
+  "calls": 15,
+  "runs": 15,
+  "tasks": [
+   "L1_003",
+   "T015"
+  ],
+  "params": {
+   "query": 15,
+   "includeArchived": 3
+  },
+  "param_runs": {
+   "query": 15,
+   "includeArchived": 3
+  },
+  "values": {
+   "includeArchived": {
+    "true": 3
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_cards_in_list": {
+  "calls": 15,
+  "runs": 9,
+  "tasks": [
+   "L1_003",
+   "L1_900",
+   "T005"
+  ],
+  "params": {
+   "listId": 15,
+   "filter": 15,
+   "fields": 12
+  },
+  "param_runs": {
+   "listId": 9,
+   "filter": 9,
+   "fields": 7
+  },
+  "values": {
+   "listId": {
+    "\"67bdf33a6b6c13e6444d6912\"": 6,
+    "\"66fc1dad2fbf7beddfe49cae\"": 5,
+    "\"69d1b0a12806636ff08e2000\"": 4
+   },
+   "filter": {
+    "\"all\"": 15
+   },
+   "fields": {
+    "\"name,desc,closed,due\"": 2,
+    "\"name,desc,labels,due,dueComplete,closed": 2,
+    "\"name,desc,closed,due,dueComplete,idLabe": 2,
+    "\"name,desc,closed,labels,dateLastActivit": 2,
+    "\"name,desc,closed,dueComplete,idMembers,": 2,
+    "\"name,desc,due,closed\"": 1,
+    "\"name,labels,desc,dateLastActivity,idMem": 1
+   }
+  },
+  "items_default": {
+   "16": 6,
+   "8": 5,
+   "2": 4
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_search_issues": {
+  "calls": 15,
+  "runs": 8,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "query": 15,
+   "fields": 14,
+   "perPage": 10
+  },
+  "param_runs": {
+   "query": 8,
+   "fields": 8,
+   "perPage": 6
+  },
+  "values": {
+   "fields": {
+    "[\"number\", \"title\", \"repository_url\", \"s": 4,
+    "[\"number\", \"title\", \"repository_url\", \"c": 4,
+    "[\"number\", \"title\", \"state\", \"html_url\",": 2,
+    "[\"number\", \"title\", \"repository_url\", \"u": 1,
+    "[\"number\", \"title\", \"html_url\", \"body\", ": 1,
+    "[\"number\", \"title\", \"body\", \"state\", \"re": 1,
+    "[\"number\", \"title\", \"state\", \"repository": 1
+   },
+   "perPage": {
+    "50": 7,
+    "30": 2,
+    "100": 1
+   }
+  },
+  "items_default": {
+   "10": 4,
+   "0": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 1
+ },
+ "gmail_get_profile": {
+  "calls": 14,
+  "runs": 14,
+  "tasks": [
+   "L1_003",
+   "L1_900",
+   "T014",
+   "T015"
+  ],
+  "params": {
+   "user_email": 14
+  },
+  "param_runs": {
+   "user_email": 14
+  },
+  "values": {
+   "user_email": {
+    "\"me\"": 13,
+    "\"simon.walker@harmonygames.co\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_lists": {
+  "calls": 13,
+  "runs": 10,
+  "tasks": [
+   "L1_003",
+   "L1_005",
+   "L1_900",
+   "T005",
+   "T011"
+  ],
+  "params": {
+   "boardId": 13,
+   "filter": 12,
+   "cards": 6,
+   "card_fields": 6
+  },
+  "param_runs": {
+   "boardId": 10,
+   "filter": 9,
+   "cards": 6,
+   "card_fields": 6
+  },
+  "values": {
+   "boardId": {
+    "\"66da196af476ab78deaa0cef\"": 10,
+    "\"6851a6569f3bf818760632ab\"": 2,
+    "\"640643a3fd8f3ca308d9318e\"": 1
+   },
+   "filter": {
+    "\"all\"": 12
+   },
+   "cards": {
+    "\"all\"": 5,
+    "\"open\"": 1
+   },
+   "card_fields": {
+    "\"name,desc,due\"": 1,
+    "\"name,desc,closed,idChecklists\"": 1,
+    "\"name,desc,closed,due,dueComplete,idLabe": 1,
+    "\"name,closed,desc\"": 1,
+    "\"name,desc,labels,dateLastActivity,close": 1,
+    "\"name,closed,dueComplete,desc,idMembers,": 1
+   }
+  },
+  "items_default": {
+   "8": 10,
+   "9": 2,
+   "4": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gdocs_get_document": {
+  "calls": 13,
+  "runs": 13,
+  "tasks": [
+   "L1_004",
+   "L1_900",
+   "T006",
+   "T015"
+  ],
+  "params": {
+   "documentId": 13,
+   "fields": 12
+  },
+  "param_runs": {
+   "documentId": 13,
+   "fields": 12
+  },
+  "values": {
+   "fields": {
+    "\"revisionId,body.content(startIndex,endI": 5,
+    "\"body.content(startIndex,endIndex,paragr": 3,
+    "\"revisionId,body.content(endIndex)\"": 2,
+    "\"body.content(startIndex,paragraph(parag": 1,
+    "\"revisionId\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 2,
+  "err": 0
+ },
+ "gdrive_read_sheet_range": {
+  "calls": 13,
+  "runs": 8,
+  "tasks": [
+   "L1_004",
+   "L1_005",
+   "L1_900",
+   "T005"
+  ],
+  "params": {
+   "spreadsheetId": 13,
+   "sheetIndex": 5
+  },
+  "param_runs": {
+   "spreadsheetId": 8,
+   "sheetIndex": 2
+  },
+  "values": {
+   "sheetIndex": {
+    "1": 2,
+    "2": 2,
+    "0": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gmail_list_threads": {
+  "calls": 11,
+  "runs": 10,
+  "tasks": [
+   "L1_004",
+   "T015"
+  ],
+  "params": {
+   "user_email": 7,
+   "query": 9,
+   "max_results": 7,
+   "include_spam_trash": 1,
+   "label_ids": 2
+  },
+  "param_runs": {
+   "user_email": 7,
+   "query": 8,
+   "max_results": 6,
+   "include_spam_trash": 1,
+   "label_ids": 2
+  },
+  "values": {
+   "user_email": {
+    "\"me\"": 3,
+    "\"simon.walker@harmonygames.co\"": 3,
+    "\"martin.walsh@harmonygames.co\"": 1
+   },
+   "max_results": {
+    "200": 5,
+    "500": 1,
+    "100": 1
+   },
+   "include_spam_trash": {
+    "true": 1
+   },
+   "label_ids": {
+    "[\"Label_b19fb8d1b3\"]": 2
+   }
+  },
+  "items_default": {
+   "16": 2,
+   "83": 1,
+   "21": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "confluence_get_page_children": {
+  "calls": 11,
+  "runs": 11,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "page_id": 11
+  },
+  "param_runs": {
+   "page_id": 11
+  },
+  "values": {
+   "page_id": {
+    "\"page_infra_decommission_standard\"": 11
+   }
+  },
+  "items_default": {
+   "0": 11
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gslides_get_presentation_text": {
+  "calls": 11,
+  "runs": 11,
+  "tasks": [
+   "L1_005",
+   "T005"
+  ],
+  "params": {
+   "presentationId": 11
+  },
+  "param_runs": {
+   "presentationId": 11
+  },
+  "values": {
+   "presentationId": {
+    "\"f_dad9d6e0028cceb85b877c\"": 10,
+    "\"f_6798373823617b16fb6c6f\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "slack_list_channel_members": {
+  "calls": 10,
+  "runs": 10,
+  "tasks": [
+   "T006",
+   "T011",
+   "T014"
+  ],
+  "params": {
+   "channel_id": 10,
+   "response_format": 9,
+   "include_bots": 1
+  },
+  "param_runs": {
+   "channel_id": 10,
+   "response_format": 9,
+   "include_bots": 1
+  },
+  "values": {
+   "response_format": {
+    "\"concise\"": 9
+   },
+   "include_bots": {
+    "true": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_issue": {
+  "calls": 9,
+  "runs": 1,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "owner": 9,
+   "repo": 9,
+   "issue_number": 9
+  },
+  "param_runs": {
+   "owner": 1,
+   "repo": 1,
+   "issue_number": 1
+  },
+  "values": {
+   "issue_number": {
+    "38": 2,
+    "80": 1,
+    "81": 1,
+    "82": 1,
+    "83": 1,
+    "84": 1,
+    "85": 1,
+    "37": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gdrive_get_file_metadata": {
+  "calls": 9,
+  "runs": 7,
+  "tasks": [
+   "L1_900",
+   "T005",
+   "T015"
+  ],
+  "params": {
+   "fileId": 9
+  },
+  "param_runs": {
+   "fileId": 7
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 4
+ },
+ "gmail_get_label": {
+  "calls": 9,
+  "runs": 9,
+  "tasks": [
+   "T015"
+  ],
+  "params": {
+   "label_id": 9,
+   "user_email": 5
+  },
+  "param_runs": {
+   "label_id": 9,
+   "user_email": 5
+  },
+  "values": {
+   "label_id": {
+    "\"Label_b19fb8d1b3\"": 9
+   },
+   "user_email": {
+    "\"simon.walker@harmonygames.co\"": 3,
+    "\"me\"": 2
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_cards_on_board": {
+  "calls": 8,
+  "runs": 6,
+  "tasks": [
+   "L1_003",
+   "L1_900",
+   "T005",
+   "T011"
+  ],
+  "params": {
+   "boardId": 8,
+   "fields": 8,
+   "limit": 8,
+   "filter": 7
+  },
+  "param_runs": {
+   "boardId": 6,
+   "fields": 6,
+   "limit": 6,
+   "filter": 5
+  },
+  "values": {
+   "boardId": {
+    "\"66da196af476ab78deaa0cef\"": 7,
+    "\"6851a6569f3bf818760632ab\"": 1
+   },
+   "fields": {
+    "\"name,idList,closed,dateLastActivity\"": 2,
+    "\"name,desc,idList,due\"": 1,
+    "\"name,idList,closed,desc\"": 1,
+    "\"name,idList,closed,labels,due,start,idM": 1,
+    "\"name,desc\"": 1,
+    "\"name,idList,closed,due\"": 1,
+    "\"name,idList,labels\"": 1
+   },
+   "limit": {
+    "200": 6,
+    "100": 1,
+    "500": 1
+   },
+   "filter": {
+    "\"all\"": 7
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gcal_get_event": {
+  "calls": 7,
+  "runs": 6,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "calendarId": 7,
+   "eventId": 7
+  },
+  "param_runs": {
+   "calendarId": 6,
+   "eventId": 6
+  },
+  "values": {
+   "calendarId": {
+    "\"primary\"": 7
+   },
+   "eventId": {
+    "\"evt_287fec4e5f9b4dcadde8a6\"": 6,
+    "\"evt_7f68bd9f6b9c1f107a0593\"": 1
+   }
+  },
+  "items_default": {
+   "0": 7
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_board": {
+  "calls": 6,
+  "runs": 6,
+  "tasks": [
+   "L1_003",
+   "L1_005",
+   "L1_900"
+  ],
+  "params": {
+   "boardId": 6,
+   "lists": 5,
+   "fields": 5,
+   "cards": 3,
+   "checklists": 3,
+   "members": 1
+  },
+  "param_runs": {
+   "boardId": 6,
+   "lists": 5,
+   "fields": 5,
+   "cards": 3,
+   "checklists": 3,
+   "members": 1
+  },
+  "values": {
+   "boardId": {
+    "\"66da196af476ab78deaa0cef\"": 5,
+    "\"640643a3fd8f3ca308d9318e\"": 1
+   },
+   "lists": {
+    "\"all\"": 4,
+    "\"open\"": 1
+   },
+   "fields": {
+    "\"name,desc\"": 4,
+    "\"name\"": 1
+   },
+   "cards": {
+    "\"all\"": 2,
+    "\"open\"": 1
+   },
+   "checklists": {
+    "\"all\"": 3
+   },
+   "members": {
+    "\"all\"": 1
+   }
+  },
+  "items_default": {
+   "42": 1,
+   "179": 1,
+   "40": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 3,
+  "err": 0
+ },
+ "github_get_pull_request_commits": {
+  "calls": 5,
+  "runs": 5,
+  "tasks": [
+   "L1_002",
+   "T011",
+   "T012"
+  ],
+  "params": {
+   "owner": 5,
+   "repo": 5,
+   "pullNumber": 5
+  },
+  "param_runs": {
+   "owner": 5,
+   "repo": 5,
+   "pullNumber": 5
+  },
+  "values": {},
+  "items_default": {
+   "1": 5
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_comments": {
+  "calls": 5,
+  "runs": 5,
+  "tasks": [
+   "L1_003",
+   "L1_005",
+   "L1_900"
+  ],
+  "params": {
+   "cardId": 5
+  },
+  "param_runs": {
+   "cardId": 5
+  },
+  "values": {},
+  "items_default": {
+   "1": 3,
+   "0": 2
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_teams": {
+  "calls": 5,
+  "runs": 5,
+  "tasks": [
+   "L1_005",
+   "T008"
+  ],
+  "params": {},
+  "param_runs": {},
+  "values": {},
+  "items_default": {
+   "1": 5
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_board_actions": {
+  "calls": 5,
+  "runs": 5,
+  "tasks": [
+   "L1_900"
+  ],
+  "params": {
+   "boardId": 5,
+   "filter": 4,
+   "limit": 5
+  },
+  "param_runs": {
+   "boardId": 5,
+   "filter": 4,
+   "limit": 5
+  },
+  "values": {
+   "boardId": {
+    "\"66da196af476ab78deaa0cef\"": 5
+   },
+   "filter": {
+    "\"commentCard\"": 2,
+    "\"commentCard,addAttachmentToCard,addChec": 1,
+    "\"commentCard,updateCard:idList,updateCar": 1
+   },
+   "limit": {
+    "200": 3,
+    "500": 1,
+    "1000": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 1,
+  "err": 0
+ },
+ "trello_get_labels_on_board": {
+  "calls": 5,
+  "runs": 5,
+  "tasks": [
+   "L1_900",
+   "T005"
+  ],
+  "params": {
+   "boardId": 5
+  },
+  "param_runs": {
+   "boardId": 5
+  },
+  "values": {
+   "boardId": {
+    "\"66da196af476ab78deaa0cef\"": 5
+   }
+  },
+  "items_default": {
+   "6": 5
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_checklist": {
+  "calls": 4,
+  "runs": 4,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "checklistId": 4
+  },
+  "param_runs": {
+   "checklistId": 4
+  },
+  "values": {
+   "checklistId": {
+    "\"698b57a4f17672bf1afa804c\"": 4
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_list_tags": {
+  "calls": 3,
+  "runs": 3,
+  "tasks": [
+   "L1_004"
+  ],
+  "params": {
+   "owner": 3,
+   "repo": 3,
+   "perPage": 1
+  },
+  "param_runs": {
+   "owner": 3,
+   "repo": 3,
+   "perPage": 1
+  },
+  "values": {
+   "perPage": {
+    "20": 1
+   }
+  },
+  "items_default": {
+   "0": 2
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "confluence_list_pages": {
+  "calls": 3,
+  "runs": 3,
+  "tasks": [
+   "L1_005",
+   "T015"
+  ],
+  "params": {
+   "space": 2,
+   "limit": 3
+  },
+  "param_runs": {
+   "space": 2,
+   "limit": 3
+  },
+  "values": {
+   "space": {
+    "\"space_ENG\"": 2
+   },
+   "limit": {
+    "100": 3
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gsheets_get_spreadsheet": {
+  "calls": 3,
+  "runs": 3,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "spreadsheetId": 3
+  },
+  "param_runs": {
+   "spreadsheetId": 3
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "slack_read_file": {
+  "calls": 2,
+  "runs": 2,
+  "tasks": [
+   "L1_002"
+  ],
+  "params": {
+   "file_id": 2,
+   "max_bytes": 1
+  },
+  "param_runs": {
+   "file_id": 2,
+   "max_bytes": 1
+  },
+  "values": {
+   "file_id": {
+    "\"F09GAFM2DRR\"": 2
+   },
+   "max_bytes": {
+    "60000": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 2
+ },
+ "github_get_user": {
+  "calls": 2,
+  "runs": 1,
+  "tasks": [
+   "L1_002"
+  ],
+  "params": {
+   "username": 2
+  },
+  "param_runs": {
+   "username": 1
+  },
+  "values": {
+   "username": {
+    "\"EMPLOYEE_0025_GITHUB_USERNAME\"": 1,
+    "\"PERSON_0180_GITHUB_USERNAME\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gsheets_values_get": {
+  "calls": 2,
+  "runs": 2,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "spreadsheetId": 2,
+   "range": 2
+  },
+  "param_runs": {
+   "spreadsheetId": 2,
+   "range": 2
+  },
+  "values": {
+   "range": {
+    "\"A1:Z100\"": 2
+   }
+  },
+  "items_default": {
+   "17": 2
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "linear_get_attachment": {
+  "calls": 2,
+  "runs": 2,
+  "tasks": [
+   "L1_900"
+  ],
+  "params": {
+   "attachmentId": 2
+  },
+  "param_runs": {
+   "attachmentId": 2
+  },
+  "values": {
+   "attachmentId": {
+    "\"09352cec4f31bd859d2a9032\"": 2
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 2,
+  "spilled": 0,
+  "err": 0
+ },
+ "github_get_blame": {
+  "calls": 2,
+  "runs": 2,
+  "tasks": [
+   "T007"
+  ],
+  "params": {
+   "owner": 2,
+   "repo": 2,
+   "path": 2,
+   "ref": 2
+  },
+  "param_runs": {
+   "owner": 2,
+   "repo": 2,
+   "path": 2,
+   "ref": 2
+  },
+  "values": {
+   "ref": {
+    "\"develop\"": 2
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 2,
+  "err": 0
+ },
+ "slack_list_files": {
+  "calls": 2,
+  "runs": 2,
+  "tasks": [
+   "T013",
+   "T014"
+  ],
+  "params": {
+   "channel": 1,
+   "limit": 1
+  },
+  "param_runs": {
+   "channel": 1,
+   "limit": 1
+  },
+  "values": {
+   "channel": {
+    "\"C08R8CHB0QL\"": 1
+   },
+   "limit": {
+    "1000": 1
+   }
+  },
+  "items_default": {
+   "100": 1
+  },
+  "more": 1,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 2,
+  "err": 0
+ },
+ "linear_get_job_result": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "L1_004"
+  ],
+  "params": {
+   "job_id": 1
+  },
+  "param_runs": {
+   "job_id": 1
+  },
+  "values": {
+   "job_id": {
+    "\"ee37b74ca1e8441c8137e6f82a6db70f\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gcal_get_setting": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "L1_004"
+  ],
+  "params": {
+   "setting": 1
+  },
+  "param_runs": {
+   "setting": 1
+  },
+  "values": {
+   "setting": {
+    "\"timezone\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "gcal_list_calendars": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "L1_004"
+  ],
+  "params": {},
+  "param_runs": {},
+  "values": {},
+  "items_default": {
+   "1": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "confluence_get_page_diff": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "page_id": 1,
+   "from_version": 1,
+   "to_version": 1
+  },
+  "param_runs": {
+   "page_id": 1,
+   "from_version": 1,
+   "to_version": 1
+  },
+  "values": {
+   "page_id": {
+    "\"page_infra_decommission_standard\"": 1
+   },
+   "from_version": {
+    "1": 1
+   },
+   "to_version": {
+    "2": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "linear_list_issue_labels": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "L1_005"
+  ],
+  "params": {
+   "team": 1,
+   "name": 1
+  },
+  "param_runs": {
+   "team": 1,
+   "name": 1
+  },
+  "values": {
+   "team": {
+    "\"Engineering\"": 1
+   },
+   "name": {
+    "\"Server/Cloud\"": 1
+   }
+  },
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "slack_search_user": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "L1_900"
+  ],
+  "params": {
+   "query": 1
+  },
+  "param_runs": {
+   "query": 1
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 1
+ },
+ "trello_get_checklists_on_board": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "L1_900"
+  ],
+  "params": {
+   "boardId": 1
+  },
+  "param_runs": {
+   "boardId": 1
+  },
+  "values": {
+   "boardId": {
+    "\"66da196af476ab78deaa0cef\"": 1
+   }
+  },
+  "items_default": {
+   "3": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "trello_get_attachments": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "L1_900"
+  ],
+  "params": {
+   "cardId": 1
+  },
+  "param_runs": {
+   "cardId": 1
+  },
+  "values": {},
+  "items_default": {
+   "0": 1
+  },
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "contacts_get_contacts": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "T011"
+  ],
+  "params": {
+   "limit": 1
+  },
+  "param_runs": {
+   "limit": 1
+  },
+  "values": {
+   "limit": {
+    "100": 1
+   }
+  },
+  "items_default": {},
+  "more": 1,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ },
+ "linear_get_team": {
+  "calls": 1,
+  "runs": 1,
+  "tasks": [
+   "T015"
+  ],
+  "params": {
+   "query": 1
+  },
+  "param_runs": {
+   "query": 1
+  },
+  "values": {},
+  "items_default": {},
+  "more": 0,
+  "more_followed": 0,
+  "trunc": 0,
+  "spilled": 0,
+  "err": 0
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "pass": "R2",
+  "rows_checked": 35,
+  "findings": [],
+  "unresolved": [
+    "UNRESOLVED: full bodies of base Gmail notes past the extract's body start, in particular 'Notes: “POD: PROTOTYPE” Sep 29, 2025' (2025-09-29 18:53 UTC, cut at 'Claire Morgan, Martin Walsh, and Marcus Bennett pr'); a creative decision there that changes a slot in R4–R28 cannot be checked locally.",
+    "UNRESOLVED: Slack before 2025-07-01 in the six containers, and Claire's other channels and DMs (#zombie-ops, #zombie-bugs, group DMs); a competing version or decider there for any creative in R4–R28 or R37 is unchecked.",
+    "UNRESOLVED: Calendar beyond the seeded cancellation notices; no 'pivot call' record was found in the extract or cache before the clock (R8, R9 rest on the hold staying in force).",
+    "UNRESOLVED: Slack file contents (frames, icons, HP bar, loaf, board crop); only names, durations and sizes in files_json are available, so the visual claims behind R7, R15, R16, R17, R19, R23 rest on the messages and Docs quoted, not on the files."
+  ],
+  "note": "DELTA run: target rows R1, R3-R28, R30-R37 checked (35). Locked rows R2, R29, R38-R42 read for provable factual errors only; none found. Evidence citations 79/79 and PT times 58/58 verified against 783b62fb.out.json and 01_Universe_Inject.sql."
+}

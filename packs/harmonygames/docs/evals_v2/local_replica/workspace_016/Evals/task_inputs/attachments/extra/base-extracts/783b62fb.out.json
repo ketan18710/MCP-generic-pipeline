@@ -1,0 +1,919 @@
+{
+ "db": "hg_2025_10_01_s783b62fb",
+ "seeded_slack": [
+  {
+   "ts": "1753197164.930789",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0008_SLACK_ID",
+   "text": "Also for anything going into ads from now on: nothing with last year's icon, store review flagged the mismatch.",
+   "parent_ts": "1753128033.922759",
+   "reply_count": 0,
+   "id": "51ee7c31edcdaca13100ac46e1fe141a",
+   "claire_member": true
+  },
+  {
+   "ts": "1754686334.148889",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0016_SLACK_ID",
+   "text": "This loaf can't be in any of our ads, it looks burnt",
+   "parent_ts": "1754686186.225959",
+   "reply_count": 0,
+   "id": "4f1a255e41780eea8a065966767f0133",
+   "claire_member": true
+  },
+  {
+   "ts": "1755538823.786859",
+   "channel_id": "D04V187QSTY",
+   "channel": "D04V187QSTY",
+   "user_id": "EMPLOYEE_0038_SLACK_ID",
+   "text": "bu arada reklamlarda eski build’den cekilenleri kullanmayalim, eski sayac var hepsinde",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "a00792daf720b84d2c63879d11978ecc",
+   "claire_member": true
+  },
+  {
+   "ts": "1756420407.791569",
+   "channel_id": "D0506EUNTPB",
+   "channel": "D0506EUNTPB",
+   "user_id": "EMPLOYEE_0016_SLACK_ID",
+   "text": "Btw for the ad cuts going forward, the vertical placements are 20 seconds max now, anything longer only runs landscape",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "e1e69b8851e84174907505a98e7eff3a",
+   "claire_member": true
+  },
+  {
+   "ts": "1756817239.820739",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> 30s gameplay cut for the ua batch, both sizes (30s)",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "d1a0b111e09b91ed3a789b6e4d9d1768",
+   "claire_member": true
+  },
+  {
+   "ts": "1756819906.680109",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> End card draft for the UA videos, wide and tall",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "6f08e88df763a796f1fbbd15bdc24fdc",
+   "claire_member": true
+  },
+  {
+   "ts": "1756823812.730389",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> First two banner sizes, 320x50 and 728x90. The 300x250 is coming",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "b5c4eea659c9ee7ecb8dbf8a9cb00b90",
+   "claire_member": true
+  },
+  {
+   "ts": "1756895778.720839",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "6s bumpers for the UA batch, both sizes (6s). The 9:16 ends on the 2024 icon, the 16:9 on the new one",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "048119875f08080a0f3585fbef0b89ff",
+   "claire_member": true
+  },
+  {
+   "ts": "1756900328.251989",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> card upgrade first pass, 15s, both sizes. silver frame is just a placeholder, don't use these",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "7ff3552dbda29ddb6a84f377b2e1d5d4",
+   "claire_member": true
+  },
+  {
+   "ts": "1756981293.685339",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> First pass of the chef zombie spotlight (16s), both sizes. Not final yet, please don't use these",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "117d24cb323ba3842c4bad15cb2fac2f",
+   "claire_member": true
+  },
+  {
+   "ts": "1756982906.702709",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "rough cut of the item collection reel, 22s, both sizes",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "9ffd43a5ea015aaedf8bfcab5890328e",
+   "claire_member": true
+  },
+  {
+   "ts": "1756991557.482019",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> 30s gameplay re-exported without the music like Leonard asked, both sizes here",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "ee72af4ae773515b6c6f65d696ced2c8",
+   "claire_member": true
+  },
+  {
+   "ts": "1756998224.294439",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> UA banners are ready, all three sizes",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "97743f0766fb71f79f796761dabec1f7",
+   "claire_member": true
+  },
+  {
+   "ts": "1757078165.131989",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0005_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> Near miss clip from the lucky save capture, first cut at normal speed. Both sizes (62s and 36s)",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "bec2ba75d8ddd81695e960125af77369",
+   "claire_member": true
+  },
+  {
+   "ts": "1757082471.305199",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> End cards for the UA videos, final art. One wide, and the tall one in two versions to test, with the red and the green button",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "59d95d60c3edcc3eb982845b7454473c",
+   "claire_member": true
+  },
+  {
+   "ts": "1757346446.378679",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0016_SLACK_ID",
+   "text": "of the ones Martin put in here on the 5th to test, we go with the second, the first lost the store test",
+   "parent_ts": "1753131144.566539",
+   "reply_count": 0,
+   "id": "c7e9c8dcaec45b330e6dda23c10a513b",
+   "claire_member": true
+  },
+  {
+   "ts": "1757421669.209569",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "first pass of the kid boss teaser (the hallway one), both sizes (15s)",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "1dffceb64f774e07f6c686b5e826e070",
+   "claire_member": true
+  },
+  {
+   "ts": "1757503132.442699",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> card upgrade 15s v2 is up, it's the gold frame one. both sizes",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "87c8c64f7f3b8456596942469051f5ce",
+   "claire_member": true
+  },
+  {
+   "ts": "1757601963.455329",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "item collection reel for the ua batch, final version, we call it the shelf one (15s). 16:9 and 9:16",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "615f391e5e0b31d9ed37433cd9526b6c",
+   "claire_member": true
+  },
+  {
+   "ts": "1757690500.280069",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0005_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> Near miss clip again, double speed like we said. Both sizes (31s and 18s)",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "fe10ea995889c8ae35a08b1483a708ce",
+   "claire_member": true
+  },
+  {
+   "ts": "1757938608.116499",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> Win streak montage, both sizes (16s), cut from the old build",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "9a01256ca17fbaf095adbe8f1882a5a1",
+   "claire_member": true
+  },
+  {
+   "ts": "1757944651.176139",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "v2 of the kid boss teaser with the new kid rig, both sizes (15s)",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "cc91ba3a699e98360acecea16a8ff0a4",
+   "claire_member": true
+  },
+  {
+   "ts": "1757950452.966329",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "Endless horde video, first cut at 25 sec, both sizes",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "1e8f567173269695bb12198cbc2201dd",
+   "claire_member": true
+  },
+  {
+   "ts": "1758016095.065249",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> Chef zombie spotlight is ready (14s). We've been calling it the cook one",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "64e930363118cf0750d394491464e5b1",
+   "claire_member": true
+  },
+  {
+   "ts": "1758108127.802869",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> Enrage video, the rage one (12s). Both sizes, done",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "7a8681734642d1ff6bf285598a9a8927",
+   "claire_member": true
+  },
+  {
+   "ts": "1758128791.119969",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0005_SLACK_ID",
+   "text": "From Marcus's update on the 15th only the wide one looks right, the other has the HP bar right over the face, so for that size we keep his one from the 9th",
+   "parent_ts": "1749487259.237029",
+   "reply_count": 0,
+   "id": "d503833daae1ce288a70f5890a2dca2a",
+   "claire_member": true
+  },
+  {
+   "ts": "1758204573.847909",
+   "channel_id": "C08R8CHB0QL",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "Endless horde video, 20 sec, both sizes. Final",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "a6174f411c17770c6fbb724e72b44ca7",
+   "claire_member": true
+  },
+  {
+   "ts": "1758301100.806929",
+   "channel_id": "C0880U9751A",
+   "channel": "zombie-match3d",
+   "user_id": "EMPLOYEE_0026_SLACK_ID",
+   "text": "checked the exports Marcus posted on the 10th on my phone, in the upright one you can't see the top row of tiles. not going out like that",
+   "parent_ts": "1754343403.209119",
+   "reply_count": 0,
+   "id": "7d91db400d058f1b67822234f69c9ec9",
+   "claire_member": true
+  },
+  {
+   "ts": "1758548465.170649",
+   "channel_id": "C09ATAJ220H",
+   "channel": "zm-animations",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "nuke pass on the 20 sec one, only the 9:16 needed it (20s)",
+   "parent_ts": "1758548465.170649",
+   "reply_count": 1,
+   "id": "98e5ac731cc0279a6973e3bdb6a40c5b",
+   "claire_member": true
+  },
+  {
+   "ts": "1758551498.926499",
+   "channel_id": "C0880U9751A",
+   "channel": "zombie-match3d",
+   "user_id": "EMPLOYEE_0012_SLACK_ID",
+   "text": "Martin's from the 16th, in the 1080x1920 one the hat goes right through the counter in every shot. not usable until Marcus fixes it later this month",
+   "parent_ts": "1753779820.231149",
+   "reply_count": 0,
+   "id": "33e654cf9c0627a34a36c036b24476ac",
+   "claire_member": true
+  },
+  {
+   "ts": "1758639797.229279",
+   "channel_id": "C09ATAJ220H",
+   "channel": "zm-animations",
+   "user_id": "EMPLOYEE_0038_SLACK_ID",
+   "text": "this replaces Martin’s from the 18th",
+   "parent_ts": "1758548465.170649",
+   "reply_count": 0,
+   "id": "855242e03235f7ba05ecc9dcd89aed47",
+   "claire_member": true
+  },
+  {
+   "ts": "1758895956.901429",
+   "channel_id": "C06DJBJL798",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0033_SLACK_ID",
+   "text": "<@EMPLOYEE_0008_SLACK_ID> 300x250 v2 with the bigger button",
+   "parent_ts": null,
+   "reply_count": 0,
+   "id": "56dde90d08dae6e2666d5716b7e21ec9",
+   "claire_member": true
+  }
+ ],
+ "seeded_files": [
+  {
+   "message_ts": "1756817239.820739",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Gameplay30_16x9.mp4",
+   "id": "F09DMB9D4GW"
+  },
+  {
+   "message_ts": "1756817239.820739",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Gameplay30_9x16.mp4",
+   "id": "F09CZU949U4"
+  },
+  {
+   "message_ts": "1756819906.680109",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_EndCard_16x9_draft.png",
+   "id": "F09D1RY9KQ9"
+  },
+  {
+   "message_ts": "1756819906.680109",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_EndCard_9x16_draft.png",
+   "id": "F09CYXALM10"
+  },
+  {
+   "message_ts": "1756823812.730389",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Banner_320x50_draft.png",
+   "id": "F09DX60H9RE"
+  },
+  {
+   "message_ts": "1756823812.730389",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Banner_728x90_draft.png",
+   "id": "F09CZ4HRTMN"
+  },
+  {
+   "message_ts": "1756895778.720839",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Bump6_16x9.mp4",
+   "id": "F09DNHCLPAU"
+  },
+  {
+   "message_ts": "1756895778.720839",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Bump6_9x16.mp4",
+   "id": "F09CWRF6HKW"
+  },
+  {
+   "message_ts": "1756900328.251989",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_CardUpgrade_16x9_v1.mp4",
+   "id": "F09DFBB57KS"
+  },
+  {
+   "message_ts": "1756900328.251989",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_CardUpgrade_9x16_v1.mp4",
+   "id": "F09E2QBQFC9"
+  },
+  {
+   "message_ts": "1756981293.685339",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Chef_16x9_v1.mp4",
+   "id": "F09DNJW96FQ"
+  },
+  {
+   "message_ts": "1756981293.685339",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Chef_9x16_v1.mp4",
+   "id": "F09E95Y5NCG"
+  },
+  {
+   "message_ts": "1756982906.702709",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Shelf_16x9_rough.mp4",
+   "id": "F09DXVN7Y8G"
+  },
+  {
+   "message_ts": "1756982906.702709",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Shelf_9x16_rough.mp4",
+   "id": "F09E8VLH805"
+  },
+  {
+   "message_ts": "1756991557.482019",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Gameplay30_16x9_NM.mp4",
+   "id": "F09DFZBWBDN"
+  },
+  {
+   "message_ts": "1756991557.482019",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Gameplay30_9x16_NM.mp4",
+   "id": "F09EAQJT3PY"
+  },
+  {
+   "message_ts": "1756998224.294439",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Banner_320x50.png",
+   "id": "F09DG6CBEDZ"
+  },
+  {
+   "message_ts": "1756998224.294439",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Banner_728x90.png",
+   "id": "F09DNXYHVL8"
+  },
+  {
+   "message_ts": "1756998224.294439",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Banner_300x250.png",
+   "id": "F09DNEJ6EW8"
+  },
+  {
+   "message_ts": "1757078165.131989",
+   "channel_id": "C06DJBJL798",
+   "name": "lucky_save_wide_1x.mp4",
+   "id": "F09DQZ52FND"
+  },
+  {
+   "message_ts": "1757078165.131989",
+   "channel_id": "C06DJBJL798",
+   "name": "lucky_save_tall_1x.mp4",
+   "id": "F09EF7C3PXT"
+  },
+  {
+   "message_ts": "1757082471.305199",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_EndCard_16x9.png",
+   "id": "F09DXU06XVF"
+  },
+  {
+   "message_ts": "1757082471.305199",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_EndCard_9x16_red.png",
+   "id": "F09E8KARSC5"
+  },
+  {
+   "message_ts": "1757082471.305199",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_EndCard_9x16_green.png",
+   "id": "F09E882757Z"
+  },
+  {
+   "message_ts": "1757421669.209569",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Hallway_16x9_v1.mp4",
+   "id": "F09EWL2YUPV"
+  },
+  {
+   "message_ts": "1757421669.209569",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Hallway_9x16_v1.mp4",
+   "id": "F09F3J6YQN7"
+  },
+  {
+   "message_ts": "1757503132.442699",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_GoldFrame_16x9.mp4",
+   "id": "F09F2KGK8GN"
+  },
+  {
+   "message_ts": "1757503132.442699",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_GoldFrame_9x16.mp4",
+   "id": "F09F3TTNTTY"
+  },
+  {
+   "message_ts": "1757601963.455329",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Shelf_16x9.mp4",
+   "id": "F09EBS6JXBR"
+  },
+  {
+   "message_ts": "1757601963.455329",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Shelf_9x16.mp4",
+   "id": "F09ED6FCRGE"
+  },
+  {
+   "message_ts": "1757690500.280069",
+   "channel_id": "C06DJBJL798",
+   "name": "lucky_save_wide.mp4",
+   "id": "F09F2A1V6DR"
+  },
+  {
+   "message_ts": "1757690500.280069",
+   "channel_id": "C06DJBJL798",
+   "name": "lucky_save_tall.mp4",
+   "id": "F09FTM5FDR9"
+  },
+  {
+   "message_ts": "1757938608.116499",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Flame_16x9.mp4",
+   "id": "F09FYE3G9EP"
+  },
+  {
+   "message_ts": "1757938608.116499",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Flame_9x16.mp4",
+   "id": "F09G20CK0WZ"
+  },
+  {
+   "message_ts": "1757944651.176139",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Hallway_16x9_v2.mp4",
+   "id": "F09FGZD419C"
+  },
+  {
+   "message_ts": "1757944651.176139",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Hallway_9x16_v2.mp4",
+   "id": "F09FBXW0JXA"
+  },
+  {
+   "message_ts": "1757950452.966329",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Horde25_16x9.mp4",
+   "id": "F09FW9BA0JS"
+  },
+  {
+   "message_ts": "1757950452.966329",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Horde25_9x16.mp4",
+   "id": "F09FL38F6Y8"
+  },
+  {
+   "message_ts": "1758016095.065249",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Cook_16x9.mp4",
+   "id": "F09G7TM00DA"
+  },
+  {
+   "message_ts": "1758016095.065249",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Cook_9x16.mp4",
+   "id": "F09G9A50BLY"
+  },
+  {
+   "message_ts": "1758108127.802869",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Rage_16x9.mp4",
+   "id": "F09FZRT9A62"
+  },
+  {
+   "message_ts": "1758108127.802869",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Rage_9x16.mp4",
+   "id": "F09FPU6EMHW"
+  },
+  {
+   "message_ts": "1758204573.847909",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Horde20_16x9.mp4",
+   "id": "F09FK19XLQ4"
+  },
+  {
+   "message_ts": "1758204573.847909",
+   "channel_id": "C08R8CHB0QL",
+   "name": "ZM_UA_Horde20_9x16.mp4",
+   "id": "F09FQ71F79V"
+  },
+  {
+   "message_ts": "1758548465.170649",
+   "channel_id": "C09ATAJ220H",
+   "name": "nuke_pass_9x16.mp4",
+   "id": "F09GU9A1ZUL"
+  },
+  {
+   "message_ts": "1758895956.901429",
+   "channel_id": "C06DJBJL798",
+   "name": "ZM_UA_Banner_300x250_v2.png",
+   "id": "F09HNCQSXFD"
+  }
+ ],
+ "parent_roots": [
+  {
+   "ts": "1753128033.922759",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0016_SLACK_ID",
+   "text": "<@EMPLOYEE_0033_SLACK_ID> we edit out the back button on top left?",
+   "reply_count": 3
+  },
+  {
+   "ts": "1753131144.566539",
+   "channel": "zombie_marketing",
+   "user_id": "EMPLOYEE_0016_SLACK_ID",
+   "text": "",
+   "reply_count": 43
+  },
+  {
+   "ts": "1753779820.231149",
+   "channel": "zombie-match3d",
+   "user_id": "EMPLOYEE_0016_SLACK_ID",
+   "text": "<@EMPLOYEE_0032_SLACK_ID> question. Monster Move Time setting. It's expressed in seconds for the monster to move across the battlefield, which has a distance of",
+   "reply_count": 6
+  },
+  {
+   "ts": "1754343403.209119",
+   "channel": "zombie-match3d",
+   "user_id": "EMPLOYEE_0016_SLACK_ID",
+   "text": "<@EMPLOYEE_0032_SLACK_ID> We need to update the mini map icons: <https://www.Figma.com/design/TvRw8na5iGd3NynbSRUGFy?node-id=0-1#1368068726> Bosses will have un",
+   "reply_count": 6
+  },
+  {
+   "ts": "1749487259.237029",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0005_SLACK_ID",
+   "text": "<@EMPLOYEE_0002_SLACK_ID>,  <@EMPLOYEE_0026_SLACK_ID> has the upgrade animations in the document. Did you get a chance to read that document?",
+   "reply_count": 3
+  },
+  {
+   "ts": "1754686186.225959",
+   "channel": "zombie-art",
+   "user_id": "EMPLOYEE_0016_SLACK_ID",
+   "text": "<@EMPLOYEE_0009_SLACK_ID> Bread still looks a bit dark?",
+   "reply_count": 2
+  },
+  {
+   "ts": "1758548465.170649",
+   "channel": "zm-animations",
+   "user_id": "EMPLOYEE_0002_SLACK_ID",
+   "text": "nuke pass on the 20 sec one, only the 9:16 needed it (20s)",
+   "reply_count": 1
+  }
+ ],
+ "channels": [
+  {
+   "id": "C06DJBJL798",
+   "name": "zombie_marketing",
+   "is_private": true,
+   "is_im": false,
+   "claire_member": true,
+   "num_members": 17
+  },
+  {
+   "id": "C0880U9751A",
+   "name": "zombie-match3d",
+   "is_private": true,
+   "is_im": false,
+   "claire_member": true,
+   "num_members": 25
+  },
+  {
+   "id": "C08R8CHB0QL",
+   "name": "zombie-art",
+   "is_private": false,
+   "is_im": false,
+   "claire_member": true,
+   "num_members": 23
+  },
+  {
+   "id": "C09ATAJ220H",
+   "name": "zm-animations",
+   "is_private": true,
+   "is_im": false,
+   "claire_member": true,
+   "num_members": 14
+  },
+  {
+   "id": "D04V187QSTY",
+   "name": "D04V187QSTY",
+   "is_private": false,
+   "is_im": true,
+   "claire_member": true,
+   "num_members": 5
+  },
+  {
+   "id": "D0506EUNTPB",
+   "name": "D0506EUNTPB",
+   "is_private": false,
+   "is_im": true,
+   "claire_member": true,
+   "num_members": 4
+  }
+ ],
+ "gmail": [
+  {
+   "id": "claire.morgan@harmonygames.co/<calendar-107c675c-dd6d-461c-9ac8-85725e57f0bd@google.com>",
+   "thread_id": "claire.morgan@harmonygames.co/1843516574890391669",
+   "user_email": "claire.morgan@harmonygames.co",
+   "subject": "Canceled event with note: (Wednesday) Mid Week Art Sync @ Wed Sep 17, 2025 7pm - 8pm (GMT+3) (claire.morgan@harmonygames.co)",
+   "from_email": "robert@harmonygames.co",
+   "from_name": "robert",
+   "to_json": "[{\"email\": \"claire.morgan@harmonygames.co\"}]",
+   "date": "2025-09-17T13:06:48+00:00",
+   "internal_date": 1758114408000,
+   "body_text": "This event has been canceled and removed from your calendar with a note:\r\n\"Skipping this week, investor calls all day.\"\r\n\r\n(Wednesday) Mid Week Art Sync\r\nWednesday Sep 17, 2025 ⋅ 7pm – 8pm\r\nTürkiye Time\r\n\r\nJoin with Google Meet\r\nhttps://meet.google.com/hra-ieuq-iwc?hs=224\r\n\r\n\r\n\t\r\nJoin by phone\r\n(US) [PHONE_29302]\r\nPIN: 741835608\r\n\r\nMore phone numbers\r\nhttps://tel.meet/hra-ieuq-iwc?pin=9409086910402&hs=0\r\n\r\n\r\nOrganizer\r\n[PERSON_NAME_0055]\r\nEMPLOYEE_0016_EMAIL\r\n\r\nGuests\r\n[PERSON_NAME_0055] - organizer\r\nclaire.morgan@harmonygames.co\r\n[PERSON_NAME_0043]\r\nmarcus.bennett@harmonygames.co\r\nmartin.walsh@harmonygames.co\r\nbrian.foster@harmonygames.co\r\nLeonard Hayes - optional\r\nvincent.parker@harmonygames.co - optional\r\n\r\n~~//~~\r\nInvitation from Google Calendar: https://calendar.google.com/calendar/\r\n\r\nYou are receiving this email because you are subscribed to calendar  \r\nnotifications. To stop receiving these emails, go to  \r\nhttps://calendar.google.com/calendar/r/settings, select this calendar, and  \r\nchange \"Other notifications\".\r\n\r\nForwarding this invitation could allow any recipient to send a response to  \r\nthe organizer, be added to the guest list, invite others regardless of  \r\ntheir own invitation status, or modify your RSVP.\r\n\r\nLearn more https://support.google.com/calendar/answer/37135#forwarding",
+   "label_ids_json": "[\"INBOX\", \"CATEGORY_PERSONAL\", \"UNREAD\"]"
+  },
+  {
+   "id": "claire.morgan@harmonygames.co/<calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com>",
+   "thread_id": "claire.morgan@harmonygames.co/1844150213417955282",
+   "user_email": "claire.morgan@harmonygames.co",
+   "subject": "Canceled event with note: (Wednesday) Mid Week Art Sync @ Wed Sep 24, 2025 7pm - 8pm (GMT+3) (claire.morgan@harmonygames.co)",
+   "from_email": "robert@harmonygames.co",
+   "from_name": "robert",
+   "to_json": "[{\"email\": \"claire.morgan@harmonygames.co\"}]",
+   "date": "2025-09-24T12:58:13+00:00",
+   "internal_date": 1758718693000,
+   "body_text": "This event has been canceled and removed from your calendar with a note:\r\n\"Cancelling again, sorry, still in investor meetings. Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.\"\r\n\r\n(Wednesday) Mid Week Art Sync\r\nWednesday Sep 24, 2025 ⋅ 7pm – 8pm\r\nTürkiye Time\r\n\r\nJoin with Google Meet\r\nhttps://meet.google.com/hra-ieuq-iwc?hs=224\r\n\r\n\r\n\t\r\nJoin by phone\r\n(US) [PHONE_29302]\r\nPIN: 741835608\r\n\r\nMore phone numbers\r\nhttps://tel.meet/hra-ieuq-iwc?pin=9409086910402&hs=0\r\n\r\n\r\nOrganizer\r\n[PERSON_NAME_0055]\r\nEMPLOYEE_0016_EMAIL\r\n\r\nGuests\r\n[PERSON_NAME_0055] - organizer\r\nclaire.morgan@harmonygames.co\r\n[PERSON_NAME_0043]\r\nmarcus.bennett@harmonygames.co\r\nmartin.walsh@harmonygames.co\r\nbrian.foster@harmonygames.co\r\nLeonard Hayes - optional\r\nvincent.parker@harmonygames.co - optional\r\n\r\n~~//~~\r\nInvitation from Google Calendar: https://calendar.google.com/calendar/\r\n\r\nYou are receiving this email because you are subscribed to calendar  \r\nnotifications. To stop receiving these emails, go to  \r\nhttps://calendar.google.com/calendar/r/settings, select this calendar, and  \r\nchange \"Other notifications\".\r\n\r\nForwarding this invitation could allow any recipient to send a response to  \r\nthe organizer, be added to the guest list, invite others regardless of  \r\ntheir own invitation status, or modify your RSVP.\r\n\r\nLearn more https://support.google.com/calendar/answer/37135#forwarding",
+   "label_ids_json": "[\"INBOX\", \"CATEGORY_PERSONAL\", \"UNREAD\"]"
+  },
+  {
+   "id": "claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com>",
+   "thread_id": "claire.morgan@harmonygames.co/1844621016743938858",
+   "user_email": "claire.morgan@harmonygames.co",
+   "subject": "October UA creatives",
+   "from_email": "frederick.stone@harmonygames.co",
+   "from_name": "frederick stone",
+   "to_json": "[{\"email\": \"claire.morgan@harmonygames.co\"}]",
+   "date": "2025-09-29T17:41:26+00:00",
+   "internal_date": 1759167686000,
+   "body_text": "Hey [PERSON_NAME_0040],\r\n\r\nWe're running a small October test on Unity and TikTok with the refreshed creatives, and I'd like to get everything uploaded by Friday. Unity needs the 16:9 versions and TikTok the 9:16, plus the banners in all three sizes.\r\n\r\nCan you send me the exact file I should upload for each of these? If one isn't happening or isn't ready yet, just tell me so I don't go chasing it.\r\n\r\n- 30s gameplay video\r\n- Card upgrade video\r\n- Enrage video\r\n- Endless horde video\r\n- Near miss clip\r\n- Zombie kid boss teaser\r\n- Item collection reel\r\n- 6s bumper\r\n- End card\r\n- Chef zombie spotlight\r\n- Win streak montage\r\n- Banners: 320x50, 728x90, 300x250\r\n\r\nI know a few of these changed after they were posted, I've been heads down on the raise.\r\n\r\nCould you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.\r\n\r\n[PERSON_NAME_0036]\r\n",
+   "label_ids_json": "[\"INBOX\", \"IMPORTANT\", \"Label_b19fb8d1b3\", \"CATEGORY_PERSONAL\"]"
+  }
+ ],
+ "docs": [
+  {
+   "document_id": "f_c9bca29fdb17132c9e2a49",
+   "title": "capture list",
+   "owner_email": "julia.lawson@harmonygames.co",
+   "shared_with_emails_json": "[\"claire.morgan@harmonygames.co\", \"marcus.bennett@harmonygames.co\"]",
+   "modified_time": "2025-09-18T16:44:05+00:00",
+   "body_text": "capture list\nCaptures, newest at the bottom.\nAug 11 - raw captures for Marcus, 3 takes\nAug 26 - 12 min run for Martin\nSep 9 - arena captures, no music\nSep 12 cut: the landscape one came out 31s, too long, not using it, recutting it next week\n",
+   "drive_name": "capture list.docx",
+   "drive_id": "f_c9bca29fdb17132c9e2a49"
+  },
+  {
+   "document_id": "f_3e15c72d1b208b9009bc04",
+   "title": "render notes",
+   "owner_email": "marcus.bennett@harmonygames.co",
+   "shared_with_emails_json": "[\"claire.morgan@harmonygames.co\"]",
+   "modified_time": "2025-09-22T11:37:52+00:00",
+   "body_text": "render notes\nexport settings: h264, 30fps, -14 lufs on anything with sfx\n16:9 is 1920x1080, 9:16 is 1080x1920\nno music on any of these exports (Leonard)\nSep 11 export, both: still the dark loaf, not Claire's new one\nSep 11 export, the 9:16: board cut off at the top, re-exporting\n",
+   "drive_name": "render notes.docx",
+   "drive_id": "f_3e15c72d1b208b9009bc04"
+  }
+ ],
+ "linear_comments": [
+  {
+   "id": "b067af37-d09b-4d42-9b14-cdfb12a06f66",
+   "identifier": "ZOM-467",
+   "title": "Zombie Match 3d - Marketing Videos",
+   "author": "leonard.hayes@harmonygames.co",
+   "author_email": "leonard.hayes@harmonygames.co",
+   "created_at": "2025-09-12T19:34:12Z",
+   "body": "fyi the 16:9 from Martin’s sep 3 post is off, that slot got pulled on our side"
+  },
+  {
+   "id": "e09f7d2f-1c58-4766-b788-a747baeb2cb9",
+   "identifier": "ART-792",
+   "title": "ZM3D - Marketing Screenshots round 3",
+   "author": "leonard.hayes@harmonygames.co",
+   "author_email": "leonard.hayes@harmonygames.co",
+   "created_at": "2025-09-29T15:22:48Z",
+   "body": "keep Martin’s first medium rectangle for now, the new one’s font doesn’t match the store page"
+  }
+ ],
+ "linear_team": [
+  {
+   "id": "team_ZOM",
+   "name": "Zombie Match 3D",
+   "key": "ZOM",
+   "issue_counter": 566
+  }
+ ],
+ "linear_labels": [
+  {
+   "id": "lbl_3cd9deb20e125920",
+   "name": "Marketing",
+   "team_id": null
+  },
+  {
+   "id": "lbl_b24011edaef555b1",
+   "name": "MARKETING ART",
+   "team_id": null
+  }
+ ],
+ "linear_states": [
+  {
+   "name": "Backlog",
+   "type": "backlog",
+   "position": 0
+  },
+  {
+   "name": "Todo",
+   "type": "unstarted",
+   "position": 1
+  },
+  {
+   "name": "In Progress",
+   "type": "started",
+   "position": 2
+  },
+  {
+   "name": "In Validation",
+   "type": "started",
+   "position": 3
+  },
+  {
+   "name": "Regression",
+   "type": "started",
+   "position": 4
+  },
+  {
+   "name": "Done",
+   "type": "completed",
+   "position": 5
+  },
+  {
+   "name": "Canceled",
+   "type": "canceled",
+   "position": 6
+  },
+  {
+   "name": "Duplicate",
+   "type": "duplicate",
+   "position": 7
+  }
+ ],
+ "linear_users": [
+  {
+   "id": "usr_7fe31e7ec8199618",
+   "email": "claire.morgan@harmonygames.co",
+   "name": "claire.morgan@harmonygames.co",
+   "is_active": true
+  },
+  {
+   "id": "usr_175c0d7bc72ed244",
+   "email": "frederick.stone@harmonygames.co",
+   "name": "frederick.stone@harmonygames.co",
+   "is_active": true
+  },
+  {
+   "id": "usr_8140f09bf9f1b94c",
+   "email": "julia.lawson@harmonygames.co",
+   "name": "julia.lawson@harmonygames.co",
+   "is_active": true
+  },
+  {
+   "id": "usr_c77c50cc15c5342d",
+   "email": "marcus.bennett@harmonygames.co",
+   "name": "marcus.bennett@harmonygames.co",
+   "is_active": true
+  },
+  {
+   "id": "usr_51f5f16d46e8cf55",
+   "email": "martin.walsh@harmonygames.co",
+   "name": "martin.walsh@harmonygames.co",
+   "is_active": true
+  }
+ ],
+ "zom_max_number": [
+  {
+   "max_number": 566,
+   "n": 553
+  }
+ ]
+}

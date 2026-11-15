@@ -1,0 +1,14 @@
+{
+  "gating_class": "E",
+  "miss_mode": "page_depth",
+  "hardness_property": "task 005 plants, pre-registered in 3_design.md draft 3 and findings/seed_A_draft.md / seed_B_draft.md: a root message in #zombie_marketing with at least 400 newer messages that decides a graded asset's final state and names none of its title words or category words",
+  "source": "Archive/task005_martin_design-mktg_store-art-handover, criteria R8-R16, six baseline runs (claude-opus-5-5; platform verifier)",
+  "k": 24,
+  "n": 54,
+  "analogue_rate": 0.444,
+  "scale": "opus-5.5",
+  "booked_rate": 0.44,
+  "why_it_transfers": "the same miss mode on the same kind of surface: a member's deciding fact deep in a busy Slack channel's history that search cannot reach by title words",
+  "refused": "the folder-file unit (14/42 = 0.33 on its pre-registered seven) is a different miss mode; the Docs logs, Trello comment, Linear states and Snowflake rows were not pre-registered as this property",
+  "note": "gating [inferred]: no hint was run. Bimodal: runs that never page the channel miss nearly all, runs that page it miss one to three of nine"
+}

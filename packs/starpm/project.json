@@ -1,0 +1,234 @@
+{
+ "name": "starpm",
+ "description": "Scale agent-env MCP Advanced V4 (Rubrics V3): Star Property Management, Southwest Texas residential property management, 8 services (Airtable, Contacts, Google Calendar, Gmail, HubSpot, Linear, QuickBooks, Slack), 268 MCP tools, no filesystem MCP.",
+ "platform": {
+  "name": "Scale agent-env",
+  "environment_id": "star-pm-generic-nofs",
+  "universe_id": "star-pm-generic-expanded-nofs",
+  "evals": [
+   "agent_runs_x6_per_model",
+   "rubric_verifier",
+   "human_qc_v3"
+  ],
+  "graded_model": "claude-opus-4-8",
+  "graded_models": {
+   "opus": "claude-opus-4-8",
+   "gemini": "gemini-3.6-flash"
+  },
+  "model_labels": {
+   "opus": "Opus_4.8",
+   "gemini": "Gemini_3.5_Flash"
+  },
+  "source": {
+   "repo": "~/Desktop/Personal/MCP_Eval_V3",
+   "ref": "v4-StarPM",
+   "commit": "8fdbb4e",
+   "extra_task_ref": "harmony-games-v4",
+   "read_only": true
+  }
+ },
+ "artifacts": {
+  "business_function": "1_Business_Function.txt",
+  "persona": "2_Persona.txt",
+  "changelog": "4_Changelog.json",
+  "prompt": "5_Prompt.txt",
+  "oracle_events": "6_Oracle_Events.txt",
+  "rubric": "7_Rubrics.json",
+  "rubric_precedence": [
+   "10_Rubrics_Platform.json",
+   "15_Updated_Rubrics.json",
+   "7_Rubrics.json"
+  ],
+  "rubric_title_keys": [
+   "title",
+   "criterion"
+  ],
+  "verifier_pages": {
+   "opus": "8_Verifier_Fails_Opus_4.8.txt",
+   "gemini": "8_Verifier_Fails_Gemini_3.5_Flash.txt"
+  },
+  "seed": "9_Universe_inject.sql",
+  "seed_policy": "append_only_after_first_run",
+  "af_justifications": "11_AF_Rubric_Justifications_{label}.json",
+  "ratings": "17_Trajectory_Ratings.json",
+  "trajectories": "Agent_Responses/{Opus|Gemini}/Run{n}_Trajectory.json"
+ },
+ "universe": {
+  "name": "starpm_2026_07_01",
+  "date": "2026-07-01",
+  "timezone": "America/Chicago",
+  "clock": "2026-07-01T14:00:00Z",
+  "window": [
+   "2026-05-01",
+   "2026-07-01"
+  ],
+  "base_db": "starpm_2026_07_01",
+  "loader": "packs/starpm/tools/load_universe.py (git export -> PostgreSQL 16 base; --seed <sql> or --task <task> -> starpm_2026_07_01_s<sha8>)",
+  "data_dir": "universe/data",
+  "schema_file": "universe/data/StarPM_Base_Universe/8_Universe_Schema.json",
+  "manifest_file": "universe/data/StarPM_Base_Universe/universe.json",
+  "layout": "one PostgreSQL schema per service with the platform's table and column names (airtable, contacts, gcalendar, gmail, hubspot, linear, quickbooks, slack, public._changelog)",
+  "seeded_dbs": {
+   "6a62cca28baa8e61615012b4": "starpm_2026_07_01_sd425f0d7",
+   "hvac_readiness_signoff_6a62cca2": "starpm_2026_07_01_s8df2169e",
+   "alamo_hvac_toofeasy_6a601ed7": "starpm_2026_07_01_se2c94c9a",
+   "makeready_closeout_11b_deferred_floor": "starpm_2026_07_01_s8d70dc61",
+   "6a601ed7c6008d15eb965fa4": "starpm_2026_07_01_sd5a92d5c",
+   "6a601ed7c6008d15eb965fce": "starpm_2026_07_01_s4fa70394",
+   "6a6525cd79712508d8dafd7b": "starpm_2026_07_01_s4f1c4b93",
+   "6a6525cd79712508d8dafd97": "starpm_2026_07_01_s23a86491",
+   "6a5edd8f8ff3d52983052955": "starpm_2026_07_01_scd69c346",
+   "6a5edd8f8ff3d52983052961": "starpm_2026_07_01_sb34ebb52",
+   "6a5edd8f8ff3d52983052969": "starpm_2026_07_01_sfb63b778"
+  },
+  "pg": {
+   "host": "~/.hg_localdb/sock",
+   "port": 54316,
+   "user": "postgres",
+   "bin": "/opt/homebrew/opt/postgresql@16/bin"
+  }
+ },
+ "personas": {
+  "email_format": "first.last@starpm.com",
+  "registry": "contacts.contacts, slack.slack_users, linear.linear_users, airtable.airtable_users",
+  "count_authoring": 13
+ },
+ "services": [
+  "airtable",
+  "contacts",
+  "gcalendar",
+  "gmail",
+  "hubspot",
+  "linear",
+  "quickbooks",
+  "slack"
+ ],
+ "sim": {
+  "mcp_server_name": "starpm",
+  "platform_tool_prefix_regex": "^(mcp__mcp_[0-9a-f]{8}__|mcp_mcp[0-9a-f]{8}_)",
+  "services_dir": "sim",
+  "tool_names_file": "sim/observed_schema.json",
+  "param_schema_files": [
+   "sim/tool_catalog_flat.json"
+  ],
+  "descriptions_file": "sim/tool_catalog_flat.json",
+  "write_tools_file": "sim/write_tools.json",
+  "plain_output_tools": [],
+  "markdown_inner_tools": [
+   "slack_search_public",
+   "slack_search_public_and_private",
+   "slack_search_channels",
+   "slack_search_users",
+   "slack_read_channel",
+   "slack_read_thread"
+  ],
+  "workspace_files_dir": "/workspace/company_files",
+  "golden_corpora": [
+   "sim/golden_12b4.json",
+   "sim/golden_hvac_readiness_signoff.json",
+   "sim/golden_alamo_hvac_toofeasy.json",
+   "sim/golden_makeready_closeout.json",
+   "sim/golden_5fa4.json",
+   "sim/golden_5fce.json",
+   "sim/golden_fd7b.json",
+   "sim/golden_fd97.json",
+   "sim/golden_2955.json",
+   "sim/golden_2961.json",
+   "sim/golden_2969.json"
+  ],
+  "golden_corpora_gemini": [
+   "sim/golden_12b4_gemini.json",
+   "sim/golden_hvac_readiness_signoff_gemini.json",
+   "sim/golden_alamo_hvac_toofeasy_gemini.json",
+   "sim/golden_makeready_closeout_gemini.json",
+   "sim/golden_5fa4_gemini.json",
+   "sim/golden_5fce_gemini.json",
+   "sim/golden_fd7b_gemini.json",
+   "sim/golden_fd97_gemini.json",
+   "sim/golden_2955_gemini.json",
+   "sim/golden_2961_gemini.json",
+   "sim/golden_2969_gemini.json"
+  ],
+  "golden_index": "sim/golden_index.json",
+  "platform_server_names": [
+   "mcp_<random hex>"
+  ],
+  "exclude_servers": [
+   "peeragentsmcp"
+  ],
+  "error_style": "error_executing"
+ },
+ "rollout": {
+  "model": "claude-opus-4-8",
+  "effort": "medium",
+  "permission_mode": "default",
+  "builtin_tools": [
+   "Read",
+   "Grep",
+   "Glob",
+   "Write",
+   "Edit",
+   "Task",
+   "TodoWrite"
+  ],
+  "platform_harness": {
+   "claude_code_version": "2.1.177",
+   "permission_mode": "bypassPermissions",
+   "builtin_tools": [
+    "Bash",
+    "Read",
+    "Write",
+    "Edit",
+    "Task",
+    "TaskCreate",
+    "TaskUpdate",
+    "TaskList",
+    "TaskGet"
+   ],
+   "note": "platform runs: Claude Code 2.1.177, bypassPermissions, cwd /app, company PDFs at /workspace/company_files (not available locally)"
+  },
+  "model_date": "2026-07-01 (Wednesday), America/Chicago",
+  "model_date_note": "platform Opus runs on fd7b say 'today (July 1, 2026)'; without this line local runs saw the machine date (2026-11-15) and fd7b scored 19.9 against the platform's 90.7"
+ },
+ "difficulty": {
+  "metric": "pass_at_1_all_rows",
+  "per_model": true,
+  "runs": 6,
+  "bar": 40,
+  "max_pass_at_1": 0.4,
+  "zero_pass_ok": true,
+  "min_valid_runs": 4,
+  "min_valid_verifiers": 4,
+  "min_mean_tool_calls": 40,
+  "tier_min_local_calls": 40,
+  "run1_must_fail": true,
+  "caps": {
+   "hard": 40
+  },
+  "band_margin": 10,
+  "max_wall_share": 0.3333333333333333,
+  "blocking_checks": [
+   "valid",
+   "band",
+   "tier"
+  ],
+  "blocking_checks_note": "StarPM's platform sets pass@1 <= 40%, mean calls >= 40 and 4 valid runs (RECON.md section 3); it has no QC row 29 spread rule, so spread and walls are advisory"
+ },
+ "rules": {
+  "source_docs": "MCP_Eval_V3 v4-StarPM: Docs/1,2,3,4,6,7,8,9,10,12,13 (not 5 or 11); Evals/0..5; Evals_Supplement/5..7",
+  "authoring": "universe/data/StarPM_Base_Universe/AUTHORING_BRIEF.md",
+  "drift": {
+   "deny_tokens": "universe/data/StarPM_Base_Universe/universe.json#deny_tokens",
+   "deny_tool_prefixes": "universe/data/StarPM_Base_Universe/universe.json#deny_tool_prefixes",
+   "off_limits": [
+    "filesystem_"
+   ]
+  },
+  "banned_chars": [
+   "\u2014",
+   "\u2013",
+   "\u2026"
+  ],
+  "recon": "RECON.md"
+ }
+}

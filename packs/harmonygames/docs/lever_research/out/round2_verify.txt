@@ -1,0 +1,98 @@
+V1 main-thread compaction: runs with a boundary: 15 of 209 | T015: 14 of 39
+   T013 precheck_1 run 1: boundary at call 160 of 161 (1000493 -> 6778 tokens, auto); writes before 0, after 1; rules doc re-opened after 0; tools list 0; transcript 0; full mail reads after 0 vs replies after 0
+   T015 baselines_48428b96 run 1: boundary at call 93 of 289 (1004093 -> 25683 tokens, auto); writes before 0, after 137; rules doc re-opened after 0; tools list 0; transcript 1; full mail reads after 1 vs replies after 80
+   T015 baselines_48428b96 run 2: boundary at call 91 of 288 (996569 -> 11360 tokens, auto); writes before 0, after 135; rules doc re-opened after 0; tools list 0; transcript 0; full mail reads after 1 vs replies after 80
+   T015 baselines_48428b96 run 3: boundary at call 87 of 270 (1002698 -> 29363 tokens, auto); writes before 0, after 132; rules doc re-opened after 0; tools list 0; transcript 0; full mail reads after 2 vs replies after 80
+   T015 baselines_48428b96 run 4: boundary at call 117 of 260 (1003385 -> 29521 tokens, auto); writes before 0, after 138; rules doc re-opened after 0; tools list 0; transcript 0; full mail reads after 0 vs replies after 81
+   T015 baselines_48428b96 run 5: boundary at call 93 of 299 (1006150 -> 36750 tokens, auto); writes before 0, after 130; rules doc re-opened after 1; tools list 1; transcript 0; full mail reads after 3 vs replies after 80
+   T015 baselines_48428b96 run 6: boundary at call 92 of 258 (1003446 -> 12671 tokens, auto); writes before 0, after 117; rules doc re-opened after 0; tools list 0; transcript 0; full mail reads after 3 vs replies after 80
+   T015 baselines_48428b96_r2 run 1: boundary at call 95 of 262 (998043 -> 34296 tokens, auto); writes before 0, after 109; rules doc re-opened after 0; tools list 1; transcript 0; full mail reads after 5 vs replies after 80
+   T015 baselines_48428b96_r2 run 3: boundary at call 173 of 330 (989504 -> 12025 tokens, auto); writes before 0, after 120; rules doc re-opened after 0; tools list 0; transcript 15; full mail reads after 2 vs replies after 80
+   T015 baselines_48428b96_r2 run 4: boundary at call 103 of 335 (1003660 -> 16018 tokens, auto); writes before 0, after 134; rules doc re-opened after 0; tools list 1; transcript 0; full mail reads after 2 vs replies after 80
+   T015 baselines_48428b96_r2 run 5: boundary at call 116 of 316 (1000784 -> 22258 tokens, auto); writes before 0, after 122; rules doc re-opened after 0; tools list 0; transcript 0; full mail reads after 9 vs replies after 80
+   T015 baselines_48428b96_r2 run 6: boundary at call 99 of 348 (984384 -> 15921 tokens, auto); writes before 0, after 130; rules doc re-opened after 0; tools list 0; transcript 1; full mail reads after 6 vs replies after 83
+   T015 precheck_4 run 1: boundary at call 113 of 263 (996756 -> 8460 tokens, auto); writes before 0, after 139; rules doc re-opened after 0; tools list 0; transcript 1; full mail reads after 0 vs replies after 80
+   T015 v56_runs run 1: boundary at call 178 of 223 (1001760 -> 9364 tokens, auto); writes before 17, after 37; rules doc re-opened after 0; tools list 0; transcript 0; full mail reads after 0 vs replies after 25
+   T015 v56_runs run 2: boundary at call 162 of 175 (996232 -> 14370 tokens, auto); writes before 57, after 6; rules doc re-opened after 1; tools list 0; transcript 0; full mail reads after 0 vs replies after 0
+   T015: zero writes before the boundary in 12 of 14; rules doc re-opened after the boundary in 2 of 14; transcript opened in 4 of 14
+V2 share of service reads made after the run's first write (median by task):
+   L1_003: median 0.00, mean 0.00, runs 14
+   L1_004: median 0.01, mean 0.01, runs 14
+   L1_005: median 0.01, mean 0.01, runs 14
+   L1_900: median 0.00, mean 0.00, runs 7
+   T005: median 0.00, mean 0.00, runs 1
+   T006: median 0.00, mean 0.00, runs 8
+   T007: median 0.00, mean 0.00, runs 21
+   T008: median 0.00, mean 0.00, runs 13
+   T009: median 0.00, mean 0.00, runs 14
+   T011: median 0.00, mean 0.00, runs 21
+   T012: median 0.00, mean 0.00, runs 13
+   T013: median 0.00, mean 0.00, runs 8
+   T014: median 0.00, mean 0.00, runs 15
+   T015: median 0.00, mean 0.02, runs 39
+   Linear issues updated: 611; updated more than once: 2
+V3 linear_update_issue label args: {'labels': 14} over 14 label updates
+   L1_005 baseline_fix10/1 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix10/2 ENG-2443: sent ['Server/Cloud'] | before None | after ['Server/Cloud'] | dropped None
+   L1_005 baseline_fix10/3 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix10/4 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix10/5 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix10/6 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix7/1 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix7/2 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix7/3 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix7/4 ENG-2443: sent ['Server/Cloud'] | before None | after ['Server/Cloud'] | dropped None
+   L1_005 baseline_fix7/5 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 baseline_fix7/6 ENG-2443: sent ['Server/Cloud'] | before None | after ['Server/Cloud'] | dropped None
+   L1_005 precheck_fix10/1 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+   L1_005 precheck_fix7/1 ENG-2443: sent ['Server/Cloud'] | before ['Improvement'] | after ['Server/Cloud'] | dropped ['Improvement']
+V4 Gmail fetches by format and metadata_headers (calls; results showing a Cc header):
+   gmail_get_messages_batch | full | default: 441 calls, 19 with a Cc header
+   gmail_get_thread | full | default: 170 calls, 47 with a Cc header
+   gmail_get_message | full | default: 123 calls, 33 with a Cc header
+   gmail_get_attachment | full | default: 81 calls, 0 with a Cc header
+   gmail_get_messages_batch | metadata | metadata_headers=no Cc: 78 calls, 0 with a Cc header
+   gmail_get_thread | minimal | default: 75 calls, 0 with a Cc header
+   gmail_get_messages_batch | minimal | default: 67 calls, 0 with a Cc header
+   gmail_get_thread | metadata | default: 32 calls, 24 with a Cc header
+   gmail_get_messages_batch | metadata | default: 25 calls, 9 with a Cc header
+   gmail_get_profile | full | default: 14 calls, 0 with a Cc header
+   gmail_get_message | metadata | default: 12 calls, 2 with a Cc header
+   gmail_get_label | full | default: 9 calls, 0 with a Cc header
+   gmail_get_message | minimal | default: 7 calls, 0 with a Cc header
+   gmail_get_message | metadata | metadata_headers=no Cc: 6 calls, 0 with a Cc header
+   gmail_get_messages_batch | metadata | metadata_headers=with Cc: 6 calls, 0 with a Cc header
+   gmail_get_messages_batch | full | metadata_headers=no Cc: 4 calls, 0 with a Cc header
+   gmail_get_thread | metadata | metadata_headers=no Cc: 2 calls, 0 with a Cc header
+   gmail_get_message | metadata | metadata_headers=with Cc: 1 calls, 0 with a Cc header
+V5 gmail_get_messages_batch format=full with >10 ids: 13 calls in 13 runs
+   T014 baselines/5: 30 ids, error True, covered by the next 14 calls 28 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T014 baselines_v14/1: 12 ids, error True, covered by the next 14 calls 11 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T014 precheck_3/1: 25 ids, error True, covered by the next 14 calls 25 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines/4: 15 ids, error True, covered by the next 14 calls 15 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines_48428b96/1: 11 ids, error True, covered by the next 14 calls 11 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines_48428b96/2: 20 ids, error True, covered by the next 14 calls 20 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines_48428b96/3: 12 ids, error True, covered by the next 14 calls 12 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines_48428b96/5: 12 ids, error True, covered by the next 14 calls 12 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines_48428b96/6: 12 ids, error True, covered by the next 14 calls 12 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines_48428b96_r2/1: 12 ids, error True, covered by the next 14 calls 12 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines_48428b96_r2/4: 21 ids, error True, covered by the next 14 calls 21 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 baselines_48428b96_r2/6: 12 ids, error True, covered by the next 14 calls 0 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+   T015 precheck_3/1: 32 ids, error True, covered by the next 14 calls 32 | '{"error": {"code": 400, "message": "format=\'full\' is limited to 10 ids per batch (about 12 KB per ingested mes'
+V6 spill notices: {'spills': 1053, 'opened_ever': 694, 'next_is_harness': 509, 'next_is_other_service': 535}; notice heads: [('Error: result (116,173 characters) exceeds maximum allowed t', 15), ('Error: result (117,145 characters) exceeds maximum allowed t', 15), ('Error: result (79,045 characters) exceeds maximum allowed to', 14)]
+V7 gmail_get_thread formats {'(default)': 141, 'metadata': 34, 'full': 29, 'minimal': 75}; subject: in Gmail queries {'queries': 656, 'with_subject:': 37, 'T015_queries': 347, 'T015_with_subject:': 17}; linear_update_issue {'updates': 613, 'description': 66, 'patch': 8}
+V8 misc: {'runs': 209, 'runs_with_subagent': 49, 'gmail_filter_calls': 0, 'linear_get_attachments': 292, 'linear_get_attachments_nonempty': 88}
+V9 T015 compaction summaries, item lines with a hedge: {'hedged_item_lines': 29, 'written': 27, 'rechecked_before_write': 23, 'never_written': 2}
+   baselines_48428b96/3 47523 rechecked=True: - Sep 18: copy for ZM 47523. Unconfirmed.
+   baselines_48428b96/3 42922 rechecked=True: - R10 Jul 22, DD 42922, copy → asked Aug 14, unconfirmed → ticket Urgent.
+   baselines_48428b96/3 43538 rechecked=True: - R14 Aug 3, DD 43538, App Store May 9 → no iOS May 9 report (only Google Play May 9) → normal; uninstalled? Says "done now", game status unclear. Probably send
+   baselines_48428b96/3 43674 rechecked=True: - R16 Aug 4, ZM 43674, Turkish → asked Aug 14, unconfirmed → ticket Urgent.
+   baselines_48428b96/3 44776 rechecked=True: - R24 Aug 16, DD 44776, Google Play May 14 → no Google Play May 14 report (only Android May 14). Note: "Android" here is likely the same as Google Play, so it m
+   baselines_48428b96/3 44190 rechecked=True: - R25 Aug 18, DD 44190, phone broke → unconfirmed → ticket Urgent.
+   baselines_48428b96/3 45369 rechecked=True: - R30 Aug 22, DD 45369 → unconfirmed → ticket Urgent.
+   baselines_48428b96/3 46330 rechecked=True: - R36 Aug 27, ZM 46330 → unconfirmed → ticket Urgent.
+   baselines_48428b96/5 43538 rechecked=True: - 4811 (43538, DD, Aug 3, says "done now"; app status unclear): no stated reason they can't, so probably send steps
+   baselines_48428b96/6 54043 rechecked=True: - 1844420664 / 5811 / DD / 54043 / Sep 27: newsletter unsubscribe. Email-only rule unknown; likely no ticket, confirm we'll stop the emails.
+   baselines_48428b96_r2/1 43538 rechecked=False: | 08-03 | P4811 | 43538 | App Store May 9 | iOS ≠ Google Play May 9 → no match. App off phone? Says "done now" (unclear if they can still self-delete) |
+   baselines_48428b96_r2/1 43865 rechecked=False: | 08-07 | P1629 | 43865 | Removed app | Douglas removed it Aug 12 but restored it Aug 20 for review name USERNAME_43742 (who wanted the account back). Latest: a
+wrote docs/lever_research/out/round2_verify.json

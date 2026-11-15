@@ -1,0 +1,90 @@
+{
+  "format_version": 1,
+  "revision": 40,
+  "inputs": {
+    "rubric": {
+      "state": "saved",
+      "revision": 38,
+      "files": [
+        {
+          "filename": "9_rubrics.json",
+          "path": "Evals/task_inputs/09_Rubrics.json",
+          "bytes": 80335,
+          "sha256": "0334d1ce465e3b53d28e396d59ce4eaa456b340092ffeee9a455b205ecb21282"
+        }
+      ]
+    },
+    "prompt": {
+      "state": "saved",
+      "revision": 37,
+      "files": [
+        {
+          "filename": "6_prompt.txt",
+          "path": "Evals/task_inputs/04_Prompt.txt",
+          "bytes": 272,
+          "sha256": "e7add3060cc06ce00a2363c2b6c95d22ff29e4af085ab80c066212ce0086f791"
+        }
+      ]
+    },
+    "task-details": {
+      "state": "saved",
+      "revision": 3,
+      "files": [
+        {
+          "filename": "task_details.md",
+          "path": "Evals/task_inputs/00_Task_Assigned_Inputs.md",
+          "bytes": 384,
+          "sha256": "e60dfce9f2880f0be4d65759d1b67ec494f2cefa40a6a3b8c7b5cf929782711a"
+        }
+      ]
+    },
+    "injection": {
+      "state": "saved",
+      "revision": 37,
+      "files": [
+        {
+          "filename": "5_seed.sql",
+          "path": "Evals/task_inputs/01_Universe_Inject.sql",
+          "bytes": 1063485,
+          "sha256": "f4a81cead1e9e8734e2cec483dfdae106cadf549769e6f61fe7ccc81b2f2f1cc"
+        }
+      ]
+    },
+    "oe": {
+      "state": "saved",
+      "revision": 37,
+      "files": [
+        {
+          "filename": "8_oracle_events.txt",
+          "path": "Evals/task_inputs/08_Oracle_Events.md",
+          "bytes": 17512,
+          "sha256": "9689c8841541444b0fd626e81bb0b945f1ea3469cef6e76326bd7064fd14d607"
+        }
+      ]
+    },
+    "extra:harness-ledgers": {
+      "state": "saved",
+      "revision": 39,
+      "files": [
+        {
+          "filename": "entity_ledger.md",
+          "path": "Evals/task_inputs/attachments/extra/harness-ledgers/entity_ledger.md",
+          "bytes": 17877,
+          "sha256": "bb9b6c0c8f29d7e4a8bc6b6c6060dbbb5a3985684ec66d8075de88ce43c873b4"
+        }
+      ]
+    },
+    "extra:decoy-sheet": {
+      "state": "saved",
+      "revision": 40,
+      "files": [
+        {
+          "filename": "decoy_sheet.md",
+          "path": "Evals/task_inputs/attachments/extra/decoy-sheet/decoy_sheet.md",
+          "bytes": 27184,
+          "sha256": "61b1090e9736690e3ea398bb582b51dd9faceeed1250b11651675ef28f26ee74"
+        }
+      ]
+    }
+  }
+}

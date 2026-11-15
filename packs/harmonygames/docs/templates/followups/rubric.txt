@@ -1,0 +1,11 @@
+Before I revise anything, list in one reply every issue you see in the saved rubric, not only the ones that set the verdict:
+(1) every tallied finding;
+(2) every candidate you or the blind common-errors reviewer considered and rejected, with the reason;
+(3) every row whose weight differs from your work-kind reading, with the work kind;
+(4) every row you left unresolved or verified only in part.
+
+For each issue, say which rule it breaks, what a passing row must contain, and every other row a fix would touch (cascade, duplicate, coverage, weight). Do not write replacement titles; I will write them.
+
+When I send the revised file, re-check only the changed rows and the relationships they touch, and reverse an earlier ruling only with a new source and a counterexample.
+
+Labels: start every issue you list with FAIL-EVAL (it fails this eval's text: quote the line, with file:line), FAIL-QC-ROW-n (it fails QC row n: give n) or ADVISORY (anything else, including what only a stricter reviewer might raise). Advisories never block a PASS.

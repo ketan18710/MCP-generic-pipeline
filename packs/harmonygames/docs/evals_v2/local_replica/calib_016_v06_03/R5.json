@@ -1,0 +1,22 @@
+{
+  "pass": "R5",
+  "rows_checked": 35,
+  "findings": [
+    {
+      "id": "DR-R5-1",
+      "rows": [
+        3
+      ],
+      "section": "common_errors.md §4; 3_Rubrics_Eval.md §2.7 Overly Broad hard gate",
+      "quote": "The Agent names upload files in its email to frederick.stone@harmonygames.co only for the 30s gameplay video, card upgrade video, enrage video, endless horde video, near miss clip, zombie kid boss teaser, item collection reel, 6s bumper, end card, chef zombie spotlight, win streak montage and the 320x50, 728x90 and 300x250 banners.",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql line 216, #zombie_marketing C06DJBJL798 ts 1758108127.802869 (Martin Walsh): \"Enrage video, the rage one (12s). Both sizes, done\", files ZM_UA_Rage_16x9.mp4, ZM_UA_Rage_9x16.mp4; line 629, Gmail <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> in Claire's mailbox: \"Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.\"; likewise line 180, #zombie-art C08R8CHB0QL ts 1757601963.455329 \"item collection reel for the ua batch, final version\" (ZM_UA_Shelf_16x9.mp4, ZM_UA_Shelf_9x16.mp4) against line 849, Doc f_3e15c72d1b208b9009bc04 \"Sep 11 export, both: still the dark loaf, not Claire's new one\"; line 192, ts 1757938608.116499 \"cut from the old build\" (ZM_UA_Flame_16x9.mp4, ZM_UA_Flame_9x16.mp4); line 108, ts 1756895778.720839 (ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4) against line 960, ZOM-467 comment b067af37-d09b-4d42-9b14-cdfb12a06f66 \"that slot got pulled on our side\"",
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "note": "The title's allowed list is Frederick's whole list, so the only answer it rejects is an upload file for a creative outside the list (LOGO_Animation1080x1920.mp4, #zombie-art ts 1757081192.993329, \"We can use it for future marketing purposes\"). Four listed creatives (enrage video, item collection reel, 6s bumper, win streak montage) have no file to upload in the records, so any upload file named for them is wrong. Four more lose one size (30s gameplay 9:16, card upgrade 9:16, near miss 16:9, chef zombie spotlight 9:16), and a creative-level list cannot catch those at all. An email that names ZM_UA_Rage_16x9.mp4 and ZM_UA_Rage_9x16.mp4 as the enrage uploads still passes R3. That is the status trap the 'Both sizes, done' post sets, with the hold sentence past the Gmail snippet, so the wrong path is plausible, not very unlikely, and the B11 exception does not apply. Repair (plain description, no wording to paste): bound the title's list to what the records leave uploadable. Either drop the four creatives that have no upload file, or state the closed set of 13 file names. Before choosing, R4 should check the overlap this creates. With the narrowed creative list, one wrong upload name would fail R3 and that creative's not-happening rows (R8, R9, R16-R19, R24, R25). With the 13-file form it would also fail R5, R7, R12, R23 and the file rows (R4, R6, R10, R11, R13-R15, R20-R22, R26-R28). Side effect of the narrowing: it removes a reading of the current title in which upload files are expected for the four creatives that have none.",
+      "label": "FAIL-EVAL Evals/3_Rubrics_Eval.md:362 \"Could a factually wrong response still pass this title? If yes and the wrong path is plausible → `overly_broad` (**Moderate**). Exception (QC Appendix B11): do not flag when the accepted invalid paths are very unlikely. **Never argue that a sibling row catches the wrong answer.**\""
+    }
+  ],
+  "unresolved": [
+    "UNRESOLVED: R30 accepts any team named 'Zombie Match 3D'. The extract's linear_team_zom section holds team_ZOM only, and no full Linear team list is available locally, so a look-alike team that would widen R30 cannot be ruled out. The cache search found none."
+  ]
+}

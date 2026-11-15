@@ -1,0 +1,49 @@
+{
+  "universe_date": "2025-10-01",
+  "source_doc": "docs/instructions/v3/12_known_data_issues_2026-11-02.md",
+  "forbidden_linear_key_ranges": [
+    {
+      "code": "SC-26",
+      "team_key": "ENG",
+      "min_number": 2367,
+      "reason": "Base Slack messages already link ENG-2367+ to other issues (now ZOM-436, ZOM-521); never inject new ENG-2367+ issues."
+    }
+  ],
+  "forbidden_channels": [
+    {"code": "SC-1", "name": "#god-bugs", "reason": "Orphaned channel with inconsistent game/team mapping."},
+    {"code": "SC-2", "name": "#god-gameart", "reason": "Orphaned channel with inconsistent game/team mapping."},
+    {"code": "SC-3", "name": "#zm-collect-win", "reason": "Known inconsistent channel."}
+  ],
+  "watch_rules": [
+    {
+      "code": "SC-5",
+      "pattern": "Victor Barnes",
+      "surface": "snowflake",
+      "reason": "Victor Barnes left April 16, 2025 in Slack/Carta, but Snowflake PAYROLL_ROSTER pays him through Sep 2025. Never grade Snowflake payroll for Victor."
+    },
+    {
+      "code": "SC-7",
+      "pattern": "members_json",
+      "surface": "slack",
+      "reason": "slack_channels.members_json still lists leavers as members and some group DMs (e.g. CB0BB6DBCD9F) have member lists that do not match their channel name."
+    },
+    {
+      "code": "SC-25",
+      "pattern": "Calvin Price",
+      "surface": "snowflake",
+      "reason": "Calvin Price is listed as General Counsel in Snowflake PAYROLL_ROSTER."
+    },
+    {
+      "code": "SC-39",
+      "pattern": "Singular",
+      "surface": "gmail",
+      "reason": "Singular payment plan has a known base conflict (Aug 28 exec sync says 2 x $12.5K vs quarterly invoices/wires)."
+    },
+    {
+      "code": "SC-69",
+      "pattern": "123.47",
+      "surface": "gmail",
+      "reason": "April 2025 BigQuery cost is $123.47 in receipt vs $126 in Slack."
+    }
+  ]
+}

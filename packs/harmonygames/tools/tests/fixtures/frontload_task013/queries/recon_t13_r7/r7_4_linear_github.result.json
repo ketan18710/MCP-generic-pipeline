@@ -1,0 +1,1557 @@
+[
+    {
+     "k": "c01 level complete|banner|\\mstars?\\M",
+     "sec": "a_n",
+     "v": "li=67 gh=61"
+    },
+    {
+     "k": "c02 sparkl|trail",
+     "sec": "a_n",
+     "v": "li=7 gh=0"
+    },
+    {
+     "k": "c03 crate|crystal|freeze",
+     "sec": "a_n",
+     "v": "li=5 gh=3"
+    },
+    {
+     "k": "c04 sticker|emote",
+     "sec": "a_n",
+     "v": "li=8 gh=11"
+    },
+    {
+     "k": "c05 streak|stamp|per day",
+     "sec": "a_n",
+     "v": "li=178 gh=160"
+    },
+    {
+     "k": "c06 poster|share screen",
+     "sec": "a_n",
+     "v": "li=0 gh=0"
+    },
+    {
+     "k": "c07 revive|continue screen",
+     "sec": "a_n",
+     "v": "li=0 gh=0"
+    },
+    {
+     "k": "c08 radar|tower|horde",
+     "sec": "a_n",
+     "v": "li=4 gh=0"
+    },
+    {
+     "k": "c09 crack|burst|spawn effect",
+     "sec": "a_n",
+     "v": "li=4 gh=1"
+    },
+    {
+     "k": "c10 puddle|hazard|acid",
+     "sec": "a_n",
+     "v": "li=0 gh=0"
+    },
+    {
+     "k": "c11 overlay|shield|flash",
+     "sec": "a_n",
+     "v": "li=17 gh=5"
+    },
+    {
+     "k": "c01 ART-297",
+     "sec": "b_li",
+     "v": "2023-10-30 Done | 3D Level Nodes // * Levels nodes * Levels difficulties * Number of the levels * Stars"
+    },
+    {
+     "k": "c01 ART-298",
+     "sec": "b_li",
+     "v": "2023-10-30 Done | Concept for levels (Saga Map) // 4 elements, current method is 3D, but might possibly exported in 2D once completed * Node color and difficulty * Level Text * Stars (Remain in 3D) * Shape and "
+    },
+    {
+     "k": "c01 ART-306",
+     "sec": "b_li",
+     "v": "2023-11-01 Done | ART GAMEPLAY\u003eGAMEPLAY UI\u003eSTAR METER AND OTHER UPDATES // Two tasks here. 1. Update our UI to include character token that drops on the board. 2. Star meter to show the progression of players achieving"
+    },
+    {
+     "k": "c01 ART-314",
+     "sec": "b_li",
+     "v": "2023-11-06 Done | ART: VFX\u003eGAMEPLAY\u003eEND LEVEL TASKS \u003e Level Complete Clean Up // Animations including coin bonuses from leftover tiles"
+    },
+    {
+     "k": "c01 ART-322",
+     "sec": "b_li",
+     "v": "2023-11-14 Done | ART GAMEPLAY\u003eGAMEPLAY UI\u003eSTAR WIDGET SHOWING OBJECTIVES // ![image.png]([URL_49996]) We need to finalize this."
+    },
+    {
+     "k": "c01 ART-340",
+     "sec": "b_li",
+     "v": "2023-12-04 Done | ART:MARKETING\u003e MARKETING SCREENSHOTS // 1. Start a Dominoes Adventure! (Core game) 2. Earn Countless Stars! (Show the world map) 3. Collect Charming Characters! (Character Profile Panel) 4. Unleash Sp"
+    },
+    {
+     "k": "c01 ART-342",
+     "sec": "b_li",
+     "v": "2023-12-05 Done | mainBoard adjustments // Just need to update the background image on the main board, change the stars at the end of the game (megawin popups etc), change the icons on the popups (new co"
+    },
+    {
+     "k": "c01 ART-353",
+     "sec": "b_li",
+     "v": "2024-01-03 Done | ART \u003e GAMEPLAY \u003e UI \u003e IN GAME STAR OBJECTIVE // As players fulfill the criteria to reach 2 star or 3 star during game play, the top left icon should animate and have a \"lit\" state showing that players"
+    },
+    {
+     "k": "c01 ART-357",
+     "sec": "b_li",
+     "v": "2024-01-09 Done | ART \u003e VFX \u003e God Ray on Star Objectives // ![image.png]([URL_50048]) Needs some God Rays when criteria is achieved."
+    },
+    {
+     "k": "c01 ART-478",
+     "sec": "b_li",
+     "v": "2024-02-12 Canceled | Implementing new stars UI (Saga Map) // "
+    },
+    {
+     "k": "c01 ART-518",
+     "sec": "b_li",
+     "v": "2024-03-12 Done | Level Objective Icons for UI // There are 2 new star objective icons that will require UI art. 1. Streaks - Used for first 2 tutorial levels and then some more. Obtaining streaks. 4 streak, 5"
+    },
+    {
+     "k": "c01 ART-539",
+     "sec": "b_li",
+     "v": "2024-04-10 Done | New Star Level Objective Icon (Urgent) // We are missing the level objective icon, which is now simplified to just ONE level objectives right now. It is an icon representing that the player needs to h"
+    },
+    {
+     "k": "c01 ART-684",
+     "sec": "b_li",
+     "v": "2024-09-04 Team Epic | Gameplay UI Imrpovements // 1. Position of the Streak reward and font 2. Streak bonus color changes based on the character 3. Font for Star completion 4. ~~Add settings (Non issue since"
+    },
+    {
+     "k": "c01 ART-685",
+     "sec": "b_li",
+     "v": "2024-09-04 Canceled | Saga Map UI Imrovements // 1. Position and size of the stars 2. Add a stroke to the stars 3. Please update the Leaderboard icon with the newest"
+    },
+    {
+     "k": "c01 ART-688",
+     "sec": "b_li",
+     "v": "2024-09-05 Done | Add new sounds // 1. Add a “celebration” sound at this stage (Perhaps something from \"Level Complete\" and persist through the end game screen) 2. Sound when players receive a Cha"
+    },
+    {
+     "k": "c01 DES-145",
+     "sec": "b_li",
+     "v": "2024-06-13 Done | Extend Chapter Selection Tutorial // So after they finish chapter 1, let's put them on rails and force them to go to selection screen, select chapter 2, and enter it there and then have assist star"
+    },
+    {
+     "k": "c01 DES-26",
+     "sec": "b_li",
+     "v": "2023-08-10 Done | Detailed economy of the character mechanics // How many tokens = character redemption? How many stars does it cost to upgrade a character? Should upgrading a character require more tokens + stars as o"
+    },
+    {
+     "k": "c01 DES-283",
+     "sec": "b_li",
+     "v": "2024-10-06 Done | Implement Chapter Full Star Rewards // Add a chest on the chapter selection screen. Determine the prizes in the chest Determine the notification logic to inform players of rewards. (Perhaps a new U"
+    },
+    {
+     "k": "c01 DES-37",
+     "sec": "b_li",
+     "v": "2023-08-11 Done | Star System Objectives List // There are 2 basic types of objectives: * Tiles left in draw pile at end of game * Highest streak achieved during game There will also be character specific ob"
+    },
+    {
+     "k": "c01 DES-45",
+     "sec": "b_li",
+     "v": "2023-08-11 Done | Define parameters needed for the JSON file output // Star objectives, what's 2 star, 3 star? We need to specify this in JSON If we do things other than number of tiles left in draw pile, what are they"
+    },
+    {
+     "k": "c01 DES-46",
+     "sec": "b_li",
+     "v": "2023-08-15 Done | Star Meter Behavior and UI requirements // Current iteration, it will look something like this: ![image.png]([URL_13535]) There are 2 general scenarios when the star meter is filled. In some objective"
+    },
+    {
+     "k": "c01 DES-47",
+     "sec": "b_li",
+     "v": "2023-08-15 Done | Pre Level Dialog // What's on it? Currently we have these following requirements: * Character selection * Star Objectives explained using info graphic icons * Time Duration Based "
+    },
+    {
+     "k": "c01 DES-53",
+     "sec": "b_li",
+     "v": "2023-08-18 Done | Write a detailed engineering GDD for Star System Objectives List // "
+    },
+    {
+     "k": "c01 DES-77",
+     "sec": "b_li",
+     "v": "2023-10-31 Done | Star System and the Criteria for All 300 Alpha Levels // Need to set the criteria"
+    },
+    {
+     "k": "c01 DES-87",
+     "sec": "b_li",
+     "v": "2024-02-08 Done | Different Star Objectives // Dynamite tile used, wild card used, etc."
+    },
+    {
+     "k": "c01 DES-88",
+     "sec": "b_li",
+     "v": "2024-02-08 Canceled | Game/Levels needs to be more character dependent // Done via: 1) Levels that leverage certain character abilities 2) Star objectives 3) Advanced tile mechanics"
+    },
+    {
+     "k": "c01 ENG-1146",
+     "sec": "b_li",
+     "v": "2024-08-07 Done | Hero Shards and Heros Stars Endpoint // "
+    },
+    {
+     "k": "c01 ENG-1229",
+     "sec": "b_li",
+     "v": "2024-08-28 Done | \"Collect chapter rewards\" (quest) bugged. It Counts level complete as chapter completes so it rewards based on the wrong metric. (Levels right now instead of chapter) // * \"Collect chapter rewards\" qu"
+    },
+    {
+     "k": "c01 ENG-1242",
+     "sec": "b_li",
+     "v": "2024-08-29 Done | Profile screen: Endpoint to retrieve all user's information // ``` { \"avatar\": \"image1\", \"username\": \"[PERSON_NAME_0067]\", \"level\": 1234, \"stats\": [{\"statName\": \"stars-collected\", \"value\": 3}] \"invent"
+    },
+    {
+     "k": "c01 ENG-1350",
+     "sec": "b_li",
+     "v": "2024-09-09 Done | Fix missing star display for level 1 in various chapters // '@[PERSON_NAME_0054] said: \u003e Some chapters does not display star for level 1 of that level ![Screenshot_20240909_093902_Domino Adventures.jp"
+    },
+    {
+     "k": "c01 ENG-1378",
+     "sec": "b_li",
+     "v": "2024-09-11 Canceled | Rewind doesn't decrease the max streak count by 1 // NOT A BUG BUT A FEATURE - design decision 😛 If I achieved 7 streak and rewind it to 6. It saves 7 and I can get 2 stars because I achieved 7 even t"
+    },
+    {
+     "k": "c01 ENG-1400",
+     "sec": "b_li",
+     "v": "2024-09-12 Done | Level Complete Coin VFX covers the coin balance too long // The coin VFX triggered after level completion covers the coin container. It looks like a minor visual issue also might prevent players to se"
+    },
+    {
+     "k": "c01 ENG-1446",
+     "sec": "b_li",
+     "v": "2024-09-13 Done | Reduce texture compression by cleaning duplicates // We have blurry stuff everywhere. Quest rewards are blurry. \"Mega Win\" and other call outs on end screen compressed All end screen reward banners"
+    },
+    {
+     "k": "c01 ENG-1459",
+     "sec": "b_li",
+     "v": "2024-09-15 Done | Update Star Level Requirements // Star Level requirements have been updated. Please see **Hero Upgrades Baklava HOT Fix tab column B for new values** in [[URL_51069]) ![image.png]([URL_51068]) "
+    },
+    {
+     "k": "c01 ENG-1559",
+     "sec": "b_li",
+     "v": "2024-09-28 Done | Implement sound for winning the level (complete) // When it says Level Complete we play this sound [Level Complete Sound.wav]([URL_51230])"
+    },
+    {
+     "k": "c01 ENG-1564",
+     "sec": "b_li",
+     "v": "2024-09-28 Canceled | Domino Chest Logic and Content Update // Waiting for [PERSON_NAME_0022] to merge his chest parameter updates and allow **repeat independent draws**. item = weight, min, max Stars = 2, 1, 4 Coins = 10,"
+    },
+    {
+     "k": "c01 ENG-1604",
+     "sec": "b_li",
+     "v": "2024-10-01 Done | Update the diagonal banner // Shop banner looks 2D and it needs art improvement. Martin is working on it. Once Martin updates the look of the banner, please update it. ![image.png]([URL_512"
+    },
+    {
+     "k": "c01 ENG-1649",
+     "sec": "b_li",
+     "v": "2024-10-06 Done | There are 162 chapters, and last 2 chapters have stars without even being unlocked // What are these mystery 2 chapters? Why do they have stars despite being locked? ![image.png]([URL_51355])"
+    },
+    {
+     "k": "c01 ENG-1767",
+     "sec": "b_li",
+     "v": "2024-10-24 Done | The first 3 level tutorials breaks FTUE while killing the app during level complete // ## Version or date: 0.2.197 ## Description: The first 3 tutorials which are the chain tutorials that would trigge"
+    },
+    {
+     "k": "c01 ENG-1776",
+     "sec": "b_li",
+     "v": "2024-10-25 Done | Domino Chest Reward Issues // Version or date: 0.2.206 ### Description: * The first domino chest gave me 3 different stars. I think it should be something like all reward should be differ"
+    },
+    {
+     "k": "c01 ENG-1937",
+     "sec": "b_li",
+     "v": "2024-11-26 Done | The level nodes look weird because of the relocation of stars and lvl no. // Version or date: android 573 ### Description: The location of level index and stars collected are slightly shifted. That cr"
+    },
+    {
+     "k": "c01 ENG-2041",
+     "sec": "b_li",
+     "v": "2025-01-03 Done | Lucky Drop Economy Adjustments // [PERSON_NAME_0022], we have an urgent economy adjustments for Lucky Drop, we need to give it more stars. See the updated table here: [[URL_51914]) The update"
+    },
+    {
+     "k": "c01 ENG-2074",
+     "sec": "b_li",
+     "v": "2025-01-17 Done | Collect Star Weekly Task doesn't count the stars collected. // Collect star objective is not counting stars, it increase by 1 after a level completion regardless of the star count. The score increase "
+    },
+    {
+     "k": "c01 ENG-2088",
+     "sec": "b_li",
+     "v": "2025-01-21 Done | Optimize \"Quest Completed\" Animation for Speed and Skippability // **Description:** The \"Quest Completed\" banner animation currently runs slowly and cannot be skipped. While the animation itself is vi"
+    },
+    {
+     "k": "c01 ENG-2104",
+     "sec": "b_li",
+     "v": "2025-01-23 Done | Functional Improvements for Debugger // ### ### Win the next level It should count for every scenario when I win a level like * Mark level as completed * Get 3 stars * Count it in quests * C"
+    },
+    {
+     "k": "c01 ENG-2111",
+     "sec": "b_li",
+     "v": "2025-01-24 Todo | Change description for the weekly leaderboard - score counted by stars collected // Current description says \"Collect stars, reach the top, and unlock amazing rewards!\" Instead say \" Collect stars at "
+    },
+    {
+     "k": "c01 ENG-2129",
+     "sec": "b_li",
+     "v": "2025-02-03 Done | \"Win 50 levels with 3 stars\" quest is actually \"Win 50 levels in a row\" // Version or date: android submission 135 ### Description: The `\"Win 50 levels with 3 stars\"` quest is not counting the level c"
+    },
+    {
+     "k": "c01 ENG-2242",
+     "sec": "b_li",
+     "v": "2025-03-26 Bugs | Win \"xx\" epic level quest doesn't count epic levels. // It counts every time a level completed rather than counting the epic level wins."
+    },
+    {
+     "k": "c01 ENG-2294",
+     "sec": "b_li",
+     "v": "2025-04-18 Done | Update Rotating Shop Slot 4 to Show Correct Star Amount (20 Stars for 100 Gems) // **Description:** Currently, the fourth slot in the rotating shop does not display the correct star amount. It should "
+    },
+    {
+     "k": "c01 ENG-2318",
+     "sec": "b_li",
+     "v": "2025-04-28 Done | Streak Fever Issues // Version or date: 1722 android \u0026 1500 ios ### Description: * In Streak Fever icon, it doesn't show timer. Instead, it shows \"Start\" text even though it's star"
+    },
+    {
+     "k": "c01 ENG-256",
+     "sec": "b_li",
+     "v": "2023-10-06 Done | Mini-game: resizing the matches banner // Mini-game's \"matches\" banner is too big and overlaps with the dominos, make it hard to press to match them. Please decrease the size by 20%. ![IMG_3650.jpg](["
+    },
+    {
+     "k": "c01 ENG-388",
+     "sec": "b_li",
+     "v": "2023-11-06 Done | Track Stars From Winning and Use With Characters // "
+    },
+    {
+     "k": "c01 ENG-442",
+     "sec": "b_li",
+     "v": "2023-11-14 Done | Unity Integration for Clean Up Animation + End Card // This is the animation that happens at end of the game: 1) Clean up animation is the screen where \"LEVEL COMPLETE\" text appears, along with animat"
+    },
+    {
+     "k": "c01 ENG-610",
+     "sec": "b_li",
+     "v": "2024-02-29 Done | Change Sophie level 2 upgrade requirement to fit FTUE experience // By default, Sophie costs 60 stars and 10 tokens to upgrade from level 1 -\u003e 2 We need to dramatically reduce this, for Sophie, as a o"
+    },
+    {
+     "k": "c01 ENG-625",
+     "sec": "b_li",
+     "v": "2024-03-04 Done | Level Objectives for Star Ranking // Set objectives per level in Puzzle Editor: The list of possible objectives: 1. Streaks - Used for first 2 tutorial levels and then some more. Obtaining streak"
+    },
+    {
+     "k": "c01 ENG-767",
+     "sec": "b_li",
+     "v": "2024-04-15 Done | Level 3 Star Revision // Getting 1 star in Level 3 (objective based)"
+    },
+    {
+     "k": "c01 ENG-840",
+     "sec": "b_li",
+     "v": "2024-04-26 Done | Objective Visual Bug - Level 2 objective shows 2 stars achieved but gives 3 stars // **Version: 0.914** **Device : iphone11** The level 2 tutorial override the level accomplishment as 3 stars but it l"
+    },
+    {
+     "k": "c01 ENG-876",
+     "sec": "b_li",
+     "v": "2024-05-06 Done | Add Tracking For Quest Goals // '@Leonard add list of things we need to track Collect (Across levels or chapters) * Characters tokens collected * Coins collected * Stars collected * Collect"
+    },
+    {
+     "k": "c01 ENG-88",
+     "sec": "b_li",
+     "v": "2023-05-09 Done | Rework Streak into a Horizontal Bar // Location: bellow coins banner"
+    },
+    {
+     "k": "c01 ENG-942",
+     "sec": "b_li",
+     "v": "2024-05-23 Done | The end game \"level complete\" text is also the wrong color, looks pale. // [[CREDIT_CARD_NUMBER_1060].mp4]([URL_50352]) @[PERSON_NAME_0029] will look into this issue for spanish also"
+    },
+    {
+     "k": "c01 EPI-27",
+     "sec": "b_li",
+     "v": "2023-11-13 Todo | Inventory Items Icons Redesign // Gems Coins Stars Other currencies in the game and things that ends up in a player's inventory"
+    },
+    {
+     "k": "c01 ZOM-207",
+     "sec": "b_li",
+     "v": "2025-06-03 Done | Enable card star preview toggle for players when they click on the stars in item profile // '@[PERSON_NAME_0054] said: \u003e @[PERSON_NAME_0120] Clicking on Stars allow players to toggle card star preview"
+    },
+    {
+     "k": "c01 ZOM-229",
+     "sec": "b_li",
+     "v": "2025-06-06 Done | Fix bug with star preview causing Projectile count stat line to disappear when clicking on 5 star preview // '@[PERSON_NAME_0054] said: \u003e @[PERSON_NAME_0120] There is a bug with the star preview of an"
+    },
+    {
+     "k": "c01 ZOM-237",
+     "sec": "b_li",
+     "v": "2025-06-09 Backlog | packs animations bugs // [[CREDIT_CARD_NUMBER_6254].0999997.mp4]([URL_52578]) The new banner animation plays twice per card. if you look for example at 00:23 when the card flips from t"
+    },
+    {
+     "k": "c01 ZOM-271",
+     "sec": "b_li",
+     "v": "2025-06-16 Done | Comprehensive Item Stat Display Rules also ATK POWER BUG. Also Change Damage sort to ATK Power sort // Bug First: At one star the attack power upgrade says 49 + 49 But if you switch to previewing 2 st"
+    },
+    {
+     "k": "c01 ZOM-499",
+     "sec": "b_li",
+     "v": "2025-08-22 Done | Remaining Profile Issues // * First of all, the \"level\" part on top right UI should be the same with 3-star win amount for the weekly bots. * I don't think I should see others inventories."
+    },
+    {
+     "k": "c01 ZOM-558",
+     "sec": "b_li",
+     "v": "2025-09-22 Done | Weekly star count has wrong image // The weekly leaderboard has 2 rules 1. is about the stars collected 2. the levels beaten the 2nd one should use \"Level:\" instead of icon. ![image.png]([URL"
+    },
+    {
+     "k": "c02 ART-374",
+     "sec": "b_li",
+     "v": "2024-01-24 Done | ART: VFX\u003eGAMEPLAY\u003eEND LEVEL COIN VFX IMPROVEMENTS // Bonus coin from cards needs slight improvement - too much sparkly lines Coins flying into player's balance needs new animation (pouch)"
+    },
+    {
+     "k": "c02 ART-698",
+     "sec": "b_li",
+     "v": "2024-09-10 Todo | Chapter 4 camera trail is not showing the level 1 node. // Chapter 4 camera trail is not optimal. * Level 1 node is not visible * The nodes are too close to each other. * The camera movement after lev"
+    },
+    {
+     "k": "c02 ENG-1365",
+     "sec": "b_li",
+     "v": "2024-09-10 Done | Chapter 4 camera trail is not showing the level 1 node. // Chapter 4 camera trail is not optimal. * Level 1 node is not visible * The nodes are too close to each other. * The camera movement after lev"
+    },
+    {
+     "k": "c02 ENG-1508",
+     "sec": "b_li",
+     "v": "2024-09-23 Done | Hero Growth Pack Offers - 3D character animations to make them look good // Once @[PERSON_NAME_0120] brings in the 3D characters in the offers, we need a final touch from @Marcus to make offers looks "
+    },
+    {
+     "k": "c02 ENG-2200",
+     "sec": "b_li",
+     "v": "2025-03-03 Bugs | The fire symbol VFX is broken after the camera changes on board scene // Version or date: Dev_iOS_1217 ### Description: So the fire symbol route is not how it's supposed to be because of the camera ch"
+    },
+    {
+     "k": "c02 ENG-300",
+     "sec": "b_li",
+     "v": "2023-10-15 Done | Animation for tiles seems to be incorrect // '@[PERSON_NAME_0054] said: \u003e Animation for tiles seems to be incorrect The sparkle should be when a tile is matched, not when a tile is flipped and reveale"
+    },
+    {
+     "k": "c02 ZOM-326",
+     "sec": "b_li",
+     "v": "2025-06-30 Done | Increase visibility for preload boosters // '@[PERSON_NAME_0054] said: \u003e We also need to increase the sparkle/visibility for these preload boosters"
+    },
+    {
+     "k": "c03 ENG-1546",
+     "sec": "b_li",
+     "v": "2024-09-27 Done | The first tile dealing into the hand position freezes for a while. // The tile located in the hand comes as vertical and stay vertical for a brief moment while the other tiles are still continue to th"
+    },
+    {
+     "k": "c03 ENG-2061",
+     "sec": "b_li",
+     "v": "2025-01-15 Done | Visiting the Win Streak scene through the introductory pop up kills the game. // Version or date: ios 953 ### Description: When the win streak event pops up, visiting the scene via the button on pop u"
+    },
+    {
+     "k": "c03 ZOM-354",
+     "sec": "b_li",
+     "v": "2025-07-07 Done | Bots in plague race doesn't start 2nd session after freeze time. // ![image.png]([URL_52649]) Bots should start increasing their scores after the freeze minutes. But I waited enough but nothing change"
+    },
+    {
+     "k": "c03 ZOM-559",
+     "sec": "b_li",
+     "v": "2025-09-22 Todo | Homing out on android(samsung), sound disappears. // On Android, if I home out during a level, and home back in, my sound completely disappears. And if I were to finish a level, I hard freeze at end g"
+    },
+    {
+     "k": "c03 ZOM-560",
+     "sec": "b_li",
+     "v": "2025-09-22 Todo | The abandoned pack win streak freezer reward is not granted. // The other packs have the right components and everything works fine. In he abandoned pack, the time boost of win streak freezer is not g"
+    },
+    {
+     "k": "c04 DES-296",
+     "sec": "b_li",
+     "v": "2024-10-14 In Review | Bot Discussion With Joe // Finalize the list of features Remote Difficulty"
+    },
+    {
+     "k": "c04 ENG-1389",
+     "sec": "b_li",
+     "v": "2024-09-11 Done | Remote config testing of level balancing // Priority to expose * number of hand tiles (set) * symbol counts (set) * chops (set) * based on chapter and level number * layouts \\*\\*\\*\\* best choice \\*\\*\\"
+    },
+    {
+     "k": "c04 ENG-1741",
+     "sec": "b_li",
+     "v": "2024-10-18 Done | Make Assist Arrow Duration configurable remotely. // This is the current spec. First level, show every 4 seconds, stay 4 seconds, then disappear and wait 4 seconds to show again . Level 2- Level 5, sh"
+    },
+    {
+     "k": "c04 ENG-1783",
+     "sec": "b_li",
+     "v": "2024-10-28 Canceled | Remote difficulty adjustment // We should be able to adjust 1. number of deck tiles 2. number of symbols 3. number of chops remotely."
+    },
+    {
+     "k": "c04 ENG-1850",
+     "sec": "b_li",
+     "v": "2024-11-06 Done | Dynamic Difficulty System Implementation // Remotely configurable parameters: * Tiles in player draw pile * Unique symbols in puzzles * Chops in puzzle sequence * Pity mechanic potency from off to som"
+    },
+    {
+     "k": "c04 ENG-1931",
+     "sec": "b_li",
+     "v": "2024-11-25 Backlog | (BIG) Remote config puzzle LAYOUT // Might need further discussion (Complex)"
+    },
+    {
+     "k": "c04 ENG-626",
+     "sec": "b_li",
+     "v": "2024-03-04 Done | Implement Firebase Remote Config (a/b testing) // "
+    },
+    {
+     "k": "c04 ENG-682",
+     "sec": "b_li",
+     "v": "2024-03-27 Done | Not receiving remote config updates for a/b testing // '@Blake said: Players are not receiving anything from the remote config"
+    },
+    {
+     "k": "c05 ART-193",
+     "sec": "b_li",
+     "v": "2023-08-21 Done | ART GAMEPLAY\u003eUX GAMEPLAY // User experience inside the gameplay, small tweeks, booster flow UX, streak system, tiles and ect…"
+    },
+    {
+     "k": "c05 ART-260",
+     "sec": "b_li",
+     "v": "2023-10-09 Done | (Change Name) Missing UI Icons for Character Streak Rewards // '@[PERSON_NAME_0054] said: \u003e @[PERSON_NAME_0116] Missing UI Icons for Character Streak Rewards, feel free to change ticket name to the co"
+    },
+    {
+     "k": "c05 ART-270",
+     "sec": "b_li",
+     "v": "2023-10-17 Done | ART: VFX\u003eGAMEPLAY\u003eMAIN BOARD\u003eDURING THE GAMEPLAY // * ~Streak Bar (UI)~ * ~Coins after matching tile~ * ~Streak Bar reward~ * ~Tile in hand remove~ * ~Coins fly to the player~ * ~Gold tile fly to the "
+    },
+    {
+     "k": "c05 ART-312",
+     "sec": "b_li",
+     "v": "2023-11-02 Done | ART: VFX\u003eGAMEPLAY\u003eMAIN BOARD\u003eSTART BOOST ACTIVATION\u003e 2D/3D ART OBJECTS // We need to create 2D/3D Art Objects for all our character abilities, streak rewards, boosts. The reason for this is that these"
+    },
+    {
+     "k": "c05 ART-326",
+     "sec": "b_li",
+     "v": "2023-11-14 Done | Wildcard Streak Reward VFX // Is this the one that comes from the top right corner down to the hand? @[PERSON_NAME_0054] If so we can ask @[PERSON_NAME_0099] to use a tween move for it if"
+    },
+    {
+     "k": "c05 ART-327",
+     "sec": "b_li",
+     "v": "2023-11-14 Done | Extra Gold Streak Reward VFX // "
+    },
+    {
+     "k": "c05 ART-328",
+     "sec": "b_li",
+     "v": "2023-11-14 Done | Foresight Streak Reward VFX // Ideally this originates from the character --\u003e board If we can't make this look good, then we originate from top right --\u003e board"
+    },
+    {
+     "k": "c05 ART-329",
+     "sec": "b_li",
+     "v": "2023-11-14 Done | Extra Card Streak Reward VFX // Ideally this originates from the character --\u003e board If we can't make this look good, then we originate from top right --\u003e board"
+    },
+    {
+     "k": "c05 ART-330",
+     "sec": "b_li",
+     "v": "2023-11-14 Done | Dynamite Tile Streak Reward VFX // Ideally this originates from the character --\u003e board If we can't make this look good, then we originate from top right --\u003e board"
+    },
+    {
+     "k": "c05 ART-335",
+     "sec": "b_li",
+     "v": "2023-11-18 Done | VFX needs for mini game #2 // We just have a few simple ones we need. 1) Streak bar fills up like a normal level. Once streak bar fills up, additional moves after the streak bar has a fair"
+    },
+    {
+     "k": "c05 ART-336",
+     "sec": "b_li",
+     "v": "2023-11-20 Duplicate | Create Foresight Streak Reward VFX // "
+    },
+    {
+     "k": "c05 ART-518",
+     "sec": "b_li",
+     "v": "2024-03-12 Done | Level Objective Icons for UI // There are 2 new star objective icons that will require UI art. 1. Streaks - Used for first 2 tutorial levels and then some more. Obtaining streaks. 4 streak, 5"
+    },
+    {
+     "k": "c05 ART-519",
+     "sec": "b_li",
+     "v": "2024-03-14 Done | Strake new symbol animations // [newStreakAnimationBottomUI.mp4]([URL_50100]) I've modified the bottom symbol animation and now we have an aditional ui element that comes from somewere on the"
+    },
+    {
+     "k": "c05 ART-545",
+     "sec": "b_li",
+     "v": "2024-04-15 Done | Streak bar tutorial // "
+    },
+    {
+     "k": "c05 ART-552",
+     "sec": "b_li",
+     "v": "2024-04-22 Done | UI Team To Create Streak Announcer Text Effects // When players are hitting streaks such as 4 streaks, 5 streaks, 6 streaks, we should have announce like visual FX on screen. For example some sort of "
+    },
+    {
+     "k": "c05 ART-555",
+     "sec": "b_li",
+     "v": "2024-04-23 Done | Streak Announcer Text // Each time you win a streak you get a congratulation message popup that appears and disappears without interrupting the game. ![StreakBonusAnnouncens.gif]([URL_"
+    },
+    {
+     "k": "c05 ART-606",
+     "sec": "b_li",
+     "v": "2024-06-05 Done | List of new skill icons and other icon needs // These are for streak bonuses, character UI, etc. Skills are: - [X] Nate's and Julius' remove X number of face up cards (Tile removal) - [X] Lexi's fores"
+    },
+    {
+     "k": "c05 ART-607",
+     "sec": "b_li",
+     "v": "2024-06-06 Done | Nathan's Remove Random Face Up streak reward ability // [removereward1.mp4]([URL_50382]) We need to modify this visual effect so it fits the ability: 1. the potion should target the tile being removed"
+    },
+    {
+     "k": "c05 ART-678",
+     "sec": "b_li",
+     "v": "2024-08-30 Done | Streak bar different colors // We need to change the color of the strake bar based on character, also it will require to change the particles for when u complete 1 single bar ![image.png]([U"
+    },
+    {
+     "k": "c05 ART-684",
+     "sec": "b_li",
+     "v": "2024-09-04 Team Epic | Gameplay UI Imrpovements // 1. Position of the Streak reward and font 2. Streak bonus color changes based on the character 3. Font for Star completion 4. ~~Add settings (Non issue since"
+    },
+    {
+     "k": "c05 ART-733",
+     "sec": "b_li",
+     "v": "2024-10-18 Done | [Live Ops] Win Streak quest - Nathans Treasure Hunt // "
+    },
+    {
+     "k": "c05 ART-765",
+     "sec": "b_li",
+     "v": "2025-01-21 Done | Pre-Level Dialogue changes - Win Streak Booster // "
+    },
+    {
+     "k": "c05 ART-769",
+     "sec": "b_li",
+     "v": "2025-02-19 Done | Streak Fever - UI \u0026 Art // "
+    },
+    {
+     "k": "c05 ART-771",
+     "sec": "b_li",
+     "v": "2025-02-20 Done | New Tile concept - win streak booster and the pre-level wildcard booster should be a little different from each other // "
+    },
+    {
+     "k": "c05 ART-780",
+     "sec": "b_li",
+     "v": "2025-04-15 Done | Pre-Level - Locked  Win-streak and boosters // "
+    },
+    {
+     "k": "c05 ART-99",
+     "sec": "b_li",
+     "v": "2023-08-09 Done | ART GAMEPLAY\u003eGAMEPLAY UI // * Polish textures * Gameplay UI * Ipad version * Streak Bar: 4,5,6,8 * Additional tiles preview * Reverse button * Run out of life * Settings * Boosters"
+    },
+    {
+     "k": "c05 DES-11",
+     "sec": "b_li",
+     "v": "2023-08-03 Done | Define Streak System Detailed Mechanics in GDD // Explained Here: [[URL_13518])"
+    },
+    {
+     "k": "c05 DES-278",
+     "sec": "b_li",
+     "v": "2024-09-13 Done | Rebalance Lexi to make her a Tomb Raider (Great at opening chests) // '@Leonard said: \u003e I wish the chest would open in this case counting the hand tile as well making me feel lucky. \u003e Maybe, or change"
+    },
+    {
+     "k": "c05 DES-282",
+     "sec": "b_li",
+     "v": "2024-09-28 Canceled | Hourly collection 2.0 // Progressively pays out more per collect. With a cap So 100, 200, 300, 400 Max is 4 per day, so total is 1500"
+    },
+    {
+     "k": "c05 DES-287",
+     "sec": "b_li",
+     "v": "2024-10-06 Done | Change some levels to start with 5 streak, especially domino chest levels // "
+    },
+    {
+     "k": "c05 DES-288",
+     "sec": "b_li",
+     "v": "2024-10-07 Backlog | Add more domino chest levels // Start them with 5 streak as well"
+    },
+    {
+     "k": "c05 DES-29",
+     "sec": "b_li",
+     "v": "2023-08-10 Done | Character #1 \"Sophie\" UX flow // Sophie will likely need to be introduced from the very beginning of the FTUE because character abilities are part of the match streak system, and the match stre"
+    },
+    {
+     "k": "c05 DES-37",
+     "sec": "b_li",
+     "v": "2023-08-11 Done | Star System Objectives List // There are 2 basic types of objectives: * Tiles left in draw pile at end of game * Highest streak achieved during game There will also be character specific ob"
+    },
+    {
+     "k": "c05 DES-48",
+     "sec": "b_li",
+     "v": "2023-08-15 Done | Win Streak Mechanics and UI // How does win streak impact repeat play that we are allowing? How does the mechanic here work? Is this going into Alpha? Some of the win streak boosts we can pr"
+    },
+    {
+     "k": "c05 DES-92",
+     "sec": "b_li",
+     "v": "2024-02-12 Done | Make streak tutorial work // Make a new streak tutorial and get it to work somehow"
+    },
+    {
+     "k": "c05 ENG-1016",
+     "sec": "b_li",
+     "v": "2024-06-17 Done | Playtestcloud Improvement - Streak Tutorial should highlight the reward sprites. // **In Level 4 streaks, instead of just showing the text for 5 and 6 steaks, let’s highlight the rewards on the top me"
+    },
+    {
+     "k": "c05 ENG-1034",
+     "sec": "b_li",
+     "v": "2024-06-18 Canceled | Level Objective VFX Bug - Counting VFX still triggers when the number doesn't go up. // Version : 0.1269 iOS Issue happens especially in streak count objective. In every match, the VFX is triggered ev"
+    },
+    {
+     "k": "c05 ENG-1036",
+     "sec": "b_li",
+     "v": "2024-06-18 Done | Streak Bar UI Bug - Its scale changes when a streak achieved // Version : 0.1269 iOS Streak bar extends from lower parts when achieved, creates misalignment in the bottom part of streak bar. Achieved "
+    },
+    {
+     "k": "c05 ENG-1054",
+     "sec": "b_li",
+     "v": "2024-06-27 Canceled | Character Ability Bug - Sprite Mismatches of Abilities // Wrong Sprites in the Char Selection Screen (when I clicked on the streak rewards for more info) * Sophie * +2 Draw Tile +25 Gold * +2 Draw Til"
+    },
+    {
+     "k": "c05 ENG-1055",
+     "sec": "b_li",
+     "v": "2024-06-27 Done | Streak Abilities Gameplay Bugs // * +1 wildtile isn't placed in the 3rd position for the abilities of both Sophie and Nate. It goes directly to the end. [JCTH3507.MP4]([URL_50504]) * Open tile"
+    },
+    {
+     "k": "c05 ENG-1057",
+     "sec": "b_li",
+     "v": "2024-06-28 Done | Missing or wrong sprites in the latest builds, specifically in the Character Selection Screen and Streak Rewards // '@[PERSON_NAME_0050] said: \u003e In addition to them, for easier identification, I liste"
+    },
+    {
+     "k": "c05 ENG-1061",
+     "sec": "b_li",
+     "v": "2024-07-01 Done | Streak Counter in the objectives should reset when the current streak is finished. // The current streak counter always shows the best streak achieved, but as a player, it might get confusing because "
+    },
+    {
+     "k": "c05 ENG-1064",
+     "sec": "b_li",
+     "v": "2024-07-03 Done | In streak tutorial, lower parts are not interactable leading to tutorial break. (1:37) // "
+    },
+    {
+     "k": "c05 ENG-1067",
+     "sec": "b_li",
+     "v": "2024-07-03 Done | Streak Ability Edge Case Bugs // 1. Remove Tile Bugs 1. Quickly Matching 1. When it’s quickly matched, and 6-streak is also achieved, its VFX is skipped but the tile is removed. "
+    },
+    {
+     "k": "c05 ENG-1068",
+     "sec": "b_li",
+     "v": "2024-07-04 Done | Rewind and Streak Abilities Bugs // * Removes random face up tiles * Player can try to remove every tile by simply matching and rewinding back and forth. * Gold tile in the 3rd position * Play"
+    },
+    {
+     "k": "c05 ENG-1087",
+     "sec": "b_li",
+     "v": "2024-07-05 Done | Julius Streak Ability Bugs // * If a child tile turns into a gold tile, I cannot draw tiles because it makes blunder effect and blocks me from tile drawing. [RPReplay_Final1720170430.MP4](["
+    },
+    {
+     "k": "c05 ENG-1136",
+     "sec": "b_li",
+     "v": "2024-07-30 Done | Streak Ability Issues // Those bugs are based on the lates commits on unity editor and ios 1439. I waited for the Lexi's passive ability to report them all, those are the remaining bugs"
+    },
+    {
+     "k": "c05 ENG-1155",
+     "sec": "b_li",
+     "v": "2024-08-07 Done | List of Tutorial Compatibility Issues across Frames // The issues are listed from the unity editor in the PR rather than the main branch on iPad Pro 12.9 and iPhone 13. iPad Pro 12.9 * ~~Streakbar tut"
+    },
+    {
+     "k": "c05 ENG-1175",
+     "sec": "b_li",
+     "v": "2024-08-14 Done | Updated Compatibility Issues across Different Frames // Tested via editor in 8/14/2024 The reference square is visible when the streak coins are triggered. [[CREDIT_CARD_NUMBER_1101].0748095.mp4]([URL"
+    },
+    {
+     "k": "c05 ENG-1208",
+     "sec": "b_li",
+     "v": "2024-08-26 Canceled | Coins earned from streaks should be reverted if the level is failed or the game is quitted. // In the current implementation, the coins earned from streak rewards are persistent even though player qui"
+    },
+    {
+     "k": "c05 ENG-121",
+     "sec": "b_li",
+     "v": "2023-08-03 Done | Streak System Implementation // "
+    },
+    {
+     "k": "c05 ENG-1223",
+     "sec": "b_li",
+     "v": "2024-08-28 Done | Allow Game Designer in Level Editor to Choose Starting Streak // Allow game designers to assign starting streak of 4, 5 or 6 for each individual level in the puzzle editor."
+    },
+    {
+     "k": "c05 ENG-1241",
+     "sec": "b_li",
+     "v": "2024-08-29 Done | Profile screen: Update specific stat endpoint // Body request example: `{ \"stat\": \"longest-win-streak\", \"value\": 10 }`"
+    },
+    {
+     "k": "c05 ENG-1252",
+     "sec": "b_li",
+     "v": "2024-09-02 Done | Animation polishes for main game // Discard animation when player draws new tile from pile -\u003e hand, existing tile should be pushed down. Match a new tile discarding animation Sophie streak rewar"
+    },
+    {
+     "k": "c05 ENG-1260",
+     "sec": "b_li",
+     "v": "2024-09-04 Done | Nathan - Bomb tile issue // * when the 6-streak for bomb tile is completed with matching a dynamite tile and when there is no tile to turn into a bomb tile, the bomb tile on the board does"
+    },
+    {
+     "k": "c05 ENG-1285",
+     "sec": "b_li",
+     "v": "2024-09-06 Done | Updated Missing Icons // Last minute request from Martin - dim the bg more man!!! * * ~~Nate 6-streak has no coins but it shows them with the text~~ ![image.png]([URL_50800]) * Ju"
+    },
+    {
+     "k": "c05 ENG-1321",
+     "sec": "b_li",
+     "v": "2024-09-09 Done | Reposition and Resize Coin-Reward Text for Coin 4-Streak Reward // The text size on the coin for the 4-streak reward needs to be repositioned and possibly reduced in size since it's blocking the coin "
+    },
+    {
+     "k": "c05 ENG-1339",
+     "sec": "b_li",
+     "v": "2024-09-09 Done | Fast matching breaks streak tutorial on a device with low fps. // * Fast matching breaks streak tutorial on a device with low fps. * Potato device is needed and it happens on potato android device wit"
+    },
+    {
+     "k": "c05 ENG-1378",
+     "sec": "b_li",
+     "v": "2024-09-11 Canceled | Rewind doesn't decrease the max streak count by 1 // NOT A BUG BUT A FEATURE - design decision 😛 If I achieved 7 streak and rewind it to 6. It saves 7 and I can get 2 stars because I achieved 7 even t"
+    },
+    {
+     "k": "c05 ENG-1397",
+     "sec": "b_li",
+     "v": "2024-09-12 Canceled | Fast clicking breaks the streak tutorial // Fast clicking breaks the streak tutorial especially with an FPS drop at that moment, because highlight is triggered by the streak completion but fast clicki"
+    },
+    {
+     "k": "c05 ENG-1421",
+     "sec": "b_li",
+     "v": "2024-09-13 Done | Quick dimming fix for showing Sophie's extra card spell // Here is the plan: Let's add an extra dimming step in the FTUE. Basically after we let the player match the last tile that leads to the streak"
+    },
+    {
+     "k": "c05 ENG-1423",
+     "sec": "b_li",
+     "v": "2024-09-13 Done | Update the streak bar fill colors based on the character selected // ![image.png]([URL_51035]) [[URL_51034]) See the related ticket on @Marcus to deliver relevant VFX!"
+    },
+    {
+     "k": "c05 ENG-1425",
+     "sec": "b_li",
+     "v": "2024-09-13 Canceled | Add Matching Color Glow to Streak Bars for Enhanced Visual Effect Description: // To make the streak bars feel more alive, we need to add a glow effect to them in colors that match the streak progress"
+    },
+    {
+     "k": "c01 #1031",
+     "sec": "c_gh",
+     "v": "2024-09-11 m09-11 | fixed bug that prevented star progression in TileLeft levels // "
+    },
+    {
+     "k": "c01 #1050",
+     "sec": "c_gh",
+     "v": "2024-09-14 m09-16 | ENG-1400: Level Complete Coin VFX covers the coin balance // - Updated LevelCompletedPopup endCoinsTarget position"
+    },
+    {
+     "k": "c01 #1114",
+     "sec": "c_gh",
+     "v": "2024-09-24 m09-24 | ENG-1459: Update Star Level Requirements // - Updated Characters StarsRequired to latest spec https://docs.google.com/spreadsheets/d/1D3j_CpC5Y2K3l3W_VIZQ_mjr1_pTf_tY9oXyzsEe3xM/edit?gid=1717003402#gi"
+    },
+    {
+     "k": "c01 #1139",
+     "sec": "c_gh",
+     "v": "2024-09-27 m09-27 | Coin banner coin climb // Make coins in coin banner slowly climb as coins are added visually. Right now its just a delay so it seems to time well with the UI VFX of coins."
+    },
+    {
+     "k": "c01 #118",
+     "sec": "c_gh",
+     "v": "2023-11-09 m11-10 | Character Upgrade Feature and more // - Completed character upgrade feature - Stars and Tokens added to Inventory - Updated Sophie defintion to show newest art - Added debug method to add stars a"
+    },
+    {
+     "k": "c01 #1186",
+     "sec": "c_gh",
+     "v": "2024-09-30 m09-30 | Added a condition to only update the Star Objective icons once // Fix Star Objective icon was moving to the left for every match in game."
+    },
+    {
+     "k": "c01 #1230",
+     "sec": "c_gh",
+     "v": "2024-10-02 m10-02 | Samuel/eng1559 reduce sound volume winnig sound // Reduced volume on Level Complete sound"
+    },
+    {
+     "k": "c01 #1237",
+     "sec": "c_gh",
+     "v": "2024-10-02 m10-02 | Give rewards to player for streaks during core gameplay // Profile update is sent out when coins update locally. Adjusted tile dozer coin banner code accordingly."
+    },
+    {
+     "k": "c01 #1269",
+     "sec": "c_gh",
+     "v": "2024-10-08 m10-08 | ENG-1648\u003e The \"Current Location\" button on chapter selection screen g… // …oes to the most recent chapter you visited Also: ENG-1649\u003e There are 162 chapters, and last 2 chapters have stars without eve"
+    },
+    {
+     "k": "c01 #1289",
+     "sec": "c_gh",
+     "v": "2024-10-09 m10-10 | harmonygames/[PERSON_NAME_0029]/quick fixes // Adding tooltip for reward on Level complete Adding tooltip for locked characters Adjust minigame Timer Start some translation for pre level screen."
+    },
+    {
+     "k": "c01 #1310",
+     "sec": "c_gh",
+     "v": "2024-10-16 m10-16 | harmonygames/[PERSON_NAME_0029]/lava hot fixes // Fix RedDot Notification for minigames. Fix GoldTileBoost when there're less than 3 tiles in Hand. Fix Bomb Tile VFX in wider screens. Update Stars ico"
+    },
+    {
+     "k": "c01 #1338",
+     "sec": "c_gh",
+     "v": "2024-10-18 m10-18 | ENG-1153: Hint Arrow Bleeds through Quit Screen \u0026 In-Level Store via + button // - Restored CharacterDisplay missing reference on board scene - Added HideHints listener on settings button on board sce"
+    },
+    {
+     "k": "c01 #138",
+     "sec": "c_gh",
+     "v": "2023-11-23 m11-24 | Level Complete Popup integration // - Updated End Level flow to integrate missing Level Complete popup - Created coroutine to wait for level complete animations to finish to show Win popups"
+    },
+    {
+     "k": "c01 #1536",
+     "sec": "c_gh",
+     "v": "2024-12-09 m12-09 | Fixing stars position in chapter scenes // Before \u003cimg width=\"109\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a7aaf561-9585-473a-8e3b-c668693a0c79\"\u003e After \u003cimg width=\"104\" alt=\"im"
+    },
+    {
+     "k": "c01 #162",
+     "sec": "c_gh",
+     "v": "2023-12-07 m12-07 | Fixes to LevelCompletePopUp, YouDidItPopUp and update to board.unity scene // - Replaced stars from YouDidItPopup to use latest - Hide LevelcompletePopup to not show coins and other undesired elements"
+    },
+    {
+     "k": "c01 #166",
+     "sec": "c_gh",
+     "v": "2023-12-08 m12-08 | Fix for end game pop up coin rewards // - Removed fake rewards from MegaWin, EpicWin and YouDidIt popups - Updated RewardMechaninc rewards to use new coins per-tile formula and award coins per stars "
+    },
+    {
+     "k": "c01 #17",
+     "sec": "c_gh",
+     "v": "2023-05-18 m05-19 | Subscribe player data // Removed UIManager CoinBanner now direct subscribes to player info [RuntimeInitializeOnLoadMethod] attribute now creates DominoAPIService"
+    },
+    {
+     "k": "c01 #171",
+     "sec": "c_gh",
+     "v": "2023-12-15 m12-16 | harmonygames/[PERSON_NAME_0029]/visual bug fixes // Fix tiles were'nt flipping after automatch or streak reveal. Change text on reward Panel for memory game. Show properly star count per level complet"
+    },
+    {
+     "k": "c01 #1735",
+     "sec": "c_gh",
+     "v": "2025-03-13 m03-14 | Samuel/game economy adjustment // - Updated Hourly Coins from 150 to 100. - Update Banner Text - Grand Master Cache to \"10x\". - Update Banner Tex - Sophie's Treasure to \"12x\"."
+    },
+    {
+     "k": "c01 #1736",
+     "sec": "c_gh",
+     "v": "2025-03-14 open | 12-19 objective fix // Chapter 12 level 19 now uses 2-3 vanishing tiles for 2 and 3 stars respectively, instead of the previous 3-6."
+    },
+    {
+     "k": "c01 #1737",
+     "sec": "c_gh",
+     "v": "2025-03-14 open | [PERSON_NAME_0019]/chapter12objectivefix // Chapter 12 levels 19 and 25 objectives are fixed to allow players to obtain 3 stars. "
+    },
+    {
+     "k": "c01 #1739",
+     "sec": "c_gh",
+     "v": "2025-03-14 m03-20 | Samuel/eng 2214 // [- Added CoinBanner on Out of Moves](https://linear.app/harmonygames-games/issue/ENG-2214/the-oom-screen-ui-issues) - Fix \"Continue\" button on OOM screen to re"
+    },
+    {
+     "k": "c01 #174",
+     "sec": "c_gh",
+     "v": "2023-12-18 m12-19 | PreLevel screens update // - Updated PreLevel screens to show Star Objectives. - Created PreLevelBooster prefab and controller to show active TimeBoosts and remaining time countdown on P"
+    },
+    {
+     "k": "c01 #1746",
+     "sec": "c_gh",
+     "v": "2025-03-20 m03-25 | Samuel/events economy adjustments // - Added Star icon on Win\u0026Collect reward and replace missing WildTile to DiamonTile. - Update GrandPrize text on Sagamap Win\u0026Collect PopUp. Tested on Android"
+    },
+    {
+     "k": "c01 #1758",
+     "sec": "c_gh",
+     "v": "2025-03-31 m03-31 | Fix tooltip for 3rd daily and weekly chest / Change River tile rewar… // Fix tooltip for 3rd daily and weekly chest, now stars instead of rewind Change River tile reward +3 icon."
+    },
+    {
+     "k": "c01 #1773",
+     "sec": "c_gh",
+     "v": "2025-04-07 m04-08 | ENG-1866: Pre cache the VFXs that is introduced for the first time in levels // - Updated character controller to pre-load streak vfx - Created GameVFXController to pre-load level complete and other b"
+    },
+    {
+     "k": "c01 #178",
+     "sec": "c_gh",
+     "v": "2023-12-20 m12-20 | FIX for end game Star Objectives and Rewards // - Replaced **InHandTilePile** with **_inHandTilePile**, because **InHandTilePile** do no longer have the correct amount of remaining tiles."
+    },
+    {
+     "k": "c01 #1790",
+     "sec": "c_gh",
+     "v": "2025-04-15 m04-21 | Fix for RiverRush 15 Min Infinite Lives granted on event started not saved after Level Completed // - Added missing PlayerData.Commit call to save 15 min InfiniteBoost on RiverRush Stage 1 start"
+    },
+    {
+     "k": "c01 #1791",
+     "sec": "c_gh",
+     "v": "2025-04-16 m04-21 | Adding Stars in Rotating Shop // "
+    },
+    {
+     "k": "c01 #18",
+     "sec": "c_gh",
+     "v": "2025-04-29 m04-29 | Fixed typo on 'Collect 40 Stars in Chapter 2' quest description // "
+    },
+    {
+     "k": "c01 #1838",
+     "sec": "c_gh",
+     "v": "2025-05-08 m05-08 | ENG-2323: Add Hero Offers to Shop // - Added All-Star Hero Pack to store"
+    },
+    {
+     "k": "c01 #1843",
+     "sec": "c_gh",
+     "v": "2025-05-10 m05-12 | ENG-2323: Add Hero Offers to Shop (Regression Fixes) // - Created local function GetRandomHeroTokens to replicate tavern behavior when purchasing All-Star Hero Pack - Added SmallFonts Localization ter"
+    },
+    {
+     "k": "c01 #193",
+     "sec": "c_gh",
+     "v": "2023-12-22 m12-22 | Updated Character Upgrade Shards and Stars requirements // Updated Character Upgrade Requirements to latest specs: https://docs.google.com/spreadsheets/d/1D3j_CpC5Y2K3l3W_VIZQ_mjr1_pTf_tY9oXyzsEe3xM/e"
+    },
+    {
+     "k": "c01 #231",
+     "sec": "c_gh",
+     "v": "2024-01-08 m01-09 | Fixed Stars earned saving and character token map positioning // - Sending PuzzleName from DominoGameManager to DominoHand as a parameter - Removed LevelLoader.Instance != null validation and function"
+    },
+    {
+     "k": "c01 #255",
+     "sec": "c_gh",
+     "v": "2024-01-12 m01-12 | Updated DominoHand to only save map stars if we earn more than previous playthroughs // "
+    },
+    {
+     "k": "c01 #266",
+     "sec": "c_gh",
+     "v": "2024-01-13 m01-13 | Fixed coins per star awarded by difficulty // - Removed references to LevelLoader to get LevelDifficulty on RewardsMechanic"
+    },
+    {
+     "k": "c01 #275",
+     "sec": "c_gh",
+     "v": "2024-01-17 m01-17 | harmonygames/[PERSON_NAME_0029]/UI fixes // Change heart animation when timer is ready for minigames Show star reward from tiles in hand in main game."
+    },
+    {
+     "k": "c01 #29",
+     "sec": "c_gh",
+     "v": "2025-07-25 m07-28 | Stats: Track stats on level complete // \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit * **New Features** * Added tracking and display of new "
+    },
+    {
+     "k": "c01 #319",
+     "sec": "c_gh",
+     "v": "2024-01-31 m02-01 | Character Debug Submenu Update // - Updated DebugPanel star increases (max 1000) - Updated DebugPanel char…acter token sub menu options to add token increase to all heroes available on PlayerPr"
+    },
+    {
+     "k": "c01 #343",
+     "sec": "c_gh",
+     "v": "2024-02-09 m02-09 | harmonygames/[PERSON_NAME_0029]/screen fixes // Added place holder screen for Battle Pass and Event buttons. Fixed UI overlaps the close button and zone banner in chapter selection screen WaterDrop VF"
+    },
+    {
+     "k": "c01 #365",
+     "sec": "c_gh",
+     "v": "2024-02-15 m02-15 | Tutorial first levels rewards update // Updated RewardsMechanic to award 3 stars and max tile coins on first tutorial levels"
+    },
+    {
+     "k": "c01 #4",
+     "sec": "c_gh",
+     "v": "2023-04-15 m04-17 | harmonygames/[PERSON_NAME_0029]/initial screens // -Create coin banner prefab. -Initial Home banner (hidden on scene for now). -Character selection screen. -Created a testMap, with scrollable and resi"
+    },
+    {
+     "k": "c01 #414",
+     "sec": "c_gh",
+     "v": "2025-09-04 m09-04 | Deck cards null ref // \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit * **New Features** * Automatic deck validation on star"
+    },
+    {
+     "k": "c01 #445",
+     "sec": "c_gh",
+     "v": "2024-03-12 m03-13 | New End Level Popups integration // - Integrated new You Did It, Mega Win and Epic Win popups - Integrated new Level Completed popup - Deleted old popups"
+    },
+    {
+     "k": "c01 #46",
+     "sec": "c_gh",
+     "v": "2025-04-11 m04-11 | Leagues Bots: Params for Stars based leagues // - Separate params in different files per event and league type - Create Stars based bot behaviors based on levels but doubling the score parameters"
+    },
+    {
+     "k": "c01 #468",
+     "sec": "c_gh",
+     "v": "2024-03-20 m03-21 | Level Objectives for Star Ranking [Pending UI and VFX] // - Added Level Objectives to PuzzlePipeline - Updated DominoGameManager.cs, DominoHand.cs, RewardsMechanic.cs and StarObjectives.cs to handle n"
+    },
+    {
+     "k": "c01 #471",
+     "sec": "c_gh",
+     "v": "2024-03-21 m03-22 | Tutorial Requirements // Adding 'Requirements' array that will only allow a tutorial to start once a certain game state exists (player has 0 lives, player has \u003e= 50 stars, player has co"
+    },
+    {
+     "k": "c01 #486",
+     "sec": "c_gh",
+     "v": "2024-03-26 m03-27 | WildTile level objective update // - Updated wild tile star level objectives to count wild tiles in hand only"
+    },
+    {
+     "k": "c01 #54",
+     "sec": "c_gh",
+     "v": "2023-09-04 m09-06 | Added Debug Menu Options // * Options to select a main Hero * Options to Set the level of a Hero * Options to award shards and stars for active Hero * Option to reset a Hero * Fixes to"
+    },
+    {
+     "k": "c01 #545",
+     "sec": "c_gh",
+     "v": "2024-04-18 m04-18 | Origin/harmonygames/Samuel/objective visual sync // - Star objectives in pre-level pop up synchronized with star objectives in-game."
+    },
+    {
+     "k": "c01 #547",
+     "sec": "c_gh",
+     "v": "2024-04-18 m04-18 | Origin/harmonygames/Samuel/objective visual sync // - Added 4 and 8 to DominoConstants file. - Fixed star objective with \"0\" value."
+    },
+    {
+     "k": "c01 #552",
+     "sec": "c_gh",
+     "v": "2024-04-18 m04-18 | Correctly setting stars objective // I missed one field."
+    },
+    {
+     "k": "c01 #574",
+     "sec": "c_gh",
+     "v": "2024-04-23 m04-23 | Origin/harmonygames/Samuel/streak star objectives // - Added Prefab Star-objectives. - Updated TargetHud with new star objectives. - Appear or disappear text if the you are reaching the objective."
+    },
+    {
+     "k": "c01 #576",
+     "sec": "c_gh",
+     "v": "2024-04-23 m04-23 | Origin/harmonygames/Samuel/streak star objectives // - Updated HUD objective background - Resized objective assets. - Updated Vanishing tile asset for star objective."
+    },
+    {
+     "k": "c01 #640",
+     "sec": "c_gh",
+     "v": "2024-05-18 m05-18 | ENG-904: Update coin payout // - Updated StartingCoinsBalance from 10k to 5k - Updated Coins From Stars Balance - Updated Coins From Remaining Tiles Balance Reference: https://doc"
+    },
+    {
+     "k": "c01 #645",
+     "sec": "c_gh",
+     "v": "2024-05-20 m05-20 | Fixed new coin payout for Leonardo // - Fixed EndGameCoinReward to award correct amount of coins per star when Difficulty is 0, 1, 2 (regular, hard, epic). - Updated EndGameHandCoinReward formula t"
+    },
+    {
+     "k": "c01 #659",
+     "sec": "c_gh",
+     "v": "2024-05-22 m05-22 | Hand Pile Changed Event. Remaining tiles star objectives. // "
+    },
+    {
+     "k": "c01 #676",
+     "sec": "c_gh",
+     "v": "2024-05-23 m05-23 | Origin/harmonygames/Samuel/progress bar chapter transition screen // Fixed progress bar - Chapter transition screen. - Level progress bar. - Stars progress bar."
+    },
+    {
+     "k": "c01 #678",
+     "sec": "c_gh",
+     "v": "2024-05-24 m05-24 | harmonygames/[PERSON_NAME_0029]/fix star objectives an dmore // Update and Fix icons from Pre-level Screen Update bomb Icon for shop, pre level, star objectives and reward screen. Fix star objective i"
+    },
+    {
+     "k": "c01 #687",
+     "sec": "c_gh",
+     "v": "2024-05-25 m05-25 | ENG-946: Coin balance overlay doesn't cover the background balance AND OTHER FIXES // - Removed listeners to TouchEffect TapAnywhere event - More updates to OOM controller - Disabled Top HUD coin bann"
+    },
+    {
+     "k": "c01 #829",
+     "sec": "c_gh",
+     "v": "2024-07-16 m07-16 | Exploding advanced tiles via bomb tiles should be counted for level objectives // - Added event to count discarded tiles by explosion on level star objectives"
+    },
+    {
+     "k": "c03 #410",
+     "sec": "c_gh",
+     "v": "2025-09-01 open | Add Lock Winstreak toggle in debug panel to freeze streak value // Add Lock Winstreak toggle in debug panel to freeze streak value. \u003c!-- This is an auto-generated comment: release notes by coderabbit."
+    },
+    {
+     "k": "c03 #411",
+     "sec": "c_gh",
+     "v": "2025-09-02 m09-04 | Samuel/locked win streak // [Add Lock Winstreak toggle in debug panel to freeze streak value.](https://harmonygamesgroup.slack.com/archives/C08R27X0EAH/p1756753899413789?thread_ts=17567494"
+    },
+    {
+     "k": "c03 #445",
+     "sec": "c_gh",
+     "v": "2025-09-16 m09-16 | Refactoring how time-based boosts are added, refactoring their state … // …checks \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit * **New Features**"
+    },
+    {
+     "k": "c04 #1210",
+     "sec": "c_gh",
+     "v": "2024-10-01 m10-01 | Minigames as remote assets. // Lucky drop and tile dozer as remote assets. Updated the order of downloads.. we can update later to better reflect the game progression."
+    },
+    {
+     "k": "c04 #1343",
+     "sec": "c_gh",
+     "v": "2024-10-19 m10-22 | Remote config core hints // "
+    },
+    {
+     "k": "c04 #1414",
+     "sec": "c_gh",
+     "v": "2024-11-05 open | AB Testable FTUE // Multiple FTUEs that are controlled by Remote Config [PERSON_NAME_0054] FTUE Chapter Swapping by remote config Milestone swapping Character Token drop rate s"
+    },
+    {
+     "k": "c04 #1417",
+     "sec": "c_gh",
+     "v": "2024-11-06 m11-07 | AB Testable FTUE ([PERSON_NAME_0054] version) // Multiple FTUEs that are controlled by Remote Config [PERSON_NAME_0054] FTUE Chapter Swapping by remote config Milestone swapping Character Token drop r"
+    },
+    {
+     "k": "c04 #1448",
+     "sec": "c_gh",
+     "v": "2024-11-13 m11-19 | FTUE AB Test Release Fixes // Decoupled lives regen time from minigame cooldown time Character token drops remote config New event on tiles have dropped Added milestone overrides default "
+    },
+    {
+     "k": "c04 #1475",
+     "sec": "c_gh",
+     "v": "2024-11-22 m11-22 | Remote Config Drop Amounts \u0026 Dynamic Difficulty // Allows Remote config of Character token drop amounts Allows a remote config of a rules based system for adjusting puzzle difficulty"
+    },
+    {
+     "k": "c04 #1532",
+     "sec": "c_gh",
+     "v": "2024-12-06 m12-10 | ENG-1389 ENG-1971 Remote puzzle difficulty // Adds ability to remotely configure hand tiles, symbols, and chops by chapter and level name. Added debug tooling for remote balancing Added way to disable"
+    },
+    {
+     "k": "c04 #1760",
+     "sec": "c_gh",
+     "v": "2025-04-01 m04-01 | First try and Season Pass to remote // "
+    },
+    {
+     "k": "c04 #351",
+     "sec": "c_gh",
+     "v": "2025-07-31 m07-31 | Remote config // Remote config to control test variant and level packs. \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit * *"
+    },
+    {
+     "k": "c04 #467",
+     "sec": "c_gh",
+     "v": "2024-03-19 m03-21 | Crashlytics and Remote Config // Fix for scaling on wider phones More analytics Track crashes/exceptions"
+    },
+    {
+     "k": "c04 #575",
+     "sec": "c_gh",
+     "v": "2024-04-23 m04-23 | Fix minigame hub tutorial start early // Do not satisfy requirements before remote config is fully initialized."
+    },
+    {
+     "k": "c05 #1011",
+     "sec": "c_gh",
+     "v": "2024-09-10 m09-10 | fix for Streak counter UI not resetting when a streak is broken // fix for Streak counter UI not resetting when a streak is broken"
+    },
+    {
+     "k": "c05 #1013",
+     "sec": "c_gh",
+     "v": "2024-09-10 m09-10 | ENG-1285: Updated Missing Icons // - Fixed Streak Icons for Julius and Nathan - Reduced dark background transparency on Characters Profile"
+    },
+    {
+     "k": "c05 #1026",
+     "sec": "c_gh",
+     "v": "2024-09-11 m09-11 | Maximum streak value fix // Fixed the level objectives being reseted when the streak is reseted and also stored the maximum strak reached"
+    },
+    {
+     "k": "c05 #1028",
+     "sec": "c_gh",
+     "v": "2024-09-11 m09-11 | Fixed a bug where streak reset was affecting other game modes // "
+    },
+    {
+     "k": "c05 #1037",
+     "sec": "c_gh",
+     "v": "2024-09-12 m09-12 | Changed Match streak sounds // Changed Match streak sounds"
+    },
+    {
+     "k": "c05 #1040",
+     "sec": "c_gh",
+     "v": "2024-09-12 m09-12 | harmonygames/[PERSON_NAME_0029]/replace game music // Removed 1st match streak sound (Marimba_01) , duplicated last match streak sounds to have a total of 15 match streaks."
+    },
+    {
+     "k": "c05 #1082",
+     "sec": "c_gh",
+     "v": "2024-09-19 m09-19 | ENG-1480: Change Nate's fuse lighting ability and fire icon lighting fuses to just ONE random bomb // - Updated IgniteAllBombTilesOnBoard to ignite only a random bomb tile on Nathan streak-4 reward or"
+    },
+    {
+     "k": "c05 #1087",
+     "sec": "c_gh",
+     "v": "2024-09-20 m09-20 | ENG-1481: Switch Lexi's 5 streak rewards with 6 streak rewards. // - Updated Lexi.asset to switch 5-streak with 6-streak"
+    },
+    {
+     "k": "c05 #1126",
+     "sec": "c_gh",
+     "v": "2024-09-25 m09-25 | ENG-1520: Character abilities are clickable when scrolling through them // - Disabled HarmonyButton on CharacterStreakSkill item for now"
+    },
+    {
+     "k": "c05 #1130",
+     "sec": "c_gh",
+     "v": "2024-09-25 m09-26 | ENG-1421: Quick dimming fix for showing Sophie's extra card spell // - Updated StreakBar_V2.tutorial to highlight sophie streak vfx"
+    },
+    {
+     "k": "c05 #1131",
+     "sec": "c_gh",
+     "v": "2024-09-26 m09-26 | Reduce Coin collection SFX // - Reduced volume - hourly coin collection (Saga map). - Reduced volume - coin streak reward. - Reduced volume - end game coin collection. - Adjusted coin c"
+    },
+    {
+     "k": "c05 #1137",
+     "sec": "c_gh",
+     "v": "2024-09-27 m09-27 | ENG-1423: Update the streak bar fill colors based on the character selected // - Updated StreakBar, TopHudV2 and MainGameplay prefab to update Streak Bar behavior - Updated StreakUIController to chang"
+    },
+    {
+     "k": "c05 #1152",
+     "sec": "c_gh",
+     "v": "2024-09-27 m09-27 | ENG-1549: Streak Bar going white after being reset // - Fixed streak bar color reset"
+    },
+    {
+     "k": "c05 #1166",
+     "sec": "c_gh",
+     "v": "2024-09-29 m09-29 | New FTUE with objects appearing slowly // Changed the FTUE for the first six levels. (Localization missing) - Added Harmony Games Object to StreakBar prefab. - The game now mostly speaks through So"
+    },
+    {
+     "k": "c05 #1168",
+     "sec": "c_gh",
+     "v": "2024-09-29 m09-29 | ENG-1308: Remove Scroll Arrow for Lists with Fewer Than 5 Items on Character Abilities Screen // - Updated CharactersSelectController to resize streaks and skills scrolls based on content - Added Forc"
+    },
+    {
+     "k": "c05 #12",
+     "sec": "c_gh",
+     "v": "2025-03-10 m03-10 | Season Pass: Add endpoint to get SP details // # Description - Add endpoint to get a season pass `/season-pass/\u003cid\u003e/progress` - Fix name for `wildTile` reward - Use timestamps for dates"
+    },
+    {
+     "k": "c05 #1200",
+     "sec": "c_gh",
+     "v": "2024-10-01 m10-01 | ENG-1602: Change frequency of the Streak Announcer // - Added 1/3 random chance to play announcer vfx/sfx"
+    },
+    {
+     "k": "c05 #1237",
+     "sec": "c_gh",
+     "v": "2024-10-02 m10-02 | Give rewards to player for streaks during core gameplay // Profile update is sent out when coins update locally. Adjusted tile dozer coin banner code accordingly."
+    },
+    {
+     "k": "c05 #1276",
+     "sec": "c_gh",
+     "v": "2024-10-09 m10-09 | ENG-1322: Add Tooltips for Character Abilities to Improve Clarity // - Character Start Skills and Streak Rewards tooltips"
+    },
+    {
+     "k": "c05 #1294",
+     "sec": "c_gh",
+     "v": "2024-10-10 m10-15 | Characters Skill and Streak Reward tooltip fixes // - Updated Skill and Streak Reward tooltip descriptions - Fixed Tile and Gold Streak Reward tooltip description values reversed"
+    },
+    {
+     "k": "c05 #137",
+     "sec": "c_gh",
+     "v": "2025-04-15 m04-15 | Lock streak until level 19. Level difficulty adjustments 4-19 // "
+    },
+    {
+     "k": "c05 #137",
+     "sec": "c_gh",
+     "v": "2023-11-23 m11-23 | Streak Reward VFX integration // - Added animation event to coinsMoveToCharacter.anim - Created StreakMechanicHelper to play Streak Reward VFX and restart VFX on animation event - Updated Boa"
+    },
+    {
+     "k": "c05 #1500",
+     "sec": "c_gh",
+     "v": "2024-11-30 m12-02 | person_6065/rewind exploits part2 // Improved the code that makes it possible to rewind character skills. Made a new event to trigger streak rewards after the player movement executes. (I needed t"
+    },
+    {
+     "k": "c05 #152",
+     "sec": "c_gh",
+     "v": "2023-12-05 m12-05 | Streak Bar update // - Updated streak bar fill animation to be instant. - Updated Board.unity to add StreakBar VFXs. - Enabled Particle VFX when each section of the streak bar is "
+    },
+    {
+     "k": "c05 #154",
+     "sec": "c_gh",
+     "v": "2023-12-05 m12-05 | StreakBarVFX quick fix // - prevent disabling streak bar vfx so the fade out animation continue playing."
+    },
+    {
+     "k": "c05 #1553",
+     "sec": "c_gh",
+     "v": "2024-12-16 m12-16 | Fixed match sound not working correctly // At some point I made the streak feature react to a specific event causing the play match sound to be triggered before the streak being registered. This fixes"
+    },
+    {
+     "k": "c05 #1563",
+     "sec": "c_gh",
+     "v": "2024-12-19 m12-19 | Getting NatesWinStreak island scene into develop // - No additional changes made into LeapBlock/nathans-treasure-hunt branch"
+    },
+    {
+     "k": "c05 #1564",
+     "sec": "c_gh",
+     "v": "2024-12-19 m12-19 | [PERSON_NAME_0040]/elonftue // Elon FTUE Known issues: - Minigame screen missing - Plan B streak and bomb tutorials missing -Quest and leaderboard quests not tested on mobile - M"
+    },
+    {
+     "k": "c05 #1577",
+     "sec": "c_gh",
+     "v": "2024-12-21 m12-21 | [PERSON_NAME_0040]/elonftue // Final Elon FTUE fixes * Temporary streak tutorial * Temporary bomb tutorial * Fixed leaderboard and quest tutorial bugs reported * Fixed vanishing ti"
+    },
+    {
+     "k": "c05 #1627",
+     "sec": "c_gh",
+     "v": "2025-01-06 m01-08 | ENG-1871: Win Streak System AKA Nathan's Treasure // "
+    },
+    {
+     "k": "c05 #1637",
+     "sec": "c_gh",
+     "v": "2025-01-09 m01-10 | ENG-1871: Nates Win Streak fixes from latest feedback // - Prevent interaction with HUD and other background elements if any NatesWinStreak popup is open - Updated Overview UI to latest spec to always"
+    },
+    {
+     "k": "c05 #1641",
+     "sec": "c_gh",
+     "v": "2025-01-14 m01-14 | using additive loading for nathan streak scene // Nathans scene using additive loading. In the scene I disabled camera listener and event system. Everything seems to work fine. Needs to be tested on d"
+    },
+    {
+     "k": "c05 #1642",
+     "sec": "c_gh",
+     "v": "2025-01-14 m01-14 | Fix for NatesWinStreak 146 error when attempting to increase event wins // "
+    },
+    {
+     "k": "c05 #1643",
+     "sec": "c_gh",
+     "v": "2025-01-14 m01-14 | Fixed the jump in water animatiion. // Fixed the jump in water animatiion. now uses keyframe animation and not dotween. Demo scene is: NatesWinStreak_Vfx.unity CharacterTokenRewardUI game object no"
+    },
+    {
+     "k": "c05 #1644",
+     "sec": "c_gh",
+     "v": "2025-01-15 m01-16 | NatesWinStreak more updates and bug fixes // - FIX for Visiting the Win Streak scene through the button on the pop up kills the game.:warning: - FIX for As soon as the saga map is visible, the event i"
+    },
+    {
+     "k": "c05 #1646",
+     "sec": "c_gh",
+     "v": "2025-01-16 m01-17 | Fixes to queue manager // The main issue was that Nathans win streak code had code paths that would not call ProcessNextEvent, causing the queue to get stuck. Ideally we should move Nath"
+    },
+    {
+     "k": "c05 #1651",
+     "sec": "c_gh",
+     "v": "2025-01-17 m01-17 | [PERSON_NAME_0040]/elonftue 3 // - Drawing tutorial and level are changed back to the original Elon plan. - Fixed streak tutorial is broken by fast-clicking. Tested by [PERSON_NAME_0050]"
+    },
+    {
+     "k": "c05 #1652",
+     "sec": "c_gh",
+     "v": "2025-01-17 m01-17 | Nates Win Streak V2 // - Big update to support new event functionality. - Tons of updates on NatesWinStreak, island scale update, token rehaul now using UI elements to better clarity"
+    },
+    {
+     "k": "c05 #1657",
+     "sec": "c_gh",
+     "v": "2025-01-18 m01-18 | Nates Win Streak - Today is requested, today is delivered! // - Updated NatesWinStreakEventCompleted UI to show stage information. - Integrated Tavern Chest anim animation into NatesWinStreak Stage Co"
+    },
+    {
+     "k": "c05 #1665",
+     "sec": "c_gh",
+     "v": "2025-01-21 m01-21 | ENG-2087: Ship and avatars have different pathways in Win Streak + Bonus // - Added animations and sound to NatesWinStreak stage end sequence. - Updated NatesWinStreak tokens movement to use world pos"
+    },
+    {
+     "k": "c05 #1666",
+     "sec": "c_gh",
+     "v": "2025-01-21 m01-21 | ENG-2090: Try again gives 146 error when win streak is active // - Don't show Try again pop up when player send IncreaseWin request and other fixes"
+    },
+    {
+     "k": "c05 #1671",
+     "sec": "c_gh",
+     "v": "2025-01-26 m01-28 | Showing nates streak win event icon // Event Icon will show up as soon as possible. Popups will be enqueued using the post level queue manager. https://linear.app/harmonygames-games/issue/ENG-208"
+    },
+    {
+     "k": "c05 #1674",
+     "sec": "c_gh",
+     "v": "2025-01-28 m01-29 | Winstreak Booster Vfx // "
+    },
+    {
+     "k": "c05 #1676",
+     "sec": "c_gh",
+     "v": "2025-01-29 m01-30 | ENG-2123: Nate's Treasure Hunt is canceled if another level starts before the event complete screen // - Added validation to prevent array index out of range on NatesWinStreakSceneManager - Updated co"
+    },
+    {
+     "k": "c05 #1677",
+     "sec": "c_gh",
+     "v": "2025-01-31 m01-31 | fixed nates streak icon disappearing // It was tied to the 4 day quest icon, when the quest icon is removed it takes nates icon with it."
+    },
+    {
+     "k": "c05 #1680",
+     "sec": "c_gh",
+     "v": "2025-02-05 m02-10 | ENG-2093: Win-Streak Boosters \u0026 pre-game panel v2.0 // "
+    },
+    {
+     "k": "c05 #1683",
+     "sec": "c_gh",
+     "v": "2025-02-07 m02-10 | Samuel/eng 2134 // Fix Nate's Treasure Hunt to end win streak event on level failure. Tested on: Android 1190 iOS 1086"
+    },
+    {
+     "k": "c05 #1688",
+     "sec": "c_gh",
+     "v": "2025-02-11 m02-11 | Win Streak Booster Fixes // PR addressed the following issues: - Level failures of repeat levels are counted but not the wins. Like if I win any already-completed level, it doesn’t increa"
+    },
+    {
+     "k": "c05 #1691",
+     "sec": "c_gh",
+     "v": "2025-02-11 m02-12 | [PERSON_NAME_0029]/avengers bug fix // 1. Fix Unlock texts stays visible after unlocking the LiveOps events. 2. Fix Bomb ignite problems -Rewind after igniting a bomb via nate's streak is giving er"
+    },
+    {
+     "k": "c05 #1696",
+     "sec": "c_gh",
+     "v": "2025-02-12 m02-12 | [PERSON_NAME_0029]/avengers bug fix // Fix mini-game timer, is displayed in hours and minutes like 00h 00m . Fix rewind issue that doesn't refresh the Streak UI correctly."
+    },
+    {
+     "k": "c05 #1698",
+     "sec": "c_gh",
+     "v": "2025-02-12 m02-12 | [PERSON_NAME_0029]/avengers bug fix // Hiding QuitPopup from Nathan Streak event"
+    },
+    {
+     "k": "c05 #1700",
+     "sec": "c_gh",
+     "v": "2025-02-13 m02-13 | Fix for unused Quit Pop up blocking NatesWinStreak // - Disabled unused QuitPopup from NatesWinStreak prefab"
+    },
+    {
+     "k": "c05 #1707",
+     "sec": "c_gh",
+     "v": "2025-02-14 m02-14 | Nates Win Streak fixes // "
+    },
+    {
+     "k": "c05 #171",
+     "sec": "c_gh",
+     "v": "2023-12-15 m12-16 | harmonygames/[PERSON_NAME_0029]/visual bug fixes // Fix tiles were'nt flipping after automatch or streak reveal. Change text on reward Panel for memory game. Show properly star count per level complet"
+    },
+    {
+     "k": "c05 #1717",
+     "sec": "c_gh",
+     "v": "2025-02-27 m03-11 | better debug tools for Nates win streak // Hooked Nates win streak to the unlock levels debug options. Added debug tool to increase win streak. Added debug tool to set log channels on device. Tested"
+    },
+    {
+     "k": "c05 #1721",
+     "sec": "c_gh",
+     "v": "2025-03-03 m03-10 | Samuel/eng 2137 // [- Add Win-Streak boosters to Fail/Quit Screens.](https://linear.app/harmonygames-games/issue/ENG-2137/adding-the-win-streak-boosters-to-failquit-screens) - Re"
+    },
+    {
+     "k": "c05 #1724",
+     "sec": "c_gh",
+     "v": "2025-03-04 open | StreakFever icon animation on the board, demo scene, prefab, icon image // "
+    },
+    {
+     "k": "c05 #1734",
+     "sec": "c_gh",
+     "v": "2025-03-13 m03-14 | [PERSON_NAME_0092]/level updates cappodocia // - All levels except those containing bombs have had their StartingStreak changed to 1 - The amount of coins in levels with DominoChest has been changed t"
+    },
+    {
+     "k": "c05 #1742",
+     "sec": "c_gh",
+     "v": "2025-03-15 m03-15 | [PERSON_NAME_0029]/streak rush // Streak fever Event -Unlocked after Ch 1 Lvl 2 ( To be changed after test) "
+    },
+    {
+     "k": "c05 #1743",
+     "sec": "c_gh",
+     "v": "2025-03-15 m03-17 | [PERSON_NAME_0029]/streak rush test2 // - Fix on icon display for: - Streak Fever Chest Tooltip. - Streak Fever Reward Screen. - Fix on Quit Screen shows \"You will lose\" 0 streak fever tokens and t"
+    },
+    {
+     "k": "c05 #1744",
+     "sec": "c_gh",
+     "v": "2025-03-18 m03-18 | Economy Changes // - Updated Start2WilTilesPackCost and Start3TilesPackCost - Updated First time completion coins - Reduced Tokens Earned for Sophie, Julius, Lexi 4-streak coins"
+    },
+    {
+     "k": "c05 #1752",
+     "sec": "c_gh",
+     "v": "2025-03-24 m03-25 | [PERSON_NAME_0029]/cappadocia // Fix bug that was triggering animation when event hasn't started Fix text display on PopUp and Main Streak fever screen"
+    },
+    {
+     "k": "c05 #1753",
+     "sec": "c_gh",
+     "v": "2025-03-25 m03-28 | [PERSON_NAME_0029]/cappadocia // Fix Sophie's Favor doesn't reset to 0 after killing the app Added Generic Live-Ops Icon Highlight Animation when obtaining event tokens Fix Streak Fever toolt"
+    },
+    {
+     "k": "c05 #1757",
+     "sec": "c_gh",
+     "v": "2025-03-29 m04-01 | Bot balancing // Bot adjusted puzzles based on target win rates. Setup bot so it can play with same configuration as players (win streak, boosts, etc)."
+    },
+    {
+     "k": "c05 #1762",
+     "sec": "c_gh",
+     "v": "2025-04-01 m04-01 | Update Sophie Streak6 // I updated Sophie's 6th streak according to the changes made - We now give +1 tile instead of +2 tile in streak 6 - At level 40 we give +2 tile instead of +3 t"
+    },
+    {
+     "k": "c05 #1767",
+     "sec": "c_gh",
+     "v": "2025-04-02 m04-02 | Move Nates win streak to Addressables // "
+    },
+    {
+     "k": "c05 #1769",
+     "sec": "c_gh",
+     "v": "2025-04-03 m04-04 | Move events and tutorial // Change Tutorial - First Rate-us Pop-up -\u003e 2-7 Daily Login -\u003e 2-6 Axe Arena -\u003e 2-10 Streak Fever -\u003e 3-11 Collect\u0026Win -\u003e 2-13 Nate's treasure -\u003e 2-16 "
+    },
+    {
+     "k": "c05 #1770",
+     "sec": "c_gh",
+     "v": "2025-04-04 m04-09 | Samuel/eng 2241 tooltip issues // [ -Fix tooltips not disappearing on click (Leaderboard/AxeArena/StreakFever).](https://linear.app/harmonygames-games/issue/ENG-2241/tooltip-issues) Tested on"
+    },
+    {
+     "k": "c05 #1773",
+     "sec": "c_gh",
+     "v": "2025-04-07 m04-08 | ENG-1866: Pre cache the VFXs that is introduced for the first time in levels // - Updated character controller to pre-load streak vfx - Created GameVFXController to pre-load level complete and other b"
+    },
+    {
+     "k": "c05 #1778",
+     "sec": "c_gh",
+     "v": "2025-04-09 m04-10 | Fix issue of sophie's favor win streak being lost when force quit // Also cleaned up player prefs."
+    },
+    {
+     "k": "c05 #1779",
+     "sec": "c_gh",
+     "v": "2025-04-10 m04-10 | Samuel/eng 2267 grand prize // - Update Reward images on NatesWinStreak."
+    },
+    {
+     "k": "c05 #1793",
+     "sec": "c_gh",
+     "v": "2025-04-17 m04-21 | [PERSON_NAME_0050]/upgrade tutorial fix // -changed character upgrade tutorial to any click but the same flow. -enabled i2loc scripts on streak fever prefabs for translation issue. "
+    },
+    {
+     "k": "c05 #18",
+     "sec": "c_gh",
+     "v": "2023-05-19 m05-19 | HAR-89 // * Rework Bar to make it component and work indepently of everything. * Rework Streak as Bar and animate increase and resets"
+    },
+    {
+     "k": "c05 #1814",
+     "sec": "c_gh",
+     "v": "2025-04-28 m04-28 | Fix event Issued // Update text when timer ended for Streak Fever and First Try Event. Allow claim reward when First Try Event finishes."
+    },
+    {
+     "k": "c05 #1821",
+     "sec": "c_gh",
+     "v": "2025-04-29 m04-29 | [PERSON_NAME_0029]/fix event issues // Fix When First Try Event is expired, it still shows the icon with start label but clicking on doesn't do anything. Fix After Streak Fever is expired, it still "
+    }
+   ]

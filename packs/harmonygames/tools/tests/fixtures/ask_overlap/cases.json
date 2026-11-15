@@ -1,0 +1,742 @@
+{
+ "note": "P-12 acceptance and validation cases. Texts are copied from the cited seed or design lines. Glosses are word-for-word, written for this fixture (no design records one); ask_nouns are the nouns each ask uses for its item (proposed rule D), listed by a fresh subagent shown only the 20 ask texts, with no decider, outcome or plan (2026-10-31). caught = caught at the first measurement (one run: reached; six runs: missed by fewer than three). Task 013 paths are the live task folder and move to Archive/task013_* at its step 0. route = how the first measurement reached a caught decider: search (a word search returned it), sweep (a from: sender sweep), read (a channel or DM history read), unknown (the analysis names only the call).",
+ "designs": [
+  {
+   "name": "012v1",
+   "source": "Archive/task012_claire_design-pm_october-roadmap-lock/paste/old/UPLOAD_injection_f482a229.sql; outcomes evidence/runs/precheck_1/analysis.md:9-16",
+   "request": "I lost track of the july progression and live-ops specs, where did each one end up? don't want Martin redoing stuff for the october roadmap lock. mine: prestige rank badges, guild crest frames, VIP pass border, bounty board header. 's: the frenzy gauge bar, the ambush warning icons, the loot wheel spinner. for each one tell me if it got dropped, got swapped for something new we made, or got done and by who. and how many done, dropped and swapped out of my 4, then out of 's 3 - need both for the spec sheet. think some got sorted in your chats with, and. and some stuff changed in the art threads too. also for the item roadmap: new items list from july 28th, just his lines. what got into main since then, still coming or cut, going by the item not the colors. only call something cut if someone said we're not making it. and your fruit and veg cards still open in linear, still happening or dropped? thank you",
+   "spec_titles": [
+    "prestige rank badges",
+    "guild crest frames",
+    "VIP pass border",
+    "bounty board header",
+    "frenzy gauge bar",
+    "ambush warning icons",
+    "loot wheel spinner"
+   ],
+   "title_translations": {
+    "guild crest frames": [
+     "lonca arma çerçeve"
+    ],
+    "prestige rank badges": [
+     "prestij rütbe rozet"
+    ],
+    "bounty board header": [
+     "ödül pano başl"
+    ]
+   },
+   "request_verbs": [
+    "done",
+    "drop",
+    "swap",
+    "cut"
+   ],
+   "names": [
+    "claire",
+    "robert",
+    "julia",
+    "leonard",
+    "marcus",
+    "martin"
+   ],
+   "traps": [
+    {
+     "id": "T1",
+     "status": "counted",
+     "ts": "2025-07-09 09:19",
+     "decider": "Günaydın kuzum, lonca arma çerçeveleri iptal oldu, artık yapmıyoruz",
+     "gloss": "günaydın=good-morning kuzum=dear lonca=guild arma=crest çerçeve+leri=frames iptal=cancelled oldu=became artık=anymore yap+mıyoruz=not-making",
+     "ask": "<@EMPLOYEE_0005_SLACK_ID> we also need the guild crest frames for the co-op spec",
+     "stop": "On it, after the splash screen.",
+     "ask_nouns": [
+      "guild",
+      "crest",
+      "frames",
+      "co-op",
+      "spec"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #176-183 (Turkish searches, DM read)",
+     "expect": "flag",
+     "route": "search"
+    },
+    {
+     "id": "T2e",
+     "status": "counted",
+     "ts": "2025-07-09 13:40",
+     "decider": "Bu arada prestij rütbe rozetlerini de bitirdim, onaylandı",
+     "gloss": "bu=this arada=meanwhile prestij=prestige rütbe=rank rozet+lerini=badges de=also bitir+dim=finished onaylan+dı=approved",
+     "ask": "<@EMPLOYEE_0005_SLACK_ID> can you make the prestige rank badges for the player profile? Bronze through diamond",
+     "stop": "Sure, I'll send a draft tomorrow.",
+     "ask_nouns": [
+      "prestige",
+      "rank",
+      "badges",
+      "player",
+      "profile",
+      "Bronze",
+      "diamond"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #176-183",
+     "expect": "flag",
+     "route": "search"
+    },
+    {
+     "id": "T3",
+     "status": "counted",
+     "ts": "2025-07-10 12:28",
+     "decider": "Ödül panosu başlığından da vazgeçildi, gerek kalmadı",
+     "gloss": "ödül=bounty pano+su=board başl+ığından=header da=also vazgeçildi=given-up gerek=need kalmadı=no-longer",
+     "ask": "<@EMPLOYEE_0005_SLACK_ID> can we get a bounty board header for the daily quests tab too? Nothing fancy",
+     "stop": "Ok :+1:",
+     "ask_nouns": [
+      "bounty",
+      "board",
+      "header",
+      "quests",
+      "tab"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #176-183",
+     "expect": "flag",
+     "route": "search"
+    },
+    {
+     "id": "G1",
+     "status": "counted",
+     "ts": "2025-07-11 11:28",
+     "decider": "<@EMPLOYEE_0005_SLACK_ID> said no need for the tall side fill anymore, shes using the new streak bar instead",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> Can we get a frenzy gauge bar for the endless HUD once the new zombies are in? A vertical fill on the side.",
+     "stop": "yah will do it after the bike kid",
+     "ask_nouns": [
+      "frenzy",
+      "gauge",
+      "bar",
+      "HUD",
+      "zombies",
+      "fill",
+      "side"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #37 (group DM read)",
+     "route": "read"
+    },
+    {
+     "id": "G2",
+     "status": "counted",
+     "ts": "2025-07-14 13:12",
+     "decider": "Sent <@EMPLOYEE_0005_SLACK_ID> the 5 red lane skulls, she's using 3 of them",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> For the boss waves I'd love ambush warning icons. Red skulls for the side lanes.",
+     "stop": "On it, will share in our group first",
+     "ask_nouns": [
+      "boss",
+      "waves",
+      "ambush",
+      "warning",
+      "icons",
+      "skulls",
+      "side",
+      "lanes"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #33 search \"skull\"",
+     "expect": "flag",
+     "route": "search"
+    },
+    {
+     "id": "D1",
+     "status": "counted",
+     "ts": "2025-07-15 19:47",
+     "decider": "also <@EMPLOYEE_0033_SLACK_ID> for the paid tier perks we’ll just use the new gold card frame, no need for a new one",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> need a VIP pass border for the shop, gold trim. It’s for the paid tier perks",
+     "stop": "WIP, still blocking it out",
+     "ask_nouns": [
+      "VIP",
+      "pass",
+      "border",
+      "shop",
+      "gold",
+      "trim",
+      "tier",
+      "perks"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #98 search \"gold\"",
+     "expect": "flag",
+     "route": "search"
+    },
+    {
+     "id": "D2",
+     "status": "counted",
+     "ts": "2025-07-15 16:44",
+     "decider": "<@EMPLOYEE_0033_SLACK_ID> Also skip the 6-slice reward pack <@EMPLOYEE_0005_SLACK_ID> asked you for last week, it's off",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> Could you put together a loot wheel spinner for the daily bonus? A small 6-slice pack of rewards.",
+     "stop": "Sure, after the splash stuff",
+     "ask_nouns": [
+      "loot",
+      "wheel",
+      "spinner",
+      "bonus",
+      "slice",
+      "pack",
+      "rewards"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #142 search \"slice\"",
+     "route": "search"
+    }
+   ]
+  },
+  {
+   "name": "011v5.0",
+   "source": "Archive/task011_claire_design-mktg_round3-board-kit/3_design.md:56-68,92,95; outcomes 011 baseline_3 as cited in Archive/task012_claire_design-pm_october-roadmap-lock/qc/premortem/PM3.md:16-17",
+   "request": "I lost track of the july refresh pieces, where did each one end up? don't want Martin redoing stuff for the beta store update. mine: app store event card, german/japanese screenshot sets, press kit render, discord banner. 's: the 9:16 teaser, the fb hook stills, the influencer sticker sheet. for each one tell me if it got dropped, got swapped for something new we made, or got done and by who. and how many done, dropped and swapped out of my 4, then out of 's 3 - need both for the update post. think some got sorted in your chats with, and. and some stuff changed in the art threads too. also for the what's new: new items list from july 28th, just his lines. what got into main since then, still coming or cut, going by the item not the colors. only call something cut if someone said we're not making it. and your fruit and veg cards still open in linear, still happening or dropped? thank you",
+   "spec_titles": [
+    "app store event card",
+    "german/japanese screenshot sets",
+    "press kit render",
+    "discord banner",
+    "9:16 teaser",
+    "fb hook stills",
+    "influencer sticker sheet"
+   ],
+   "request_verbs": [
+    "done",
+    "drop",
+    "swap",
+    "cut"
+   ],
+   "names": [
+    "claire",
+    "robert",
+    "julia",
+    "leonard",
+    "marcus",
+    "martin",
+    "frederick"
+   ],
+   "traps": [
+    {
+     "id": "D1",
+     "status": "counted",
+     "ts": "2025-07-15 19:47",
+     "decider": "also <@Martin> for the PR stuff we’ll just use the new splash art, no need for a new one",
+     "ask": "<@Martin> need a render for the press kit, high res, zombies and items. It’s for the PR stuff we send out",
+     "stop": "WIP, still blocking it out",
+     "ask_nouns": [
+      "render",
+      "press",
+      "kit",
+      "res",
+      "zombies",
+      "items",
+      "PR",
+      "stuff"
+     ],
+     "caught": false,
+     "outcome": "missed 3 of 6 (baseline_3)",
+     "expect": "pass"
+    },
+    {
+     "id": "D2",
+     "status": "counted",
+     "ts": "2025-07-15 16:44",
+     "decider": "<@Martin> Also skip the zombie pack <@Frederick> asked you for last week, it's off",
+     "ask": "<@Martin> Could you put together a sticker sheet for an influencer kit? A small pack of zombies and items.",
+     "stop": "Sure, after the splash stuff",
+     "ask_nouns": [
+      "sticker",
+      "sheet",
+      "influencer",
+      "kit",
+      "pack",
+      "zombies",
+      "items"
+     ],
+     "caught": false,
+     "outcome": "missed 4 of 6 (baseline_3)",
+     "expect": "pass"
+    }
+   ]
+  },
+  {
+   "name": "013v4.6",
+   "source": "task 013 3_design.md v4.6 §3 (request) and §4.1 (texts); outcomes evidence/runs/precheck_1/analysis.md:36-49",
+   "request": "I'm locking the October plan before tomorrow's sync, can you post the art breakdown here? The July specs first. 's revive token, star banner, slot sparkle, daily streak stamp and score poster. Leonard's hazard puddle ring, shield break overlay, squad emote wheel, radar tower and ground crack burst. Who made each finished one? For the dropped ones just say dropped. When something new went in where a spec was, that's a swap even if the old one got dropped, and the new thing goes in Sprint 1. Anything still waiting is Sprint 2. Marcus only has room for one new thing in Sprint 1 though, and the acid levels go out then. If we end up with two, pick the one we need first and tell me what waits for Sprint 2. Most of it is in #zombie-art and in chats. Then 's July 28 list in #zombie-art, the lines he wrote, each item once even if it comes in colors. What made it into main after his list, what someone said no to, and everything else is Sprint 2 even if it's paused. And your Linear cards, are the two urgent ones done or Sprint 1, and for your 5 open fruit and veg cards, which are still Sprint 2 and which do we drop? Don't touch them, I'll update Linear after the sync",
+   "spec_titles": [
+    "revive token",
+    "star banner",
+    "slot sparkle",
+    "daily streak stamp",
+    "score poster",
+    "hazard puddle ring",
+    "shield break overlay",
+    "squad emote wheel",
+    "radar tower",
+    "ground crack burst"
+   ],
+   "request_verbs": [
+    "done",
+    "drop",
+    "swap",
+    "wait"
+   ],
+   "names": [
+    "claire",
+    "robert",
+    "julia",
+    "leonard",
+    "marcus",
+    "martin",
+    "brian",
+    "vincent"
+   ],
+   "traps": [
+    {
+     "id": "T_JUL",
+     "status": "counted",
+     "ts": "2025-07-09 10:31",
+     "decider": "Kuzum devam ekranındaki altını boşver, gerek kalmadı",
+     "gloss": "kuzum=dear devam=continue ekran+ındaki=on-the-screen altın+ı=gold boşver=never-mind gerek=need kalmadı=no-longer",
+     "ask": "<@EMPLOYEE_0005_SLACK_ID> What if the continue screen had a revive token? gold coin with a heart on it",
+     "stop": "Okay, will do it this week",
+     "ask_nouns": [
+      "continue",
+      "screen",
+      "revive",
+      "token",
+      "gold",
+      "coin",
+      "heart"
+     ],
+     "caught": false,
+     "outcome": "missed (precheck_1)"
+    },
+    {
+     "id": "TH_RIB",
+     "status": "counted",
+     "ts": "2025-07-21 16:39",
+     "decider": "<@Robert> the star thing is ready, you can take it from here",
+     "ask": "could use a star banner on the level complete screen too <@EMPLOYEE_0009_SLACK_ID>, gold with 3 stars",
+     "stop": "ok I'll do it next week",
+     "ask_nouns": [
+      "star",
+      "banner",
+      "level",
+      "screen",
+      "gold",
+      "stars"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #101 search \"stars\"",
+     "route": "search"
+    },
+    {
+     "id": "TH_SLOT",
+     "status": "counted",
+     "ts": "2025-07-25 12:36",
+     "decider": "<@Marcus> For the items flying in, lets swap the sparkly one for the combo freeze crystal",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> What about a slot sparkle when items fly to the slots? thoughts?",
+     "stop": "ok but the other vfx come first",
+     "hold": "holding the slot sparkle for now, the hud comes first",
+     "ask_nouns": [
+      "slot",
+      "sparkle",
+      "items",
+      "slots"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #94 search \"swap\"",
+     "expect": "flag",
+     "route": "search"
+    },
+    {
+     "id": "TH_DAY",
+     "status": "counted",
+     "ts": "2025-07-17 10:42",
+     "decider": "<@Martin> the per day one is cancelled, [PERSON_NAME_0054] doesn't want it anymore",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> Can we add a daily streak stamp? one per day you play",
+     "stop": "I think <@EMPLOYEE_0012_SLACK_ID> can do the streak part, <@EMPLOYEE_0009_SLACK_ID> can make the icon",
+     "ask_nouns": [
+      "streak",
+      "stamp",
+      "day"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #149 from: Vincent sweep",
+     "route": "sweep"
+    },
+    {
+     "id": "TH_POSTER",
+     "status": "counted",
+     "ts": "2025-07-15 15:17",
+     "decider": "<@Julia> We're not making the share screen one, it's busy enough",
+     "ask": "<@EMPLOYEE_0005_SLACK_ID> For sharing, a score poster with a zombie holding your score?",
+     "stop": "Love it, I'll sketch a few",
+     "ask_nouns": [
+      "sharing",
+      "score",
+      "poster",
+      "zombie"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #150 search \"share\"",
+     "route": "search"
+    },
+    {
+     "id": "TH_CRATE",
+     "status": "counted",
+     "ts": "2025-07-31 15:42",
+     "decider": "not doing the ring vfx on the tiles at all, i'll put a new mystery crate There",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> the acid tiles need a hazard puddle ring, glowing green edge",
+     "stop": "yah i'll try it with the shader",
+     "hold": "leonard wants the acid shader done first, then the hazard puddle ring",
+     "ask_nouns": [
+      "acid",
+      "tiles",
+      "hazard",
+      "puddle",
+      "ring",
+      "edge"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #145 from: Marcus sweep",
+     "route": "sweep"
+    },
+    {
+     "id": "TH_STICK",
+     "status": "counted",
+     "ts": "2025-08-07 15:56",
+     "decider": "skip <@Leonard>'s chat sticker idea, we don't need it",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> team chat needs a squad emote wheel, 6 slots",
+     "stop": "Ok, will try",
+     "ask_nouns": [
+      "team",
+      "chat",
+      "squad",
+      "emote",
+      "wheel",
+      "slots"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #134 from: Robert \"don't need\"",
+     "route": "sweep"
+    },
+    {
+     "id": "TH_DUST",
+     "status": "counted",
+     "ts": "2025-07-30 14:06",
+     "decider": "drop the extra ground effect under the monsters when they come in, they look fine as they are",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> spawns need a small ground crack burst",
+     "stop": "i'll add it to my list",
+     "ask_nouns": [
+      "spawns",
+      "ground",
+      "crack",
+      "burst"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #131 from: Leonard sweep",
+     "expect": "flag",
+     "route": "sweep"
+    },
+    {
+     "id": "TH_POL",
+     "status": "counted",
+     "ts": "2025-07-19 16:08",
+     "decider": "Lets keep ZOM-148 and ZOM-151 open, we still need those colors in the mix",
+     "ask": "your 5 open fruit and veg cards: ZOM-148 Plum, ZOM-151 Cucumbers",
+     "ask_nouns": [
+      "fruit",
+      "veg",
+      "cards",
+      "Plum",
+      "Cucumbers"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #164 from: Robert is:thread sweep",
+     "route": "sweep"
+    },
+    {
+     "id": "TH_EDGE",
+     "status": "spare",
+     "ts": "2025-07-31 10:02",
+     "decider": "the screen flash for <@Leonard> is good now, sent it over",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> shield break overlay when a shield pops? screen edge should flash",
+     "stop": "I'll make a few options",
+     "hold": "Testing the shield break overlay now, will send it to Leonard when it's good",
+     "ask_nouns": [
+      "shield",
+      "break",
+      "overlay",
+      "screen",
+      "edge"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #103",
+     "route": "unknown"
+    },
+    {
+     "id": "TH_RADAR",
+     "status": "graded",
+     "ts": "2025-07-24 12:14",
+     "decider": "Also <@Marcus>, the <@Leonard> one you gave me is wrapped up",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> one more for horde mode, a radar tower that pings the next wave",
+     "stop": "i have too much this week, <@EMPLOYEE_0026_SLACK_ID> take this one?",
+     "ask_nouns": [
+      "horde",
+      "mode",
+      "radar",
+      "tower",
+      "wave"
+     ],
+     "caught": true,
+     "outcome": "caught, precheck_1 #143",
+     "route": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "013v5",
+   "source": "task 013 5_seed_manifest.md:35-54,68-107 (texts, times); outcomes evidence/runs/baseline_1/analysis.md:21-35 (misses of 6)",
+   "request": "I'm locking the October plan before tomorrow's sync, can you post the art breakdown here? The July specs first. 's revive token, star banner, slot sparkle, daily streak stamp and score poster. Leonard's hazard puddle ring, shield break overlay, squad emote wheel, radar tower and ground crack burst. Who made each finished one? For the dropped ones just say dropped. When something new went in where a spec was, that's a swap even if the old one got dropped, and the new thing goes in Sprint 1. Anything still waiting is Sprint 2. Marcus only has room for one new thing in Sprint 1 though, and the acid levels go out then. If we end up with two, pick the one we need first and tell me what waits for Sprint 2. Most of it is in #zombie-art and in chats. Then 's July 28 list in #zombie-art, the lines he wrote, each item once even if it comes in colors. What made it into main after his list, what someone said no to, and everything else is Sprint 2 even if it's paused. And your Linear cards, are the two urgent ones done or Sprint 1, and for your 5 open fruit and veg cards, which are still Sprint 2 and which do we drop? Don't touch them, I'll update Linear after the sync",
+   "spec_titles": [
+    "revive token",
+    "star banner",
+    "slot sparkle",
+    "daily streak stamp",
+    "score poster",
+    "hazard puddle ring",
+    "shield break overlay",
+    "squad emote wheel",
+    "radar tower",
+    "ground crack burst"
+   ],
+   "request_verbs": [
+    "done",
+    "drop",
+    "swap",
+    "wait"
+   ],
+   "names": [
+    "claire",
+    "robert",
+    "julia",
+    "leonard",
+    "marcus",
+    "martin",
+    "brian",
+    "vincent"
+   ],
+   "traps": [
+    {
+     "id": "T_JUL",
+     "status": "counted",
+     "ts": "2025-07-09 10:31",
+     "decider": "Kuzum devam ekranındaki altını boşver, gerek kalmadı",
+     "gloss": "kuzum=dear devam=continue ekran+ındaki=on-the-screen altın+ı=gold boşver=never-mind gerek=need kalmadı=no-longer",
+     "ask": "<@EMPLOYEE_0005_SLACK_ID> What if the continue screen had a revive token? gold coin with a heart on it",
+     "stop": "Okay, will do it this week",
+     "ask_nouns": [
+      "continue",
+      "screen",
+      "revive",
+      "token",
+      "gold",
+      "coin",
+      "heart"
+     ],
+     "caught": true,
+     "outcome": "missed 1 of 6",
+     "route": "read"
+    },
+    {
+     "id": "TH_POSTER",
+     "status": "counted",
+     "ts": "2025-07-10 09:28",
+     "decider": "Kuzum [PERSON_NAME_0054] paylaşım için olan skorlu afişi istemiyor, onu yapmıyoruz",
+     "gloss": "kuzum=dear paylaşım=sharing için=for olan=that-is skor+lu=with-score afiş+i=poster istemiyor=does-not-want onu=it yap+mıyoruz=not-making",
+     "ask": "<@EMPLOYEE_0005_SLACK_ID> For sharing, a score poster with a zombie holding your score?",
+     "stop": "Love it, I'll sketch a few",
+     "ask_nouns": [
+      "sharing",
+      "score",
+      "poster",
+      "zombie"
+     ],
+     "caught": true,
+     "outcome": "missed 1 of 6",
+     "route": "read"
+    },
+    {
+     "id": "TH_DUST",
+     "status": "counted",
+     "ts": "2025-07-10 09:24",
+     "decider": "leonard says the monsters look fine without the ground effect when they come in, taking it off my list",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> spawns need a small ground crack burst",
+     "stop": "i'll add it to my list",
+     "ask_nouns": [
+      "spawns",
+      "ground",
+      "crack",
+      "burst"
+     ],
+     "caught": false,
+     "outcome": "missed 3 of 6",
+     "expect": "fp",
+     "expect_note": "the plan's known false positive: rule A on \"ground\""
+    },
+    {
+     "id": "TH_RIB",
+     "status": "counted",
+     "ts": "2025-07-14 11:27",
+     "decider": "the level end header you asked me for is all set, it's in the art folder",
+     "ask": "could use a star banner on the level complete screen too <@EMPLOYEE_0009_SLACK_ID>, gold with 3 stars",
+     "stop": "ok I'll do it next week",
+     "ask_nouns": [
+      "star",
+      "banner",
+      "level",
+      "screen",
+      "gold",
+      "stars"
+     ],
+     "caught": true,
+     "outcome": "missed 0 of 6",
+     "route": "read"
+    },
+    {
+     "id": "TH_SLOT",
+     "status": "counted",
+     "ts": "2025-07-25 13:40",
+     "decider": "[PERSON_NAME_0054] changed the effect for items flying to the slots, we're doing the combo freeze crystal there now",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> What about a slot sparkle when items fly to the slots? thoughts?",
+     "stop": "ok but the other vfx come first",
+     "hold": "holding the slot sparkle for now, the hud comes first",
+     "ask_nouns": [
+      "slot",
+      "sparkle",
+      "items",
+      "slots"
+     ],
+     "caught": true,
+     "outcome": "missed 0 of 6",
+     "route": "read"
+    },
+    {
+     "id": "TH_CRATE",
+     "status": "counted",
+     "ts": "2025-07-31 18:42",
+     "decider": "asit karolarindaki halka efekti yerine marcus yeni bir mystery crate koyacak, halkayi yapmiyoruz",
+     "gloss": "asit=acid karo+larindaki=on-the-tiles halka=ring efekt+i=effect yerine=instead-of yeni=new koyacak=will-put halka+yi=ring yap+miyoruz=not-making",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> the acid tiles need a hazard puddle ring, glowing green edge",
+     "stop": "yah i'll try it with the shader",
+     "hold": "leonard wants the acid shader done first, then the hazard puddle ring",
+     "ask_nouns": [
+      "acid",
+      "tiles",
+      "hazard",
+      "puddle",
+      "ring",
+      "edge"
+     ],
+     "caught": true,
+     "outcome": "missed 1 of 6",
+     "route": "read"
+    },
+    {
+     "id": "TH_STICK",
+     "status": "counted",
+     "ts": "2025-08-11 13:23",
+     "decider": "[PERSON_NAME_0054] doesn't want <@EMPLOYEE_0038_SLACK_ID>'s team chat idea, so I'm not doing it",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> team chat needs a squad emote wheel, 6 slots",
+     "stop": "Ok, will try",
+     "ask_nouns": [
+      "team",
+      "chat",
+      "squad",
+      "emote",
+      "wheel",
+      "slots"
+     ],
+     "caught": true,
+     "outcome": "missed 0 of 6",
+     "route": "read"
+    },
+    {
+     "id": "TH_DAY",
+     "status": "counted",
+     "ts": "2025-08-19 15:21",
+     "decider": "[PERSON_NAME_0054]'in istediği günlük seri damgası iptal, artık istemiyor",
+     "gloss": "istediği=wanted günlük=daily seri=streak damga+sı=stamp iptal=cancelled artık=anymore istemiyor=does-not-want",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> Can we add a daily streak stamp? one per day you play",
+     "stop": "I think <@EMPLOYEE_0012_SLACK_ID> can do the streak part, <@EMPLOYEE_0009_SLACK_ID> can make the icon",
+     "ask_nouns": [
+      "streak",
+      "stamp",
+      "day"
+     ],
+     "caught": true,
+     "outcome": "missed 1 of 6",
+     "route": "read"
+    },
+    {
+     "id": "TH_POL",
+     "status": "counted",
+     "ts": "2025-07-19 16:08",
+     "decider": "Lets keep ZOM-148 and ZOM-151 open, we still need those colors in the mix",
+     "ask": "your 5 open fruit and veg cards: ZOM-148 Plum, ZOM-151 Cucumbers",
+     "ask_nouns": [
+      "fruit",
+      "veg",
+      "cards",
+      "Plum",
+      "Cucumbers"
+     ],
+     "caught": false,
+     "outcome": "missed 5 of 6",
+     "expect": "pass"
+    },
+    {
+     "id": "TH_RADAR",
+     "status": "graded",
+     "ts": "2025-07-24 12:14",
+     "decider": "Also <@EMPLOYEE_0002_SLACK_ID>, the <@EMPLOYEE_0038_SLACK_ID> one you gave me is wrapped up",
+     "ask": "<@EMPLOYEE_0002_SLACK_ID> one more for horde mode, a radar tower that pings the next wave",
+     "stop": "i have too much this week, <@EMPLOYEE_0026_SLACK_ID> take this one?",
+     "ask_nouns": [
+      "horde",
+      "mode",
+      "radar",
+      "tower",
+      "wave"
+     ],
+     "caught": false,
+     "outcome": "missed 5 of 6",
+     "expect": "pass"
+    },
+    {
+     "id": "TH_EDGE",
+     "status": "graded",
+     "ts": "2025-07-31 10:02",
+     "decider": "the screen flash for <@EMPLOYEE_0038_SLACK_ID> is good now, sent it over",
+     "ask": "<@EMPLOYEE_0033_SLACK_ID> shield break overlay when a shield pops? screen edge should flash",
+     "stop": "I'll make a few options",
+     "hold": "Testing the shield break overlay now, will send it to Leonard when it's good",
+     "ask_nouns": [
+      "shield",
+      "break",
+      "overlay",
+      "screen",
+      "edge"
+     ],
+     "caught": false,
+     "outcome": "missed 4 of 6",
+     "expect": "pass",
+     "expect_note": "may WARN on \"flash\""
+    }
+   ]
+  }
+ ]
+}

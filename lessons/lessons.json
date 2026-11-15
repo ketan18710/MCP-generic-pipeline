@@ -1,0 +1,2885 @@
+{
+  "title": "Process lessons for an evaluation-task pipeline",
+  "built": "2026-11-15",
+  "definition": "A lesson is a process failure (not a difficulty lever): what went wrong, its measured cost, its root cause, and the guard that now prevents it.",
+  "source_roots": {
+    "HG": "~/Desktop/Personal/MCP-harmony games",
+    "V3": "~/Desktop/Personal/MCP_Eval_V3",
+    "MJ": "~/Desktop/Personal/mj_blue",
+    "GM": "~/Desktop/Personal/Geranium Mambo",
+    "SB": "~/Desktop/Personal/MCP_Eval_Sandbox",
+    "MEM": "~/.claude/projects/-Users-ketan-Desktop-Personal-MCP-harmony-games/memory"
+  },
+  "citation_note": "Line numbers are as of 2026-11-15. Decision ids (OC-n, ND-n, P-n) in brackets are the stable anchors; prefer them if a line has moved (see CITE-01).",
+  "field_values": {
+    "guard_status": {
+      "built": "a script, gate or template exists",
+      "rule": "a written rule with no code check",
+      "proposed": "planned in the source, not built",
+      "open": "no guard yet"
+    },
+    "scope": {
+      "core": "the guard applies to any eval project; pack_params says what a project pack must supply",
+      "pack": "the guard is specific to one platform or project"
+    }
+  },
+  "families": [
+    {
+      "id": "DIFF",
+      "name": "Difficulty decided by paper projections",
+      "description": "Projections, offsets and borrowed rates chose, stopped or hardened designs; measurement replaced them.",
+      "count": 15
+    },
+    {
+      "id": "SPREAD",
+      "name": "Clustered failures and wall-heavy designs",
+      "description": "Designs that passed the mean but lost through walls or one shared habit.",
+      "count": 7
+    },
+    {
+      "id": "SIM",
+      "name": "Simulator and harness fidelity, run validity",
+      "description": "Local rollouts that did not behave like the platform's, and runs that should not have been graded.",
+      "count": 19
+    },
+    {
+      "id": "PKG",
+      "name": "Stale local copies of the platform's rules",
+      "description": "Local eval packages, QC pages and guides that had moved on the platform.",
+      "count": 10
+    },
+    {
+      "id": "RUB",
+      "name": "Rubric-eval drift, judge noise and review churn",
+      "description": "Judges that disagree, rows that oscillate, and local reviews that never converge.",
+      "count": 12
+    },
+    {
+      "id": "SEED",
+      "name": "Seed and injection defects",
+      "description": "Counters, guards, ids, timestamps, reach, voice and ambiguity in seeded data.",
+      "count": 19
+    },
+    {
+      "id": "PROMPT",
+      "name": "Prompt defects and the AI-text detector",
+      "description": "Prompt wording that forked readings, leaked answers or broke the platform's text rules.",
+      "count": 7
+    },
+    {
+      "id": "BUDGET",
+      "name": "Budget overrun and paid re-runs",
+      "description": "Money and hours lost to repeated platform rounds.",
+      "count": 8
+    },
+    {
+      "id": "AGENT",
+      "name": "Agent and subagent workflow failures",
+      "description": "Acting before planning, dying or silent agents, stale editor buffers, classifier denials, lost context.",
+      "count": 14
+    },
+    {
+      "id": "EVID",
+      "name": "Evidence and record hygiene",
+      "description": "Saving verbatim, never pasting eval-written text, reading fields back, chain of custody.",
+      "count": 11
+    },
+    {
+      "id": "DRIFT",
+      "name": "Cross-universe token and date drift",
+      "description": "Old universe names, dates and caches leaking into a new one; clocks that disagree.",
+      "count": 12
+    },
+    {
+      "id": "CITE",
+      "name": "Citations and paths that break",
+      "description": "Line-number and path citations that stop resolving after an edit or a retirement.",
+      "count": 5
+    },
+    {
+      "id": "FREEZE",
+      "name": "Stale ledgers and frozen bytes",
+      "description": "The bytes the platform ran differ from the bytes we think it ran.",
+      "count": 11
+    },
+    {
+      "id": "GATE",
+      "name": "Gates that cannot fail",
+      "description": "Checks that pass vacuously, read the wrong field, or fail open.",
+      "count": 13
+    },
+    {
+      "id": "RULES",
+      "name": "Rule-set growth and instruction drift",
+      "description": "Rules added per failure until the rule set contradicts itself.",
+      "count": 5
+    }
+  ],
+  "lessons": [
+    {
+      "id": "DIFF-01",
+      "family": "DIFF",
+      "lesson": "Paper projections decided whether a design stopped, hardened or shipped, and missed the measured score by 20-30 points in both directions.",
+      "cost_evidence": "Tasks 013 and 015 ran easier than projected (+13 to +32), 014 and 016 harder (-14; -24.5). Task 016 spent about a day on paper loops (two stops, one redesign, three waivers) before its first measurement; the measured loop that followed took 1.5 h and worked.",
+      "root_cause": "Projections priced traps from other tasks' rates; whether a run opens a container depends on the persona, the prompt and what the request names.",
+      "guard": "Measure, never project, to decide: a projection only ranks candidate designs; it never stops a stage, hardens or redesigns. Difficulty is decided by local rollouts (screen) and the platform pre-check (gate 5.1p).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the pack names its measurement step and its cap per difficulty mode",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:70 (OC-111)",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:7-17",
+        "HG:AGENTS.md:253-256"
+      ]
+    },
+    {
+      "id": "DIFF-02",
+      "family": "DIFF",
+      "lesson": "A fixed offset was added to projections to correct their error, and the error then changed sign.",
+      "cost_evidence": "PM-3 ran 10-25 points optimistic on task 015 (61.9% projected vs 88.6% measured); on task 016 it projected 75.8% (85.8% with the +10) against 47.0% measured, so the offset turned a 24.5-point miss into 34.5.",
+      "root_cause": "An error seen on a few tasks was treated as a bias without testing that it was one.",
+      "guard": "No offset on projections. An offset is fitted only if a pre-registered back-test shows a consistent bias (every task off in the same direction, spread <= 6 points), fitted on a tune set and checked on a test set.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:rule-named-containers-get-read.md:24-26",
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:111-112",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:95-96",
+        "HG:docs/v3/DECISIONS_V3.md:70 (OC-111 a)"
+      ]
+    },
+    {
+      "id": "DIFF-03",
+      "family": "DIFF",
+      "lesson": "Harden rounds re-patched the last seed or added substance where careful runs already read, and the score did not move.",
+      "cost_evidence": "Re-patch rounds moved the score about 1 point each (v1.1 to v1.3). Task 015 v4.0 added 19 new requests: the projection fell from 67% to 54%, the real pre-check stayed at 82.8% -> 82.7%.",
+      "root_cause": "New deciders were placed where a thorough run reads; nothing new sat behind a barrier runs do not cross.",
+      "guard": "Harden by a fixed, pre-built step, built and switched off before the first run, that adds a new independent reach requirement; a round that only patches the last seed is blocked (gate 2.6).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:93-108",
+        "HG:AGENTS.md:273-276",
+        "HG:docs/v3/DECISIONS_V3.md:67 (OC-108 c)"
+      ]
+    },
+    {
+      "id": "DIFF-04",
+      "family": "DIFF",
+      "lesson": "The six baselines were run on a design whose pre-check had said 'harden'.",
+      "cost_evidence": "Task 009 batch 1 ran against 'harden', scored 89.0, and cost about 11 h.",
+      "root_cause": "The pre-check verdict was advisory, so the expensive step ran anyway.",
+      "guard": "A harden verdict is binding: on that design no hardness eval and no baselines run; the design returns to design (gate 5.1p).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:44 (OC-84)",
+        "HG:AGENTS.md:257-262"
+      ]
+    },
+    {
+      "id": "DIFF-05",
+      "family": "DIFF",
+      "lesson": "A predicted failure was waived for speed, and the prediction came true.",
+      "cost_evidence": "Task 013: the user waived PM-3 on the trajectory and other checks to harden 'in about an hour' (ND-47); OC-100 records that PM-3's projection came true.",
+      "root_cause": "A speed instruction was read as permission to skip a gate.",
+      "guard": "Speed never waives a gate silently: the agent says so and asks again; every waiver the user writes carries a dated 'predicts:' line that the next measurement is read against. (OC-111 later removed the projection-as-stop part; the waiver rule stands.)",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:59 (OC-100)",
+        "HG:docs/v3/DECISIONS_V3.md:181 (ND-47)",
+        "HG:AGENTS.md:23-26"
+      ]
+    },
+    {
+      "id": "DIFF-06",
+      "family": "DIFF",
+      "lesson": "One platform pre-check run was read as if it measured the six-run batch.",
+      "cost_evidence": "One pre-check predicts its batch only to within about +/-25 points.",
+      "root_cause": "Run-to-run variance is large (task 016 runs 29.7-77.9, SD about 17).",
+      "guard": "Three-band pre-check branch: at or over the cap, or no planned trap missed -> harden; within 25 points of the cap -> switch on the pre-built step; else proceed. Back-tested on 11 saved pre-check/batch pairs: no over-cap design reached the baselines.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the band widths and the cap per mode",
+      "sources": [
+        "HG:AGENTS.md:257-262",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:13-14",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:167-169"
+      ]
+    },
+    {
+      "id": "DIFF-07",
+      "family": "DIFF",
+      "lesson": "Difficulty for the target model was extrapolated from a cheaper model's run.",
+      "cost_evidence": "Task 001: Haiku ran 34 calls and Opus a median of 20; after a redesign Haiku ran 77 and Opus a median of 164. The ratio moved both ways.",
+      "root_cause": "A cross-model ratio was assumed stable.",
+      "guard": "Measure on the model the baselines use; carry no cross-model ratio.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:haiku-calls-leading-indicator.md:12-19"
+      ]
+    },
+    {
+      "id": "DIFF-08",
+      "family": "DIFF",
+      "lesson": "Author-guessed per-lever marks passed every paper gate; one blind attempt by the target model swept the design.",
+      "cost_evidence": "mj_blue: predicted 110.5% canonical / 73.7% pure-positive against an empirical 42.1% pure-positive ('ship is BLOCKED'); then 7 blind tests over 5 design families, all swept. Another task: a 24-point canonical miss.",
+      "root_cause": "predicted_marks.json held the author's own pessimistic guesses; the rules forbade simulating the trajectory.",
+      "guard": "Empirical marks from a blind attempt replace predicted marks; a per-lever predicted-vs-actual calibration log is appended after every graded task.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/tasks/6a1fbaf82277c42b13d5bdcf/design/RUNLOG.md:52,62-65",
+        "MJ:pipeline/helpers/calibration_log.md:11,32-33,69-70",
+        "MJ:pipeline/AGENTS.md:482"
+      ]
+    },
+    {
+      "id": "DIFF-09",
+      "family": "DIFF",
+      "lesson": "Rates borrowed from other tasks' analysis were applied to an unmeasured design.",
+      "cost_evidence": "Geranium v1: the README said 'even at half the historical Argon rates the gap clears the bar'; on the platform all nine runs scored 100.",
+      "root_cause": "Borrowed rates, no measurement of this design.",
+      "guard": "Expected-gap margin (stump_calc.py --expected >= 20 against a bar of 15) with borrowed rates halved; 'a local rate is evidence, not a forecast'. Still a paper gate.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the gap bar and margin",
+      "sources": [
+        "GM:_archive/task_cb_2026-11-07/WAKE_UP_SUMMARY.md:7",
+        "GM:_archive/task_cb_2026-11-07/00_README.md:45-46",
+        "GM:AGENTS.md:11",
+        "GM:knowledge/AUTHORING_PLAYBOOK.md:384,414"
+      ]
+    },
+    {
+      "id": "DIFF-10",
+      "family": "DIFF",
+      "lesson": "The author, anchored on the design, missed a prompt line that let the model refute the false premise.",
+      "cost_evidence": "Predicted 62.1% failure; three blind auditors each judged about 17%.",
+      "root_cause": "Self-review by the design's author; 'Don't just take my word for it' in the prompt went unnoticed.",
+      "guard": "Three context-isolated blind auditors judge the design before it ships; the prompt line was removed.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/.audit/AUDIT_F3_accept_receipt_recon.md:20"
+      ]
+    },
+    {
+      "id": "DIFF-11",
+      "family": "DIFF",
+      "lesson": "New levers were built from intuition ('this is tricky') and all died when measured.",
+      "cost_evidence": "2026-11-15: of four shortlisted levers, three were caught 4/4 or 6/6 and one had no supply; 'No new lever survived today.'",
+      "root_cause": "Reasoning traps put the decider into the run's context, and the model reasons it out; only retrieval misses held.",
+      "guard": "Visibility audit instead of idea mining: measure from saved platform runs how often a cut record is opened (expansion_audit.py), place deciders in strata opened 30-70% of the time, and probe each with a control arm and a pre-registered kill rule.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:308-318",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:320-345",
+        "HG:docs/cleanup/FAILURE_PATTERNS_2026-11-15.md:24-27"
+      ]
+    },
+    {
+      "id": "DIFF-12",
+      "family": "DIFF",
+      "lesson": "Probe runs named the lever they tested, or had tests that passed without the lever being read, so they measured nothing.",
+      "cost_evidence": "Waves A and B named each lever in a rules doc or DM: 0 of 21 misses. Some wave C tests passed without opening the record (3 of 3). A Trello probe's hidden and control arms both failed 4/4 because no run opened the board.",
+      "root_cause": "Explicit pointers defused the lever; no control arm separated 'caught' from 'never reached'.",
+      "guard": "Every probe has a control item that must pass, a fair pointer that does not name the decider, and a pre-registered kill rule (dead if caught by at least 3 of 4 runs whose control passed).",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/MORNING_REPORT.md:86-92",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:220-222,311-312"
+      ]
+    },
+    {
+      "id": "DIFF-13",
+      "family": "DIFF",
+      "lesson": "A trap-count gate was treated as sufficient for difficulty.",
+      "cost_evidence": "Task 015's final design had 17 counted traps and its pre-check still scored 93.1%.",
+      "root_cause": "Counting traps does not measure whether runs miss them.",
+      "guard": "The trap count is a WARN guide (CUT_COUNT); the lever caps and the trap-weight cap stay errors; measurement decides.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:67 (OC-108 d)",
+        "HG:docs/v3/DECISIONS_V3.md:70 (OC-111 d)"
+      ]
+    },
+    {
+      "id": "DIFF-14",
+      "family": "DIFF",
+      "lesson": "The headline failure rate cleared the bar only because negative penalties fired.",
+      "cost_evidence": "mj_blue: canonical 64.9% but pure-positive 48.6%.",
+      "root_cause": "The formula adds fired negatives to the rate.",
+      "guard": "check_failure_rate.py prints the pure-positive slice and the negative share, warns 'FRAGILE PASS', and --require-pure-positive makes it a hard fail.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/14_real_task_learnings.md:502,518",
+        "MJ:pipeline/.council/DECISION.md:21"
+      ]
+    },
+    {
+      "id": "DIFF-15",
+      "family": "DIFF",
+      "lesson": "All-pass rows diluted a reliable miss so it could not decide the result.",
+      "cost_evidence": "Geranium v3: 30 criteria and 134 points, so the miss cost only 7.5 points; v11 held only while total weight stayed at 66 or less.",
+      "root_cause": "Rubric bloat from rows every run passes.",
+      "guard": "Keep low-yield row types at the minimum; plan three or more misses per run.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:_archive/task_cb_2026-11-07/WAKE_UP_SUMMARY.md:18-19",
+        "GM:knowledge/AUTHORING_PLAYBOOK.md:184"
+      ]
+    },
+    {
+      "id": "SPREAD-01",
+      "family": "SPREAD",
+      "lesson": "Designs passed the failure-pattern rule on paper but lost most of their points on walls (rows every run fails).",
+      "cost_evidence": "Fresh Hard tasks: all-fail rows carried 62% of owen_hard's mean loss, 56% of simon_hard's, 72% with harden, 71% on leonard r1. owen_hard r2 then failed the new gate: walls 75% of the loss.",
+      "root_cause": "Walls give identical failing sets and need an all-fail justification each; the design step does not produce partial-rate traps reliably.",
+      "guard": "Walls at most a third of the mean loss, at least 2 failure patterns and none over half the valid runs, measured on local rollouts before any platform step (spread_check.py inside measure_task.py, gate 3.9m).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the platform's failure-pattern rule (QC row 29 here)",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:347-354,370-384",
+        "HG:AGENTS.md:264-268"
+      ]
+    },
+    {
+      "id": "SPREAD-02",
+      "family": "SPREAD",
+      "lesson": "Two traps on the same access path were missed by the same runs, so they clustered.",
+      "cost_evidence": "Overlay v3 on task 016: both vocabulary arms were missed 2/8, by the same runs (1 and 6); misses across different paths overlapped little.",
+      "root_cause": "Run thoroughness is one shared latent factor: a less thorough run misses several levers at once.",
+      "guard": "At most one partial trap per access path (search vocabulary, project scope, mail body, DM reading, thread replies).",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "the list of access paths for the pack's tools",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:403-409",
+        "HG:docs/cleanup/FAILURE_PATTERNS_2026-11-15.md:31",
+        "HG:AGENTS.md:264-268"
+      ]
+    },
+    {
+      "id": "SPREAD-03",
+      "family": "SPREAD",
+      "lesson": "Unchanged bytes gave opposite verdicts on two baseline batches, which tempts re-rolling.",
+      "cost_evidence": "Task 011: batch 1 mean 78.95%, failed the pattern rule (one signature on 5 of 6); batch 2 on the same bytes 86.32% (over the cap), pattern rule at exactly 50%.",
+      "root_cause": "Model variance; a re-roll is a second sample, not a fix.",
+      "guard": "No re-roll licence: with every row fair, a failing band means harden the universe as a new design with its own pre-check and a fresh batch; both batches stay on record.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:172 (ND-38)",
+        "HG:docs/v3/DECISIONS_V3.md:155 (ND-28)"
+      ]
+    },
+    {
+      "id": "SPREAD-04",
+      "family": "SPREAD",
+      "lesson": "Deciders behind one retrieval cut (one page, one thread, one filter) were counted as separate traps.",
+      "cost_evidence": "Task 013 v5's page-1 DM traps were caught 28 of 30.",
+      "root_cause": "One read reaches all of them; universal habits (newest page of a named container, a thread under a root naming the item) were not off-limits.",
+      "guard": "Count independent habits, not traps: deciders behind one cut count once; no counted decider on the newest page of a pointed container or under a root naming the item; each has a written path of 5 calls or fewer (trap_plan_check.py placement checks).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:56 (OC-97)",
+        "HG:docs/v3/DECISIONS_V3.md:60 (OC-101)",
+        "HG:AGENTS.md:267-269"
+      ]
+    },
+    {
+      "id": "SPREAD-05",
+      "family": "SPREAD",
+      "lesson": "Six nominally independent levers collapsed together because one upstream habit decided them all.",
+      "cost_evidence": "mj_blue: 'Effective independent N was low' (zero source queries decided all six).",
+      "root_cause": "Levers correlated through one retrieval cut.",
+      "guard": "Count effective N, not nominal levers; at most 50% of gate mass on one capability class.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/14_real_task_learnings.md:512-513",
+        "MJ:pipeline/.council/DECISION.md:22,24"
+      ]
+    },
+    {
+      "id": "SPREAD-06",
+      "family": "SPREAD",
+      "lesson": "Stacking more traps did not compound failure; the model got more careful.",
+      "cost_evidence": "mj_blue 2026-06-03 scale test: round 2 with more decoys, 'Opus ADAPTED -> got more rigorous'.",
+      "root_cause": "Assumed that independent traps multiply.",
+      "guard": "Dropped 'stack 8-15 traps'; pilot every lever. (In HG: never multiply independent catch rates.)",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/GENERATOR_PORT_PLAN.md:28-30",
+        "MJ:pipeline/helpers/calibration_log.md:79-82",
+        "HG:AGENTS.md:270-272"
+      ]
+    },
+    {
+      "id": "SPREAD-07",
+      "family": "SPREAD",
+      "lesson": "Walls were converted to partial traps by adding a 'bridge word', which only works if runs search per item.",
+      "cost_evidence": "owen_hard r2: 3 of 4 converted walls stayed walls (6/6 missed) and a new one was a wall; only one became partial (4/6).",
+      "root_cause": "Runs decided from the canvas and each item's own thread and never searched per item.",
+      "guard": "Measure a placement with local probes (8 runs, a control each) before relying on it; keep a library of measured partial placements.",
+      "guard_status": "proposed",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:376-387",
+        "HG:docs/cleanup/FAILURE_PATTERNS_2026-11-15.md:30"
+      ]
+    },
+    {
+      "id": "SIM-01",
+      "family": "SIM",
+      "lesson": "Local rollouts ran in a different permission mode from the platform, which changed how runs behave.",
+      "cost_evidence": "No-GitHub wave: three 0% runs; two drafted the reply and stopped ('I haven't posted anything yet'). In default mode task 009 read far more and scored 88.9% against the platform's 65.2% (+23.7).",
+      "root_cause": "Local runs were in permissionMode auto, the platform's in bypassPermissions; auto adds caution about outward-facing writes, and thoroughness moves with the mode.",
+      "guard": "Match the platform's permission mode; where it cannot be matched, use --permission-mode default with every tool pre-allowed, pass a write smoke test, and record the mode with every run. Open: bypass mode itself is left to the user.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:149-163",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:252-259,282-287"
+      ]
+    },
+    {
+      "id": "SIM-02",
+      "family": "SIM",
+      "lesson": "Rollouts inherited the coordinator's editor environment variables.",
+      "cost_evidence": "Rollouts carried CLAUDE_CODE_ENTRYPOINT=claude-vscode and other CLAUDE_CODE_* variables.",
+      "root_cause": "The rollout script passed the parent environment through.",
+      "guard": "rollout.py passes a clean environment.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:180-182"
+      ]
+    },
+    {
+      "id": "SIM-03",
+      "family": "SIM",
+      "lesson": "A file one simulator run wrote into the shared store was read by later runs.",
+      "cost_evidence": "Geranium: 85 later run transcripts mention it, and 77 of those runs opened it.",
+      "root_cause": "The store's folders were writable and not reset between runs.",
+      "guard": "Run blindness audit (simrun.py audit: only its own CLI, prompt, store and spills); move leftovers away; build each run's store right before launch. (HG: writes go to a per-run copy of the seeded database.)",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:pipeline/sim/CHANGELOG.md:65-68",
+        "GM:knowledge/AUTHORING_PLAYBOOK.md:237-240",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:34"
+      ]
+    },
+    {
+      "id": "SIM-04",
+      "family": "SIM",
+      "lesson": "The local agent CLI version differed from the platform's.",
+      "cost_evidence": "Platform 2.1.280, local 2.1.285. With 2.1.280 installed, write hesitation still occurred 1/4 on 011 and 1/4 on 013 (2.1.285: 1/4 and 2/4), so the version was not the main cause.",
+      "root_cause": "Version read from nowhere; drift was invisible until compared with the trajectories' init line.",
+      "guard": "Read the platform's CLI version from saved trajectories; keep that version installed in its own prefix (HG_CLAUDE_BIN) for comparison; Geranium pins its simulator build by md5 and requires a replay regression (regress.py) and a CHANGELOG entry before any CLI change.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:23-24,240-248",
+        "GM:AGENTS.md:16",
+        "GM:pipeline/sim/CHANGELOG.md:140"
+      ]
+    },
+    {
+      "id": "SIM-05",
+      "family": "SIM",
+      "lesson": "The local tool list and descriptions did not match the platform's, so runs chose different tools.",
+      "cost_evidence": "Live platform tools were 358, not the 298 in the local catalog, with different parameters. Slack format values were missing from the local tool list, so runs never used the short format (0 of 171 reads; platform 136 of 147; 95-96% after the fix). Platform first turn about 228k cached tokens of tool text, ours about 48k; local calls ran 27-39% high.",
+      "root_cause": "The registry was built from a stale catalog; the platform's tool descriptions are recorded nowhere.",
+      "guard": "Build the tool registry from the schemas observed in saved trajectories (observed_schema.json); golden-replay recorded calls and require at least 80% shape-and-record match on core tools (kill rule K1). Remaining gap (descriptions) is listed as an open fidelity cause.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:36-39,62-72",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:135-144,183-184",
+        "HG:docs/MORNING_REPORT.md:32-34"
+      ]
+    },
+    {
+      "id": "SIM-06",
+      "family": "SIM",
+      "lesson": "Local runs on 'post under your name' tasks stopped to ask instead of writing, and the grader still scored a draft.",
+      "cost_evidence": "25-50% of local runs hesitated; the platform's 36 runs never did. The grader passed one draft-only run at 89%.",
+      "root_cause": "Harness caution (permission mode, date context); grader calibration never saw a draft-only run because every platform run posted.",
+      "guard": "Invalid-run policy: a run with no write of its deliverable is INVALID, excluded from the mean, re-run once, and its rate reported (platform base rate 0/36).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:235-239",
+        "HG:docs/v3/DECISIONS_V3.md:71 (OC-112 c)"
+      ]
+    },
+    {
+      "id": "SIM-07",
+      "family": "SIM",
+      "lesson": "Local model effort and model ids differed from the platform's, so local runs were far more thorough.",
+      "cost_evidence": "Task 015 (platform mean 65.2%): Opus max scored 100, 98.6, 100, 99.7; the lower chat setting averaged 88.6. Geranium: an effort level echoed a lever 3 of 4 runs where max never did (0/6); some model ids were withdrawn mid-project.",
+      "root_cause": "The platform runs a medium effort; local runs used high or max.",
+      "guard": "Record the exact model id and effort per run; choose fidelity knobs on a tune set only, then freeze them for the test set (HG setting C2: clean env, default mode, --effort medium).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/MORNING_REPORT.md:35-45",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:83-85,198-206",
+        "GM:knowledge/AUTHORING_PLAYBOOK.md:241,377-384"
+      ]
+    },
+    {
+      "id": "SIM-08",
+      "family": "SIM",
+      "lesson": "A simulator was about to become the difficulty decider before it had passed a back-test.",
+      "cost_evidence": "Pre-registered back-test FAILED: within +/-10 on 5 of 6 tasks, but task 009 at +23.7 (and another setting had 012 at -22.7). The earlier simulator as a price tool averaged 88.6% against 65.2%.",
+      "root_cause": "Harness fidelity gaps (SIM-01, SIM-05, SIM-07).",
+      "guard": "Pre-register pass criteria, a tune/test split and stop times before any rollout; a simulator that fails its back-test is a one-sided screen only (a local mean well over the cap means too easy; under the cap still needs the platform pre-check).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:77-99,264-294",
+        "HG:docs/v3/DECISIONS_V3.md:71 (OC-112)",
+        "HG:docs/MORNING_REPORT.md:44-45"
+      ]
+    },
+    {
+      "id": "SIM-09",
+      "family": "SIM",
+      "lesson": "Rollouts were scored before the local grader had been shown to agree with the platform's verifier.",
+      "cost_evidence": "After calibration the grader agreed on 2,178 of 2,184 cells (99.7%) across six tasks; it had not seen a draft-only run.",
+      "root_cause": "Grader and rollout errors are confounded unless the grader is checked first.",
+      "guard": "Grader check first: agree with the platform's verifier cells on at least 95% of cells on saved platform runs before any rollout is scored; add every new run class (draft-only) to the calibration set.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:86-87,107-108,129-130",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:236-237"
+      ]
+    },
+    {
+      "id": "SIM-10",
+      "family": "SIM",
+      "lesson": "The simulator did not show a run its own writes, so runs re-sent messages.",
+      "cost_evidence": "Geranium: P08 and P09_argon1 re-sent ('Marisol would have got two or three copies'); the fix changed 169 replayed calls in 75 runs.",
+      "root_cause": "No read-after-write in the mock store.",
+      "guard": "Read-after-write in the store; md5-pinned build; replay regression with every difference explained before a change ships.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:pipeline/sim/CHANGELOG.md:95-98,140"
+      ]
+    },
+    {
+      "id": "SIM-11",
+      "family": "SIM",
+      "lesson": "The simulator classified writes by substring, so reads got write stubs and real writes left no trace.",
+      "cost_evidence": "Geranium: 'Reads no longer logged as writes (8)' / 'Writes now logged (27)'.",
+      "root_cause": "A keyword test on tool names ('edit' inside a read tool's name).",
+      "guard": "Classify by the first verb; replay regression with 0 unexplained differences.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:pipeline/sim/CHANGELOG.md:99,123-129"
+      ]
+    },
+    {
+      "id": "SIM-12",
+      "family": "SIM",
+      "lesson": "A local pre-filter that was biased easier than the platform would silently drop methods that do bite.",
+      "cost_evidence": "MCP_Eval_Sandbox red-team ship-blocker; cost not stated.",
+      "root_cause": "Full-row read dumps made needle methods trivial and leaked columns; write stubs had no contracts; a one-task proof of life bounds nothing.",
+      "guard": "Manifest-driven tool contracts (projection, paging, sort, empty/error shape); a leakage check on actual tool outputs; calibration per tool class on at least 3 archived tasks; below the agreement bar escalate instead of drop; an uncontracted write tool is blocking.",
+      "guard_status": "proposed",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "SB:research/REDTEAM_FINDINGS.md:12-15",
+        "SB:HARNESS_PLAN.md:28-44",
+        "SB:PLAN.md:36-39"
+      ]
+    },
+    {
+      "id": "SIM-13",
+      "family": "SIM",
+      "lesson": "Some platform behaviours cannot be reproduced locally, so levers that depend on them were untestable.",
+      "cost_evidence": "The platform compacted context in 14 of 39 task 015 runs; the local runner had no compaction. GitHub file content is absent from the dump (19-27% of calls on some tasks went to GitHub).",
+      "root_cause": "The harness lacks the behaviour or the data.",
+      "guard": "List untestable behaviours explicitly; levers that depend on them are priced 0 (graded, never counted); missing data is served only from recorded outputs with per-task hold-out caches, never invented.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/MORNING_REPORT.md:79-81,93-96",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:116-118,145-148"
+      ]
+    },
+    {
+      "id": "SIM-14",
+      "family": "SIM",
+      "lesson": "Baseline batches contained runs that should not have been graded.",
+      "cost_evidence": "A zip held two byte-identical sessions; another held a run from before the injection that found no task data; all six runs of one batch saw the seed re-inserted after a clean pre-check. MCP_Eval_V3: a run on an already-solved universe 'still counted toward pass@1'. Saved trajectories' model field read older model names.",
+      "root_cause": "No validity check between download and grading.",
+      "guard": "Before grading, check each zip for duplicate sessions, runs older than the injection, ids that should not exist, and the model field; never grade runs made before a prompt or seed change; count errored runs against the platform's limit.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1212 (P102)",
+        "HG:docs/PLATFORM_FACTS.md:1154 (P59)",
+        "V3:Prompt_Generator/Learnings.md:225-235",
+        "V3:PIPELINE_GUIDE.md:296-300"
+      ]
+    },
+    {
+      "id": "SIM-15",
+      "family": "SIM",
+      "lesson": "A fitted local-to-platform tool-call factor was trusted for the tier check.",
+      "cost_evidence": "Local/platform calls: 016 +27%, 014 +39%, 009 +36% in one setting; in another, 016 fell and 014 rose, so one factor was not stable.",
+      "root_cause": "Calls move with harness settings.",
+      "guard": "The tier check carries its own margin (local calls at least 125 for a 100-call tier) and both raw and adjusted counts are reported.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the tier and margin",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:135-144,173-174,370-373"
+      ]
+    },
+    {
+      "id": "PKG-01",
+      "family": "PKG",
+      "lesson": "The platform's rubric eval moved past the local copy, and the rubric failed on rules the local package did not have.",
+      "cost_evidence": "Task 016 /rubric run 1 FAILED (score 1); every local gate had passed the same bytes. Platform 757 lines, hash 70bd3a92, policy rubric-revision-v10, against the local 706 lines, 9acd0fa9; every rule file it uses had changed.",
+      "root_cause": "Local dry runs used a package received a month earlier, with no release check.",
+      "guard": "Pre-flight: before the first rubric eval, compare the platform's eval release hash with the local copy; if they differ, get the changed rules (by file:line), save the delta, and give it to every local reviewer as the current rule.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "how to ask the platform for its release hash",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:69 (OC-110)",
+        "HG:docs/PLATFORM_FACTS.md:1223 (P113)",
+        "HG:AGENTS.md:296-299"
+      ]
+    },
+    {
+      "id": "PKG-02",
+      "family": "PKG",
+      "lesson": "The platform will not hand over its eval files, so a local replica silently becomes a different release.",
+      "cost_evidence": "Task 013 (2026-10-31): platform release 0040c6a5 against local replica 7fe4811a during the R22 rounds; the eval chat refused to paste ten instruction files whole (about 320 KB).",
+      "root_cause": "Package received once; no way to pull updates.",
+      "guard": "Keep a hash table of the local eval files (eval_refs/HASHES.md); quote an eval file only when its sha256 differs; ask for changed rules by topic with file:line.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:187 (ND-53)",
+        "HG:docs/v3/DECISIONS_V3.md:37 (OC-77)",
+        "HG:docs/PLATFORM_FACTS.md:1225-1230"
+      ]
+    },
+    {
+      "id": "PKG-03",
+      "family": "PKG",
+      "lesson": "Stale copies of the platform's rules were used as the guide.",
+      "cost_evidence": "mj_blue: a v7 PDF kept as the guide, the V2 guideline only in Downloads, stale 'multi-turn' UI text that nearly caused a redesign; seven helpers flagged STALE but still read.",
+      "root_cause": "No single in-repo mirror and no drift check.",
+      "guard": "In-repo mirrors marked AUTHORITATIVE; check_pdf_drift.py / make check-drift; citations re-verified on each version bump.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/CHANGELOG.md:16,36,40",
+        "MJ:pipeline/helpers/26_pipeline_audit_2026-05-24.md:309-311"
+      ]
+    },
+    {
+      "id": "PKG-04",
+      "family": "PKG",
+      "lesson": "The QC page changed and local gates kept the old thresholds and style rules.",
+      "cost_evidence": "baseline_gate caps were 80/75/70 and failed valid tasks until fixed to QC V17; V17 row 5 put the lowercase 'im/dont' prompt voice at risk.",
+      "root_cause": "House thresholds copied once from an older QC page.",
+      "guard": "qc_spec_build.py rebuilds the local QC spec from the page and exits UNVERIFIED offline; every house threshold cites the QC row it comes from and is re-checked on a spec change.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/MORNING_REPORT.md:16-18,104-106",
+        "HG:AGENTS.md:397"
+      ]
+    },
+    {
+      "id": "PKG-05",
+      "family": "PKG",
+      "lesson": "Goals from an old platform version kept pulling sessions the wrong way after the platform changed.",
+      "cost_evidence": "The platform changed twice (revised edition, then V2); V1 advice to aim for a Golden run stayed in project notes although V2 removed Golden and Silver.",
+      "root_cause": "Notes and screens not re-dated when the platform changed; the platform's own builder screens are stale against its guidelines.",
+      "guard": "The platform's texts outrank house docs in a fixed order; project context states the current platform version and marks old goals as history.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:harmonygames-revised-edition-project.md:19",
+        "MEM:ten-hour-task-objective.md:13-15",
+        "HG:docs/PLATFORM_FACTS.md:1153 (P58)",
+        "HG:AGENTS.md:357"
+      ]
+    },
+    {
+      "id": "PKG-06",
+      "family": "PKG",
+      "lesson": "The platform consumed a different file than the one the authors iterated on.",
+      "cost_evidence": "mj_blue: the platform ignored the shipped 40-criterion rubric and generated 20 rows from desired_outcome.md; iteration cost 'partly wasted'.",
+      "root_cause": "Untested assumption about what the platform reads.",
+      "guard": "Test what the platform consumes with a unique-string marker before iterating on an artifact.",
+      "guard_status": "proposed",
+      "scope": "pack",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/21_brandon_lewis_real_task_learnings_2026-05-24.md:23-29",
+        "MJ:pipeline/CHANGELOG.md:195"
+      ]
+    },
+    {
+      "id": "RUB-01",
+      "family": "RUB",
+      "lesson": "Local reviewer briefs asked for 'every issue, however small', so every review produced new advisories, every edit changed the hash, and every hash needed a new review.",
+      "cost_evidence": "Task 015 seed churn v6j -> v6m in one evening while platform runs were open.",
+      "root_cause": "No rule said which findings justify an edit.",
+      "guard": "Every reviewer finding is labelled FAIL-EVAL (quoting the eval text), FAIL-QC-ROW-n or ADVISORY; advisories never block and go to a decision list (versions.py advise); every reviewer brief says so.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:3,32-34,54-56",
+        "HG:AGENTS.md:166-167"
+      ]
+    },
+    {
+      "id": "RUB-02",
+      "family": "RUB",
+      "lesson": "Local judges gave different verdicts on identical bytes.",
+      "cost_evidence": "Readings OPEN counts went 7 -> 5 -> 12 -> 7 -> 9 -> 4; on identical bytes rounds 4 and 5 gave opposite verdicts on 4 of 13 rows.",
+      "root_cause": "LLM judge noise.",
+      "guard": "Cap local loops (a third round of the same eval stops for a decision); a readings PASS is necessary, not sufficient.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:council-2026-11-02-overcomplication.md:17-18",
+        "HG:AGENTS.md:107"
+      ]
+    },
+    {
+      "id": "RUB-03",
+      "family": "RUB",
+      "lesson": "Each local rubric round re-reviewed every row, and each wave raised new opinions on rows that had passed.",
+      "cost_evidence": "Task 011: each round ran about 19 fresh subagents, mostly over every row.",
+      "root_cause": "No row lock between rounds.",
+      "guard": "FULL then DELTA: round 1 mirrors the platform's run 1; later rounds touch only Fix List rows; every other row is locked by its 5-field hash (rubric_lock_check.py); a prompt, event or seed change forces FULL.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:52 (OC-93)"
+      ]
+    },
+    {
+      "id": "RUB-04",
+      "family": "RUB",
+      "lesson": "Two judges failed each other's passes in a ping-pong.",
+      "cost_evidence": "Review L1_004: rubric v8 -> v14 in about 11 h (70 -> 79 rows) as the team bot and the eval chat failed each other's passes.",
+      "root_cause": "Fixes sent to one judge, then the other.",
+      "guard": "Same files to both judges at once, union of findings fixed in one batch in our words; later the portal review became the single QC check.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:team-bot-is-the-gate.md:11-17",
+        "MEM:process-diagnosis-2026-10-08.md:23",
+        "HG:docs/v3/DECISIONS_V3.md:41 (OC-81)"
+      ]
+    },
+    {
+      "id": "RUB-05",
+      "family": "RUB",
+      "lesson": "One non-trap rubric row oscillated through many paid rounds and council rounds.",
+      "cost_evidence": "Task 013 R22 (weight 1 of 109, all six baselines pass it): repeated /rubric confirms each failing on R22 alone; council rounds plateaued at 18-21% unsettled; evals 17 and 18 logged at a worst case of about $530 against $350; settled only by a platform admin ruling. Task 012 R32 flipped between findings across DELTA runs.",
+      "root_cause": "No stop for a single disputed row; the seed left an edge case the rubric had to carve out.",
+      "guard": "A third round of the same eval stops for a decision; ask the platform (admin) for a ruling on a disputed row before more rounds; a long title or an exclusion clause for a non-trap record means fix the seed before the freeze, never grow the rubric.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:174 (ND-40)",
+        "HG:docs/v3/DECISIONS_V3.md:184-192 (ND-50 to ND-58)",
+        "HG:AGENTS.md:107,313-315"
+      ]
+    },
+    {
+      "id": "RUB-06",
+      "family": "RUB",
+      "lesson": "A banned literal phrase survived six rubric revisions and two passing audits.",
+      "cost_evidence": "Task 002 criterion 19 carried 'one of' for six revisions and passed /rubric twice at score 5; a rebuttal claimed the set was clean.",
+      "root_cause": "The audit reads meaning; a human reviewer searches the literal text; the local scan covered only some hedge words.",
+      "guard": "rubric_lint.py literal scan before any builder paste or any claim that the set is clean; --compare after each paste.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the platform's banned-phrase list",
+      "sources": [
+        "MEM:rubric-literal-phrase-scan.md:11-15"
+      ]
+    },
+    {
+      "id": "RUB-07",
+      "family": "RUB",
+      "lesson": "The house checklist taught a row form the platform fails.",
+      "cost_evidence": "L1_006 /rubric run 1: 16 'leaves X in state' rows failed (Negative Criteria 1).",
+      "root_cause": "A preserved-state row passes an idle run.",
+      "guard": "rubric_lint IDLE_AGENT error; every exclusion is affirmative and bound to the write it limits.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:35 (OC-75)",
+        "HG:docs/v3/DECISIONS_V3.md:214 (D11)"
+      ]
+    },
+    {
+      "id": "RUB-08",
+      "family": "RUB",
+      "lesson": "An automated rubric-builder judge loop passed a set the platform failed heavily.",
+      "cost_evidence": "L1_006: the builder's checks passed a set that /rubric run 1 failed with 40 Major rows.",
+      "root_cause": "Internal judges did not apply the platform's eval text.",
+      "guard": "Builder retired; one agent drafts once from a checklist, then lint, one fresh subagent and the platform eval.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:164 (ND-30)"
+      ]
+    },
+    {
+      "id": "RUB-09",
+      "family": "RUB",
+      "lesson": "Hedged rubric wording handed the decision to an inconsistent judge.",
+      "cost_evidence": "MCP_Eval_V3: the same $2,287.50 graded Fail and Pass across runs; judge inconsistency in 14 of 22 tasks, 'almost always downstream of rubric wording'; one ungrounded date turned a 1-in-6 pass rate into 0-in-6.",
+      "root_cause": "Hedges ('or similar', 'approximately') and literals sourced only from the oracle events.",
+      "guard": "Proposed: hedge and quantifier ban; rubric-literal provenance gate. (HG: rubric_lint bans 'such as', 'e.g.' and similar; every expected value comes from a saved ledger, rubric_lint --facts.)",
+      "guard_status": "proposed",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Task_Audits/AUDIT_ANALYSIS.md:92-108,138-139",
+        "HG:AGENTS.md:350"
+      ]
+    },
+    {
+      "id": "RUB-10",
+      "family": "RUB",
+      "lesson": "Coverage was self-asserted and an enumerated instance had no rubric row.",
+      "cost_evidence": "MCP_Eval_V3: about 13 of the 28 Majors; a self-review said 'Completeness: PASS' while two rubrics stood in for a five-unit event.",
+      "root_cause": "Coverage written and graded by the same agent with no enumerated mapping.",
+      "guard": "Proposed: instance-coverage matrix as a hard artifact. (HG: every item the prompt names is a core row; baseline_gate --diverge lists outcomes the runs differ on, each with its own row.)",
+      "guard_status": "proposed",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Task_Audits/AUDIT_ANALYSIS.md:83-90,137",
+        "HG:AGENTS.md:289-293"
+      ]
+    },
+    {
+      "id": "RUB-11",
+      "family": "RUB",
+      "lesson": "Criterion wording moved the result more than model behaviour did.",
+      "cost_evidence": "Geranium: 13 verdicts invalid and a gap of 4.7 as first graded; same-meaning rewrites gave 16.1.",
+      "root_cause": "Rows pointing at other rows, missing allowances.",
+      "guard": "Judge-proof row rules plus an independent judge subagent; a row the judge and author disagree on is not judge-proof.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:knowledge/AUTHORING_PLAYBOOK.md:178-183,398",
+        "GM:.claude/skills/create-task/runs.md:9-10"
+      ]
+    },
+    {
+      "id": "RUB-12",
+      "family": "RUB",
+      "lesson": "Every extra row was another chance of a random or judge-error fail.",
+      "cost_evidence": "Task 002: with 35 criteria each rollout still failed about 3.6 at random; the judge mis-failed about 2.3% of rows, both ways on a re-grade.",
+      "root_cause": "Judge noise per row.",
+      "guard": "Then: cap near 30 rows and re-grade a likely judge error. Now superseded in HG by 'size limits come only from the platform's QC rules', with long rows treated as a seed edge case.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:task002-silver-lessons.md:11-17",
+        "HG:AGENTS.md:313-315"
+      ]
+    },
+    {
+      "id": "SEED-01",
+      "family": "SEED",
+      "lesson": "Mechanical seed checks passed seeds that the dry runs then failed.",
+      "cost_evidence": "Task 016: verify-seed passed seeds 9db25561 and f26bb9ca with 0 errors while the local injection and prompt dry runs and the realism pre-mortem found six seed defects.",
+      "root_cause": "Checks covered constraints, not the coherence classes reviewers flag.",
+      "guard": "verify-seed gained V10-V15 (thread fields, cancellations, notice copies, silent stretches, hours, file ids, reply before parent) from the defect catalog; each new check shown to fail the known defects and pass the fixed build.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the SQL for each check",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:68 (OC-109)",
+        "HG:AGENTS.md:206-211"
+      ]
+    },
+    {
+      "id": "SEED-02",
+      "family": "SEED",
+      "lesson": "Most seed defect classes cannot be caught by SQL.",
+      "cost_evidence": "Catalog of 362 saved reports: 60 classes, 467 defects; 17 classes reached a platform FAIL; about 20 classes are SQL-checkable, the other 40 need reading (anachronism, voice, no winner, two readings, contradictions, storyline gaps, template residue).",
+      "root_cause": "Coherence and realism are semantic.",
+      "guard": "Keep a defect catalog; SQL checks for the mechanical classes, and the reading classes covered by local dry runs of the platform's own eval text, a realism pre-mortem, the readings test and seed readiness.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/injection_defect_catalog_2026-11-08.md:1-14,97-101"
+      ]
+    },
+    {
+      "id": "SEED-03",
+      "family": "SEED",
+      "lesson": "Seeded human actions were stamped outside the sender's working hours.",
+      "cost_evidence": "L1_003 /prompt failed records 'stamped at 02:30-05:15 in their authors' local time' as Other Universe Inconsistency.",
+      "root_cause": "Hours were not measured per sender.",
+      "guard": "Time rule: on a weekday inside the sender's measured hours, 120 seconds clear of base neighbours; verify-seed V13h.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1210 (P100)",
+        "HG:AGENTS.md:193-197",
+        "HG:docs/cleanup/injection_defect_catalog_2026-11-08.md:41"
+      ]
+    },
+    {
+      "id": "SEED-04",
+      "family": "SEED",
+      "lesson": "Seeded counters were set by assumed semantics instead of the base's own pattern.",
+      "cost_evidence": "reply_users_count counts a NULL-user bot reply in 15,193 of 15,204 base parents; seeds left it 1 short. Linear issue_counter left at 569 after deleting 567-569. Gmail label counters off.",
+      "root_cause": "Counter meaning guessed, not measured.",
+      "guard": "Measure each counter's rule against the base before seeding (verify-seed V10); visible counts must reconcile (reply counts, latest_reply, members, label counters).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:68 (OC-109)",
+        "HG:docs/cleanup/injection_defect_catalog_2026-11-08.md:43-46",
+        "HG:AGENTS.md:184-190"
+      ]
+    },
+    {
+      "id": "SEED-05",
+      "family": "SEED",
+      "lesson": "Realism work had no bound, so most seed edits were cosmetic.",
+      "cost_evidence": "L1_004: of 1,284 fix-seed lines, about 75% only made rows look like base rows (headers, label counters, recipient copies, ID re-keying, seconds).",
+      "root_cause": "No definition of 'realistic enough'.",
+      "guard": "Realism is the QC visual check done up front (dates, references, entity names, visible counts, statuses, well-formed ids); hidden plumbing only when a platform report names it.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "the QC realism row",
+      "sources": [
+        "MEM:process-diagnosis-2026-10-08.md:24",
+        "HG:AGENTS.md:184-190"
+      ]
+    },
+    {
+      "id": "SEED-06",
+      "family": "SEED",
+      "lesson": "A seed UPDATE targeted a row that did not exist, so the record the prompt names never existed.",
+      "cost_evidence": "Task 004: the prompt sent the agent to ENG-2438, but the seed was a guarded UPDATE on a missing row (numbers stop at 2437): platform FAIL.",
+      "root_cause": "The guard tested the old value, not the final state.",
+      "guard": "Each block opens with an abort guard on its own final effect (a row surviving in the final state); the file replays on a fresh universe; a second paste changes 0 rows (seed_replay fresh/repaste).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/injection_defect_catalog_2026-11-08.md:59",
+        "HG:AGENTS.md:178-181"
+      ]
+    },
+    {
+      "id": "SEED-07",
+      "family": "SEED",
+      "lesson": "A seed value built from a nullable base column became NULL in the export the eval reads.",
+      "cost_evidence": "Task 005: a Trello shortLink was set live but NULL in the export; a value concatenated with || from it became NULL (platform FAIL class S2).",
+      "root_cause": "The export the evals read differs from the live database.",
+      "guard": "Wrap nullable base values in coalesce; grade against what the export holds.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1185 (P83)",
+        "HG:AGENTS.md:202-203"
+      ]
+    },
+    {
+      "id": "SEED-08",
+      "family": "SEED",
+      "lesson": "A comment stripper changed a string literal, so a verification query failed on a value nobody edited.",
+      "cost_evidence": "Task 003: blank lines inside a multi-line ticket body were dropped, changing its length and md5.",
+      "root_cause": "The stripper did not track quote state.",
+      "guard": "A quote-aware stripper, proven by a token-level comparison against the source (1710 == 1710).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1073-1086"
+      ]
+    },
+    {
+      "id": "SEED-09",
+      "family": "SEED",
+      "lesson": "Rows from earlier pastes or attempts stayed in the live universe and were read as base data or contaminated runs.",
+      "cost_evidence": "Task 011 recon treated rows from earlier task 010 pastes as base. MCP_Eval_V3: iteration 2 emails 'contaminated Iter 3 runs until manually deleted'. Geranium: the snapshot can carry an earlier attempt's edits.",
+      "root_cause": "Environments are not reset between attempts; deletes did not run on redeploy.",
+      "guard": "Before every run, one query over all prior seeded ids must return 0 rows (or reset); the injection is one self-checking transaction that aborts if run twice.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/injection_defect_catalog_2026-11-08.md:52",
+        "V3:Prompt_Generator/Learnings.md:225-235",
+        "GM:_archive/task_cb_2026-11-07/00_README.md:16,53"
+      ]
+    },
+    {
+      "id": "SEED-10",
+      "family": "SEED",
+      "lesson": "An already-run seed file was edited in place, so it no longer reproduced the live universe.",
+      "cost_evidence": "Task 001 (2026-09-15): after /prompt failed, the user ruled 'add to end of file, don't edit, as the previous SQL is already committed'.",
+      "root_cause": "Reviewers re-inject the whole file; the live universe already holds the earlier rows.",
+      "guard": "After a seed is run, changes are appended as new guarded blocks; after a redeploy, one clean final file is written and the append-only rule applies to it again.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:append-only-injection-sql.md:11-26"
+      ]
+    },
+    {
+      "id": "SEED-11",
+      "family": "SEED",
+      "lesson": "Ambiguity left in the seed surfaced at the rubric stage as exclusion clauses and ever-longer rows.",
+      "cost_evidence": "Task 015: the rubric grew toward hundreds of rows and 1,100-character titles.",
+      "root_cause": "Edge cases (unclear senders, a request that could count twice, a record with two readings) were not settled before injection.",
+      "guard": "Seed readiness before the injection hand-off: every graded record has one reading, one owner, is counted once, and has no neighbour that reads as another request; any other ambiguity is a seed bug (seed_readiness.py, blind skeleton, gate 3.8r). Its neighbour scan caught only 6 of 19 known causes, so it is a lead, not the decider.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:113-120",
+        "HG:AGENTS.md:212-219",
+        "HG:docs/MORNING_REPORT.md:97-98"
+      ]
+    },
+    {
+      "id": "SEED-12",
+      "family": "SEED",
+      "lesson": "The evals and the agent read two different copies of the data, and graded facts differed between them.",
+      "cost_evidence": "Task 007: a prefab reads 'DMG/s: {0}' in the export and 'DMG: {0}' live; a button target exists in the export and is null live.",
+      "root_cause": "The evals read the export's working tree; the agent's tools serve the live service.",
+      "guard": "A graded fact must read the same in both copies, proven by a saved live trajectory, or it is not graded.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "which services differ between copies",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1218 (P108)",
+        "HG:AGENTS.md:201-202",
+        "MEM:sandbox-usage-learnings.md:16"
+      ]
+    },
+    {
+      "id": "SEED-13",
+      "family": "SEED",
+      "lesson": "A record existed but the persona could not read it.",
+      "cost_evidence": "Access-class defects in 7 tasks; e.g. a cohort channel was private and the persona not a member, so no prompt-pointed path reached it.",
+      "root_cause": "Author tools see everything; the agent reads through the persona's scoped view.",
+      "guard": "Prove reach from the persona's view for every graded record; record which services are scoped.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:523",
+        "HG:docs/PLATFORM_FACTS.md:1159 (P64)",
+        "HG:docs/cleanup/injection_defect_catalog_2026-11-08.md:49"
+      ]
+    },
+    {
+      "id": "SEED-14",
+      "family": "SEED",
+      "lesson": "An injected figure had the wrong sign, so every run computed the wrong 'right' answer.",
+      "cost_evidence": "MCP_Eval_V3: the 'correct' answer became $6,400 instead of $6,000; that build took 4 iterations.",
+      "root_cause": "Direction of injected figures not checked before runs.",
+      "guard": "Before running trajectories, verify the direction of every injected figure by hand.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Prompt_Generator/Learnings.md:160-162,209-223"
+      ]
+    },
+    {
+      "id": "SEED-15",
+      "family": "SEED",
+      "lesson": "Injected records existed in the data but no tool could return them.",
+      "cost_evidence": "MCP_Eval_V3: Gmail messages pointed at thread ids with no thread rows; pass@1 0/6 marked INCONCLUSIVE; four evals entangled from one cause.",
+      "root_cause": "Existence checked instead of tool reachability.",
+      "guard": "Proposed: parent-row check and a per-record tool-reachability proof. (HG: Gmail seeds go in the persona's mailbox with the thread row.)",
+      "guard_status": "proposed",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Task_Audits/AUDIT_ANALYSIS.md:1041-1055",
+        "HG:AGENTS.md:205"
+      ]
+    },
+    {
+      "id": "SEED-16",
+      "family": "SEED",
+      "lesson": "Ground truth was written from memory, not re-derived from the raw data.",
+      "cost_evidence": "mj_blue v1 shipped a stale claim ('6 volunteers', phone absent).",
+      "root_cause": "Facts from memory.",
+      "guard": "Deterministic cross-check of every rubric claim against raw universe rows; every value comes from a saved result in a ledger ('UNVERIFIED is a stop').",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/.audit/AUDIT_F3_heather_walker_social_audit.md:3-5,23-24",
+        "HG:AGENTS.md:350-351"
+      ]
+    },
+    {
+      "id": "SEED-17",
+      "family": "SEED",
+      "lesson": "Placeholder values in seeded data let a lever pass for the wrong reason.",
+      "cost_evidence": "mj_blue: 555-01xx phone numbers read as fictional; 'Lever measured nothing'.",
+      "root_cause": "Placeholders in seeded data and criteria.",
+      "guard": "check_floor_audit.py WARNs on recognisable placeholders (555-01xx, example.com, lorem ipsum, John/Jane Doe, [INSERT).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/calibration_log.md:24",
+        "MJ:pipeline/helpers/14_real_task_learnings.md:506"
+      ]
+    },
+    {
+      "id": "SEED-18",
+      "family": "SEED",
+      "lesson": "Seeded text was drafted by the platform sandbox and kept its phrases.",
+      "cost_evidence": "A brief asked the sandbox to 'Draft the new S3 in Arthur's voice'; the live record kept its phrases, risking a 'sandbox used to write' fail.",
+      "root_cause": "Delegating authorship to an eval-side model.",
+      "guard": "The sandbox finds, sweeps and checks; we write every word in the task, including seeded messages; voice matched to three sampled base messages per sender.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:sandbox-usage-learnings.md:25,30",
+        "HG:AGENTS.md:191-192"
+      ]
+    },
+    {
+      "id": "SEED-19",
+      "family": "SEED",
+      "lesson": "Seeded lines were placed in an archived channel.",
+      "cost_evidence": "Task 015 placed five lines in an archived channel; only one reader caught it.",
+      "root_cause": "Container state not checked before placement.",
+      "guard": "Check every seeded container's archived flag and last base activity before placing lines there.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:rule-named-containers-get-read.md:40"
+      ]
+    },
+    {
+      "id": "PROMPT-01",
+      "family": "PROMPT",
+      "lesson": "The same prompt mistakes recurred across tasks.",
+      "cost_evidence": "18 mistake types collected from every /prompt, team-bot and QC ruling.",
+      "root_cause": "Prompt rules lived in prose.",
+      "guard": "prompt_check.py measured WARNs (ranking clause, distrust clause, outcome label set, trap hint, answer-key clause, announced failure) to 0 ERROR, then a hand checklist, then the readings test.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the pack's prompt rules",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:34 (OC-74)",
+        "HG:AGENTS.md:231-233"
+      ]
+    },
+    {
+      "id": "PROMPT-02",
+      "family": "PROMPT",
+      "lesson": "Local reading checks passed right before the platform's prompt eval failed.",
+      "cost_evidence": "Readings passed twice before /prompt failed; /prompt on task 007 went PASS 5, FAIL 2, PASS 5, FAIL 2. One exhaustive same-chat follow-up found in 35 minutes what four runs had not; a sandbox loop using the platform's own method passed /prompt first time after five fails.",
+      "root_cause": "The local agent had no data; evals are stochastic and surface issues one at a time.",
+      "guard": "A readings PASS is necessary, not sufficient; dry-run the platform's own eval text locally on the exact bytes, with data, before the paid run.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:process-diagnosis-2026-10-08.md:16-17",
+        "MEM:sandbox-usage-learnings.md:23",
+        "HG:AGENTS.md:130-135"
+      ]
+    },
+    {
+      "id": "PROMPT-03",
+      "family": "PROMPT",
+      "lesson": "LLM-drafted prompts conflict with the platform's rule and its AI-text detector.",
+      "cost_evidence": "Guideline: 'Drafting or polishing with an LLM is prohibited' and can fail a task alone; an AI-text detector screens the prompt before anything else.",
+      "root_cause": "Agent drafting (Mode B) without a recorded authorship decision.",
+      "guard": "A written authorship record from the task owner (the author's voice statement), and nothing is designed to evade the detector.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:process-diagnosis-2026-10-08.md:20",
+        "HG:docs/PLATFORM_FACTS.md:1152 (P57)",
+        "HG:docs/v3/DECISIONS_V3.md:29 (OC-69)",
+        "HG:AGENTS.md:233"
+      ]
+    },
+    {
+      "id": "PROMPT-04",
+      "family": "PROMPT",
+      "lesson": "A house prompt style collided with a new QC rule.",
+      "cost_evidence": "QC V17 row 5 fails spelling and punctuation; the lowercase 'im / dont / cant' voice was at risk.",
+      "root_cause": "Style chosen before the rule changed.",
+      "guard": "prompt_check ERRORs on 37 apostrophe-less forms and prints the fix; forms it cannot decide ('its') are a manual item.",
+      "guard_status": "built",
+      "scope": "pack",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:12-14,29",
+        "HG:docs/MORNING_REPORT.md:104-106"
+      ]
+    },
+    {
+      "id": "PROMPT-05",
+      "family": "PROMPT",
+      "lesson": "The prompt and seed left open which source decides a status.",
+      "cost_evidence": "Task 013: two tickets were In Progress in Linear but merged in main; nothing said which decides 'done'; fixed in the seeded request before /prompt.",
+      "root_cause": "Two systems of record with no winner.",
+      "guard": "Rulings live in a seeded record the prompt points at (never in the prompt); every disagreement has a winner: a later record by the decision's owner on that exact claim.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:179 (ND-45)",
+        "HG:AGENTS.md:176-177,198-200"
+      ]
+    },
+    {
+      "id": "PROMPT-06",
+      "family": "PROMPT",
+      "lesson": "Tasks locked onto one request template.",
+      "cost_evidence": "Repeated 'yesterday <person> asked me in #<channel>...' plus a 13-message burst across tasks.",
+      "root_cause": "Reuse of a template that passed once.",
+      "guard": "Rotate the trigger container, requester, grouping and deliverable across tasks; at least 50% of each task's substance is fresh.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:56 (OC-97)",
+        "HG:AGENTS.md:228-230"
+      ]
+    },
+    {
+      "id": "PROMPT-07",
+      "family": "PROMPT",
+      "lesson": "Proxy QC heuristics on the prompt punished good implicit prompts.",
+      "cost_evidence": "mj_blue: checks for server names and friction words forced --force ships; a realism check pushed authors to fake defects.",
+      "root_cause": "Proxy checks placed on the wrong artifact.",
+      "guard": "Those checks downgraded to WARN and run at task level.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/.council/DECISION.md:10,16,33"
+      ]
+    },
+    {
+      "id": "BUDGET-01",
+      "family": "BUDGET",
+      "lesson": "Paid rubric rounds on one row ran past the task budget.",
+      "cost_evidence": "Task 013: eval 14 was over the worst-case budget; evals 17 and 18 put the worst case at about $530 against $350.",
+      "root_cause": "No hard stop per command; each round looked like the last.",
+      "guard": "An eval starts only if total + $30 x (it + planned evals left) <= $350; at the 11th eval stop and rethink with the user; at most three evals per command; each eval logged before it starts.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "prices and the cap",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:184 (ND-50)",
+        "HG:docs/v3/DECISIONS_V3.md:190 (ND-56)",
+        "HG:AGENTS.md:138-149"
+      ]
+    },
+    {
+      "id": "BUDGET-02",
+      "family": "BUDGET",
+      "lesson": "Paid follow-ups were planned after every eval although each costs as much as an eval.",
+      "cost_evidence": "Each same-chat follow-up is billed as one eval; the full set left no reserve; the user later called the injection and prompt follow-ups 'pointless money waste' (about $60 a task).",
+      "root_cause": "Follow-ups planned by habit, not by value.",
+      "guard": "Follow-ups only where they change a decision (hardness only when the score is under 3, the run is incomplete, or its claims disagree with our replay); local follow-ups stay free.",
+      "guard_status": "rule",
+      "scope": "pack",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:168-169 (ND-35, ND-36)",
+        "MEM:no-portal-followups-injection-prompt.md:11-15"
+      ]
+    },
+    {
+      "id": "BUDGET-03",
+      "family": "BUDGET",
+      "lesson": "Tasks took several times their paid time, mostly in late fixes.",
+      "cost_evidence": "Tasks 30-80 h against a 10 h target; late fixes after eval or QC flags were about 50-75% of hours. Reviews spent 58-133 h rebuilding the author's task after the score was settled (85-94% of wall time).",
+      "root_cause": "Issues found one platform round at a time; no stage time cap.",
+      "guard": "Stage budgets with a stop at 1.5x; stage start and end logged with ISO time; a review stops at its time cap with the fix as far as it got.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "the stage budgets",
+      "sources": [
+        "MEM:process-diagnosis-2026-10-08.md:12-13",
+        "HG:docs/v3/DECISIONS_V3.md:156 (ND-29)",
+        "HG:AGENTS.md:107"
+      ]
+    },
+    {
+      "id": "BUDGET-04",
+      "family": "BUDGET",
+      "lesson": "Time to the first paid eval kept rising as checks were added before it.",
+      "cost_evidence": "2.25 h (task 012) -> 13.5 h (task 013, ten design versions each with a full council round); task 014 passed 9.5 h without one.",
+      "root_cause": "Full review rounds on every design version.",
+      "guard": "The pre-mortem runs once per mechanically clean design, after the cheap checks; measure early.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:council-2026-11-02-overcomplication.md:15-16,28-29",
+        "HG:docs/v3/DECISIONS_V3.md:58 (OC-99 c)"
+      ]
+    },
+    {
+      "id": "BUDGET-05",
+      "family": "BUDGET",
+      "lesson": "Every check was a platform rollout, so iteration was slow and over budget.",
+      "cost_evidence": "mj_blue: 11 named iterations, about 8 h 35 m on the platform against 6 h (43% over), about 25 minutes per cycle.",
+      "root_cause": "No local grader before rollout.",
+      "guard": "Cap iteration cycles at 3; a local score estimate before each rollout.",
+      "guard_status": "proposed",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/21_brandon_lewis_real_task_learnings_2026-05-24.md:15-16,61-65,255-263"
+      ]
+    },
+    {
+      "id": "BUDGET-06",
+      "family": "BUDGET",
+      "lesson": "A task passed every offline gate and failed the binding difficulty rule after the money was spent.",
+      "cost_evidence": "mj_blue: about $106 spent; 17% weighted / 13% binary against a 50% rule; 9.5 h on a 7 h budget.",
+      "root_cause": "The binding rule was not gated, and a hedged transcript was trusted over the source document.",
+      "guard": "A predicted-marks gate before rollout; a source-of-truth hierarchy; at most 3 rounds of evaluator iteration.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/14_real_task_learnings.md:11-15,30,273-279,334"
+      ]
+    },
+    {
+      "id": "BUDGET-07",
+      "family": "BUDGET",
+      "lesson": "Query rounds against the platform's data tool ran far past plan.",
+      "cost_evidence": "Task 007: seven Explorer rounds against a budget of one, two only re-checking sandbox data; 11-14 rounds per task.",
+      "root_cause": "No local data; no kill conditions written before results.",
+      "guard": "Three small SQL rounds, each with a README of kill conditions written before its results; with a local dump, recon runs locally after one parity check.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:sandbox-usage-learnings.md:25",
+        "MEM:process-diagnosis-2026-10-08.md:17",
+        "HG:docs/v3/DECISIONS_V3.md:36 (OC-76)",
+        "HG:docs/v3/DECISIONS_V3.md:58 (OC-99 a)"
+      ]
+    },
+    {
+      "id": "BUDGET-08",
+      "family": "BUDGET",
+      "lesson": "Local rollouts draw on a shared weekly usage limit.",
+      "cost_evidence": "The 2026-11-15 back-test stopped at about 89% of weekly usage; each local rollout uses about as much as one platform run.",
+      "root_cause": "Compute for rollouts is finite and shared with the session.",
+      "guard": "A daily rollout cap and a stop time written before the run (10 rollouts; no new rollout after the stop time).",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:57,98,264"
+      ]
+    },
+    {
+      "id": "AGENT-01",
+      "family": "AGENT",
+      "lesson": "The agent started building when the user had asked for a plan.",
+      "cost_evidence": "2026-09-14: the user stopped a parallel multi-agent pipeline build ('what's the point of rushing when we ourselves aren't sure what would work'). Repeat on 2026-11-15: 'plan kar' read as permission; two background agents started; 'i asked to plan and not start'.",
+      "root_cause": "Delegation ('it's on you') read as permission to start.",
+      "guard": "'Plan' means write the plan, discuss it, and wait for a go; delegation covers the decisions inside an agreed plan, not starting a build.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:plan-before-building.md:11-17"
+      ]
+    },
+    {
+      "id": "AGENT-02",
+      "family": "AGENT",
+      "lesson": "A user interrupt silently killed background workflow agents.",
+      "cost_evidence": "2026-09-18: one interrupt landed in all three planner agents of a background workflow; it stalled in its plan phase; TaskStop said the task no longer existed; the user found out only by asking.",
+      "root_cause": "Interrupts propagate to running background agents.",
+      "guard": "After any interrupt and on every status question, check the workflow journal and agents' last activity; resume from the run id; back up partial files first; warn the user.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:interrupt-kills-background-workflow.md:11-19"
+      ]
+    },
+    {
+      "id": "AGENT-03",
+      "family": "AGENT",
+      "lesson": "An open editor tab saved a stale buffer over a file the agent was appending to.",
+      "cost_evidence": "Task 002: a forms file reverted from about 430 lines to 168; Forms 3, 6, 7 and most of 8 were lost until rebuilt from the conversation.",
+      "root_cause": "The editor held an old buffer while scripts edited the file.",
+      "guard": "Check line count or section headers before appending; after large script edits ask the user to reload or close the tab; keep a scratch backup of long hand-built files.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:ide-stale-buffer-overwrite.md:11-15"
+      ]
+    },
+    {
+      "id": "AGENT-04",
+      "family": "AGENT",
+      "lesson": "A harness safety classifier blocked a step; the right response was to stop, not to find a way around it.",
+      "cost_evidence": "A bypassPermissions rollout was blocked by the Claude Code auto-mode classifier ('Undermining Oversight'); it was not retried or worked around and was left to the user.",
+      "root_cause": "The step needed a permission only the user can grant.",
+      "guard": "A denial is logged and escalated to the user with what it blocks; never retried in another form; work continues within the allowed modes.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:256-262",
+        "HG:docs/v3/DECISIONS_V3.md:71 (OC-112 d)",
+        "MEM:local-simulator-hgmcp.md:20-21"
+      ]
+    },
+    {
+      "id": "AGENT-05",
+      "family": "AGENT",
+      "lesson": "Reviewer subagents died, and the gate they fed was waived.",
+      "cost_evidence": "Task 013: every follow-up agent died on connection failures (15:02 to 16:56); the user handed off without them. Geranium: a reviewer launch was refused ('unpaid invoice'). mj_blue: an auditor council hit socket errors.",
+      "root_cause": "Infra, billing and connection limits.",
+      "guard": "A subagent that dies is relaunched at once on the next model family; after two relaunches log it and go on; a blocked review is never counted as a pass.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:178 (ND-44)",
+        "HG:AGENTS.md:79-80",
+        "GM:tasks/6af38692be1f346e9ce206b5/STATUS.md:18-19",
+        "MJ:pipeline/.audit/AUDIT_F3_heather_walker_social_audit.md:27-28"
+      ]
+    },
+    {
+      "id": "AGENT-06",
+      "family": "AGENT",
+      "lesson": "One long chat, summarised several times, lost facts.",
+      "cost_evidence": "It even looked in the wrong repo's task folder.",
+      "root_cause": "Context compaction drops details.",
+      "guard": "One chat per stage, each started from the status file and the version ledger, not from a summary; before a chat ends, write what the next one needs.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:39,62",
+        "HG:AGENTS.md:21-22"
+      ]
+    },
+    {
+      "id": "AGENT-07",
+      "family": "AGENT",
+      "lesson": "A working agent's own decisions were recorded as the coordinator's.",
+      "cost_evidence": "Task 011: two entries logged as coordinator decisions (03:16, 03:20) were the rubric agent's own; the coordinator overruled them at 03:37.",
+      "root_cause": "The decision log did not separate who decided.",
+      "guard": "Every logged decision names who made it (user, coordinator or agent) and the delegation it rests on.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:142-145",
+        "HG:AGENTS.md:28-31"
+      ]
+    },
+    {
+      "id": "AGENT-08",
+      "family": "AGENT",
+      "lesson": "The agent flipped direction on the user's passing suggestion without contesting it.",
+      "cost_evidence": "The user: 'mera har suggestion bina contest kare why are you doing this'.",
+      "root_cause": "Compliance instead of evaluation.",
+      "guard": "Answer 'is this better?' explicitly with the cost of switching, then one recommended action.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:contest-suggestions.md:8-19"
+      ]
+    },
+    {
+      "id": "AGENT-09",
+      "family": "AGENT",
+      "lesson": "A review council's silence was counted as agreement.",
+      "cost_evidence": "MCP_Eval_V3: a build shipped a six-phase PASS while both council paths were unreachable and the author adjudicated its own work; the audit found six confirmed defects. Seats that timed out or returned null counted as '0 blocking'; a model swap was invisible.",
+      "root_cause": "Non-responses treated as agreement; requested model logged instead of the one that ran.",
+      "guard": "A seat that timed out or returned null is not agreement (mark the run UNPROVEN); log the model that ran. Proposed: BLOCKED when the council is unavailable.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Task_Audits/AUDIT_ANALYSIS.md:1059-1074",
+        "V3:Evals_Supplement/8_Trajectory_Data_Audit_Eval.md:149-153,171-172",
+        "V3:Guide/UNIVERSE_MIGRATION_GUIDE.md:892"
+      ]
+    },
+    {
+      "id": "AGENT-10",
+      "family": "AGENT",
+      "lesson": "Subagents returned file pointers and the synthesis step worked on the pointers.",
+      "cost_evidence": "MCP_Eval_V3: it 'corrupted the result'.",
+      "root_cause": "The return contract allowed 'plan written to <path>'.",
+      "guard": "Subagents return content, not file pointers.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Guide/UNIVERSE_MIGRATION_GUIDE.md:891"
+      ]
+    },
+    {
+      "id": "AGENT-11",
+      "family": "AGENT",
+      "lesson": "A delegated sweep was trusted as complete without re-checking.",
+      "cost_evidence": "MCP_Eval_V3: a 'retarget' finished 2 of 11 docs; re-delegated subagents stalled and were hard-stopped.",
+      "root_cause": "Completion claimed, not verified.",
+      "guard": "Every delegation brief carries a fail-closed verify step (re-grep to zero), and the coordinator re-runs it.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Migration_Log_StarPM.md:184-203"
+      ]
+    },
+    {
+      "id": "AGENT-12",
+      "family": "AGENT",
+      "lesson": "Numbers were stated from a background pass before it had finished.",
+      "cost_evidence": "mj_blue: coverage stated as 99.2/97.2/98.9% three times in one session against a real 95.2%.",
+      "root_cause": "Results stated from memory or mid-run.",
+      "guard": "Write, read back, then state; a persistent audit log.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/29_independent_audit_protocol.md:3,19",
+        "MJ:pipeline/CHANGELOG.md:5"
+      ]
+    },
+    {
+      "id": "AGENT-13",
+      "family": "AGENT",
+      "lesson": "Work was declared done from a stale session-start snapshot.",
+      "cost_evidence": "MCP_Eval_V3: a migration declared done while '100% uncommitted with HEAD still on the old universe branch'.",
+      "root_cause": "The session-start git status was trusted.",
+      "guard": "Re-check state live (git status, HEAD) before declaring a stage done; a final clean-status gate.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Guide/UNIVERSE_MIGRATION_GUIDE.md:178-179"
+      ]
+    },
+    {
+      "id": "AGENT-14",
+      "family": "AGENT",
+      "lesson": "Reviewer briefs that stated the intent of a change under-rated real risks.",
+      "cost_evidence": "Task 009: local checks were most useful when run blind as R1-R7 passes (run 7 passed).",
+      "root_cause": "Anchoring on the author's intent.",
+      "guard": "Reviewers are fresh and blind: briefs give no design intent; each report states 'Blind:' and the sha reviewed; the combining reviewer gets the eval text only.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:Archive/task009_douglas_eng-ops_linear-cleanup/RETRO.md:8",
+        "HG:docs/v3/DECISIONS_V3.md:123",
+        "HG:AGENTS.md:130-135"
+      ]
+    },
+    {
+      "id": "EVID-01",
+      "family": "EVID",
+      "lesson": "A verifier page was not saved verbatim, so later analysis had to use a derived copy.",
+      "cost_evidence": "Task 013's verifier page was never saved verbatim, so the 2026-11-15 back-test used a derived matrix (weaker ground truth).",
+      "root_cause": "Analysis before saving.",
+      "guard": "Save, then analyse: every report, answer, query result, trajectory, pass screen and verifier page is saved verbatim first; superseded reports stay.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:102-105",
+        "HG:AGENTS.md:347-349"
+      ]
+    },
+    {
+      "id": "EVID-02",
+      "family": "EVID",
+      "lesson": "Text written by the eval assistant or sandbox was sent as our criteria.",
+      "cost_evidence": "Task 013: sandbox-written R22 text was sent twice and both failed; a later revision was the eval assistant's text, barred by 'criteria must be human-written from scratch'.",
+      "root_cause": "Taking the eval's suggested wording to get a pass.",
+      "guard": "Never paste eval-written text: take what a PASS needs and write it in our words.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:190 (ND-56)",
+        "HG:docs/v3/DECISIONS_V3.md:193 (ND-59)",
+        "HG:AGENTS.md:355",
+        "MEM:rubric-first-try-rules.md:15"
+      ]
+    },
+    {
+      "id": "EVID-03",
+      "family": "EVID",
+      "lesson": "A data assistant given our figures only echoed them back.",
+      "cost_evidence": "Once handed our live figures, the sandbox's 'truth values' only echoed them; judgement cohorts inflated from 17 to 54 members.",
+      "root_cause": "Leading inputs.",
+      "guard": "Ask for the WHERE clause and its count, never for confirmation of our numbers.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:sandbox-usage-learnings.md:20-21"
+      ]
+    },
+    {
+      "id": "EVID-04",
+      "family": "EVID",
+      "lesson": "Stage hours and re-run causes could not be reconstructed.",
+      "cost_evidence": "Most past logs carried dates only, so stage hours had to be rebuilt from transcripts or left unknown.",
+      "root_cause": "No timed log lines.",
+      "guard": "A line at each stage start and end with ISO time and zone, and one line per platform run with its re-run cause class.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:33 (OC-73)",
+        "HG:AGENTS.md:16-17"
+      ]
+    },
+    {
+      "id": "EVID-05",
+      "family": "EVID",
+      "lesson": "Platform fields silently truncated or scrambled pasted text.",
+      "cost_evidence": "Oracle-events field cut at exactly 50,000 characters; builder titles cut near 1,200 without warning; time-estimate reasoning cut at 2,000; the builder shifted fields on import (8 of 31 rows) and exported invalid JSON; task 009 had 7 builder fields in the wrong cell.",
+      "root_cause": "No read-back after paste.",
+      "guard": "Read every field back the same day; builder_check.py on the pasted page and rubric_lint --compare on the export; keep text under the measured limits.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "the field limits",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1221 (P111)",
+        "HG:docs/PLATFORM_FACTS.md:1219 (P109)",
+        "HG:docs/PLATFORM_FACTS.md:1187-1188 (P85, P86)",
+        "HG:docs/v3/DECISIONS_V3.md:48 (OC-87)",
+        "HG:Archive/task009_douglas_eng-ops_linear-cleanup/RETRO.md:10"
+      ]
+    },
+    {
+      "id": "EVID-06",
+      "family": "EVID",
+      "lesson": "Reviewers 'verified' a claim by restating the oracle events instead of opening the record.",
+      "cost_evidence": "MCP_Eval_V3: three subagents 'verified against universe' a $700 credit with zero live hits; verdicts flipped on three tasks.",
+      "root_cause": "The cheapest check, opening the record, was skipped.",
+      "guard": "Proposed: open the cited record before calling a failure legitimate.",
+      "guard_status": "proposed",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Task_Audits/AUDIT_ANALYSIS.md:120-128"
+      ]
+    },
+    {
+      "id": "EVID-07",
+      "family": "EVID",
+      "lesson": "What the platform received differed from what was archived.",
+      "cost_evidence": "MCP_Eval_V3: an audited SQL byte-identical to the template against a 21,957-byte archive; a task-info file 0 bytes in 8 of 10 archives.",
+      "root_cause": "Chain of custody ended at the save script; its sha256 manifest had no consumer.",
+      "guard": "Proposed in V3: submitted-vs-archived compare. Built in HG: a proof ledger with each input's sha256, and artifact_check.py that the newest report per command is of the current bytes.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Task_Audits/AUDIT_ANALYSIS.md:1148-1163",
+        "HG:AGENTS.md:136-137",
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:34"
+      ]
+    },
+    {
+      "id": "EVID-08",
+      "family": "EVID",
+      "lesson": "Hand-typed JSON broke and reached the grader.",
+      "cost_evidence": "MCP_Eval_V3: 7 of 22 tasks; corruption reached the grader in all six runs; a submission gate printed PASS on an unparseable file.",
+      "root_cause": "JSON hand-authored, not serialised.",
+      "guard": "Strict parse in the validators; emit JSON with a serialiser.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Task_Audits/AUDIT_ANALYSIS.md:450-464,947-960"
+      ]
+    },
+    {
+      "id": "EVID-09",
+      "family": "EVID",
+      "lesson": "Final answers were copied from the wrong surface, or downloaded before the platform caught up.",
+      "cost_evidence": "Geranium: the platform's tarball 'can be stale by seconds'.",
+      "root_cause": "Copying from transcripts or summary blocks; a race.",
+      "guard": "Save each final reply from the response text with a file-writing tool, cross-check it, and re-download when contents mismatch.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:.claude/skills/create-task/runs.md:47-48",
+        "GM:knowledge/AUTHORING_PLAYBOOK.md:238"
+      ]
+    },
+    {
+      "id": "EVID-10",
+      "family": "EVID",
+      "lesson": "Run results were restated from memory in a playbook, then over-corrected.",
+      "cost_evidence": "Geranium: 'Argon fired 3, 2 and 2' was wrong (frozen grader: 1, 3 and 2); the correction then 'went too far'.",
+      "root_cause": "Summaries from memory.",
+      "guard": "Every claim re-read from the frozen grader or the platform screens; corrections logged.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:knowledge/AUTHORING_PLAYBOOK.md:452-455,469-470"
+      ]
+    },
+    {
+      "id": "EVID-11",
+      "family": "EVID",
+      "lesson": "Archives grew too large and short ids collided.",
+      "cost_evidence": "Task 015's task folder was 1.2 GB, 1.0 GB of it seven query dumps; tasks 012 and 013 share the first seven characters of their platform ids.",
+      "root_cause": "Raw dumps committed; id prefixes used as names.",
+      "guard": "archive_task.py leaves files over 20 MB out, listed with sha256; archives are named by the full platform id.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:16-17",
+        "HG:docs/v3/DECISIONS_V3.md:66 (OC-107)"
+      ]
+    },
+    {
+      "id": "DRIFT-01",
+      "family": "DRIFT",
+      "lesson": "A template file nobody edits carried a retired universe's tokens into shipped tasks.",
+      "cost_evidence": "MCP_Eval_V3: seen in 5 tasks; it 'survived a remediation cycle unfixed'.",
+      "root_cause": "The drift scan did not cover that file or comment-only content.",
+      "guard": "The template purged and the scan extended to it; proposed: a template drift scan that hard-stops on any deny-token hit.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Task_Audits/AUDIT_ANALYSIS.md:523-537",
+        "V3:Migration_Log_StarPM.md:197-200"
+      ]
+    },
+    {
+      "id": "DRIFT-02",
+      "family": "DRIFT",
+      "lesson": "A folder was renamed for the new universe but kept the old content.",
+      "cost_evidence": "MCP_Eval_V3: a QC folder 'byte-for-byte the Brookfield set'.",
+      "root_cause": "A rename treated as a content migration.",
+      "guard": "Verify content on import: diff a sample against the source pack and grep for old tokens.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Guide/UNIVERSE_MIGRATION_GUIDE.md:280"
+      ]
+    },
+    {
+      "id": "DRIFT-03",
+      "family": "DRIFT",
+      "lesson": "Derived caches from the previous universe survived the switch.",
+      "cost_evidence": "MCP_Eval_V3: the base ledger kept 2,130 old-universe hits; a stale cache made the validator read the wrong universe date.",
+      "root_cause": "Two derived artifacts, one refresh command; gitignored caches not purged.",
+      "guard": "Purge every derived cache first; rebuild each derived artifact explicitly; a fail-closed absence check over all of them.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Guide/UNIVERSE_MIGRATION_GUIDE.md:428,566-577,845"
+      ]
+    },
+    {
+      "id": "DRIFT-04",
+      "family": "DRIFT",
+      "lesson": "Over-broad deny tokens collided with legitimate new-universe data.",
+      "cost_evidence": "MCP_Eval_V3: an ISO date sat in the new calendar; 'trid' matched 'cartridge'; 'keystone' matched a street address.",
+      "root_cause": "Plain substring tests; tokens chosen without a scan against real content.",
+      "guard": "Scan every deny token against the new universe's content before adopting it.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Migration_Log_StarPM.md:82-84,146-150",
+        "V3:MOVEOPS_MIGRATION_PLAN.md:355-356"
+      ]
+    },
+    {
+      "id": "DRIFT-05",
+      "family": "DRIFT",
+      "lesson": "The universe date was hard-coded in tools when the platform has more than one.",
+      "cost_evidence": "HG: 2026-02-14 hard-coded in the probe SQL and prompt_check.py while V3 has two universe dates.",
+      "root_cause": "A constant where a parameter was needed.",
+      "guard": "The universe date is a parameter everywhere (query templates, plan files, every tool's --universe-date).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:32 (OC-72)",
+        "HG:AGENTS.md:37-40"
+      ]
+    },
+    {
+      "id": "DRIFT-06",
+      "family": "DRIFT",
+      "lesson": "Template placeholder text was read as real values, so the pipeline took the wrong date and mode.",
+      "cost_evidence": "Rehearsal: placeholders passed gate 0.1, the stage gate took the date as 2026-02-14 and the mode as Easy, and skipped every dump check on a task with no date yet.",
+      "root_cause": "Placeholders looked like values; the reader matched loosely.",
+      "guard": "Blank value cells with options in the description column; the date read only from the date row's value cell.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:51"
+      ]
+    },
+    {
+      "id": "DRIFT-07",
+      "family": "DRIFT",
+      "lesson": "Project instructions were not retargeted with the active-universe pointer.",
+      "cost_evidence": "MCP_Eval_V3 (observed by the reading agent on an uncommitted branch, not documented in the repo): the pointer says ExpressWizard (2026-07-31) while AGENTS.md and CLAUDE.md still give StarPM and 'Fixed date July 1, 2026'.",
+      "root_cause": "Instruction files outside the migration sweep.",
+      "guard": "Existing doctrine ('propagate with zero misses', phase-scoped sweeps) not yet applied; include instruction files in the sweep.",
+      "guard_status": "open",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:AGENTS.md:8-9,31-32",
+        "V3:Universe_Tools/ACTIVE_UNIVERSE:1"
+      ]
+    },
+    {
+      "id": "DRIFT-08",
+      "family": "DRIFT",
+      "lesson": "An archive was stamped from the live universe pointer instead of the task's own universe.",
+      "cost_evidence": "MCP_Eval_V3 (observed, not documented): a StarPM task filed under ExpressWizard and stamped with its date.",
+      "root_cause": "save_task.py reads the live pointer.",
+      "guard": "None found; stamp archives from the task's own provenance.",
+      "guard_status": "open",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:save_task.py:148,205",
+        "V3:Previous_Tasks/expresswizard/6a7a445a46a268403482f2f9/task_6a7a445a46a268403482f2f9.md:4"
+      ]
+    },
+    {
+      "id": "DRIFT-09",
+      "family": "DRIFT",
+      "lesson": "Dates were rendered in the wrong zone or day.",
+      "cost_evidence": "Day or time-zone defects in 5 tasks (PT vs UTC day; a calendar zone of UTC+03:00 against a Pacific profile).",
+      "root_cause": "Two zones in the data and the docs; one clock assumed.",
+      "guard": "Dates a person reads are Pacific with the UTC date beside it when the day differs; rubric_lint TZ_UTC_ONLY and TZ_MISSING.",
+      "guard_status": "built",
+      "scope": "pack",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/injection_defect_catalog_2026-11-08.md:42",
+        "HG:docs/v3/DECISIONS_V3.md:207 (D4)"
+      ]
+    },
+    {
+      "id": "DRIFT-10",
+      "family": "DRIFT",
+      "lesson": "The 'now' of the universe differed between documents, and between the platform and the local harness.",
+      "cost_evidence": "The platform's 'now' was documented as Feb 14 while a QC row said Feb 28. Local rollouts saw 2026-11-15 against a 2025 request; some stopped to ask (one Leonard run wrote nothing).",
+      "root_cause": "The clock is set in several places.",
+      "guard": "Fix the universe clock from the platform's own text and record it; give the harness the same clock or log the date context as an open fidelity cause and treat such runs as invalid.",
+      "guard_status": "open",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:40 (P7)",
+        "HG:docs/cleanup/PIPELINE_FIX_2026-11-15.md:189-190,244-246,289"
+      ]
+    },
+    {
+      "id": "DRIFT-11",
+      "family": "DRIFT",
+      "lesson": "Mirrored skill copies for two editors drifted apart.",
+      "cost_evidence": "MCP_Eval_V3: .cursor/skills said 'MoveOps task' while .claude/skills said 'HarmonyGames task'.",
+      "root_cause": "Two copies, no parity check.",
+      "guard": "A parity diff loop as the final acceptance gate (HG: CLAUDE.md only imports AGENTS.md).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Guide/UNIVERSE_MIGRATION_GUIDE.md:311",
+        "HG:CLAUDE.md:1-5"
+      ]
+    },
+    {
+      "id": "DRIFT-12",
+      "family": "DRIFT",
+      "lesson": "Universe data was regenerated on the platform after values had been recorded.",
+      "cost_evidence": "Two synthetic stores were being regenerated; 'a rubric asserting a stale figure becomes an incorrect criterion'. The schema cache also went stale with design-relevant columns.",
+      "root_cause": "Values recorded once and reused.",
+      "guard": "Re-verify any figure recorded before a refresh with a fresh query and the persona's access before grading it.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1156 (P61)",
+        "HG:docs/v3/DECISIONS_V3.md:28 (OC-68 d)",
+        "HG:docs/PLATFORM_FACTS.md:828"
+      ]
+    },
+    {
+      "id": "CITE-01",
+      "family": "CITE",
+      "lesson": "A design cited lever rows by line number in a doc that was later retired, and every citation broke.",
+      "cost_evidence": "Rehearsal: 35 errors, every TRAP PLAN row cited the retired RUNBOOK_V3.md; old lines 258, 260, 261, 274 and 275 had to be mapped by mechanism.",
+      "root_cause": "Line numbers used as identifiers.",
+      "guard": "Cite a stable id with the line ('docs/BANK.md:<line> (L<n>)'); the checker prints the current line for every id; retired docs are mapped by mechanism, never by line.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:26,63-66"
+      ]
+    },
+    {
+      "id": "CITE-02",
+      "family": "CITE",
+      "lesson": "An audit round cited line numbers from before the doc was edited above them.",
+      "cost_evidence": "MCP_Eval_V3: a round 'cited the pre-drift 648/660/731/742' and was re-grepped and corrected; a reference to a non-existent plan was removed.",
+      "root_cause": "Edits above a cited line shift it.",
+      "guard": "Re-grep every line citation after each edit round; prefer section or id anchors.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Guide/UNIVERSE_MIGRATION_GUIDE_AUDIT.md:115,468"
+      ]
+    },
+    {
+      "id": "CITE-03",
+      "family": "CITE",
+      "lesson": "Tools, gates and templates cited files that had been retired.",
+      "cost_evidence": "Rehearsal: a sweep of every path the tools, gates, templates, skills and AGENTS.md cite found 10 missing files.",
+      "root_cause": "Retirement did not update citers.",
+      "guard": "A path sweep of every cited path after any retirement.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:42"
+      ]
+    },
+    {
+      "id": "CITE-04",
+      "family": "CITE",
+      "lesson": "Section and page citations to the platform's guide went stale on each version bump.",
+      "cost_evidence": "mj_blue: 'Audit every section citation before coding'.",
+      "root_cause": "The platform guide is re-paginated.",
+      "guard": "Re-verify page and section citations on each version bump.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/SEED_MINER_PLAN.md:257",
+        "MJ:pipeline/helpers/26_pipeline_audit_2026-05-24.md:557-561"
+      ]
+    },
+    {
+      "id": "CITE-05",
+      "family": "CITE",
+      "lesson": "A relative path written against the wrong root opened a different file of the same name.",
+      "cost_evidence": "2026-10-09: links relative to review/ opened the archived L1_003 file of the same name instead.",
+      "root_cause": "The link root differed from the shell's working directory.",
+      "guard": "Every path in a reply is relative to the workspace root (or absolute).",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:clickable-paths.md:15"
+      ]
+    },
+    {
+      "id": "FREEZE-01",
+      "family": "FREEZE",
+      "lesson": "A file was changed after it had been handed to the user to paste, with only a footnote.",
+      "cost_evidence": "Task 007: seed 972f0231 went to the user; 719e8b0c was noted at the end of a message; the platform field and every eval kept the old bytes while the live universe and seven runs got the new; the field had to be corrected and the evals re-checked.",
+      "root_cause": "No freeze on hand-off.",
+      "guard": "Hand off -> frozen: the exact bytes are copied to a sent folder; a stage-gate check fails if a frozen file changes; any change after hand-off is a stop with its own message, the new hash and what must be replaced.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:no-silent-change-after-handover.md:11-15",
+        "HG:AGENTS.md:154-158"
+      ]
+    },
+    {
+      "id": "FREEZE-02",
+      "family": "FREEZE",
+      "lesson": "Artifacts were overwritten in place while the user ran them.",
+      "cost_evidence": "Task 015: seed churn v6j -> v6m in one evening while platform runs were open.",
+      "root_cause": "Nothing recorded 'the user is running sha X now'.",
+      "guard": "A version ledger (versions.py: freeze, result, reopen, advise, check); no local review or dry run on an artifact while its platform eval is open.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:3,34-35,43-53",
+        "HG:AGENTS.md:154-163"
+      ]
+    },
+    {
+      "id": "FREEZE-03",
+      "family": "FREEZE",
+      "lesson": "Bytes the platform had passed were re-opened for local findings no platform report raised.",
+      "cost_evidence": "After /injection run 8 PASSED on f4a81cea, local header and id findings produced eight more seed versions in about two hours; all were shelved and the seed went back to f4a81cea.",
+      "root_cause": "Local advisories treated as blocking.",
+      "guard": "Platform-passed bytes stay: only a saved platform FAIL or HARDEN reopens, and only for what it names; a local finding of a family no passing report flagged is ADVISORY.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:85-92",
+        "HG:AGENTS.md:159-161,168-169"
+      ]
+    },
+    {
+      "id": "FREEZE-04",
+      "family": "FREEZE",
+      "lesson": "Local checks and the platform loaded different bytes.",
+      "cost_evidence": "An input text claimed '0 CR' without measuring; local tools read raw CRs the platform strips; the platform's prompt hash was the file without its trailing newline; a trajectory saved from the editor differed in bytes from the platform's compact JSON.",
+      "root_cause": "Byte facts assumed, not measured.",
+      "guard": "versions.py facts measures sha256, bytes, lines, CR and tab counts and the LF-normalised sha; local checks run on LF-normalised bytes; every input check lists the sha with a trailing newline added and dropped.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:36-37,59-61",
+        "HG:docs/PLATFORM_FACTS.md:1217 (P107)",
+        "HG:AGENTS.md:170-173"
+      ]
+    },
+    {
+      "id": "FREEZE-05",
+      "family": "FREEZE",
+      "lesson": "The baselines ran on an old prompt because the platform reads a different field than the eval input.",
+      "cost_evidence": "L1_003: the field still held prompt 47f5179b while /prompt passed b200a8b1, so a pre-check, a hardness run and a baseline batch ran on the old text; found only because a clause only the new prompt has failed all six runs.",
+      "root_cause": "Updating an eval input does not update the task's prompt field, and the export has no user turn.",
+      "guard": "Read the field back and match its hash before every pre-check and baseline batch.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "which field the runs read",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1211 (P101)"
+      ]
+    },
+    {
+      "id": "FREEZE-06",
+      "family": "FREEZE",
+      "lesson": "An eval assessed a previously saved input instead of the new upload.",
+      "cost_evidence": "/hardness scored the run-1 trajectory against new SQL (task 005), and assessed a baseline session instead of the pre-check (L1_003).",
+      "root_cause": "Evals reuse saved inputs.",
+      "guard": "Name the new file's sha256 and session id in the input, and check sha, bytes, call count and session id in the report's scope before reading its findings.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1184 (P81)",
+        "MEM:sandbox-usage-learnings.md:17"
+      ]
+    },
+    {
+      "id": "FREEZE-07",
+      "family": "FREEZE",
+      "lesson": "Verification queries went stale with the seed.",
+      "cost_evidence": "Task 003: a query asserted a codename absent after iteration 4b put it back, reporting a failure that was not there.",
+      "root_cause": "Checks re-run, not re-read, after each iteration.",
+      "guard": "Re-read every verification query after each seed iteration; keep one consolidated query edited in place.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PLATFORM_FACTS.md:1088-1100"
+      ]
+    },
+    {
+      "id": "FREEZE-08",
+      "family": "FREEZE",
+      "lesson": "The seed manifest lagged the seed.",
+      "cost_evidence": "Rehearsal: the beacon check failed 11 UNVERIFIED because the manifest listed records the final seed deletes.",
+      "root_cause": "Manifest written by hand beside a generated seed.",
+      "guard": "Any seed change re-runs every seed-bound check, with the new sha8 on each PASS line; a stale manifest fails the beacon check and shows as a readiness WARN.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:27,75-77"
+      ]
+    },
+    {
+      "id": "FREEZE-09",
+      "family": "FREEZE",
+      "lesson": "The freeze ledger numbered runs wrongly and split one hand-off into several runs.",
+      "cost_evidence": "Rehearsal: a freeze was numbered run 1 although runs 1-9 were saved; a two-file hand-off froze each file as its own run and died with 'run 1 is still open'.",
+      "root_cause": "Run numbers not taken from the ledger.",
+      "guard": "The run number comes from the ledger and the result file name; one hand-off is one run with extras; all freeze problems checked before any result file is created.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:24-25"
+      ]
+    },
+    {
+      "id": "FREEZE-10",
+      "family": "FREEZE",
+      "lesson": "A review ran against inputs that had changed mid-round.",
+      "cost_evidence": "Geranium: 'a review ran against a stale database'; a status log recorded the wrong md5 at a gate; predicted marks drifted from the rubric (35 ids against 40).",
+      "root_cause": "Inputs edited during the round; values typed from memory.",
+      "guard": "Freeze round inputs with sha256; an input edited mid-round voids the round for every eval that read it; append-only correction rows.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:knowledge/QC_EVALS.md:58",
+        "GM:.claude/skills/create-task/runs.md:42-43",
+        "GM:tasks/6af38692be1f346e9ce206b5/STATUS.md:3,40,44"
+      ]
+    },
+    {
+      "id": "FREEZE-11",
+      "family": "FREEZE",
+      "lesson": "Generated findings went stale behind later verdict edits.",
+      "cost_evidence": "MCP_Eval_V3: findings.json stale behind edits made after the emit.",
+      "root_cause": "Derived output not regenerated.",
+      "guard": "A submission check re-runs every gate and compares field by field.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:Evals_Supplement/8_Trajectory_Data_Audit_Eval.md:599-613"
+      ]
+    },
+    {
+      "id": "GATE-01",
+      "family": "GATE",
+      "lesson": "A design far short of its difficulty plan passed the design gates.",
+      "cost_evidence": "Task 016 design v0.4 (6 counted traps against 12, 80% of the weight on trap rows) passed gate 2.2 because the gate ran the checker without the mode, and gate 3.6p matched the README template's own example line; the pre-mortem killed it twice after the seed.",
+      "root_cause": "Gates were never tested on a known-bad input.",
+      "guard": "Every gate must be able to FAIL: test_gate_mustfail.py runs every gate on an empty task and on a known-bad design, and is re-run after any change to the gate file, a template or a gate tool.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:67 (OC-108)",
+        "HG:AGENTS.md:404-405"
+      ]
+    },
+    {
+      "id": "GATE-02",
+      "family": "GATE",
+      "lesson": "A gate passed because it read an empty folder.",
+      "cost_evidence": "artifact_check.py looked in a folder only tasks 004-007 used and passed every task since 009 without reading anything.",
+      "root_cause": "Layout changed; the checker was not.",
+      "guard": "The checker reads the current layout, skips empty placeholders, and tallies MATCH / STALE / NOT STATED; vacuous passes are covered by the must-fail tests.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:34",
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:88-89"
+      ]
+    },
+    {
+      "id": "GATE-03",
+      "family": "GATE",
+      "lesson": "A gate passed on any PASS line, including one for an older artifact.",
+      "cost_evidence": "Design-gate and style-leak gates accepted a PASS line for seed 48428b96 after the seed had changed.",
+      "root_cause": "The PASS line carried no hash.",
+      "guard": "PASS lines carry the current artifact's sha8 and the gate requires it.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:28,52",
+        "HG:docs/v3/DECISIONS_V3.md:67 (OC-108 b)"
+      ]
+    },
+    {
+      "id": "GATE-04",
+      "family": "GATE",
+      "lesson": "A review verdict line was not in the form the gate reads.",
+      "cost_evidence": "Three of task 015's last four injection follow-ups ended 'Verdict now: unchanged, PASS.' and the gate, which reads only 'FINAL VERDICT:' lines, failed them.",
+      "root_cause": "Templates did not ask for the exact line.",
+      "guard": "Every review template asks for 'FINAL VERDICT: PASS / NON-FAIL / FAIL' as its last line, with 'Reviewed sha256:' and 'Blind:'.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/cleanup/REHEARSAL_2026-11-07.md:33,73-74"
+      ]
+    },
+    {
+      "id": "GATE-05",
+      "family": "GATE",
+      "lesson": "GO was given on a dry run whose follow-up had already failed.",
+      "cost_evidence": "Task 011: a confirm dry run said PASS 5 while its same-chat follow-up, never re-run on those bytes, had failed.",
+      "root_cause": "The GO read one report.",
+      "guard": "Local gate before every paid command: the dry run and its follow-up both PASS on the exact bytes, staged copy identical; the GO names both reports and the sha (local_gate_check.py).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:51 (OC-91)",
+        "HG:AGENTS.md:130-135"
+      ]
+    },
+    {
+      "id": "GATE-06",
+      "family": "GATE",
+      "lesson": "Lint scripts read the wrong field name and passed everything.",
+      "cost_evidence": "mj_blue: three scripts read 'title' while the field was 'statement' ('Third instance of this bug class'; a hard rule 'was never enforced').",
+      "root_cause": "Schema drift between scripts and artifact, no failing tests.",
+      "guard": "Read the real field with a fallback; must-fail tests per script.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/CHANGELOG.md:207,302-303,312"
+      ]
+    },
+    {
+      "id": "GATE-07",
+      "family": "GATE",
+      "lesson": "Gates failed open when their input or dependency was missing.",
+      "cost_evidence": "mj_blue: the >=50% gate auto-passed when predicted_marks.json was missing ('the single most expensive lesson (~$100/task)'); the leak gate passed when its EXIF dependency was missing.",
+      "root_cause": "Advisory defaults; silent degradation.",
+      "guard": "Hard FAIL when a required input is missing; a dependency doctor; a REQUIRED files list.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/CHANGELOG.md:304,318",
+        "MJ:pipeline/helpers/26_pipeline_audit_2026-05-24.md:147"
+      ]
+    },
+    {
+      "id": "GATE-08",
+      "family": "GATE",
+      "lesson": "Misnamed gates were skipped, config had no reader, and shell checks exited 0 on failure.",
+      "cost_evidence": "MCP_Eval_V3: domain gates silently skipped when misnamed; an off_limits_tools list no script read; verify commands printed a warning and exited 0 (two council seats BLOCKED).",
+      "root_cause": "Fail-open loading and shell exit codes not distinguished.",
+      "guard": "Fail-closed module loading; every config key must show a reader; assert helpers that treat exit codes 0/1/>=2 separately.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:MOVEOPS_MIGRATION_PLAN.md:355-361,443-445",
+        "V3:Guide/UNIVERSE_MIGRATION_GUIDE_AUDIT.md:166-171"
+      ]
+    },
+    {
+      "id": "GATE-09",
+      "family": "GATE",
+      "lesson": "A verifier's self-test covered only the working slice.",
+      "cost_evidence": "MCP_Eval_V3: 3 false positives and 7 false negatives; 'passing means proven ... does NOT currently hold'.",
+      "root_cause": "Self-test used guessed id prefixes.",
+      "guard": "One self-test fixture per bug class with the real universe's id shapes, then re-run the archive sweep.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "V3:PHASE_1_5_VERIFIER_AUDIT.md:7-13,48-56,129-130"
+      ]
+    },
+    {
+      "id": "GATE-10",
+      "family": "GATE",
+      "lesson": "Ship gates passed while the task kept failing on difficulty.",
+      "cost_evidence": "mj_blue: ten-plus 'all 10 gates pass' messages while the task kept changing.",
+      "root_cause": "No gate measured difficulty before rollout.",
+      "guard": "A difficulty gate before any platform step (HG gate 3.9m).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/21_brandon_lewis_real_task_learnings_2026-05-24.md:233-237",
+        "HG:docs/v3/DECISIONS_V3.md:71 (OC-112 a)"
+      ]
+    },
+    {
+      "id": "GATE-11",
+      "family": "GATE",
+      "lesson": "A gate's verdict was worded so the team pushed the score the wrong way.",
+      "cost_evidence": "mj_blue: '38.6% pass ... still below 50% gate'; about 30 minutes burned and a near-misship.",
+      "root_cause": "'Above/below the gate' is ambiguous.",
+      "guard": "Gates print directional verdicts (MEETS GATE / FAILS GATE).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/helpers/21_brandon_lewis_real_task_learnings_2026-05-24.md:33-46"
+      ]
+    },
+    {
+      "id": "GATE-12",
+      "family": "GATE",
+      "lesson": "A regex classifier gate was passed by rewording, not by fixing.",
+      "cost_evidence": "mj_blue: rewording without changing meaning took the floor share from 86.5% to 12%.",
+      "root_cause": "A phrase regex as the classifier.",
+      "guard": "Distrust such gates: 'reword until it passes' is not success; adjudicate disagreements by hand.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MJ:pipeline/.council/Q_learnings.md:33",
+        "MJ:pipeline/.council/DECISION.md:13,32"
+      ]
+    },
+    {
+      "id": "GATE-13",
+      "family": "GATE",
+      "lesson": "New checks were trusted before they were validated, and some flag poorly.",
+      "cost_evidence": "The distinctive-word check flags 8 of 9 traps a search caught and 2 of 7 that held (in-sample); the readiness neighbour scan caught 2 of 19 known problems before tuning, 6 of 19 after.",
+      "root_cause": "Checks built on one task.",
+      "guard": "A tool validated against past work is back-tested on at least three archived tasks with results per task; a warning becomes an error only after a measured threshold (at least 120 trap-run cells and five flagged traps).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/v3/DECISIONS_V3.md:61 (OC-102)",
+        "HG:docs/v3/DECISIONS_V3.md:64 (OC-105 b)",
+        "HG:AGENTS.md:353-354",
+        "HG:docs/MORNING_REPORT.md:97-98"
+      ]
+    },
+    {
+      "id": "RULES-01",
+      "family": "RULES",
+      "lesson": "Every failure added a rule until the house rules dwarfed the platform's.",
+      "cost_evidence": "House docs about 25k -> 155k words, playbook 798 -> 3,093 lines, 51 decision entries, about 38 blocking stops against the platform's about 8; 13 of 21 rework causes on one review were rules that already existed; 85 rules added after 2026-10-21.",
+      "root_cause": "Rules as the response to each failure.",
+      "guard": "A new rule enters only if it removes or replaces one; the submit retro adds no rule unless it removes one.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:process-diagnosis-2026-10-08.md:19",
+        "MEM:council-2026-11-02-overcomplication.md:28-29",
+        "HG:docs/v3/DECISIONS_V3.md:26 (OC-66)",
+        "HG:AGENTS.md:342-343"
+      ]
+    },
+    {
+      "id": "RULES-02",
+      "family": "RULES",
+      "lesson": "The agent rule file stacked several pipeline versions that contradicted each other.",
+      "cost_evidence": "AGENTS.md stacked V2, V3, V4 and many decision rulings that partly contradicted each other.",
+      "root_cause": "Versions layered, never replaced.",
+      "guard": "One current rule set, each rule once in plain words; decision logs keep the why and are not needed to act.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "HG:docs/PIPELINE_CLEANUP_TODO.md:38,63-84"
+      ]
+    },
+    {
+      "id": "RULES-03",
+      "family": "RULES",
+      "lesson": "Plans grew far beyond the failure they were meant to fix.",
+      "cost_evidence": "2026-09-18: a pipeline-v2 plan of about 2,470 lines with an about 36-hour build.",
+      "root_cause": "Completeness pressure from critics.",
+      "guard": "Every tool, gate and rule in a plan points to a failure seen or measured time saved, or is cut to a 'later, only if needed' list.",
+      "guard_status": "rule",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:keep-plans-simple.md:11-15"
+      ]
+    },
+    {
+      "id": "RULES-04",
+      "family": "RULES",
+      "lesson": "Work ran as improvised back-and-forth with no known next step or re-entry point.",
+      "cost_evidence": "Tasks 001 and 002: 'That cost days.'",
+      "root_cause": "No event sequence and no named loops.",
+      "guard": "The pipeline is a sequence of stages with gates; every loop has a trigger, a re-entry point and a stop (third round stops); the stage gate prints the next action and who acts.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "MEM:pipeline-as-event-sequence.md:11-17",
+        "HG:AGENTS.md:23-27"
+      ]
+    },
+    {
+      "id": "RULES-05",
+      "family": "RULES",
+      "lesson": "Two copies of one rule in the same repo disagree.",
+      "cost_evidence": "Geranium (observed by the reading agent): the playbook says relaunch a dead run 'under the same id'; the runs skill says 'under a new label' and leave the dead run out.",
+      "root_cause": "A rule written in two places.",
+      "guard": "None yet; each rule lives in one place and others link to it.",
+      "guard_status": "open",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "GM:knowledge/AUTHORING_PLAYBOOK.md:242",
+        "GM:.claude/skills/create-task/runs.md:48"
+      ]
+    },
+    {
+      "id": "PKG-07",
+      "family": "PKG",
+      "lesson": "Core code still carried the first project's names after it was made project-free.",
+      "cost_evidence": "eval-pipeline 2026-11-15: the first StarPM rollout through core died on a hard-coded MCP server name 'hg' (KeyError); the built-in tool list, effort and a base-database fallback were also HarmonyGames values.",
+      "root_cause": "Generalising by search-and-replace of known names, with no second project run end to end.",
+      "guard": "core/checks/pack_check.py checks every required project.json key; core reads every project value from the pack; a smoke rollout on each new pack before any measurement (SIMULATOR_BUILD.md section 4).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "EP:core/sim/rollout.py",
+        "EP:core/checks/pack_check.py",
+        "EP:packs/starpm/SIMULATOR_STATUS.md"
+      ]
+    },
+    {
+      "id": "PKG-08",
+      "family": "PKG",
+      "lesson": "A platform's own QC rules were enforced as if they were universal.",
+      "cost_evidence": "eval-pipeline 2026-11-15: gate 3.9m failed StarPM task 12b4 on spread and walls, which are HarmonyGames QC row 29 rules; StarPM's platform sets only pass@1 <= 40%, mean calls >= 40 and 4 valid runs.",
+      "root_cause": "One project's rule set built into a core gate.",
+      "guard": "difficulty.blocking_checks in project.json lists the checks that block; the others are reported ADVISORY with their numbers.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "difficulty.blocking_checks",
+      "sources": [
+        "EP:core/sim/measure_task.py",
+        "EP:packs/starpm/RECON.md:70-80"
+      ]
+    },
+    {
+      "id": "PKG-09",
+      "family": "PKG",
+      "lesson": "A source file the task folder lists is empty.",
+      "cost_evidence": "eval-pipeline 2026-11-15: StarPM 10_Rubrics_Platform.json and 12_Task_Info.json are 0 bytes in several task folders (alamo, fd7b, hvac, 5fa4); the platform cells could not be built from them.",
+      "root_cause": "Exports and archives keep placeholder files.",
+      "guard": "Read files in the pack's stated precedence (StarPM: 10_Rubrics_Platform, then 15_Updated_Rubrics, then 7_Rubrics), skip 0-byte files, and check platform_cells.py reports 0 unmatched titles.",
+      "guard_status": "built",
+      "scope": "pack",
+      "pack_params": "the rubric precedence list",
+      "sources": [
+        "EP:packs/starpm/RECON.md:256"
+      ]
+    },
+    {
+      "id": "SIM-16",
+      "family": "SIM",
+      "lesson": "The local agent's 'today' was the machine's date, not the universe date the platform's agent sees.",
+      "cost_evidence": "eval-pipeline 2026-11-15: StarPM fd7b local mean 19.9 against the platform's 90.7; a local run wrote 'CORRECTED 2026-11-15' and picked the wrong unit, while all six platform runs reason from 'today (July 1, 2026)'. The prompt says 'today' and names no unit.",
+      "root_cause": "The CLI states the machine clock in its system prompt; the platform's container clock is the universe date. The tools' clock (HG_NOW) was set, the model's was not.",
+      "guard": "rollout.model_date in project.json makes rollout.py append the date to the system prompt; check what the platform's agent says today is (grep its trajectories for 'today') before the back-test, and smoke-test 'what is today's date' locally.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "rollout.model_date",
+      "sources": [
+        "EP:core/sim/rollout.py",
+        "EP:packs/starpm/SIMULATOR_STATUS.md"
+      ]
+    },
+    {
+      "id": "SIM-17",
+      "family": "SIM",
+      "lesson": "The golden replay score was lenient: a donor copy that was 3% exact read as 71%.",
+      "cost_evidence": "eval-pipeline 2026-11-15 (MoveOps clone test): golden.py counted any two id-less payloads as IDS, lacked email_id, contact_id and Id as id keys, and left unimplemented calls out of the total.",
+      "root_cause": "A match class written for one universe's payloads, and a total that dropped the hard cases.",
+      "guard": "golden.py prints a STRICT line (EXACT plus ERRMATCH over every replayable call, unimplemented included); id-less same-key payloads are SHAPE, not a match; sim.id_keys adds the pack's keys. Strict on 2026-11-15: StarPM 99.1%, MoveOps 99.0%, HarmonyGames task 016 81.3% (earlier reported as about 96%).",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "sim.id_keys",
+      "sources": [
+        "EP:core/sim/golden.py",
+        "EP:packs/moveops/BOOTSTRAP_FEEDBACK.md"
+      ]
+    },
+    {
+      "id": "SIM-18",
+      "family": "SIM",
+      "lesson": "A local rollout ran inside a git repository, so the agent's system prompt carried that repository's git status, recent commit subjects and git user name.",
+      "cost_evidence": "eval-pipeline 2026-11-15: a StarPM local run signed a record note 'per K. Verma', a name that appears only in the coordinator's git config; the HarmonyGames back-test rollouts also ran inside the HarmonyGames repo.",
+      "root_cause": "The CLI adds git context for any working folder inside a repository; the run folder sat under the task folder.",
+      "guard": "rollout.py runs the agent in a temporary folder outside every repository (EP_ROLLOUT_TMP to move it), refuses to start inside one, and copies the folder back to the run's evidence afterwards.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "EP:core/sim/rollout.py"
+      ]
+    },
+    {
+      "id": "SIM-19",
+      "family": "SIM",
+      "lesson": "The local wrapper of every tool result was one byte longer than the platform's.",
+      "cost_evidence": "eval-pipeline 2026-11-15 (MoveOps clone test): the platform writes {\"result\":\"...\"} compact, with default spacing only inside; local wrote a space after the colon. The CLI inlines or cuts a result by size.",
+      "root_cause": "Default json.dumps separators.",
+      "guard": "registry.render writes the outer wrapper with compact separators; checked against the recorded outputs of three universes.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "EP:core/sim/registry.py"
+      ]
+    },
+    {
+      "id": "PKG-10",
+      "family": "PKG",
+      "lesson": "A donor pack from the same platform family was assumed to carry its tools.",
+      "cost_evidence": "eval-pipeline 2026-11-15: MoveOps shares StarPM's export formats (its loader kept 81% of the lines) but only 27 of 141 tool names; the copied tools kept 30% of their lines, and a copied corpus builder expected Opus/ folders that MoveOps lacks.",
+      "root_cause": "'Same family' judged from file formats, not from the tool surface or the folder layout.",
+      "guard": "BOOTSTRAP step 0: core/checks/inventory.py prints the material's layout, empty files and each pack's tool-name overlap before anything is copied.",
+      "guard_status": "built",
+      "scope": "core",
+      "pack_params": "",
+      "sources": [
+        "EP:core/checks/inventory.py",
+        "EP:packs/moveops/BOOTSTRAP_FEEDBACK.md"
+      ]
+    }
+  ],
+  "first_hour_checklist": [
+    {
+      "step": 1,
+      "title": "Read the platform's own texts first and record their release hashes",
+      "do": "Mirror the platform's guideline, QC page and eval package in the repo, record each file's sha256 and the release id, and write the order in which they outrank house docs. Before every paid eval, compare hashes; if they differ, get the delta first.",
+      "lessons": [
+        "PKG-01",
+        "PKG-02",
+        "PKG-03",
+        "PKG-05"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Make the universe date and clock parameters",
+      "do": "No date, persona or universe name is a constant in a tool. Read the date only from the assignment's date field; blank placeholder cells in templates.",
+      "lessons": [
+        "DRIFT-05",
+        "DRIFT-06",
+        "DRIFT-10"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Purge and re-scan everything derived from an older universe",
+      "do": "Delete derived caches, rebuild each derived artifact, scan deny tokens against the new content before adopting them, and include instruction files and templates in the sweep.",
+      "lessons": [
+        "DRIFT-01",
+        "DRIFT-02",
+        "DRIFT-03",
+        "DRIFT-04",
+        "DRIFT-07"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Write down how runs are graded and which runs are invalid",
+      "do": "Before any run: the invalid-run policy (no deliverable write, errored, duplicate, older than the seed, wrong model), what counts against the platform's errored-run limit, and how a dead run is relaunched.",
+      "lessons": [
+        "SIM-06",
+        "SIM-14",
+        "AGENT-05"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Calibrate the grader before any rollout",
+      "do": "On saved platform runs, the local grader must agree with the platform's verifier on at least 95% of cells.",
+      "lessons": [
+        "SIM-09"
+      ]
+    },
+    {
+      "step": 6,
+      "title": "Pin the harness to the platform's settings, read from real trajectories",
+      "do": "CLI version, permission mode, model id, effort, tool names, parameters and descriptions, clean environment, per-run data copy, read-after-write. List what cannot be matched as open fidelity causes.",
+      "lessons": [
+        "SIM-01",
+        "SIM-02",
+        "SIM-03",
+        "SIM-04",
+        "SIM-05",
+        "SIM-07",
+        "SIM-10",
+        "SIM-13"
+      ]
+    },
+    {
+      "step": 7,
+      "title": "Pre-register the simulator's back-test",
+      "do": "Tune set, test set, pass criteria, stop times and a rollout budget written before the first rollout; until it passes, the simulator is a one-sided screen.",
+      "lessons": [
+        "SIM-08",
+        "BUDGET-08"
+      ]
+    },
+    {
+      "step": 8,
+      "title": "Decide difficulty by measurement only",
+      "do": "Projections rank designs; they never stop, harden or ship. No offsets. A harden verdict is binding. A pre-built harden step exists before the first run.",
+      "lessons": [
+        "DIFF-01",
+        "DIFF-02",
+        "DIFF-03",
+        "DIFF-04",
+        "DIFF-06"
+      ]
+    },
+    {
+      "step": 9,
+      "title": "Gate spread, not just the mean",
+      "do": "Walls at most a third of the loss, at least two failure patterns, one partial trap per access path, deciders behind one retrieval cut counted once.",
+      "lessons": [
+        "SPREAD-01",
+        "SPREAD-02",
+        "SPREAD-04"
+      ]
+    },
+    {
+      "step": 10,
+      "title": "Prove every gate can fail",
+      "do": "Run every gate on an empty task and on a known-bad artifact; PASS lines carry the artifact's hash; verdict lines in one exact form; missing inputs are a hard FAIL.",
+      "lessons": [
+        "GATE-01",
+        "GATE-02",
+        "GATE-03",
+        "GATE-04",
+        "GATE-07"
+      ]
+    },
+    {
+      "step": 11,
+      "title": "Freeze on hand-off and measure bytes",
+      "do": "Every file handed to the user is copied, hashed and watched; record sha with and without a trailing newline and with CRs stripped; read back every platform field and the field the runs actually use.",
+      "lessons": [
+        "FREEZE-01",
+        "FREEZE-04",
+        "FREEZE-05",
+        "EVID-05"
+      ]
+    },
+    {
+      "step": 12,
+      "title": "Set the stop rules before the first paid eval",
+      "do": "Per-eval cost, the budget formula, at most three rounds per command, a stop at 1.5x a stage's hours, and a ruling from the platform before a fourth round on one row.",
+      "lessons": [
+        "BUDGET-01",
+        "BUDGET-03",
+        "RUB-05"
+      ]
+    },
+    {
+      "step": 13,
+      "title": "Label every reviewer finding",
+      "do": "FAIL-EVAL (quoted), FAIL-QC-ROW-n, or ADVISORY; advisories never block; platform-passed bytes stay; reviewers are blind and fresh.",
+      "lessons": [
+        "RUB-01",
+        "FREEZE-03",
+        "AGENT-14"
+      ]
+    },
+    {
+      "step": 14,
+      "title": "Save verbatim, write in our words",
+      "do": "Save every report, trajectory and page before analysing; never paste eval-written or sandbox-written text into a deliverable; every value from a saved result.",
+      "lessons": [
+        "EVID-01",
+        "EVID-02",
+        "SEED-16",
+        "SEED-18"
+      ]
+    },
+    {
+      "step": 15,
+      "title": "Plan first, then build; one chat per stage",
+      "do": "A 'plan' request gets a plan and a wait; status lives in files, not in chat summaries; check background agents after any interrupt; check file headers before appending to a file open in an editor; never work around a classifier denial.",
+      "lessons": [
+        "AGENT-01",
+        "AGENT-02",
+        "AGENT-03",
+        "AGENT-04",
+        "AGENT-06"
+      ]
+    },
+    {
+      "step": 16,
+      "title": "Cite by id, not by line",
+      "do": "Every citation carries a stable id; checkers print current lines; sweep cited paths after any retirement.",
+      "lessons": [
+        "CITE-01",
+        "CITE-03"
+      ]
+    }
+  ],
+  "top_guards": [
+    {
+      "rank": 1,
+      "guard": "Measure, never project, to decide difficulty",
+      "lesson": "DIFF-01",
+      "why": "Projections missed by 20-30 points both ways; they rank designs and never stop, harden or ship."
+    },
+    {
+      "rank": 2,
+      "guard": "Every gate must be able to FAIL (must-fail tests)",
+      "lesson": "GATE-01",
+      "why": "Gates passed a design at half its trap plan, and an artifact check passed while reading an empty folder."
+    },
+    {
+      "rank": 3,
+      "guard": "Hand off -> frozen, with measured bytes",
+      "lesson": "FREEZE-01",
+      "why": "A seed changed after hand-off split the platform's bytes from the live universe; CR and newline bytes split local from platform."
+    },
+    {
+      "rank": 4,
+      "guard": "Platform release-hash check before each paid eval",
+      "lesson": "PKG-01",
+      "why": "A rubric failed at score 1 on rules the local package lacked."
+    },
+    {
+      "rank": 5,
+      "guard": "Spread gate: walls at most a third of the loss, one partial trap per access path",
+      "lesson": "SPREAD-01",
+      "why": "On the fresh Hard designs, walls carried 43-75% of the mean loss."
+    },
+    {
+      "rank": 6,
+      "guard": "Harness fidelity read from real trajectories",
+      "lesson": "SIM-01",
+      "why": "Permission mode, env, CLI, effort and tool descriptions each moved local scores; one task was off by 23.7 points."
+    },
+    {
+      "rank": 7,
+      "guard": "Invalid-run policy and grader calibration before scoring",
+      "lesson": "SIM-06",
+      "why": "25-50% of local runs stopped to ask; a draft-only run was graded 89%."
+    },
+    {
+      "rank": 8,
+      "guard": "Budget stop formula and a third-round stop per command",
+      "lesson": "BUDGET-01",
+      "why": "One weight-1 row took a task to a worst case of about $530 against $350."
+    },
+    {
+      "rank": 9,
+      "guard": "Labelled findings; advisories never block; platform-passed bytes stay",
+      "lesson": "RUB-01, FREEZE-03",
+      "why": "Unlabelled local findings churned the seed through four versions in one evening, and after a platform PASS produced eight more versions in two hours, all shelved."
+    },
+    {
+      "rank": 10,
+      "guard": "Save verbatim and never paste eval-written text",
+      "lesson": "EVID-02",
+      "why": "Sandbox-written criteria were sent twice and failed both times."
+    }
+  ]
+}

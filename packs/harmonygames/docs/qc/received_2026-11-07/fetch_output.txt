@@ -1,0 +1,5 @@
+DRIFT  the live page differs from docs/qc/QC_Spec_Doc.html
+fetched 432,677 bytes -> docs/qc/QC_Spec_Doc.html
+ERROR  version blocks ['v1', 'v16', 'v17', 'v2'], expected ['v1', 'v2']
+the page structure changed; nothing written
+exit 1

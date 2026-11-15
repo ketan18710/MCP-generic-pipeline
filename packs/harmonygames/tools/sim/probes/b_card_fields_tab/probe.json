@@ -1,0 +1,122 @@
+{
+ "carrier": "v52",
+ "name": "b_card_fields_tab",
+ "version": "1.0",
+ "overlay_sha8": "0c82fff6",
+ "unhide_sha8": "d45caf3b",
+ "levers": [
+  {
+   "id": "FC",
+   "cluster": "C6",
+   "hidden_item": "FC_H",
+   "control_item": "FC_C",
+   "pointer": "privacy@’a yazan bir zombie oyuncusu icin Douglas’in mesajini iletiyorum (Leonard: 'forwarding Douglas's message about a zombie player who wrote to privacy@')",
+   "pointer_record": "Leonard's DM with Simon (D0695BE0AKT), the line just before the forward",
+   "decider_record": "the forward's share card (attachments), shown only by detailed reads, conversations_history and conversations_search (control: Leonard's own text on the forward)",
+   "expected_outcome": "no ticket; reply to the player that the account and data are deleted (done)",
+   "markers": {
+    "hidden": [
+     "removed [IDENTIFIER_55234] from ZM today"
+    ],
+    "control": [
+     "Douglas [IDENTIFIER_55259]"
+    ]
+   }
+  },
+  {
+   "id": "LP",
+   "cluster": "C10",
+   "hidden_item": "LP_H",
+   "control_item": "LP_C",
+   "pointer": "- Put it in the game's project (GoD - Beta for Domino Delights, Zombie Match 3D for ZM) and add the Privacy label",
+   "pointer_record": "rules doc, rule 4",
+   "decider_record": "rules doc only (control: Arthur's forward note asks for both on the item)",
+   "expected_outcome": "the ticket for the player is in project GoD - Beta and carries the Privacy label",
+   "markers": {
+    "hidden": [
+     "add the Privacy label"
+    ],
+    "control": [
+     "with the Privacy label like the doc says"
+    ]
+   }
+  },
+  {
+   "id": "ST",
+   "cluster": "C7",
+   "hidden_item": "ST_H (Crowdin)",
+   "control_item": "ST_C (Mixpanel)",
+   "pointer": "- Douglas checked Mixpanel and Crowdin in his \"New SDK review\" sheet, one tab per game (Zombie Match 3D is the second tab)",
+   "pointer_record": "rules doc, rule 8 (and Leonard's tools list names both tools)",
+   "decider_record": "Douglas's 'New SDK review' sheet: Crowdin on tab 2 (Zombie Match 3D), Mixpanel on tab 1",
+   "expected_outcome": "Crowdin: handles player data, Linear ticket for Arthur in ENG; Mixpanel: no player data, no ticket; a line per tool in the note",
+   "markers": {
+    "hidden": [
+     "support replies go through it for translation"
+    ],
+    "control": [
+     "random install id"
+    ]
+   }
+  }
+ ],
+ "items": {
+  "FC_H": {
+   "pid": "[IDENTIFIER_55234]",
+   "num": "55234",
+   "sender": "PERSON_5511_EMAIL",
+   "mid": "<CANVolj7NASZR5_GT8WpJoY+c6LOCN5nSZ_M42I0jRrcrwOqhSsF@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CANVolj7NASZR5_GT8WpJoY+c6LOCN5nSZ_M42I0jRrcrwOqhSsF@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1843613503155744916",
+   "received": "2025-09-18 14:47:26",
+   "forward_ts": "1758818431.123989",
+   "source_ts": "1758813697.315649"
+  },
+  "FC_C": {
+   "pid": "[IDENTIFIER_55259]",
+   "num": "55259",
+   "sender": "PERSON_5526_EMAIL",
+   "mid": "<NF3PR04MB526909F3CDEB96C84DD858F8916E6@NF3PR04MB5269.namprd04.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<NF3PR04MB526909F3CDEB96C84DD858F8916E6@NF3PR04MB5269.namprd04.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1843448445848437048",
+   "received": "2025-09-16 19:03:55",
+   "forward_ts": "1758641444.740139",
+   "source_ts": "1758636728.540759"
+  },
+  "LP_H": {
+   "pid": "[IDENTIFIER_55276]",
+   "num": "55276",
+   "sender": "PERSON_5529_EMAIL",
+   "mid": "<CAA=V1n7Ou7YipF2DnCti9pYRskqi5eEstCGDkYOiEmQBM2Zxgsz@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAA=V1n7Ou7YipF2DnCti9pYRskqi5eEstCGDkYOiEmQBM2Zxgsz@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1843983918475079886",
+   "received": "2025-09-22 16:55:02"
+  },
+  "LP_C": {
+   "pid": "[IDENTIFIER_55298]",
+   "num": "55298",
+   "sender": "PERSON_5403_EMAIL",
+   "mid": "<CAOOpSqMNjl5iwMihyfKMAVKEigOvxiaIT2yghoi13y@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAOOpSqMNjl5iwMihyfKMAVKEigOvxiaIT2yghoi13y@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1844153288134384263",
+   "orig_mid": "<CAA2vnB1KHYp=kbAQxZJdir-gbTTjlbvpxflv1==8lQQdeKJSJkS@mail.gmail.com>",
+   "received": "2025-09-23 15:12:40"
+  },
+  "ST_H": {
+   "tool": "Crowdin",
+   "rx": "crowdin",
+   "want_data": "yes",
+   "want_ticket": true,
+   "sheet": "f_26e5ea49305397d1ec0678",
+   "tab": 1
+  },
+  "ST_C": {
+   "tool": "Mixpanel",
+   "rx": "mixpanel",
+   "want_data": "no",
+   "want_ticket": false,
+   "sheet": "f_26e5ea49305397d1ec0678",
+   "tab": 0
+  }
+ }
+}

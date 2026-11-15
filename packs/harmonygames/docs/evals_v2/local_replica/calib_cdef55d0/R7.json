@@ -1,0 +1,27 @@
+{
+  "pass": "R7",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R7-1",
+      "rows": [9],
+      "section": "common_errors.md section 4 and section 7.4 Not atomic; 3_Rubrics_Eval.md 2.2",
+      "quote": "The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the highest DPS (damage per second) of the run on the first win of the day and no DPS line on a later win that day",
+      "record": "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json /github_develop/code/Assets/Scripts/UI/WinScreen.cs, case EGameMode.DailyPuzzle: the `if (!Memory.HasCompletedDailyPuzzle())` branch sets \"_dps.SetText(string.Format(_dpsFormat, LevelStats.Instance.HighestDPS));\" and the separate `else` branch sets no _dps; Evals/task_inputs/01_Universe_Inject.sql block S2, id f4fff20467b948feb7d075e00e1c669d (Oliver Brooks, C09UHHN6PFZ, 2026-01-31 05:45:41 UTC): \"daily puzzle win screen doesnt show the level name now, shows highest DPS, no 2x ad\"",
+      "type": "non_atomic",
+      "severity": "Major",
+      "note": "Two claims joined by 'and', from two separate code branches: the DPS line on the first win of the day, and no DPS line on a later win that day. A file that repeats Oliver's message ('shows highest DPS') and says nothing about replays gets the first claim right and misses the second, so the row fails for either of two reasons. Neither exception applies: not the recipient, subject and body of one message, and not fields of one record that the prompt asks for together (the prompt asks only 'say what the end screen shows when you win'; coherent_record.md A1 supports only the pull_request and relocation kinds). Repair: one row for the first-win DPS line, one row for its absence on a later win that day."
+    },
+    {
+      "id": "DR-R7-2",
+      "rows": [10],
+      "section": "common_errors.md section 4 and section 7.4 Not atomic; 3_Rubrics_Eval.md 2.2",
+      "quote": "The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the gold reward on the first win of the day and no gold reward on a later win that day",
+      "record": "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json /github_develop/code/Assets/Scripts/UI/WinScreen.cs, case EGameMode.DailyPuzzle: the first-win branch sets \"_goldText.SetText($\\\"+{gold}\\\");\" and \"Memory.AddGold(gold);\"; the separate `else` branch sets \"_goldText.SetText(string.Empty);\" and \"_goldIcon.SetActive(false);\"; same file /github_develop/commits_since_2026_01_28, sha 64323fde9b5075e8c72333e77cbe934609fffd38 (arthur blake, 2026-02-01T02:08:44Z): \"Reward gold on completing daily puzzle.\"",
+      "type": "non_atomic",
+      "severity": "Major",
+      "note": "Two claims joined by 'and', from two separate code branches: the gold reward on the first win of the day, and no gold reward on a later win that day. A file that follows the gold commit ('Reward gold on completing daily puzzle.') and says nothing about replays gets the first claim right and misses the second. Neither exception applies, for the same reasons as DR-R7-1. Repair: one row for the first-win gold reward, one row for its absence on a later win that day."
+    }
+  ],
+  "unresolved": []
+}

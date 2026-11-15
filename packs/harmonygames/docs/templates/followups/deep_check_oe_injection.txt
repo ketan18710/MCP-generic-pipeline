@@ -1,0 +1,16 @@
+Deep check, before I change anything. Your report stands as it is; do not re-save it. Write everything below into ONE new markdown file (not the report path) and give me that file.
+
+Part 1. Your own report, re-read cold.
+- Every item you marked as an advisory, a note, optional, minor, PARTIAL or UNRESOLVED: rule now whether it fails this eval or a QC row if a stricter reviewer read it. Say FAILS / DOES NOT FAIL, with the rule (file:line) and the record.
+- Any point in your report that contradicts itself, a value you did not check against the data, or a hash or file you did not actually verify: list it and redo the check now.
+
+Part 2. Three blind passes (use fresh subagents if you can; if not, re-read from the top for each pass):
+- D1 Every value, ID, date, name and count the artifact states, checked against the base data plus the SQL; arithmetic recomputed; for any date a person reads, the Pacific day against the UTC day.
+- D2 Coherence of every seeded row with the base rows it touches: dates against each other and the clock, names, references that resolve, visible counts, statuses against activity, identifiers in the service's own scheme (QC row 17).
+- D3 Completeness: for Oracle Events, every step a correct agent must take on the critical path, with the persona's access, one write per event, every ID or email obtained by the prompt or an earlier event, and the whole text within 300–50,000 characters; for the SQL, every claim each block makes, its guards, and whether a second paste changes anything.
+
+Part 3. Adjudicate every pass finding: CONFIRM only with a quoted record or rule; REJECT with the reason; doubtful points to a GRAY list.
+
+Part 4. Output: the verdict now; confirmed findings with evidence and what a PASS needs; the per-pass table; the GRAY list. For the SQL you may draft guarded, append-only fix blocks; for Oracle Events, say what a passing event must contain and I write it. End with the verdict as its own last line, exactly `FINAL VERDICT: PASS`, `FINAL VERDICT: NON-FAIL` or `FINAL VERDICT: FAIL`.
+
+Labels: start every issue you list with FAIL-EVAL (it fails this eval's text: quote the line, with file:line), FAIL-QC-ROW-n (it fails QC row n: give n) or ADVISORY (anything else, including what only a stricter reviewer might raise). Advisories never block a PASS.

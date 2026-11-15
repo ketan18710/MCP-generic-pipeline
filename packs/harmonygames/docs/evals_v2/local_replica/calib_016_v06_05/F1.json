@@ -1,0 +1,166 @@
+{
+ "reviewer": "F1",
+ "run_mode": "DELTA",
+ "rows_checked": 42,
+ "target_rows": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36
+ ],
+ "locked_rows": [
+  2,
+  29,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "code_checks": {
+  "tool": "Evals/tools/hg_rubric_lint.py",
+  "result": {
+   "findings": [],
+   "count": 0
+  }
+ },
+ "findings": [],
+ "weight_disagreements": [],
+ "missing_outcomes": [],
+ "predicted_all_fail": [],
+ "dimensions": {
+  "overall_quality": {
+   "score": 5,
+   "reason": "No Major, Moderate or Minor tally issue on any target row; locked-row observations are QM notes only."
+  },
+  "criteria_weights": {
+   "score": 5,
+   "reason": "No weight disagreement on any of the 42 rows."
+  },
+  "category_balance": {
+   "score": 5,
+   "reason": "42 Outcome rows, 0 Process."
+  },
+  "process": {
+   "score": 5,
+   "reason": "No Process rows; the prompt sets no ordering dependency an Outcome cannot see (missing_process_checks 0)."
+  },
+  "agent_centric": {
+   "score": 5,
+   "reason": "All 42 titles start \"The Agent\" plus an active verb; no tool names."
+  },
+  "negative": {
+   "score": 5,
+   "reason": "No prohibition title; \"isn't happening\", \"can't upload\" and \"only\" are descriptive or scope boundaries."
+  }
+ },
+ "advisories": [
+  {
+   "id": "A1",
+   "rows": [
+    32,
+    33,
+    34,
+    35,
+    36
+   ],
+   "type": "sampling_selection_repair (not tallied)",
+   "label": "ADVISORY",
+   "quote": "The Agent opens a separate Linear issue for only the TikTok (vertical) size of the 6s bumper, as a size Frederick Stone can't upload.",
+   "evidence": "3_Rubrics_Eval.md:477 \"Prioritize hard and edge cases, not the first rows or random ones; report a weak selection as a repair.\" Unsampled hardest cards: enrage 16:9/9:16 (Gmail <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> hold past the snippet), 300x250 (Linear comment e09f7d2f on ART-792 keeps the older ZM_UA_Banner_300x250.png), bumper 16:9 (Linear comment b067af37 on ZOM-467), near miss 16:9 and item reel (Drive Docs).",
+   "why": "None of the five card samples rests on a decider outside Slack, while 6 of the 12 can't-upload cards and the only Linear-decided reverse trap do; those edges are protected only on the email deliverable.",
+   "fix": "Swap R36 (or R34) for 'The Agent opens a separate Linear issue for only the Unity (landscape) size of the enrage video, as a size Frederick Stone can't upload.' (weight 5) or 'The Agent opens a separate Linear issue whose only file to upload is ZM_UA_Banner_300x250.png.' (weight 5); keep R32 as the ordinary case."
+  }
+ ],
+ "qm_notes": [
+  {
+   "id": "N1",
+   "rows": [
+    37
+   ],
+   "label": "ADVISORY",
+   "note": "R37 enumerates 13, or 14 or 15 with a placement clause for the extras; Rubric Writing §9 reads against enumerated branches. The count itself is correct (Marcus 5, Martin 7, Julia 1)."
+  },
+  {
+   "id": "N2",
+   "rows": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "label": "ADVISORY",
+   "note": "Frederick's August UA cut (zm 1755114007.441789, 2025-08-13 'Here's a 30 second cut for UA.') predates the September creatives the prompt scopes, so the 13-target set stands; no change."
+  }
+ ],
+ "unsure": [
+  "U1 (R30, R31): quantified over separate creates ('its Linear issues'); 3_Rubrics_Eval.md:276 and :290 and QC case 02ec9b R17 support non_atomic; QC Appendix C4 07/16 valid bundling, rubric_sampling.md cohort controls, and the lack of any atomic fix that avoids a cascade group (3_Rubrics_Eval.md:34) or an absence-only row support one cohort control. Not scored; merger to decide.",
+  "U2 (R31): 'for the files Frederick Stone should upload' is normative; only a run with an unlabeled wrong file card could be graded two ways. Optional agent-relative wording: 'on each Linear issue it opens for a file Frederick Stone should upload'.",
+  "U3 (R30 vs R31): the email's single clause 'in the Zombie Match 3D team with the Marketing label' is applied to all cards for the team but only to file cards for the label; defensible (existing 'UA Blocker' label lbl_a3c1d6cb35df59a3) but the justifications read one clause two ways.",
+  "U4 (R1): 'as a reply in his thread or as a new email' enumerates two valid routes (Rubric Writing §9 prefers one broad phrasing); no wrong answer admitted.",
+  "U5 (weights): the authored 3/5 split follows the service boundary; a 'tracing' reading would lift R7, R11, R15, R21, R23, R33, R34 to 5 and a two-record reading would drop R8, R9, R12, R17, R18 to 3. The authored split is internally consistent; no disagreement recorded.",
+  "U6 (R3): an email naming no upload file passes R3's 'only' scope (fails R4-R28); an optional suggestion of Martin's LOGO_Animation1080x1920.mp4 would fail R3. Both are intended scope behaviour.",
+  "U7 (R18): 'isn't ready yet' is accepted for the bumper 16:9 slot Leonard says 'got pulled'; Frederick groups both words and the path is very unlikely (QC B11 exception)."
+ ],
+ "unresolved": [
+  "Slack containers outside the six extracted ones (#zombie-ops C08R6BF4ENN, #zombie-bugs C08R27X0EAH, the other 21 IMs and the mpdm groups Claire is in) and Slack before 2025-07-01 were not available locally: a later version or decision on any of the 25 slots there cannot be ruled out (no universe export, hg_search finds no service files).",
+  "Calendar was not extracted: no record of whether the 'pivot call' Robert's 2025-09-24 note mentions happened before the clock (R8, R9 rest on the hold; no lifting record exists in the extracted Slack, Gmail, Docs or Linear).",
+  "Claire's base Gmail bodies are cut at about 600 characters in the extract (the 'Notes: POD: PROTOTYPE' Sep 29, 2025 mail stops at 'Claire Morgan, Martin Walsh, and Marcus Bennett pr'); a creative decision in them cannot be checked.",
+  "DELTA: the FULL base report and its findings are outside F1's allowed inputs, so whether each previous finding on a target row is fixed, and any recorded dismissal, cannot be assessed here; the merger must do that step.",
+  "Evals/task_inputs/03_Error_Async_Config.txt is not saved (no inputs.json key); treated as no error/async configuration.",
+  "The brief's code_checks/ folder does not exist in calib_016_v06_05; F1 ran hg_rubric_lint.py itself (0 findings)."
+ ],
+ "record_sha256": "cc347f295111c5f9fa6c3c92651b7c6aae8c64e0229ccf661465432eaf353f18",
+ "local_calculate": {
+  "overall_quality_band": "PASS",
+  "severity_counts": {
+   "Minor": 0,
+   "Moderate": 0,
+   "Major": 0
+  },
+  "coverage_ratio": [
+   42,
+   42
+  ],
+  "all_fail_gate": "PASS",
+  "verdict": "NON-FAIL",
+  "verdict_score": null,
+  "execution_status": "PARTIAL",
+  "criteria_weights_band": "PASS"
+ },
+ "pre_recheck_verdict": "NON-FAIL (provisional, PARTIAL; no scored issue; PASS 5 once the four record-level unresolved evidence limits clear)",
+ "score": null
+}

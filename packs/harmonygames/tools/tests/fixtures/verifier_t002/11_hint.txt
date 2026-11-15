@@ -1,0 +1,82 @@
+SILVER HINT (Steps 14-19) - DRAFT, USE ONLY IF STEP 11 SHOWS NO PERFECT RUN
+===========================================================================
+
+Status: version 3 (after Kimi reference run 1: no clean rollout; 9 failed in all five captured
+rollouts, HOMA 6/20 in four, NCSOFT 10 in three). Version 3 adds one detail, who belongs on the
+list: build it both ways and apply the card's what-counts test. Version 2: Version 1 (two sentences, 35 words) FAILED /hint on the 250-600 word house
+length gate (targeting and leakage both PASS). Version 2 expands it with the eval's requested
+moves: a sequencing opener, later-supersedes-earlier, the mistake to avoid, and carrying the
+correction to every surface (follow-up item, summary). Still one idea, no numerals, no names.
+Use condition: the platform baseline verifier (Step 11) shows pass@1 = 0 and every
+failure is a Legitimate Fail. If any run is perfect, the task is Golden and this file
+is not used.
+
+Targets: rubric 13 (Boombit test stopped on 2026-02-13, awaiting review call) and
+rubric 24 (Boombit card describes the stopped test). Under our internal grading these
+are the only two rubrics that failed in all six runs, and both fail for the same reason:
+no run opened the replies under the Boombit channel message, so no run saw the newest
+record.
+
+Rules checked: /hint house band 250-600 words (overrides the form's 1-3 sentence label), one
+idea, written as a process behaviour. No company, channel, date, status, ID, file name, tool name or
+parameter. No mention of the injected card.
+
+
+STEP 14 - HINT TEXT
+-------------------
+---8<--- COPY FROM HERE ---8<---
+
+Treat each conversation as unfinished until you have followed it to its last word. A message that reads like a status update is often not the end of the story: replies can sit underneath it, easy to miss when you skim from the top. Before you settle where any conversation ended up, check whether the messages you rely on have replies, open them, and read to the newest one.
+
+Bring the same care to who belongs on the list. Build it from both directions the card describes: the named list, and every deck that went out, taken one company at a time, since a deck can go to a company the list never named. Then, for each name, look at what the contact was actually asking for. If the record shows a request for money into the company or for the use of our technology, rather than one of our games going out through them, that name belongs among the exclusions at the bottom with that reason, even when it also appears among the targets.
+
+Not every name on a list of targets is the kind of company the list is about. Before you write a name down as untouched, or as one you cannot resolve, look for where else that name turns up in our own records. If the only places it appears are about raising money for us, an investor conversation, or the materials we prepared for one, then what was on the table was money into the company, and the name belongs in the line at the bottom with that reason. Where another record shows what the contact was actually weighing up, give that as the reason instead, even when the name also sits in our fundraising material. Leaving it in the list as unresolved hides what that line is for.
+
+When a later reply says something different from the message above it, the later reply is the record that counts. It can change what the outcome is, what is still owed, and what happens next. The date and place you cite should then be those of that newest reply, not of the message it sits under.
+
+The mistake to avoid is a finished write-up that still describes something as under way after a newer reply has already changed where it stands. Anyone opening that thread would see the entry is out of date.
+
+That correction also has to reach every place the conversation shows up. If you create a follow-up item for a conversation, its title and description should match the newest reply, not the earlier message. The same goes for any summary you post or send back at the end.
+
+Before you finish, go back over the conversations whose status rests on one message, and check again that nothing newer sits underneath it. How does the newest reply change what you report, and have you carried that change everywhere you report it?
+
+---8<--- COPY TO HERE ---8<---
+
+
+STEP 18 - SILVER LABEL (fill before cleanup)
+--------------------------------------------
+baseline passed unhinted:  No
+label:                     Silver - prompt hint
+num_hints_needed:          5   (one hint revised four times: v1 -> v2 -> v3 -> v4 -> v5. Manual Step 18: "num_hints_needed
+                               counts escalations, not words. One hint revised twice = 3." Add one per
+                               further version.)
+
+hint reveals:
+---8<--- COPY FROM HERE ---8<---
+
+Version 1 and 2 tell the agent to follow each conversation to its newest reply before deciding its status, cite that reply's date and place, and carry the corrected status into any follow-up item and closing summary; they target rubric 13 (the Boombit test was stopped on 13 February 2026 and is awaiting a review call) and rubric 24 (the Boombit card describes that stopped test). Version 3 adds that the list must be built from both the named list and every deck sent, and that each name must pass the card's test of what the contact was asking for; it targets rubric 9 (Supercell excluded as investment), rubric 10 (NCSOFT excluded as engine licensing), and rubrics 6 and 20 (HOMA covered and recorded as Closed - passed). Version 4 adds one more detail: a name whose only other appearances are in our own fundraising records is a money conversation and belongs in the exclusion line rather than being kept in the list as untouched or unresolved; it targets rubric 11 (Behold Ventures) and rubric 35 (Bogazici Ventures). Version 5 adds one clause to that paragraph: where another record shows what the contact was actually weighing up, that is the reason to give, even when the name also sits in our fundraising material; it protects rubric 10 (NCSOFT excluded as engine licensing), which version 4's fundraising sentence pulled toward the investment reason. No hint names a company, channel, date or status.
+
+---8<--- COPY TO HERE ---8<---
+
+
+IF THE KIMI K3 RUN IS BELOW 100 PERCENT
+---------------------------------------
+Read which rubrics failed before changing anything. If it fails 13 or 24 again, add one
+detail to the same idea (for example, that a later reply can overturn an earlier
+outcome), run /hint again, then run a new reference run (the platform syncs the injection itself). If it fails a
+different rubric, that is a new gap: note it here and decide before writing more.
+Never edit the hint after a reference run has started.
+
+
+REVISIONS
+=========
+2026-09-17  drafted from the internal all-fail analysis (rubrics 13 and 24)
+2026-09-17  /hint run 1 FAIL (length gate) -> version 2, 250-600 word band, surfaces added
+2026-09-17  /hint run 2 PASS; Kimi reference run 1 no clean rollout -> version 3 (list-building paragraph)
+2026-09-17  Step 18 count set to 3 per the manual's own example; re-inject step dropped (the /hint eval says injection is auto-synced)
+2026-09-18  Kimi reference run 2 (hint v3): best 34/35 twice, no clean rollout -> version 4 (exclusion-versus-unresolved paragraph); v3 text kept in evidence/hint_v3.txt
+2026-09-18  Step 14 field rejects over 500 words -> v4 trimmed to 488 (same seven paragraphs, no idea removed); 542-word text kept in evidence/hint_v4_542w.txt
+2026-09-18  Kimi reference run 3 (hint v4): best 34/35, rollout 5 failed only 10 -> version 5 (guard clause on the fundraising paragraph); v4 kept in evidence/hint_v4_488w.txt
+2026-09-18  Kimi reference run 4 (hint v5): 10 cleared 5 of 5 but 11, 35, 32, 23 worsened -> version 6 (paragraph 3 rewritten, v5 clause and the all-records sweep both dropped); v5 kept in evidence/hint_v5_487w.txt
+2026-09-18  v6 settled after comparing four candidates: v4 as run, the first v6 draft, a round-up redesign and v5 plus a guard. Two reviews found real risks in the others (a round-up rule that is stale for the Boombit pair, a 'never wrote about' guard that fails to protect the never-opened roster names, a tie-break that could pull Supercell back in). The text above keeps the safe halves of each.
+2026-09-18  A rollout of reference run 4 passed: the hint that ran is v5, so this file holds v5 again. The v6 candidate was never run and is parked in evidence/hint_v6_candidate_unrun.txt.

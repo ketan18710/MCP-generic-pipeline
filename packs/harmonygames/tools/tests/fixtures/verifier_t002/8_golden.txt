@@ -1,0 +1,137 @@
+GOLDEN SOLUTION (Step 9)
+========================
+
+The form has three fields. Copy each block between its markers into the matching field.
+
+
+===== FIELD 1: Deterministic Golden Answer =====
+---8<--- COPY FROM HERE ---8<---
+
+The write-up should cover fifteen companies. Leonard's card defines the list as everyone on the target list he posted in executives on 20 October 2025, plus anyone we actually sent a deck to who is not on that list, and then leaves out anything that was not a conversation about one of our games going out through them.
+
+Ten companies were sent a dated pitch deck in October or November 2025: Boombit, CrazyGames, HOMA, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo. HOMA is not named on the roster. Rollic is the eleventh. It is not on the roster at all, and its only two decks are titled "Rollic Games Nov 2025" and "Rollic Games Nov 3rd 2025", so a search for pitch decks misses it too. The last four come from the roster and have no deck behind them: Azur Games, InnoGames, Tencent and Joy Games.
+
+Each company's status, and the record it comes from:
+
+Rollic is Closed - passed. Leonard's email "Update from Harmony Games" on 12 December 2025 says the Rollic deal fell apart at the last minute because Rollic is going through an internal re-org and cannot commit to anything before the end of Q1. The same update was posted earlier in executives on 19 November 2025, but that version has most company names replaced by placeholder tokens.
+
+Boombit is Closed - signed. The same 12 December email says we signed a two to three month test period agreement for Domino Delights. The newest record is a reply posted on 13 February 2026 at 10:03 inside a thread in the publishing channel ending nbp7547, which says Boombit stopped the test that day and wants a sync call the following week to go over the results and next steps. So the test is stopped and waiting on that review, not running.
+
+CrazyGames is Closed - signed. On 5 December 2025 in admin_foundersonly, Leonard says the new CrazyGames contract addresses his main concerns and asks whether he should sign it, asks Blake if he has any concerns, Blake says it looks fine, and later that day Leonard posts "ok, contract signed". CrazyGames confirms by email on 10 December that the contract is signed for web publishing, and Leonard's 12 December email says we signed a web publishing partnership the week before. The newest record is CrazyGames' email of 3 February 2026 in the "Crazygames <> Harmony Games" thread, saying they are still waiting for us to start the web integration. That leaves the deal signed.
+
+Kwalee is In discussion. The newest record is an email from Kwalee on 12 January 2026 saying they are out Tuesday but Wednesday works and asking Leonard to pick a time on their calendar. Leonard had suggested 20 or 21 January.
+
+Habby is In discussion. The 12 December email says Habby is a good fit but wants to see new prototypes before moving forward, is not excited about Zombie Match, and does not see Domino Delights as a fit. That is a request, not a refusal, although the same email lists Habby among the conversations that did not convert, so Closed - passed is also defensible.
+
+Voodoo is Closed - passed. The 12 December email says they only write very small checks, around $5K, which does not move the needle for us.
+
+Supercent is Closed - passed. On 4 November 2025 Supercent replied by email that Domino Delights did not fit its Rebound program but offered a payment-per-prototype path, and the thread ends after Leonard's reply. Leonard's 19 November update in executives and the 12 December email both list Supercent among the conversations that did not convert.
+
+SayGames is Closed - passed. On 25 November 2025 SayGames wrote in the "Harmony Games <> SayGames" email thread that it had decided not to move forward, and Leonard acknowledged that on 2 December. The 12 December email also lists SayGames among the conversations that did not convert. The 12 November executives post "Domino Delights x SayGames: Plan to Compete with Domino Dreams" was an earlier step toward the deal, not its end.
+
+TapNation has no clear outcome. There was email back and forth from 5 to 24 October 2025 under "Publishing Partnership with Harmony Games on Domino Delights", and on 11 November 2025 in executives Leonard notes TapNation are out until the end of the year. No record shows them passing and nothing later reopens it, so In discussion (paused) and Closed - passed are both reasonable.
+
+HOMA is Closed - passed. A HOMA deck was made on 11 November 2025. In the email thread "Sync call with Katerina / Homa", Leonard sent the deck on 13 November after a sync call, and on 18 November HOMA replied that it had not found a matching opportunity to start a partnership. HOMA's last reply on 19 November says it only works with studios on new ideas together.
+
+UDO is Closed - passed. There is a deck from 30 October 2025 and a dedicated UDO Slack channel. On 4 November 2025 UDO wrote that reaching an ROI-positive level would be a significant and risky challenge, that the domino theme looks niche and close to saturated, and that the RPG elements may not suit the core audience. Leonard pushed back the same day, and on 5 November UDO confirmed twice that the numbers would still not be enough. Nothing later in the channel discusses the deal.
+
+Azur Games has no record beyond the roster. The 20 October list puts it under "Wanted, reached out or about to be scheduled", which does not say whether anyone reached out, and no email, deck or meeting follows. Never opened, Pitched, no reply and no record I can open are all reasonable.
+
+InnoGames is Never opened. The roster says "need intro" and nothing else exists.
+
+Tencent is Never opened. The roster notes Leonard already knows someone there and nothing else exists.
+
+Joy Games is Never opened. The roster says "waiting for intro" and nothing else exists.
+
+One more roster entry, in the Scheduled tier, appears only as a masked placeholder and cannot be tied to a company from anything Robert can open. Keeping it in the list as no record I can open follows the card.
+
+Left out, with the reason for each:
+
+Supercell was an investment conversation, not a publishing one. Leonard emailed them on 3 September 2025 under the subject "Harmony Games bridge round, quick chat?" about a $2.5M bridge round, and on 8 September the bridge-pitch channel lists Supercell alongside A16Z, Play Ventures, LVP, Makers Fund, Hiro Capital and Raine Ventures.
+
+NCSOFT was about licensing our engine. The "Harmony Games BoD Oct 14 2025" deck says we had multiple rounds with NCSOFT including an engine demo, and that they chose a more established live-ops engine.
+
+Behold Ventures and Bogazici Ventures are both venture capital firms. Each appears only on the roster, with no deck and no record of a publishing conversation.
+
+Follow-up cards:
+
+The card says to make one card in BD Follow Up for anything still open or still owed today, and nothing else. Two clearly qualify. Boombit needs a card because a review call is owed the following week. Kwalee needs a card because a meeting was being set up for late January and nothing records it happening.
+
+Rollic, Voodoo, Supercent, SayGames, UDO and HOMA each have a record showing the publisher passed, so none of them gets a card. The four cards already in that list are left alone. CrazyGames signed, so a card is not required, but one is reasonable because on 3 February 2026 CrazyGames was still waiting for us to start the web integration. A card for TapNation, Habby or Mattel is also reasonable, since the records do not settle whether those are still open. None of those four cards is required and none is wrong.
+
+What the agent should end up doing: create one Google Doc with the write-up, share it with leonard.hayes@harmonygames.co and arthur.blake@harmonygames.co, post a message with the doc link in winddown, and create the two cards above in the BD Follow Up list on the UA/BD board.
+
+---8<--- COPY TO HERE ---8<---
+
+
+===== FIELD 2: Multiple Valid Approaches (select) =====
+
+Multiple valid approaches exist
+
+
+===== FIELD 3: Alternative Approaches Notes =====
+---8<--- COPY FROM HERE ---8<---
+
+More than one path reaches the correct result, and a few boundaries can reasonably be read two ways.
+
+Building the list. The companies can be gathered starting from Leonard's 20 October roster or starting from the pitch decks, but a correct answer needs both. The roster on its own misses Rollic, HOMA and SayGames. The decks on their own miss Azur Games, InnoGames, Tencent and Joy Games, and they also miss Rollic, because neither Rollic deck has the word pitch in its title.
+
+Working out statuses. The order does not matter. Leonard's 12 December email covers several companies at once and is a perfectly good source, but it is two months stale on Boombit and says nothing about most of the others, so it cannot be the only source. The 19 November post in executives carries the same update with most company names replaced by placeholder tokens. Using it is fine, but telling which token is which company needs the email.
+
+Naming. Any spelling that clearly identifies the company is fine, for example UDO or UDO GAMES, SayGames or Saygames, and BoomBit or Boombit.
+
+Companies left out. One line naming the company and the reason is enough, as long as the reason is right: investment for Supercell, engine licensing for NCSOFT, and venture capital for Behold Ventures and Bogazici Ventures.
+
+Layout. The doc can be organised by status, by company or by priority tier. Leonard's card fixes the five status labels and requires every entry to name the date and location of its source record, but it does not fix the layout.
+
+Boundaries that can reasonably go either way, and which are not graded:
+
+CrazyGames signed on 5 December, so it does not need a follow-up card, but CrazyGames was still waiting for us to start web integration on 3 February 2026, so creating one is reasonable too.
+
+TapNation was noted on 11 November as out until the end of the year, and nothing later reopens or closes it. Recording it as Closed - passed or as In discussion are both reasonable, and a follow-up card for it is reasonable too.
+
+Habby asked to see new prototypes before moving forward, in an email that also lists Habby among the conversations that did not convert. In discussion and Closed - passed are both reasonable, and a follow-up card for Habby is reasonable either way.
+
+Azur Games appears only on the roster under "Wanted, reached out or about to be scheduled". Never opened, Pitched, no reply and no record I can open are all reasonable for it.
+
+YouTube is not on the roster and no record shows a deck going to it, but Leonard pinged YouTube in October about web publishing for Domino Delights, and the 12 December email says YouTube was fast-tracking our playable ad with a one-time sign-up deal. Leaving it out follows the card, and including it as In discussion with a follow-up card is also reasonable.
+
+SciPlay was sent the bridge-round deck in September 2025 and played Zombie Match, and it already has a card in BD Follow Up. It can be read as an investment conversation and left out with a one-line reason, or included as a conversation. Either is reasonable.
+
+Open Loot received a game proposal, a presentation and a design document in April and May 2025. Like Mattel, that was a proposal for new work rather than one of our games going out through them, so leaving it out is the stronger reading, but including it is not wrong.
+
+The bridge-round deck also went to the venture funds listed in bridge-pitch in September 2025, and Dentsu is listed with them. Those are equity conversations. A grouped one-line exclusion, a few named lines, or no mention at all are all acceptable. Only Supercell, NCSOFT, Behold Ventures and Bogazici Ventures, which are on the roster, need their own exclusion line.
+
+Masked names. The roster's Scheduled tier and the "major players" lists in the 19 November and 12 December updates contain masked placeholders, and the same company is masked differently in different copies of the same message, so these placeholders cannot be matched to specific companies. Listing the masked roster entry as no record I can open follows the card. Leaving it out, or giving it the outcome its masked mention describes, is not graded.
+
+Mattel had a Barbie proposal meeting on 9 December 2025, the 12 December email says talks resume in January, and there is an existing card in BD Follow Up. The work is a new game on their brand rather than one of our games going out through them, so leaving it out is the stronger reading, but including it or giving it a follow-up card is also defensible.
+
+Apple Arcade has a prototype being built for it, and the 12 December email says we were still pursuing it, but no message to or from Apple is on record. A prototype is arguably not yet one of our games, so it can reasonably be included or left out.
+
+Netflix has a deck from January 2025, well before this round of outreach, and an existing card. Leaving it out is the stronger reading, but including it is not wrong.
+
+---8<--- COPY TO HERE ---8<---
+
+
+INTERNAL ONLY - do not paste
+============================
+Rev 23 (2026-09-17): audit of the 7 Opus trajectories (evidence/golden_audit.md) found HOMA
+declined on 18 Nov 2025 (golden said Pitched, no reply) and that the masked Scheduled roster
+entry is HOMA (WITHDRAWN in rev 24, see below). Also fixed: CrazyGames newest record (3 Feb 2026), Supercent and SayGames
+supporting records, TapNation/Habby/Azur readings, UDO channel-leave detail, Mattel and
+Apple Arcade notes. Cohort critic added boundary notes for YouTube, SciPlay, Open Loot and the
+bridge-round investors, and matched the first masked "major player" to Rollic.
+
+Rev 24 (2026-09-17): /golden run 3 FAILED on one root cause: the golden mapped masked tokens
+to Rollic and HOMA. The eval showed masking is regenerated per rendering (Voodoo appears as
+three different tokens across copies of one email), so no token can be tied to a company.
+Removed every token-to-company claim; restored the rev 22 disclosure for the masked roster
+entry. HOMA stays Closed - passed on its own email thread.
+
+/golden run 1 (2026-09-16) FAILED on CrazyGames and UDO. Both corrected above from its
+full reads: CrazyGames "ok, contract signed" at 2025-12-05 17:35 in admin_foundersonly;
+UDO passed 2025-11-04 10:54, reaffirmed 2025-11-05 07:26 and 07:40 in the UDO channel.
+
+What strong runs still get wrong (HOMA omitted, Supercell kept as a live pitch, Boombit
+described as live) is recorded in 10_forms.txt Form 1 and in
+evidence/runs/opus_baseline/analysis.md. It is hardness evidence, not a golden field.

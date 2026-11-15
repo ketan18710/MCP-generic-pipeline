@@ -1,0 +1,10 @@
+{
+  "pass": "D1",
+  "topic": "R1 Form, every field: the exact \"The Agent \" prefix and a verb; category; five fields; tool names; \"such as / e.g. / for example\" (quoted names included); ranking and objectivity words; prohibition or absence-only acceptance (\"does not\", \"never\", \"free of\")",
+  "rows_checked": 28,
+  "findings": [],
+  "gray": [
+    "R19 (status wording shared with R18, R20) | objectivity word \"fully\" | R19 title (09_Rubrics.json:129): \"The Agent flags in the handover file it writes to the Combo-Fighters repository the problem Robert reported, that the home screen upgrades are applied in the Daily Puzzle, as not fully fixed in develop\" | 3_Rubrics_Eval.md:326 \"Each hit that replaces a concrete target needs the specific requirement instead.\"; Arthur's flag rule, 01_Universe_Inject.sql:386 \"not working right and the fix isnt actually in develop flag\" | \"fully\" can be read two ways. Read as \"not completely fixed\", a flag saying the problem is \"not fixed in develop\" passes; that is the wording of Arthur's rule and of sibling R20. Read as \"partly fixed\", the same flag fails because it does not acknowledge develop's switch-off of Damage for combo melee hits. The three flag rows also name the flag status three different ways: \"as having no fix in develop\" (R18, 09_Rubrics.json:122), \"as not fully fixed in develop\" (R19) and \"as not fixed in develop\" (R20, 09_Rubrics.json:136). Wording that removes the doubt: \"... as a problem whose fix is not in develop or is only partly in develop (a flag that calls it not fixed or partly fixed meets this row)\"."
+  ],
+  "unresolved": []
+}

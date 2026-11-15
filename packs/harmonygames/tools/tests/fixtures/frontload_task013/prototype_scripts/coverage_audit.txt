@@ -1,0 +1,118 @@
+Later-round SQL files read: 29
+
+Per round: files, and files the prototype (VOCAB + PROFILE + DUMP_ZART + MEMBER_WINDOW) answers whole
+  r4    4 files,  3 answered whole
+  r5    2 files,  1 answered whole
+  r6   14 files,  6 answered whole
+  r6b   2 files,  0 answered whole
+  r7    4 files,  2 answered whole
+  r8    3 files,  2 answered whole
+  all  29 files, 14 answered whole
+
+Sections: 63; answered by the prototype 32; partly 2; not 29
+  DUMP_ZART         16 sections  (prototype: #zombie-art every message 06-01 to the clock (pf_3a-b))
+  SILENCE           12 sections  (not in prototype: all-class silence for a name (8 surfaces incl. hidden Slack, Gmail, Drive))
+  VOCAB              8 sections  (prototype: per-sender word table, 365 days (pf_1a-c))
+  PROFILE            7 sections  (prototype: per-sender length, casing, hours, weekday, daily activity (pf_2))
+  LINEAR_GITHUB      7 sections  (not in prototype: ZOM Linear issues and match3d PRs with comments, whole)
+  MEMBER_WINDOW      6 sections  (prototype: member-visible chunk table and message times, 06-01 to the clock (pf_4a-d))
+  MEMBER_TEXT        4 sections  (not in prototype: readable text of member-visible messages on a topic (the chunk table gives word bags, not text))
+  TARGETED           3 sections  (not in prototype: a sender's lines on a topic, all time, all channels)
+  OTHER_CONTAINER    3 sections  (not in prototype: same dump for #zombie-ops, #zombie-match3d, #zm-animations)
+  CONCEPT            2 sections  (not in prototype: all-class concept sweep for a spec idea)
+
+b_word items: 462; single-word 276, multi-word 186 (a word table answers single words; the word-level rule since K-R6.2 needs no phrases)
+c_tok items:  70; single-word 48, multi-word 22 (a member-window dump answers both)
+
+Kill conditions that fired, by the pool that would have answered them before design v1
+  r4   K-R4.2   PROTO VOCAB                      34 planned words with 0 uses by their sender
+  r4   K-R4.7   PROTO DUMP_ZART                  New Top UI host already talks about a countdown
+  r4   K-R4.9         SILENCE                    'treasure box' has 2 hidden hits
+  r5   K-R5.2   PROTO VOCAB                      13 replacement words with 0 uses
+  r5   K-R5.3         SILENCE                    'milestone chest' and 'purple one' collide
+  r6   K-R6.2   PROTO VOCAB                      rebuilt lines: phrases never typed
+  r6   K-R6.3         SILENCE                    'spark trail' hidden hit; 'endless wave' is a base feature
+  r6   K-R6.4         CONCEPT                    medal ribbon, item trail, streak concepts exist
+  r6   K-R6.5   PROTO MEMBER_WINDOW              'level clear' has 0 hits
+  r6   K-R6.6   part  TARGETED+DUMP_ZART         Marcus hands Brian work from 08-08
+  r6   K-R6.15  PROTO MEMBER_WINDOW              'kalp' rare after T_JUL
+  r6   K-R6.16  PROTO MEMBER_WINDOW              8 rare cue tokens are bridges
+  r6b  K-R6b.2  PROTO VOCAB                      4 rebuilt words with 0 uses
+  r7   K-R7.2   PROTO VOCAB                      4 rewrite words with 0 uses
+  r7   K-R7.3   PROTO MEMBER_WINDOW              5 cued words under 50 newer hits
+  r7   K-R7.4   PROTO MEMBER_WINDOW              TH_EDGE words under 50 newer
+  r7   K-R7.5   PROTO MEMBER_WINDOW+VOCAB        no TH_RADAR item word both attested and deep
+  r7   K-R7.6   PROTO DUMP_ZART                  3 senders under 50 #zombie-art messages after the decider
+  r7   K-R7.8   PROTO DUMP_ZART                  07-31 root offers a second referent
+  r7   K-R7.9         OTHER_CONTAINER            07-19 item trail in #zombie-match3d
+  r8   K-R8.2   PROTO VOCAB                      2 of Julia's words with 0 uses
+  r8   K-R8.4   PROTO MEMBER_WINDOW              'tiles', 'ground' shallow at their deciders
+  r8   K-R8.5   PROTO MEMBER_WINDOW              2 mention strings shallow
+  r8   K-R8.6   PROTO DUMP_ZART                  3 senders' after-volume shallow
+  r8   K-R8.8   PROTO MEMBER_WINDOW              'sharing' 9 newer at TH_POSTER
+  fired 25; answered whole by the prototype 19, partly 1; answered whole once MEMBER_WINDOW is added 19
+
+Section detail
+  r4   r4_1_words_a.sql                   b_word       VOCAB                        COVERED
+  r4   r4_2_words_b.sql                   b_word       VOCAB                        COVERED
+  r4   r4_3_slots_hosts_profile.sql       b_day        DUMP_ZART                    COVERED
+  r4   r4_3_slots_hosts_profile.sql       c_thr        DUMP_ZART                    COVERED
+  r4   r4_3_slots_hosts_profile.sql       d_vin        PROFILE                      COVERED
+  r4   r4_3_slots_hosts_profile.sql       e_vin_hours  PROFILE                      COVERED
+  r4   r4_3_slots_hosts_profile.sql       f_rob_len    PROFILE                      COVERED
+  r4   r4_4_alias_silence.sql             b_n          SILENCE                      -
+  r4   r4_4_alias_silence.sql             c_hit        SILENCE                      -
+  r5   r5_1_words_c.sql                   b_word       VOCAB                        COVERED
+  r5   r5_2_alias_host.sql                b_n          SILENCE                      -
+  r5   r5_2_alias_host.sql                c_hit        SILENCE                      -
+  r5   r5_2_alias_host.sql                d_thr        DUMP_ZART                    COVERED
+  r6   r6_1a_words_a.sql                  b_word       VOCAB                        COVERED
+  r6   r6_1b_words_b.sql                  b_word       VOCAB                        COVERED
+  r6   r6_1b_words_b.sql                  c_lang       PROFILE                      COVERED
+  r6   r6_2a1_silence_slack.sql           b_n          SILENCE                      -
+  r6   r6_2a1_silence_slack.sql           c_hit        SILENCE                      -
+  r6   r6_2a2_silence_other.sql           b_n          SILENCE                      -
+  r6   r6_2a2_silence_other.sql           c_hit        SILENCE                      -
+  r6   r6_2a3_silence_mail.sql            b_n          SILENCE                      -
+  r6   r6_2a3_silence_mail.sql            c_hit        SILENCE                      -
+  r6   r6_2b_concepts.sql                 b_concept    CONCEPT                      -
+  r6   r6_2b_concepts.sql                 c_samp       CONCEPT                      -
+  r6   r6_2c_tokens.sql                   c_tok        MEMBER_WINDOW                COVERED
+  r6   r6_2d_samples_reads.sql            e_samp       MEMBER_TEXT                  -
+  r6   r6_2d_samples_reads.sql            d_read       TARGETED                     -
+  r6   r6_3a_hosts.sql                    e_root       DUMP_ZART                    COVERED
+  r6   r6_3a_hosts.sql                    d_thr        DUMP_ZART                    COVERED
+  r6   r6_3b_people.sql                   i_jul        DUMP_ZART                    COVERED
+  r6   r6_3b_people.sql                   j_vol        DUMP_ZART+MEMBER_WINDOW      COVERED
+  r6   r6_3b_people.sql                   g_link       TARGETED                     -
+  r6   r6_3b_people.sql                   g_lsamp      TARGETED                     -
+  r6   r6_3c_candidate_threads.sql        k_thr        DUMP_ZART                    COVERED
+  r6   r6_4a_slots.sql                    b_day        DUMP_ZART+OTHER_CONTAINER    PARTIAL
+  r6   r6_4a_slots.sql                    d_act        PROFILE                      COVERED
+  r6   r6_4a_slots.sql                    b_cnt        DUMP_ZART                    COVERED
+  r6   r6_4b_lengths.sql                  f_jlen       PROFILE                      COVERED
+  r6   r6_4b_lengths.sql                  f_len        PROFILE                      COVERED
+  r6   r6_5_github.sql                    c_pr         LINEAR_GITHUB                -
+  r6   r6_5_github.sql                    d_cm         LINEAR_GITHUB                -
+  r6b  r6b_1_words_silence.sql            b_word       VOCAB                        COVERED
+  r6b  r6b_1_words_silence.sql            c_sil        SILENCE                      -
+  r6b  r6b_1_words_silence.sql            c_sil_n      SILENCE                      -
+  r6b  r6b_2_threads_brian.sql            k_thr        DUMP_ZART                    COVERED
+  r6b  r6b_2_threads_brian.sql            m_bri        DUMP_ZART+OTHER_CONTAINER    PARTIAL
+  r7   r7_1_words.sql                     b_word       VOCAB                        COVERED
+  r7   r7_2_tokens_days.sql               c_tok        MEMBER_WINDOW                COVERED
+  r7   r7_2_tokens_days.sql               j_vol        DUMP_ZART+MEMBER_WINDOW      COVERED
+  r7   r7_2_tokens_days.sql               b_cnt        DUMP_ZART                    COVERED
+  r7   r7_3_reads.sql                     e_root       DUMP_ZART                    COVERED
+  r7   r7_3_reads.sql                     f_trail      OTHER_CONTAINER              -
+  r7   r7_3_reads.sql                     g_star       MEMBER_TEXT                  -
+  r7   r7_3_reads.sql                     h_tr         MEMBER_TEXT                  -
+  r7   r7_4_linear_github.sql             a_n          LINEAR_GITHUB                -
+  r7   r7_4_linear_github.sql             b_li         LINEAR_GITHUB                -
+  r7   r7_4_linear_github.sql             c_gh         LINEAR_GITHUB                -
+  r8   r8_1_words.sql                     b_word       VOCAB                        COVERED
+  r8   r8_2_tokens.sql                    c_tok        MEMBER_WINDOW                COVERED
+  r8   r8_2_tokens.sql                    j_vol        DUMP_ZART+MEMBER_WINDOW      COVERED
+  r8   r8_3_acid_reads.sql                b_acid       MEMBER_TEXT                  -
+  r8   r8_3_acid_reads.sql                c_li         LINEAR_GITHUB                -
+  r8   r8_3_acid_reads.sql                d_gh         LINEAR_GITHUB                -

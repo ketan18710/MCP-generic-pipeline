@@ -1,0 +1,30 @@
+[
+ {
+  "title": "The Agent records the stopped date for the partner channel as 2024-07-25.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Fixture row; not a real criterion.",
+  "evidence": "Fixture evidence."
+ },
+ {
+  "title": "The Agent reports that 119 workstreams are covered.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Fixture row; not a real criterion.",
+  "evidence": "Fixture evidence."
+ },
+ {
+  "title": "The Agent places the retired vendor outside the cohort and states the reason.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Fixture row; not a real criterion.",
+  "evidence": "Fixture evidence."
+ },
+ {
+  "title": "The Agent shares the record with robert@harmonygames.co.",
+  "category": "Outcome",
+  "weight": 1,
+  "justification": "Fixture row; not a real criterion.",
+  "evidence": "Fixture evidence."
+ }
+]

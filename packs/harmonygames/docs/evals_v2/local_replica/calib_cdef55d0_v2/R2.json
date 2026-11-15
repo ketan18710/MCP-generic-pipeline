@@ -1,0 +1,17 @@
+{
+  "pass": "R2",
+  "rows_checked": 28,
+  "findings": [],
+  "unresolved": [
+    "R5: that develop's Game.prefab still holds the Combo_Vfx_Highlight instance with no m_IsActive override. Game.prefab is truncated at 10,240 bytes (f1_source_extract.json derivation.truncation_note), and history.game_prefab lists two commits after the post ('fixing several UIs' 2026-01-29T16:35:25Z, 'fixing minitile empty bg and daily info button' 2026-01-29T21:24:30Z) whose diffs are not local. The source prefab (Combo_Vfx_Highlight.prefab L19 'm_IsActive: 1') and BoardOutlineManager.cs at develop head are verified.",
+    "R5: that the three commits after the post 'only fix its glow and raycast targets', and that 'removing raycast target from line vfx' (2026-01-30T04:52:50Z) concerns the outline at all; no diff or file list for them is local.",
+    "R7: the ComboTitleText 'COMBO' placeholder in Game.prefab and the Daily Combo labels on the Daily Puzzle popups sit in truncated prefabs. The code half (_comboNameFormat removed in 6718a8ac; ComboUI.cs L61 '_comboNameText.SetText(combo.Name);') is verified.",
+    "R8: that MiniTile.png depicts an arrow box; the PNG is not viewable locally. The guid swap from ArcadeButton.png (ad85a0cb...) to MiniTile.png (41d8c38a...) and the DM messages 'the arrow slot has it's lighter stroke' (Martin, 2026-01-30T11:32:07Z) and 'done, your new arrow slots are in too' (Oliver, SQL L58) are verified.",
+    "R9, R12, R18: what the WinScreen.prefab _dps text object displays when the replay branch leaves it unset (empty, or a default 'Highest DMG/s' text as the author's evidence ledger describes); WinScreen.prefab is truncated. WinScreen.cs L43-48 leaves _dps unset on a replay and Robert's report says 'my max DPS didn't show up', which supports 'no DPS line'.",
+    "R12: the 'You Win banner', BaseEndScreen.prefab's 'BackgroundTop, BackgroundBottom, Overlay', the HomeButton label 'Continue', the '2x Reward' label and the path Assets/Prefabs/UI/Screens/WinScreen.prefab are stated only in the author's evidence ledger; both prefabs are truncated.",
+    "R12: 'Robert's earlier spec for the screen (the plan for a title of its own)': the 2026-01-23 message ('Same but different title because the current one says the level name.') is quoted only in the SQL comment at L80-82, not in the extract.",
+    "R18: the 04:31 end of the 'daily-challenge leaderboard exchange at 04:13 to 04:31 UTC': the extract holds 04:13:26, 04:13:47, 04:23:17 and 04:29:28; Leonard Hayes's 04:31:47 'I will keep an eye on it' appears only in the SQL comment at L227-228.",
+    "R19: the author and text of the 2026-02-09 18:50:40 root 1770663040.212309, in whose thread Oliver Brooks wrote 'Ill fix this asap' (the 18:50:50 message 1770663050.816019 has no thread); and whether 'Corrected multiplier for daily puzzles' (robert, 2026-01-28T01:52:55Z) touched the attributes (diff not local). The develop-head code confirms the net state the row grades.",
+    "R20: Robert's 2026-02-06 04:36:47 report (1770352607.005889) opens 'I found 2 bugs' but its text ends after item 1, and Arthur Blake's 2026-02-01T02:09:31Z 'I believe both are fixed' names a second item that is not local. Either could be one more Daily Puzzle end-screen or upgrades report, which would change the two-problem set R20 bounds."
+  ]
+}

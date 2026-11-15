@@ -1,0 +1,10 @@
+{
+  "pass": "R2",
+  "rows_checked": 42,
+  "findings": [],
+  "unresolved": [
+    "UNRESOLVED: Slack outside the extract. Claire is a member of 55 non-IM channels and 23 IMs (rubric_extract channels), but the extract holds messages only for #zombie_marketing, #zombie-art, #zombie-match3d, #zm-animations, D0506EUNTPB and D04V187QSTY, and only from 2025-07-01. A September version post of a listed creative there would change R37's count of 13 or the last post in R38-R42; a later decider there would change R4-R28. Neither can be checked locally (the .cache holds none of ZM_UA, nuke_pass, lucky_save, ua batch or near miss).",
+    "UNRESOLVED: Calendar. There is no calendar extract. No dated record of the pivot call before 2025-10-01 07:00 UTC appears in the extracts, the injection SQL or the .cache; the .cache's pivot hits are undated company strategy texts. R8 and R9 rest on the 2025-09-24 hold still standing at the clock.",
+    "UNRESOLVED: Gmail bodies past the extract's body start. The base POD: PROTOTYPE notes mails of 2025-09-01, 09-02, 09-04 and 09-29 are cut, so a creative decision inside them cannot be checked. The seeded mails are whole in the SQL."
+  ]
+}

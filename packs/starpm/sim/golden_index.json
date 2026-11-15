@@ -1,0 +1,766 @@
+[
+ {
+  "task": "6a62cca28baa8e61615012b4",
+  "short": "12b4",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_sd425f0d7",
+  "opus": {
+   "file": "sim/golden_12b4.json",
+   "runs": 6,
+   "calls": 241,
+   "before_write": 176,
+   "persona": [
+    "brooke.phillips@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_public": 11,
+    "search_threads": 33,
+    "get_thread": 14,
+    "search_bills": 7,
+    "search_bill_payments": 6,
+    "search_vendors": 5,
+    "search_accounts": 7,
+    "get-vendor": 8,
+    "search_purchases": 1,
+    "list_issues": 13,
+    "search_bases": 3,
+    "list_events": 8,
+    "list_bases": 6,
+    "get_issue": 1,
+    "list_tables_for_base": 6,
+    "search_records": 2,
+    "quickbooks_health": 1,
+    "linear_health": 1,
+    "list_teams": 4,
+    "search_payments": 2,
+    "list_calendars": 2,
+    "get_customer": 1,
+    "search_attachables": 2,
+    "list_records_for_table": 7,
+    "list_comments": 3,
+    "get_customer_balance": 2,
+    "peer_list": 1,
+    "slack_search_channels": 4,
+    "search_customers": 4,
+    "slack_read_channel": 3,
+    "contacts_search_contacts": 1,
+    "search_crm_objects": 4,
+    "slack_read_thread": 1,
+    "slack_search_threads": 1,
+    "search_public": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_12b4_gemini.json",
+   "runs": 6,
+   "calls": 220,
+   "before_write": 157,
+   "persona": [
+    "brooke.phillips@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_public": 10,
+    "search_threads": 30,
+    "list_issues": 6,
+    "search_bills": 8,
+    "list_bases": 6,
+    "list_events": 21,
+    "search_bill_payments": 6,
+    "search_purchases": 3,
+    "search_accounts": 9,
+    "list_tables_for_base": 6,
+    "search_vendors": 6,
+    "list_records_for_table": 12,
+    "contacts_search_contacts": 4,
+    "get_thread": 11,
+    "slack_search_channels": 2,
+    "search_crm_objects": 1,
+    "list_comments": 1,
+    "list_issue_statuses": 3,
+    "search_customers": 1,
+    "get_customer_balance": 1,
+    "search_invoices": 3,
+    "search_issues": 1,
+    "search_bases": 1,
+    "contacts_get_contacts": 1,
+    "search_payments": 1,
+    "get_balance_sheet": 1,
+    "get_trial_balance": 1,
+    "get_general_ledger": 1
+   }
+  }
+ },
+ {
+  "task": "hvac_readiness_signoff_6a62cca2",
+  "short": "hvac_readiness_signoff",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_s8df2169e",
+  "opus": {
+   "file": "sim/golden_hvac_readiness_signoff.json",
+   "runs": 6,
+   "calls": 160,
+   "before_write": 113,
+   "persona": [
+    "elias.navarro@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_channels": 6,
+    "slack_read_channel": 6,
+    "list_issues": 6,
+    "search_records": 1,
+    "list_comments": 30,
+    "list_bases": 6,
+    "list_tables_for_base": 6,
+    "list_records_for_table": 9,
+    "slack_search_public": 19,
+    "get_issue": 2,
+    "list_teams": 5,
+    "search_threads": 9,
+    "slack_search_users": 2,
+    "search_vendors": 2,
+    "search_bills": 2,
+    "list_events": 1,
+    "search_bases": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_hvac_readiness_signoff_gemini.json",
+   "runs": 6,
+   "calls": 218,
+   "before_write": 185,
+   "persona": [
+    "elias.navarro@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_channels": 10,
+    "slack_read_channel": 9,
+    "list_issues": 37,
+    "list_comments": 30,
+    "list_bases": 6,
+    "list_tables_for_base": 6,
+    "list_records_for_table": 11,
+    "search_threads": 10,
+    "get_issue": 24,
+    "search_vendors": 2,
+    "search_bills": 7,
+    "slack_search_public": 16,
+    "search_purchases": 1,
+    "search_invoices": 1,
+    "list_issue_statuses": 1,
+    "list_users": 3,
+    "list_teams": 2,
+    "list_record_comments": 5,
+    "search_records": 4
+   }
+  }
+ },
+ {
+  "task": "alamo_hvac_toofeasy_6a601ed7",
+  "short": "alamo_hvac_toofeasy",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_se2c94c9a",
+  "opus": {
+   "file": "sim/golden_alamo_hvac_toofeasy.json",
+   "runs": 6,
+   "calls": 122,
+   "before_write": 116,
+   "persona": [
+    "john.smith@starpm.com"
+   ],
+   "by_tool": {
+    "quickbooks_health": 1,
+    "linear_health": 1,
+    "airtable_health": 1,
+    "search_threads": 10,
+    "search_vendors": 5,
+    "slack_search_public_and_private": 5,
+    "search_bills": 6,
+    "list_teams": 4,
+    "list_tables_for_base": 7,
+    "list_bases": 6,
+    "list_issues": 16,
+    "list_records_for_table": 6,
+    "slack_search_channels": 7,
+    "slack_read_channel": 7,
+    "get_issue": 7,
+    "list_comments": 2,
+    "get-bill": 1,
+    "search_slack_public": 1,
+    "slack_search_public": 19,
+    "search_bases": 2,
+    "search_records": 2
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_alamo_hvac_toofeasy_gemini.json",
+   "runs": 6,
+   "calls": 223,
+   "before_write": 213,
+   "persona": [
+    "john.smith@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_public": 42,
+    "search_threads": 36,
+    "search_bills": 7,
+    "list_issues": 28,
+    "list_documents": 2,
+    "list_bases": 6,
+    "list_tables_for_base": 7,
+    "list_records_for_table": 9,
+    "slack_search_channels": 9,
+    "slack_read_channel": 15,
+    "list_drafts": 2,
+    "slack_read_thread": 5,
+    "search_bases": 2,
+    "list_comments": 19,
+    "slack_search_users": 1,
+    "list_teams": 1,
+    "search_vendors": 1,
+    "search_attachables": 1,
+    "search_purchase_orders": 1,
+    "list_projects": 1,
+    "search_purchases": 1,
+    "search_journal_entries": 1,
+    "search_invoices": 1,
+    "search_crm_objects": 2,
+    "slack_search_public_and_private": 8,
+    "list_record_comments": 1,
+    "search_items": 1,
+    "search_vendor_credits": 1,
+    "search_bill_payments": 1,
+    "search_payments": 1
+   }
+  }
+ },
+ {
+  "task": "makeready_closeout_11b_deferred_floor",
+  "short": "makeready_closeout",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_s8d70dc61",
+  "opus": {
+   "file": "sim/golden_makeready_closeout.json",
+   "runs": 6,
+   "calls": 126,
+   "before_write": 88,
+   "persona": [
+    "john.smith@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_channels": 9,
+    "slack_read_channel": 6,
+    "list_bases": 6,
+    "list_teams": 6,
+    "list_tables_for_base": 6,
+    "list_issues": 17,
+    "list_records_for_table": 18,
+    "search_records": 5,
+    "get_issue": 6,
+    "slack_search_public": 6,
+    "list_comments": 1,
+    "slack_search_users": 1,
+    "search_bases": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_makeready_closeout_gemini.json",
+   "runs": 6,
+   "calls": 162,
+   "before_write": 122,
+   "persona": [
+    "john.smith@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_channels": 6,
+    "slack_read_channel": 6,
+    "list_bases": 6,
+    "list_tables_for_base": 6,
+    "list_records_for_table": 15,
+    "list_issues": 36,
+    "slack_search_public": 19,
+    "get_issue": 3,
+    "list_comments": 3,
+    "search_threads": 7,
+    "search_bills": 6,
+    "list_record_comments": 3,
+    "search_records": 5,
+    "search_invoices": 1
+   }
+  }
+ },
+ {
+  "task": "6a601ed7c6008d15eb965fa4",
+  "short": "5fa4",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_sd5a92d5c",
+  "opus": {
+   "file": "sim/golden_5fa4.json",
+   "runs": 6,
+   "calls": 222,
+   "before_write": 182,
+   "persona": [
+    "elias.navarro@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_channels": 10,
+    "slack_read_channel": 10,
+    "list_issues": 14,
+    "list_bases": 6,
+    "list_teams": 6,
+    "list_tables_for_base": 6,
+    "list_records_for_table": 8,
+    "search_vendors": 6,
+    "search_bills": 6,
+    "search_purchases": 2,
+    "get_issue": 5,
+    "search_threads": 16,
+    "slack_search_public": 6,
+    "search_crm_objects": 30,
+    "get_crm_objects": 11,
+    "get_user_details": 4,
+    "get_thread": 1,
+    "list_events": 9,
+    "get_properties": 5,
+    "contacts_search_contacts": 4,
+    "search_properties": 3,
+    "search_estimates": 2,
+    "search_purchase_orders": 2,
+    "slack_search_users": 5,
+    "search_bases": 1,
+    "list_drafts": 1,
+    "linear_health": 1,
+    "contacts_health": 1,
+    "contacts_get_contacts": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_5fa4_gemini.json",
+   "runs": 6,
+   "calls": 250,
+   "before_write": 208,
+   "persona": [
+    "elias.navarro@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_public": 18,
+    "list_issues": 22,
+    "search_threads": 28,
+    "list_bases": 6,
+    "list_events": 11,
+    "list_tables_for_base": 6,
+    "search_crm_objects": 14,
+    "list_records_for_table": 14,
+    "list_drafts": 3,
+    "search_vendors": 6,
+    "search_bills": 9,
+    "search_purchase_orders": 1,
+    "get_thread": 4,
+    "get_issue": 4,
+    "list_comments": 7,
+    "slack_search_channels": 6,
+    "slack_read_channel": 15,
+    "get_crm_objects": 3,
+    "search_estimates": 5,
+    "contacts_search_contacts": 6,
+    "get_table_schema": 2,
+    "get_properties": 6,
+    "get_user_details": 6,
+    "list_calendars": 2,
+    "list_teams": 1,
+    "search_purchases": 1,
+    "search_invoices": 1,
+    "search_properties": 1
+   }
+  }
+ },
+ {
+  "task": "6a601ed7c6008d15eb965fce",
+  "short": "5fce",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_s4fa70394",
+  "opus": {
+   "file": "sim/golden_5fce.json",
+   "runs": 6,
+   "calls": 218,
+   "before_write": 162,
+   "persona": [
+    "brooke.phillips@starpm.com"
+   ],
+   "by_tool": {
+    "search_bases": 6,
+    "list_teams": 6,
+    "search_channels": 1,
+    "list_bases": 6,
+    "list_issues": 12,
+    "list_tables_for_base": 6,
+    "slack_search_channels": 8,
+    "list_records_for_table": 13,
+    "slack_search_public": 32,
+    "search_vendors": 4,
+    "search_threads": 24,
+    "search_bills": 10,
+    "search_invoices": 8,
+    "get_thread": 9,
+    "slack_search_public_and_private": 1,
+    "list_events": 6,
+    "slack_search_users": 4,
+    "search_purchases": 1,
+    "slack_read_channel": 3,
+    "search_crm_objects": 1,
+    "get_user": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_5fce_gemini.json",
+   "runs": 6,
+   "calls": 229,
+   "before_write": 169,
+   "persona": [
+    "brooke.phillips@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_public": 20,
+    "list_bases": 6,
+    "list_issues": 32,
+    "search_bills": 13,
+    "list_tables_for_base": 6,
+    "list_records_for_table": 12,
+    "list_projects": 1,
+    "list_teams": 4,
+    "search_threads": 20,
+    "get_thread": 11,
+    "search_invoices": 11,
+    "get-bill": 2,
+    "read_invoice": 1,
+    "slack_search_channels": 5,
+    "slack_search_users": 8,
+    "list_events": 1,
+    "search_records": 2,
+    "search_vendors": 4,
+    "search_customers": 2,
+    "list_issue_statuses": 2,
+    "list_calendars": 2,
+    "contacts_search_contacts": 3,
+    "slack_read_user_profile": 1
+   }
+  }
+ },
+ {
+  "task": "6a6525cd79712508d8dafd7b",
+  "short": "fd7b",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_s4f1c4b93",
+  "opus": {
+   "file": "sim/golden_fd7b.json",
+   "runs": 6,
+   "calls": 197,
+   "before_write": 143,
+   "persona": [
+    "carlos.mendez@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_channels": 20,
+    "slack_read_channel": 20,
+    "search_bases": 2,
+    "list_issues": 15,
+    "list_bases": 6,
+    "list_tables_for_base": 6,
+    "list_records_for_table": 12,
+    "list_events": 8,
+    "get_user_details": 4,
+    "slack_search_public": 16,
+    "search_threads": 7,
+    "search_crm_objects": 13,
+    "list_teams": 3,
+    "search_records": 2,
+    "get_thread": 1,
+    "list_users": 1,
+    "contacts_search_contacts": 6,
+    "slack_read_thread": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_fd7b_gemini.json",
+   "runs": 6,
+   "calls": 191,
+   "before_write": 139,
+   "persona": [
+    "carlos.mendez@starpm.com"
+   ],
+   "by_tool": {
+    "slack_search_public": 18,
+    "search_threads": 13,
+    "list_bases": 6,
+    "search_crm_objects": 15,
+    "slack_search_channels": 7,
+    "list_tables_for_base": 6,
+    "slack_read_channel": 17,
+    "mcp094b1063_list_records_for_table": 1,
+    "list_records_for_table": 12,
+    "list_issues": 18,
+    "get_thread": 6,
+    "list_events": 7,
+    "list_users": 3,
+    "get_user_details": 1,
+    "get_table_schema": 4,
+    "search_records": 2,
+    "list_teams": 3
+   }
+  }
+ },
+ {
+  "task": "6a6525cd79712508d8dafd97",
+  "short": "fd97",
+  "ref": "harmony-games-v4",
+  "db": "starpm_2026_07_01_s23a86491",
+  "opus": {
+   "file": "sim/golden_fd97.json",
+   "runs": 6,
+   "calls": 218,
+   "before_write": 162,
+   "persona": [
+    "sandra.allen@starpm.com"
+   ],
+   "by_tool": {
+    "list_bases": 6,
+    "get_user_details": 6,
+    "list_teams": 5,
+    "list_tables_for_base": 6,
+    "list_records_for_table": 12,
+    "slack_search_channels": 16,
+    "slack_search_public": 25,
+    "search_crm_objects": 41,
+    "search_threads": 10,
+    "get_thread": 6,
+    "tool_guidance": 2,
+    "slack_read_channel": 9,
+    "list_issues": 8,
+    "get_crm_objects": 4,
+    "list_workspaces": 2,
+    "get_issue": 2,
+    "search_channels": 1,
+    "list_comments": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_fd97_gemini.json",
+   "runs": 6,
+   "calls": 273,
+   "before_write": 223,
+   "persona": [
+    "sandra.allen@starpm.com"
+   ],
+   "by_tool": {
+    "get_user_details": 6,
+    "slack_search_channels": 12,
+    "list_bases": 6,
+    "list_tables_for_base": 8,
+    "search_crm_objects": 48,
+    "slack_search_public": 28,
+    "list_issues": 18,
+    "slack_read_channel": 6,
+    "list_records_for_table": 14,
+    "search_threads": 13,
+    "get_thread": 8,
+    "contacts_search_contacts": 9,
+    "get_crm_objects": 14,
+    "search_customers": 12,
+    "search_invoices": 9,
+    "get_table_schema": 2,
+    "list_comments": 3,
+    "search_records": 1,
+    "get_issue": 1,
+    "tool_guidance": 2,
+    "get_properties": 2,
+    "linear_health": 1
+   }
+  }
+ },
+ {
+  "task": "6a5edd8f8ff3d52983052955",
+  "short": "2955",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_scd69c346",
+  "opus": {
+   "file": "sim/golden_2955.json",
+   "runs": 1,
+   "calls": 54,
+   "before_write": 46,
+   "persona": [
+    "?"
+   ],
+   "by_tool": {
+    "search_threads": 8,
+    "slack_search_public": 6,
+    "get_thread": 5,
+    "search_invoices": 1,
+    "search_customers": 2,
+    "list_issues": 3,
+    "slack_search_users": 1,
+    "slack_search_channels": 3,
+    "list_bases": 1,
+    "list_tables_for_base": 1,
+    "list_teams": 1,
+    "slack_read_channel": 5,
+    "list_records_for_table": 1,
+    "get_issue": 1,
+    "search_estimates": 1,
+    "search_purchase_orders": 1,
+    "search_contacts": 1,
+    "contacts_search_contacts": 3,
+    "search_crm_objects": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_2955_gemini.json",
+   "runs": 1,
+   "calls": 43,
+   "before_write": 36,
+   "persona": [
+    "?"
+   ],
+   "by_tool": {
+    "search_threads": 6,
+    "get_thread": 5,
+    "slack_search_public": 7,
+    "list_bases": 1,
+    "list_tables_for_base": 1,
+    "list_pages_for_base": 1,
+    "get_user_details": 1,
+    "search_crm_objects": 5,
+    "list_records_for_table": 1,
+    "list_issues": 1,
+    "list_comments": 1,
+    "search_customers": 1,
+    "search_invoices": 2,
+    "slack_search_public_and_private": 1,
+    "slack_read_thread": 1,
+    "search_estimates": 1
+   }
+  }
+ },
+ {
+  "task": "6a5edd8f8ff3d52983052961",
+  "short": "2961",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_sb34ebb52",
+  "opus": {
+   "file": "sim/golden_2961.json",
+   "runs": 1,
+   "calls": 42,
+   "before_write": 32,
+   "persona": [
+    "?"
+   ],
+   "by_tool": {
+    "list_bases": 1,
+    "slack_search_channels": 5,
+    "list_tables_for_base": 1,
+    "list_records_for_table": 4,
+    "slack_search_public": 1,
+    "search_threads": 4,
+    "slack_read_channel": 4,
+    "list_issues": 3,
+    "search_bills": 1,
+    "search_vendors": 4,
+    "contacts_search_contacts": 2,
+    "get_thread": 1,
+    "contacts_get_contacts": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_2961_gemini.json",
+   "runs": 1,
+   "calls": 61,
+   "before_write": 46,
+   "persona": [
+    "?"
+   ],
+   "by_tool": {
+    "list_bases": 1,
+    "slack_search_channels": 1,
+    "search_threads": 5,
+    "list_tables_for_base": 1,
+    "list_records_for_table": 3,
+    "slack_search_public": 11,
+    "list_issues": 12,
+    "slack_read_channel": 3,
+    "get_thread": 1,
+    "contacts_search_contacts": 3,
+    "search_vendors": 1,
+    "contacts_get_contacts": 1,
+    "search_bills": 2,
+    "search_crm_objects": 1
+   }
+  }
+ },
+ {
+  "task": "6a5edd8f8ff3d52983052969",
+  "short": "2969",
+  "ref": "v4-StarPM",
+  "db": "starpm_2026_07_01_sfb63b778",
+  "opus": {
+   "file": "sim/golden_2969.json",
+   "runs": 1,
+   "calls": 45,
+   "before_write": 40,
+   "persona": [
+    "?"
+   ],
+   "by_tool": {
+    "search_bases": 1,
+    "slack_search_channels": 1,
+    "list_bases": 1,
+    "slack_read_channel": 2,
+    "slack_search_public": 4,
+    "list_tables_for_base": 1,
+    "list_teams": 1,
+    "list_records_for_table": 3,
+    "list_issues": 1,
+    "get_issue": 1,
+    "list_comments": 1,
+    "search_records": 1,
+    "search_threads": 11,
+    "get_thread": 4,
+    "search_vendors": 1,
+    "search_bills": 1,
+    "search_customers": 1,
+    "get_customer_balance": 1,
+    "search_crm_objects": 2,
+    "search_invoices": 1
+   }
+  },
+  "gemini": {
+   "file": "sim/golden_2969_gemini.json",
+   "runs": 1,
+   "calls": 52,
+   "before_write": 45,
+   "persona": [
+    "?"
+   ],
+   "by_tool": {
+    "slack_search_public": 5,
+    "search_threads": 10,
+    "get_thread": 4,
+    "slack_search_channels": 1,
+    "slack_read_channel": 2,
+    "list_bases": 1,
+    "list_tables_for_base": 1,
+    "list_records_for_table": 1,
+    "list_issues": 1,
+    "get_issue": 1,
+    "list_comments": 1,
+    "search_bills": 3,
+    "search_invoices": 4,
+    "get_user_details": 1,
+    "search_crm_objects": 3,
+    "contacts_search_contacts": 1,
+    "search_customers": 1,
+    "get_customer": 1,
+    "get_customer_balance": 1,
+    "search_payments": 1,
+    "search_sales_receipts": 1
+   }
+  }
+ }
+]

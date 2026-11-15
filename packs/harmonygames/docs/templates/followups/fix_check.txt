@@ -1,0 +1,8 @@
+Here is the revised version (attached after this message). It changes only what your list asked for; nothing else moved.
+
+1. Re-check each item from your list against the new text and say FIXED or STILL OPEN, with the sentence or record that shows it.
+2. Check whether any change created a new issue in the parts it touches (other rows, other readings, other records). List anything new.
+3. Do not re-open an earlier ruling unless you cite a new source and a counterexample.
+4. Give the verdict this version would get in a fresh formal run, and the lowest dimension; end with it as its own last line, exactly `FINAL VERDICT: PASS`, `FINAL VERDICT: NON-FAIL` or `FINAL VERDICT: FAIL`.
+
+Labels: start every issue you list with FAIL-EVAL (it fails this eval's text: quote the line, with file:line), FAIL-QC-ROW-n (it fails QC row n: give n) or ADVISORY (anything else, including what only a stricter reviewer might raise). Advisories never block a PASS.

@@ -1,0 +1,45 @@
+{
+ "_source": "Slack's MCP server tool reference (mcp.slack.com; text as published at ai-platform.mitigate.dev/docs/connectors/slack, fetched 2026-11-07). The platform's own schema text is not saved anywhere; these are the tools whose names match Slack's server exactly. Only text that agrees with the platform's observed results is kept: response_format takes exactly `detailed` or `concise` (4,111 saved platform calls used no other value) and an omitted format returns the detailed shape (5 of 5 saved format-less reads on v5.2, byte-identical in the sim). Limit defaults are left out: the platform's format-less reads returned 25 messages from Nov 4, not the published 100.",
+ "param_docs": {
+  "response_format": "`detailed` or `concise`. Defaults to `detailed`"
+ },
+ "param_docs_tools": ["slack_read_channel", "slack_read_thread", "slack_read_user_profile", "slack_search_public",
+                      "slack_search_public_and_private", "slack_search_channels", "slack_search_users",
+                      "slack_list_channel_members", "slack_submit_search"],
+ "tools": {
+  "slack_read_channel": {
+   "description": "Reads messages from a Slack channel in reverse chronological order. To read DM history, use a user ID as the channel ID.",
+   "params": {"channel_id": "The ID of the channel or user to read messages from", "cursor": "Cursor for pagination from a previous response",
+              "oldest": "Start of time range (Unix timestamp)", "latest": "End of time range (Unix timestamp)"}},
+  "slack_read_thread": {
+   "description": "Reads messages from a specific Slack thread, including the parent message and all replies.",
+   "params": {"channel_id": "The ID of the channel containing the thread", "message_ts": "Timestamp of the parent message",
+              "cursor": "Cursor for pagination from a previous response", "oldest": "Start of time range (Unix timestamp)",
+              "latest": "End of time range (Unix timestamp)"}},
+  "slack_read_user_profile": {
+   "description": "Retrieves detailed profile information for a Slack user, including contact info, status, timezone, and role. Defaults to the current user if no user ID is provided.",
+   "params": {"user_id": "Slack user ID to look up (e.g., `U0ABC12345`). Defaults to current user",
+              "include_locale": "Include the user's locale information. Defaults to false"}},
+  "slack_search_public": {
+   "description": "Searches for messages and files in public Slack channels only. Supports search modifiers for filtering by channel, author, date, and content type.",
+   "params": {"query": "Search query with optional modifiers (e.g., `from:@user in:#channel keyword`)",
+              "content_types": "Comma-separated content types: `messages`, `files`", "cursor": "Cursor for pagination from a previous response",
+              "before": "Only results before this Unix timestamp", "after": "Only results after this Unix timestamp",
+              "context_channel_id": "Channel ID to boost results for"}},
+  "slack_search_public_and_private": {
+   "description": "Searches for messages and files across all Slack channels, including public, private, DMs, and group DMs.",
+   "params": {"query": "Search query with optional modifiers (e.g., `in:#general from:@user keyword`)",
+              "content_types": "Comma-separated content types: `messages`, `files`",
+              "channel_types": "Comma-separated channel types: `public_channel`, `private_channel`, `mpim`, `im`. Defaults to all",
+              "cursor": "Cursor for pagination from a previous response", "before": "Only results before this Unix timestamp",
+              "after": "Only results after this Unix timestamp", "context_channel_id": "Channel ID to boost results for"}},
+  "slack_search_channels": {
+   "description": "Searches for Slack channels by name or description. Returns channel names, IDs, topics, purposes, and archive status.",
+   "params": {"query": "Search query for finding channels", "cursor": "Cursor for pagination from a previous response",
+              "include_archived": "Include archived channels in results"}},
+  "slack_search_users": {
+   "description": "Searches for Slack users by name, email, or profile attributes such as department, role, or title.",
+   "params": {"query": "Search query (e.g., `John Smith`, `john@company.com`, `engineering -intern`)",
+              "cursor": "Cursor for pagination from a previous response"}}
+ }
+}

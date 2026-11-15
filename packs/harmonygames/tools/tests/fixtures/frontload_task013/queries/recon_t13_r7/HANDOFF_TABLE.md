@@ -1,0 +1,10 @@
+Paste rules: `ql_check.py --run` OK on 4 files (bytes, ASCII, line length, no comments, one statement; local PGlite run).
+
+| # | SQL file | Result file to paste into | sha256 | bytes | What it answers |
+|---|---|---|---|---|---|
+| 1 | [r7_1_words.sql](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/r7_1_words.sql) | [r7_1_words.result.json](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/r7_1_words.result.json) | 2df087af | 1,900 | 365-day word use for the v4.4 rewrites: Marcus (TH_CRATE), Robert (TH_SLOT "sparkly", TH_POL plain ids), Leonard (TH_DUST), Brian (TH_RADAR item word), Marti... |
+| 2 | [r7_2_tokens_days.sql](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/r7_2_tokens_days.sql) | [r7_2_tokens_days.result.json](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/r7_2_tokens_days.result.json) | 62640913 | 2,516 | Member-visible hits, all and newer than each planned decider date, for every candidate handle; each moved sender's `#zombie-art` volume after the new date; `... |
+| 3 | [r7_3_reads.sql](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/r7_3_reads.sql) | [r7_3_reads.result.json](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/r7_3_reads.result.json) | 00e6d603 | 2,732 | 14 host roots in full with file lists (incl. two candidate new hosts for TH_DAY); the 07-18 to 07-22 `#zombie-match3d` item-trail thread; every Robert or Cla... |
+| 4 | [r7_4_linear_github.sql](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/r7_4_linear_github.sql) | [r7_4_linear_github.result.json](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/r7_4_linear_github.result.json) | 5f4db27b | 1,582 | Linear issues and GitHub PRs for each spec's concept words (counts and rows) |
+
+Kill conditions: [README.md](/Users/ketan/Desktop/Personal/MCP-harmony%20games/task/queries/recon_t13_r7/README.md), written before any result exists.

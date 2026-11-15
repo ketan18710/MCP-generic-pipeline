@@ -1,0 +1,407 @@
+[
+    {
+     "k": "msgs_365d 0005",
+     "sec": "a_control",
+     "v": "15126"
+    },
+    {
+     "k": "msgs_365d 0009",
+     "sec": "a_control",
+     "v": "3413"
+    },
+    {
+     "k": "msgs_365d 0012",
+     "sec": "a_control",
+     "v": "29027"
+    },
+    {
+     "k": "msgs_365d 0026",
+     "sec": "a_control",
+     "v": "21876"
+    },
+    {
+     "k": "0005 \\mfruit",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0005 \\mmain\\M",
+     "sec": "b_word",
+     "v": "71"
+    },
+    {
+     "k": "0005 \\mpaused\\M",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 \\mscore",
+     "sec": "b_word",
+     "v": "10"
+    },
+    {
+     "k": "0005 \\mshare",
+     "sec": "b_word",
+     "v": "34"
+    },
+    {
+     "k": "0005 \\msketch",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0005 \\mspecs?\\M",
+     "sec": "b_word",
+     "v": "84"
+    },
+    {
+     "k": "0005 \\mthen\\M",
+     "sec": "b_word",
+     "v": "212"
+    },
+    {
+     "k": "0005 \\mveg",
+     "sec": "b_word",
+     "v": "6"
+    },
+    {
+     "k": "0005 a few",
+     "sec": "b_word",
+     "v": "67"
+    },
+    {
+     "k": "0005 busy enough",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 by item",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 can you post",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 don't touch",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 done already",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 got dropped",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 got finished",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 his lines",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 i'll pass",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 july 28",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 just say",
+     "sec": "b_word",
+     "v": "5"
+    },
+    {
+     "k": "0005 love it",
+     "sec": "b_word",
+     "v": "8"
+    },
+    {
+     "k": "0005 made it into",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0005 new thing",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0005 not colou?r",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 ones too",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 since his",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 someone said",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 still waiting",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 that screen",
+     "sec": "b_word",
+     "v": "3"
+    },
+    {
+     "k": "0005 the art",
+     "sec": "b_word",
+     "v": "52"
+    },
+    {
+     "k": "0005 the july",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 the rest",
+     "sec": "b_word",
+     "v": "23"
+    },
+    {
+     "k": "0005 tomorrow's",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 will do it",
+     "sec": "b_word",
+     "v": "5"
+    },
+    {
+     "k": "0009 \\mcards?\\M",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 \\mdrop\\M",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 \\mfinished",
+     "sec": "b_word",
+     "v": "10"
+    },
+    {
+     "k": "0009 \\mflat\\M",
+     "sec": "b_word",
+     "v": "4"
+    },
+    {
+     "k": "0009 \\mfruit",
+     "sec": "b_word",
+     "v": "3"
+    },
+    {
+     "k": "0009 \\mgone\\M",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0009 \\mready\\M",
+     "sec": "b_word",
+     "v": "16"
+    },
+    {
+     "k": "0009 \\mthing\\M",
+     "sec": "b_word",
+     "v": "9"
+    },
+    {
+     "k": "0009 already have",
+     "sec": "b_word",
+     "v": "7"
+    },
+    {
+     "k": "0009 is ready",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0009 level clear",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 level end",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 look bad",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0009 look like",
+     "sec": "b_word",
+     "v": "3"
+    },
+    {
+     "k": "0009 material",
+     "sec": "b_word",
+     "v": "47"
+    },
+    {
+     "k": "0009 next week",
+     "sec": "b_word",
+     "v": "5"
+    },
+    {
+     "k": "0009 start it",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 the three",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 three star",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 veggie",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0009 you wanted",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0012 \\micon",
+     "sec": "b_word",
+     "v": "257"
+    },
+    {
+     "k": "0012 \\mthe one\\M",
+     "sec": "b_word",
+     "v": "24"
+    },
+    {
+     "k": "0012 \\mwant\\M",
+     "sec": "b_word",
+     "v": "137"
+    },
+    {
+     "k": "0012 anymore",
+     "sec": "b_word",
+     "v": "55"
+    },
+    {
+     "k": "0012 cancell?ed",
+     "sec": "b_word",
+     "v": "16"
+    },
+    {
+     "k": "0012 doesn't want",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0012 is off",
+     "sec": "b_word",
+     "v": "4"
+    },
+    {
+     "k": "0012 one per day",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0012 per day",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0012 streak",
+     "sec": "b_word",
+     "v": "241"
+    },
+    {
+     "k": "0026 \\mhanded",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0026 \\min now\\M",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0026 \\mone\\M",
+     "sec": "b_word",
+     "v": "190"
+    },
+    {
+     "k": "0026 \\mradar",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0026 \\mthe\\M",
+     "sec": "b_word",
+     "v": "2052"
+    },
+    {
+     "k": "0026 handed me",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0026 the one for",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0026 wrapped",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0026 you handed",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0012 zart",
+     "sec": "c_lang",
+     "v": "48 msgs, ascii_only=48"
+    },
+    {
+     "k": "0026 zart",
+     "sec": "c_lang",
+     "v": "18 msgs, ascii_only=14"
+    }
+   ]

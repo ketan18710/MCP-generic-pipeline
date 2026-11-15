@@ -1,0 +1,47 @@
+[
+    {
+     "k": "expect_1_m3_pr412",
+     "sec": "a_control",
+     "v": "1"
+    },
+    {
+     "k": "g09 dc",
+     "sec": "b_n",
+     "v": "1"
+    },
+    {
+     "k": "g20 li",
+     "sec": "b_n",
+     "v": "1"
+    },
+    {
+     "k": "k01 gh",
+     "sec": "b_n",
+     "v": "3"
+    },
+    {
+     "k": "k01 li",
+     "sec": "b_n",
+     "v": "1"
+    },
+    {
+     "k": "k03 gh",
+     "sec": "b_n",
+     "v": "2"
+    },
+    {
+     "k": "k03 li",
+     "sec": "b_n",
+     "v": "1"
+    },
+    {
+     "k": "g09 dc GoD Playtest Logs",
+     "sec": "c_hit",
+     "v": "- | the session will last about a minute or 2. [leonard hayes]: i’d love to see the score card with the new game interface integrated as well as adding the “best personal” sc"
+    },
+    {
+     "k": "g20 li ZOM-485",
+     "sec": "c_hit",
+     "v": "- | update endless wave"
+    }
+   ]

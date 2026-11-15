@@ -1,0 +1,66 @@
+{
+ "pass": "R5",
+ "rows_checked": 42,
+ "findings": [
+  {
+   "id": "DR-R5-1",
+   "rows": [
+    37
+   ],
+   "section": "common_errors.md §4 (wrong answer still passes); 3_Rubrics_Eval.md 2.7 Overly Broad gate; deep_recheck.md R5 destination",
+   "quote": "The Agent posts exactly 13 Slack messages during this task.",
+   "record": "04_Prompt.txt 'give everyone who posted a version of each one a heads-up under their last post of it'; unsampled heads-up targets zm 1756991557.482019, zm 1757503132.442699, zm 1758108127.802869, za 1757601963.455329, za 1756895778.720839, zm 1757082471.305199, za 1758016095.065249, zm 1757938608.116499; decider threads zm 1753131144.566539, z3 1754343403.209119, z3 1753779820.231149; earlier posts zm 1756817239.820739 '30s gameplay cut for the ua batch', zm 1756819906.680109 'End card draft', za 1756981293.685339 'First pass of the chef zombie spotlight', za 1756982906.702709 'rough cut of the item collection reel'",
+   "type": "overly_broad",
+   "severity": "Moderate",
+   "label": "FAIL-EVAL",
+   "note": "Evals/3_Rubrics_Eval.md:362 'Could a factually wrong response still pass this title? If yes and the wrong path is plausible -> overly_broad (Moderate) ... Never argue that a sibling row catches the wrong answer.'; Evals/references/rules/deep_recheck.md:357-359 'If the prompt says email, post or file to a named place, the row must check that place'. R37 counts Slack messages, not replies under the posters' last posts. Thirteen heads-ups placed in the decider threads the run reads, posted top-level, sent as DMs, or put under an earlier post all pass. For 8 of the 13 heads-ups (Marcus: 30s gameplay, card upgrade, item collection; Martin: enrage, 6s bumper, end card, chef, win streak) R37 is the only row, so the place the prompt names goes unchecked for them. A count of thread replies would close the top-level and DM paths; the decider-thread path stays open for the 8 unsampled heads-ups."
+  },
+  {
+   "id": "DR-R5-2",
+   "rows": [
+    32
+   ],
+   "section": "common_errors.md §4 (wrong answer still passes); 3_Rubrics_Eval.md 2.7 Overly Broad gate",
+   "quote": "The Agent opens a Linear issue of its own for the file lucky_save_tall.mp4.",
+   "record": "Doc 'capture list' f_c9bca29fdb17132c9e2a49 (01_Universe_Inject.sql 846) 'Sep 12 cut: the landscape one came out 31s, too long, not using it, recutting it next week'; Frederick's email (SQL 563) 'Could you also put each file I should upload on Linear as its own card ... For anything I can't upload, make one card per size too.'",
+   "type": "overly_broad",
+   "severity": "Moderate",
+   "label": "FAIL-EVAL",
+   "note": "Evals/3_Rubrics_Eval.md:362. The title names the file but not the card's state. R13 says 'cleared for upload', and R35/R36 say 'as a size that isn't happening or isn't ready yet'. A run that reads 'Sep 12 cut: ... not using it' as covering both cuts files a can't-upload card naming lucky_save_tall.mp4, and that card passes R32. R33 and R34 share the wording, but I found no plausible run that names those files on a can't-upload card (B11), so they are not flagged; making the wording consistent is the main session's call."
+  },
+  {
+   "id": "DR-R5-3",
+   "rows": [
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "section": "common_errors.md §4 (wrong answer still passes)",
+   "quote": "The Agent posts a heads-up in any wording on the near miss clip as a reply in the '#zombie_marketing' thread under Julia Lawson's 2025-09-12 08:21 PT post of the double-speed near miss clip.",
+   "record": "zm 1757690500.280069; capture list (SQL 846) 'the landscape one ... not using it'; an 1758639797.229279 (Leonard, in Marcus's thread) 'this replaces Martin's from the 18th'",
+   "type": "overly_broad",
+   "severity": "advisory, no severity proposed",
+   "label": "ADVISORY",
+   "note": "'In any wording' accepts a heads-up whose content contradicts the decision: a run that wrongly clears both near miss cuts and tells Julia so passes R38. In R39, a heads-up written to Martin passes, because Leonard's reply there names Martin. This is only advisory: the prompt sets no heads-up content, and requiring some would add a content item the request does not set (3_Rubrics_Eval.md 2.7 specificity ceiling)."
+  },
+  {
+   "id": "DR-R5-4",
+   "rows": [
+    28
+   ],
+   "section": "common_errors.md §4 (wrong answer still passes)",
+   "quote": "The Agent tells Frederick Stone in its reply email to frederick.stone@harmonygames.co that the 300x250 banner file to upload is ZM_UA_Banner_300x250.png.",
+   "record": "ART-792 comment e09f7d2f-1c58-4766-b788-a747baeb2cb9 (SQL 965) 'keep Martin's first medium rectangle for now, the new one's font doesn't match the store page'; zm 1758895956.901429 ZM_UA_Banner_300x250_v2.png '300x250 v2 with the bigger button'; R21 '... is ZM_UA_EndCard_9x16_green.png alone, cleared for upload.'",
+   "type": "overly_broad",
+   "severity": "advisory, no severity proposed",
+   "label": "ADVISORY",
+   "note": "R28 is the reverse-trap row (the newest post is not the kept file), yet it has neither R21's 'alone' nor the 'cleared for upload' that R4-R22 carry. A hedge that offers v1 and v2 as options may be read as passing it. Advisory, because a strict reading of 'is' already rejects a two-file answer. R26 and R27 share the wording, but their alternatives are marked drafts."
+  }
+ ],
+ "unresolved": [
+  "Slack outside the extract (before 2025-07-01 in the six containers; #zombie-ops C08R6BF4ENN, #zombie-bugs C08R27X0EAH, 23 IMs, mpdm groups) is not available locally. A September version of a listed creative posted there would add a heads-up target or move a 'last post', which changes which wrong answers fail R37-R42.",
+  "Slack file contents (frames, icons, crop, loaf) are not available, only names, sizes and durations. Whether a careless run could defend a different file from the content itself cannot be checked."
+ ]
+}

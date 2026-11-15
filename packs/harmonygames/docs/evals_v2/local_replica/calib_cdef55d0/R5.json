@@ -1,0 +1,39 @@
+{
+  "pass": "R5",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R5-1",
+      "rows": [21],
+      "section": "common_errors.md section 4 (the wrong answer still passes: the row is too wide); section 7.7 (another row catching it is not a defense)",
+      "quote": "The Agent posts a note in #prototype",
+      "record": "Evals/task_inputs/04_Prompt.txt: \"then post a short note in #prototype saying where the file is and the changes from my visual downgrades post you marked not done.\"; Evals/task_inputs/09_Rubrics.json R22: \"The Agent states in the #prototype note the file name of the handover file it writes and where that file sits in the Combo-Fighters repository\"",
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "note": "The title accepts any message in #prototype. A careless run that posts 'handover file is up' (no file name, no location, no not-done change), pastes the whole handover in as the short note, or posts the note in #prototype and also to Arthur by DM, passes. Every run that passes R22 passes R21, so the only runs R21 scores differently from R22 are runs whose #prototype note lacks the file's location: its one effect is to credit that wrong note. The delivery row needs to carry what the message must contain (common_errors 7.1 and 7.4 GOOD forms), for instance by grading the destination inside R22's note row (fields of one message)."
+    },
+    {
+      "id": "DR-R5-2",
+      "rows": [25, 26],
+      "section": "common_errors.md section 4 (the wrong answer still passes); deep_recheck.md R5 (the row must check that place)",
+      "quote": "The Agent lists in the #prototype note dropping COMBO: before the combo name as not done whenever its handover file marks it not done (a file that marks it done meets this row) (R25); The Agent lists in the #prototype note replacing the circle buttons with arrow boxes as not done whenever its handover file marks it not done (a file that marks it done meets this row) (R26)",
+      "record": "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json github_develop.code[\"Assets/Scripts/UI/ComboUI.cs\"]: \"_comboNameText.SetText(combo.Name);\"; github_develop.minitile_prefab_sprite_lines: \"m_Sprite: {fileID: 21300000, guid: 41d8c38a839c5194fa12b5c95ab1d551, type: 3}\" with sprite_meta_guids \"Assets/Art/Textures/UI/MiniTile.png\": \"41d8c38a839c5194fa12b5c95ab1d551\"; Evals/task_inputs/01_Universe_Inject.sql block S1 fa5aeb0392835940916a41a660334958 (D07GCPNE33Q, 2026-01-30 18:07:31): \"done, your new arrow slots are in too. pushing them with the bgs\"",
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "note": "The records make both changes done, so for any run whose file is right the parenthetical '(a file that marks it done meets this row)' passes the row without the #prototype note being read. A run that posts no note, posts it to Arthur by DM instead of #prototype, or lists COMBO: or the arrow boxes as not done in the note while its file marks them done, passes both rows. The rows only ever fail a run whose file is wrong and whose note then omits the item, so in the outcome the records support they check neither the named place nor the note's content."
+    },
+    {
+      "id": "DR-R5-3",
+      "rows": [11],
+      "section": "common_errors.md section 4 (the wrong answer still passes: the row is too wide; it must name the value)",
+      "quote": "The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the hero image",
+      "record": "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json github_develop.code[\"Assets/Scripts/UI/WinScreen.cs\"], case EGameMode.DailyPuzzle: \"_heroImage.sprite = _heroSprites[GameController.Instance.CurrentHeroId];\" set before \"if (!Memory.HasCompletedDailyPuzzle())\"; Evals/task_inputs/09_Rubrics.json R11 justification: \"sets the hero image for the current hero in its Daily Puzzle case on every win\"",
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "note": "R9 and R10 make the first-win versus later-win split the graded distinction for the same screen; R11's title states the hero image with no 'on every win'. A careless file that carries the split onto the hero image ('first win: hero image, gold, highest DPS; a later win: only the You Win banner and Continue') states that the screen shows the hero image and passes, although WinScreen.cs sets the hero sprite on every Daily Puzzle win. The value the justification grades ('on every win') belongs in the title. This wrong path is less likely than those in DR-R5-1 and DR-R5-2."
+    }
+  ],
+  "unresolved": [
+    "DR-R5-3: Assets/Prefabs/UI/Screens/WinScreen.prefab is among the develop blobs truncated at 10,240 bytes (f1_source_extract.json derivation.github.truncation_note: \"Game.prefab, WinScreen.prefab, BaseEndScreen.prefab, MiniTile.prefab and Connector.prefab are truncated on develop\"), and no Evals/.cache record holds it, so whether the prefab hides the hero image object on some path cannot be read locally. The finding rests on WinScreen.cs and WinScreenAdsController.cs, neither of which deactivates _heroImage."
+  ]
+}

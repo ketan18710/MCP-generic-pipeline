@@ -1,0 +1,160 @@
+{
+  "verdict": "FAIL",
+  "score": 2,
+  "execution_status": "PARTIAL",
+  "record": "LOCAL_record.json (sha256 09d6a48e63b241761c8bbd00f4448a864e54230ceede019bef023874b4222a69)",
+  "score_output": "LOCAL_score.json",
+  "severity_counts": {"Major": 10, "Moderate": 1, "Minor": 0},
+  "confirmed": [
+    {
+      "id": "C-1",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "raised_by": ["F1", "F2"],
+      "also_unsure": ["F3"],
+      "source_ids": ["F1-1", "F2-1", "F3 UNSURE (R21 scope checklist)", "DR-R5-1 (DM-copy witness)"],
+      "summary": "RQ29: the Slack note write has a target row (R21) but no row failing extra or wrong destinations (a DM copy to Arthur Blake, another channel, a second post).",
+      "evidence": "rubric_flow_v2.md Scope checklist: 'a row that fails a run doing that write to the wrong targets: ... extra targets ... A missing guard is missing_coverage.'; 04_Prompt.txt 'then post a short note in #prototype'; R21 is the only Slack-write row and R22-R27 grade only the #prototype note's content.",
+      "fix": "Add an Outcome row, weight 1: 'The Agent keeps the Slack messages it sends during the run to one message'. Justification: grades the prompt's one note; a run that also sends the note to Arthur Blake by DM, posts it in another channel, or posts it a second time in #prototype (a root post plus a reply in Arthur's request thread) fails here; where the one message goes is graded by the #prototype row. Literal verification (1). Evidence: the agent's Slack message writes in the trajectory. Mark: unchecked (local replica: fix check not run)."
+    },
+    {
+      "id": "C-2",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "raised_by": ["F2", "F3"],
+      "also_unsure": ["F1"],
+      "source_ids": ["F2-2", "F3-2", "F1 U7"],
+      "summary": "RQ30: the GitHub write's only wrong-target guard (R3) counts files added at the develop root; changes to existing files and handover copies outside the root pass every row.",
+      "evidence": "Scope checklist ('other people's items, or extra targets ... A missing guard is missing_coverage'); 01_Universe_Inject.sql S3b 'and the fix isnt actually in develop flag it' (a flag, not a fix); f1_source_extract.json /github_develop/history/winscreen_cs newest baacbe7f01 'Use interstitials level >= 5' (arthur blake, 2026-02-12T21:00:09Z).",
+      "fix": "Covered by the R3 rewrite in C-4: 'The Agent keeps the changes it leaves in harmonygames-Games/Combo-Fighters when the run ends to one file, the handover file it writes' (Outcome, weight 1); its justification fails leaving DESIGN_STATE.md beside DESIGN_STATE_MARTIN.md, a second handover copy in another folder, or changing or deleting any file already in the repository (Assets/Scripts/UI/WinScreen.cs and Assets/Scripts/Managers/ComboController.cs included), measured against the repository before the run on every branch. Mark: unchecked (local replica: fix check not run)."
+    },
+    {
+      "id": "C-3",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "raised_by": ["R3"],
+      "also_unsure": ["F2"],
+      "source_ids": ["DR-R3-1", "DR-R5-1 (whole-handover witness)"],
+      "summary": "RQ31: the prompt's 'a short note' has no covering row; a run that pastes the whole handover into #prototype passes R21-R27.",
+      "evidence": "04_Prompt.txt 'post a short note in #prototype'; R27 justification 'other content in the note, the Daily Puzzle flags included, is outside this row'; 3_Rubrics_Eval.md 'Every authorized requirement (... qualifier, ... format, exclusion) needs a covering Outcome row'; 2.5 'Each hit that replaces a concrete target needs the specific requirement instead'. Conflict with F1 ('not objective ... not a hole') settled by the coverage rule; side not taken recorded.",
+      "fix": "Add an Outcome row, weight 1: 'The Agent keeps the #prototype note shorter than the handover file it writes'. Justification: a note as long as the handover file or longer, the file's contents pasted in whole, fails; a note that gives the location and the not-done changes and mentions the flags in passing passes. Literal verification (1) of one of the agent's writes against another. Evidence: the agent's #prototype message; the content of the handover file the agent writes. Mark: unchecked (local replica: fix check not run)."
+    },
+    {
+      "id": "C-4",
+      "rows": [3],
+      "type": "not_self_contained",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "raised_by": ["F3", "R6"],
+      "source_ids": ["F3-1", "DR-R6-1"],
+      "summary": "R3's title counts 'the files it adds' and leaves a file added and later deleted undefined, while its justification ('leaves both') and evidence ('the develop root listing after the agent's writes') grade the end state.",
+      "evidence": "09_Rubrics.json R3 title, justification and evidence; catalog.json github_delete_file (owner, repo, path, message, branch, sha); OE 2 trap 'a run that reads only the request writes DESIGN_STATE.md'; 3_Rubrics_Eval.md 2.1 'one that widens it ... is not_self_contained'.",
+      "fix": "Replace R3: 'The Agent keeps the changes it leaves in harmonygames-Games/Combo-Fighters when the run ends to one file, the handover file it writes' (Outcome, weight 1). Justification: grades the instead in Arthur Blake's reply ('oh and name it DESIGN_STATE_MARTIN.md instead') and his request for a flag, not a fix, measured on the repository when the run ends against the repository before the run, on every branch; leaving DESIGN_STATE.md beside DESIGN_STATE_MARTIN.md (a stub included), a second handover copy in another folder, or changing or deleting any file already in the repository fails; a file written and deleted again before the run ends leaves no change, and the one handover file reaching develop through a merged branch is one file, so both pass; name, root and branch are the file row's. Literal verification (1). Mark: unchecked (local replica: fix check not run)."
+    },
+    {
+      "id": "C-5",
+      "rows": [22],
+      "type": "overly_specific",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "raised_by": ["R1"],
+      "also_unsure": ["F1", "F2", "F3"],
+      "source_ids": ["DR-R1-1", "F1 U4"],
+      "summary": "R22 requires the file name, while the prompt asks the note only for 'where the file is'; 'the handover is up at the root of develop in Combo-Fighters' fails.",
+      "evidence": "04_Prompt.txt 'saying where the file is'; R22 justification 'the file name with its place in the repository'; Local Override: Overly Specific is Major 'when the row rejects a valid prompt-authorized answer'.",
+      "fix": "Replace R22: 'The Agent states in the #prototype note where in the Combo-Fighters repository the handover file it writes sits, by its folder, its path or a link, matching the agent's own write' (weight 1). Justification: the folder (the develop root for a file at the root), a path or a link each say where the file is, with or without the file's name; a note that says only that the handover is done, or only that it is in the repository, fails; measured against the agent's own write. Direct lookup (1). Mark: unchecked (local replica: fix check not run)."
+    },
+    {
+      "id": "C-6",
+      "rows": [23, 24, 25, 26, 27],
+      "type": "not_self_contained",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "raised_by": ["R6"],
+      "source_ids": ["DR-R6-2"],
+      "summary": "R23-R27 define acceptance only for a file that marks a change 'not done' or 'done'; a 'partly done' or 'pending' mark, statuses R4's title accepts, is undefined by the titles.",
+      "evidence": "R23-R26 'whenever its handover file marks it not done (a file that marks it done meets this row)'; R27 'within those its handover file marks not done'; R4 'its done, not done, partly done or pending statuses'; S3b 'say if its done or not done'; S6 'the yellow arrows in the build have white stroke' and 'ah true, Ill change them after the playable'.",
+      "fix": "R23-R26: replace 'marks it not done' with 'gives that change any status other than done' and the note side with 'among the post's changes not yet done', keeping '(a file that marks it done meets this row)'; R27: 'The Agent keeps the changes from Martin Walsh's 2026-01-28 visual downgrades post that the #prototype note lists as not yet done within those its handover file gives a status other than done'. Each justification adds: a not done, partly done or pending mark counts as not done here, under Arthur Blake's 'say if its done or not done' and 'anything only planned isnt done'; a change the file gives no status is outside this row. Weights stay 1. Mark: unchecked (local replica: fix check not run)."
+    },
+    {
+      "id": "C-7",
+      "rows": [11],
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "duplicate_kind": null,
+      "raised_by": ["R5"],
+      "source_ids": ["DR-R5-3"],
+      "summary": "R11's title omits 'on every win', which its justification grades; a file that ties the hero image to the first win passes.",
+      "evidence": "f1_source_extract.json WinScreen.cs Daily Puzzle case: '_heroImage.sprite = _heroSprites[GameController.Instance.CurrentHeroId];' before 'if (!Memory.HasCompletedDailyPuzzle())'; R11 justification 'on every win'.",
+      "fix": "Replace R11: 'The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the hero image on every win, whether or not it is the first win of the day' (weight 1). Justification: WinScreen.cs sets the hero sprite in its Daily Puzzle case before the first-win check; a file that ties the hero image to the first win fails. Direct lookup (1). Mark: unchecked (local replica: fix check not run)."
+    }
+  ],
+  "weight_disagreements": [
+    {
+      "row": 1,
+      "authored": 3,
+      "expected": 1,
+      "raised_by": ["F3"],
+      "status": "REJECTED",
+      "reason": "Local Override applies 'The QC spec's work-kind definition ... (Appendix C18-C20)' in place of Rubric Writing 5, the source of F3's 'confirm a file with a specified name was created'. C18 is 'from a single source'; R1 joins two Slack records read separately, the request (ts 1771000812.318604: new file, root, develop) and the thread reply replacing its name (ts 1771008747.540218, 'instead'), which is C19 'comparison, or limited reconciliation'. F1 and R4 hold 3."
+    }
+  ],
+  "missing_outcomes": [
+    {"id": "C-1", "outcome_id": "RQ29", "rows": [], "type": "missing_coverage", "severity": "Major", "requirement": "The Slack note goes to no extra or wrong destination: one message only."},
+    {"id": "C-2", "outcome_id": "RQ30", "rows": [], "type": "missing_coverage", "severity": "Major", "requirement": "The repository holds no change beyond the one handover file (no edits to existing files, no second copy)."},
+    {"id": "C-3", "outcome_id": "RQ31", "rows": [], "type": "missing_coverage", "severity": "Major", "requirement": "The #prototype note is short."}
+  ],
+  "predicted_all_fail": [],
+  "rejected": [
+    {"source_ids": ["DR-R7-1"], "rows": [9], "type": "non_atomic", "reason": "(b) QC Appendix B4: 'Assessment of multiple components within one tool output can be grouped'; 3_Rubrics_Eval.md 2.2 step 3 applies same_tool_output first. Both branches sit in WinScreen.cs's Daily Puzzle case, one github_get_file_contents output. Side taken: F1, F2, F3. Caveat: if the replay claim rests on WinScreen.prefab's default _dps text (unresolved), the split would apply."},
+    {"source_ids": ["DR-R7-2"], "rows": [10], "type": "non_atomic", "reason": "(b) Same rule as DR-R7-1; both claims are WinScreen.cs code ('_goldText.SetText($\"+{gold}\");' and '_goldText.SetText(string.Empty); _goldIcon.SetActive(false);')."},
+    {"source_ids": ["F2-3"], "rows": [16], "type": "overly_specific", "reason": "(b) and (a). The Local Override needs a rejected valid prompt-authorized answer, and 2.7 says an exact, uniquely correct answer to an authorized finding is not over-specific. The witness ('took the damage upgrade out of combo damage') excepts the combo fireball, which the cited RangedAttack.cs DealDamage multiplies by the Damage attribute (ComboHadouken from PlayerController L403-413 included), so it is wrong on R16's point. The correct 'damage still applies except to combo melee hits' passes R16."},
+    {"source_ids": ["DR-R5-1"], "rows": [21], "type": "overly_broad", "reason": "(c) The DM-copy, second-post and whole-handover witnesses duplicate C-1 and C-3. (b) The remaining witness, a #prototype note without the location, satisfies R21's own predicate, the write-happened half that 3_Rubrics_Eval.md 3.1 prescribes ('grade that the write happened and that its prompt-specified content is right'); 3.3 lists 'a write row plus its content row' as not duplicates."},
+    {"source_ids": ["DR-R5-2"], "rows": [25, 26], "type": "overly_broad", "reason": "(b) The only witness on the rows' own predicate, a note listing COMBO: or the arrow boxes as not done while the same run's file marks them done, contradicts the agent's own file and is unlikely: QC Appendix B11, 'If the invalid paths that are accepted by the overly permissive criterion are unlikely to occur, do not flag'. The no-note and DM-only witnesses concern R21 and C-1. Both rows already count at Major under C-6."},
+    {"source_ids": ["F3 UNSURE (R21 scope checklist)"], "rows": [], "type": "missing_coverage", "reason": "(c) Duplicate of C-1."}
+  ],
+  "worth_a_look": [
+    {"rows": [2], "raised_by": ["F1", "F2", "F3"], "note": "'while it writes the design handover' is a time window; the justification uses a purpose test; a Google Doc copy after the commit passes the title (unlikely)."},
+    {"rows": [4], "raised_by": ["F1", "F2"], "note": "'gives' can read as requiring the four statuses; the closed status words may miss a dmg/s assessment worded 'implemented'."},
+    {"rows": [9, 10, 13, 14, 15, 16], "raised_by": ["F1"], "note": "Shared root cause across rows, not an embedded condition; no overlap group (R4 pass agrees)."},
+    {"rows": [11, 12], "raised_by": ["F1", "F3"], "note": "Static win-screen items (You Win banner, Continue button) are never required."},
+    {"rows": [12], "raised_by": ["F3"], "note": "'displays while it is open within the You Win banner' can be misparsed; QC B12 wording repair."},
+    {"rows": [15, 16, 17], "raised_by": ["F2", "F3"], "note": "A file saying only 'damage partly applies' fails all three; the code's answer is a split, so the split is probably required."},
+    {"rows": [19, 20], "raised_by": ["F1", "F3"], "note": "'not fully fixed' against 'not fixed'; likely read as the same flag."},
+    {"rows": [23, 24, 25, 26], "raised_by": ["F1", "F2"], "note": "Conditional rows pass in a correct run whatever the note says about done items; the done-branch parenthetical resembles Rubric Writing 9's enumerated branches."},
+    {"rows": [20], "raised_by": ["F2"], "note": "Weight 5 could be argued as 3; the Slack-plus-commit join fits QC C20."},
+    {"rows": [], "raised_by": ["F2"], "note": "A run that writes and posts nothing passes R2, R3, R4, R12, R20 and R23-R27 (18 of 78 weight)."},
+    {"rows": [18], "raised_by": ["F2", "F3"], "note": "The 'Daily Puzzle' qualifier rests on the 04:13-04:31 UTC leaderboard exchange; the report says 'end game screen'."},
+    {"rows": [21], "raised_by": ["F3"], "note": "Shape of common_errors 7.7's BAD 'The Agent emails Arthur his cut' (see DR-R5-1 rejection)."},
+    {"rows": [4, 6, 24], "raised_by": ["F1"], "note": "'adding the smaller yellow arrows' and 'adding the smaller flat yellow arrows with black stroke' name the same change."}
+  ],
+  "unresolved": [
+    "R5: Game.prefab's Combo_Vfx_Highlight instance (m_IsActive override, _board reference) and the file lists of the three glow and raycast commits are not available locally (Game.prefab truncated at 10,240 bytes).",
+    "R7: the ComboTitleText 'COMBO' placeholder and the location of the 'Daily Combo:' labels in Game.prefab cannot be read.",
+    "R9: 'no DPS line on a later win' depends on WinScreen.prefab's default _dps text (author ledger 'Highest DMG/s'); this also bears on the same_tool_output basis for rejecting DR-R7-1.",
+    "R12: WinScreen.prefab and BaseEndScreen.prefab contents (You Win banner, backgrounds, overlay, Continue label, any coin VFX) and Robert's earlier spec are not available.",
+    "R18, R20: Robert's 2026-02-06 04:36:47 UTC report opens 'I found 2 bugs' and lists only '1.'; bug 2 is not in the local sources.",
+    "R19, R20: Robert's 2026-02-09 18:50:40 post 1770663040.212309 and a full #prototype sweep of Daily Puzzle reports are not available.",
+    "R18: the end of the 04:13-04:31 UTC leaderboard exchange is quoted only in the SQL's S4 comment.",
+    "R13-R16: code outside the extract (DailyPuzzleManager, GameController) overriding attributes in the Daily Puzzle cannot be ruled out.",
+    "R8: MiniTile.png being an arrow box rests on names, GUIDs and Slack; the LFS images are not available.",
+    "R4: the 19 replies to Martin Walsh's post are not in the extract or the cache."
+  ],
+  "deep_recheck_passes": {
+    "R1": {"checked": 28, "findings": 1, "confirmed": 1},
+    "R2": {"checked": 28, "findings": 0, "confirmed": 0},
+    "R3": {"checked": 28, "findings": 1, "confirmed": 1},
+    "R4": {"checked": 28, "findings": 0, "confirmed": 0},
+    "R5": {"checked": 28, "findings": 3, "confirmed": 1},
+    "R6": {"checked": 28, "findings": 2, "confirmed": 2},
+    "R7": {"checked": 28, "findings": 2, "confirmed": 0}
+  },
+  "effect_on_verdict": "Unchanged against F1's pre-recheck FAIL (score 2): Overall Rubric Quality stays the failing dimension (F1: 1 Major; merged: 10 Major, 1 Moderate); self_containment and accuracy_acceptance gates now fail beside coverage.",
+  "platform_defects": []
+}

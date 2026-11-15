@@ -1,0 +1,61 @@
+{
+  "universe_id": "hg_2025_10_01",
+  "date": "2025-10-01",
+  "core": {
+    "clock_utc": "2025-10-01 07:00:00+00",
+    "clock_pt": "2025-10-01 00:00:00-07",
+    "db_name": "hg_2025_10_01",
+    "postgres_major": 16,
+    "text_scan_columns": [
+      {"schema": "slack", "table": "slack_messages", "id_col": "id", "text_col": "text", "ts_col": "created_at"},
+      {"schema": "gmail", "table": "gmail_messages", "id_col": "id", "text_col": "body_text", "ts_col": "date"},
+      {"schema": "gmail", "table": "gmail_messages", "id_col": "id", "text_col": "subject", "ts_col": "date"},
+      {"schema": "linear", "table": "linear_issues", "id_col": "id", "text_col": "title", "ts_col": "created_at"},
+      {"schema": "linear", "table": "linear_issues", "id_col": "id", "text_col": "description", "ts_col": "created_at"},
+      {"schema": "gdocs", "table": "docs_documents", "id_col": "document_id", "text_col": "body_text", "ts_col": "modified_time"},
+      {"schema": "gdrive", "table": "drive_files", "id_col": "id", "text_col": "name", "ts_col": "modified_time"}
+    ],
+    "timestamp_columns": [
+      {"schema": "slack", "table": "slack_messages", "col": "created_at", "kind": "timestamptz"},
+      {"schema": "gmail", "table": "gmail_messages", "col": "date", "kind": "timestamptz"},
+      {"schema": "gdrive", "table": "drive_files", "col": "created_time", "kind": "timestamptz"},
+      {"schema": "gdrive", "table": "drive_files", "col": "modified_time", "kind": "timestamptz"},
+      {"schema": "gdocs", "table": "docs_documents", "col": "created_time", "kind": "timestamptz"},
+      {"schema": "gdocs", "table": "docs_documents", "col": "modified_time", "kind": "timestamptz"},
+      {"schema": "linear", "table": "linear_issues", "col": "created_at", "kind": "timestamptz"},
+      {"schema": "linear", "table": "linear_issues", "col": "updated_at", "kind": "timestamptz"}
+    ]
+  },
+  "adapters": {
+    "slack": {
+      "messages_table": "slack.slack_messages",
+      "channels_table": "slack.slack_channels",
+      "min_slot_gap_seconds": 120
+    },
+    "gmail": {
+      "messages_table": "gmail.gmail_messages",
+      "threads_table": "gmail.gmail_threads",
+      "user_counters_table": "gmail.gmail_label_user_counters",
+      "labels_table": "gmail.gmail_labels",
+      "users_table": "gmail.gmail_users",
+      "camouflage_digest_threshold": 20
+    },
+    "linear": {
+      "issues_table": "linear.linear_issues",
+      "teams_table": "linear.linear_teams"
+    },
+    "drive_docs": {
+      "drive_table": "gdrive.drive_files",
+      "docs_table": "gdocs.docs_documents"
+    }
+  },
+  "policy": {
+    "difficulty_caps": {"easy": 90.0, "medium": 85.0, "hard": 70.0},
+    "design_targets": {"easy": 82.0, "medium": 77.0, "hard": 62.0},
+    "call_floors": {"normal": [50, 100], "long": [100, 500]},
+    "max_signature_share_pct": 50.0,
+    "min_distinct_patterns": 2,
+    "min_pattern_hamming_distance": 2,
+    "known_issues_file": "universes/hg_2025_10_01/known_issues.json"
+  }
+}

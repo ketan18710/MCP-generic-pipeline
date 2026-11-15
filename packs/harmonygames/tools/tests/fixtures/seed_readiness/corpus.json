@@ -1,0 +1,28 @@
+{
+ "note": "A saved persona view for tools/seed_readiness.py --self-test (the shape load_view returns). Persona simon@hg.co.",
+ "staff": [
+  {"e": "simon@hg.co", "n": "Simon Walker|Simon"},
+  {"e": "arthur@hg.co", "n": "Arthur Blake|arthur"},
+  {"e": "douglas@hg.co", "n": "Douglas|Douglas"},
+  {"e": "leonard@hg.co", "n": "Leonard Hayes|leonard"}
+ ],
+ "rows": [
+  {"svc": "slack", "id": "s_rq", "cont": "D_ART", "cname": "D_ART", "sender": "EMPLOYEE_ART", "at": "2025-09-30 16:05:48", "text": "hey, can you go through every privacy request since july and send me a note", "subj": "1759248348.810029", "extra": "", "origin": "seed"},
+  {"svc": "slack", "id": "s_p5a", "cont": "C_ANALYTICS", "cname": "analytics", "sender": "EMPLOYEE_LEO", "at": "2025-05-21 15:47:26", "text": "Apple’da bir refund abuse daha var", "subj": "1747842446.974439", "extra": "", "origin": "seed"},
+  {"svc": "slack", "id": "s_p5b", "cont": "C_ANALYTICS", "cname": "analytics", "sender": "EMPLOYEE_LEO", "at": "2025-05-21 15:47:44", "text": "6 Mayıs’ta alınmış", "subj": "1747842464.104069", "extra": "", "origin": "seed"},
+  {"svc": "slack", "id": "s_p5l", "cont": "D_LEO", "cname": "D_LEO", "sender": "EMPLOYEE_LEO", "at": "2025-07-03 16:52:47", "text": "[USERNAME_9] 6 Mayis’taki Apple report’unu kapattim", "subj": "1751561567.218029", "extra": "", "origin": "seed"},
+  {"svc": "slack", "id": "s_d1", "cont": "D_DOUG", "cname": "D_DOUG", "sender": "EMPLOYEE_DOUG", "at": "2025-08-14 15:31:27", "text": "Removed [IDENTIFIER_41689] as asked", "subj": "1755185487.527509", "extra": "", "origin": "seed"},
+  {"svc": "slack", "id": "s_n1", "cont": "D_DOUG", "cname": "D_DOUG", "sender": "EMPLOYEE_DOUG", "at": "2025-08-14 16:05:52", "text": "thanks!", "subj": "1755187552.010499", "extra": "", "origin": "seed"},
+  {"svc": "slack", "id": "s_base_id", "cont": "C_GENERAL", "cname": "general", "sender": "EMPLOYEE_LEO", "at": "2025-03-04 10:00:00", "text": "[IDENTIFIER_41689] is the tester account from last spring", "subj": "1741082400.000100", "extra": "", "origin": "base"},
+  {"svc": "slack", "id": "s_crash", "cont": "C_LIVE", "cname": "live-incidents", "sender": "EMPLOYEE_LEO", "at": "2025-07-28 22:43:06", "text": "The person who complained about crashing sent us a message before I believe", "subj": "1753742586.849509", "extra": "", "origin": "base"},
+  {"svc": "slack", "id": "s_rare", "cont": "C_LIVE", "cname": "live-incidents", "sender": "EMPLOYEE_BRIAN", "at": "2025-06-02 09:00:00", "text": "anyone else seeing the purple loading wheel forever on tablets?", "subj": "1748854800.000200", "extra": "", "origin": "base"},
+  {"svc": "slack", "id": "s_noise", "cont": "C_GENERAL", "cname": "general", "sender": "EMPLOYEE_BRIAN", "at": "2025-08-01 09:00:00", "text": "please clean up the old build from the store page", "subj": "1754038800.000300", "extra": "", "origin": "base"},
+  {"svc": "slack", "id": "s_common", "cont": "C_GENERAL", "cname": "general", "sender": "EMPLOYEE_BRIAN", "at": "2025-08-02 09:00:00", "text": "the account settings page looks fine today", "subj": "1754125200.000400", "extra": "", "origin": "base"},
+  {"svc": "gmail", "id": "m_q01", "cont": "t1", "cname": "", "sender": "PERSON_2001_EMAIL", "at": "2025-07-02 15:41:07", "text": "Please delete my Domino Delights account. Player ID [IDENTIFIER_41689]", "subj": "Delete my account", "extra": "PERSON_2001_NAME [{\"email\": \"privacy@hg.co\"}]", "origin": "seed"},
+  {"svc": "gmail", "id": "m_q02", "cont": "t2", "cname": "", "sender": "PERSON_2002_EMAIL", "at": "2025-07-17 19:12:54", "text": "Please delete my Zombie Match account and all my data. Player ID [IDENTIFIER_42840]", "subj": "Account deletion request", "extra": "PERSON_2002_NAME [{\"email\": \"privacy@hg.co\"}]", "origin": "seed"},
+  {"svc": "gmail", "id": "m_q02b", "cont": "t3", "cname": "", "sender": "PERSON_2002_EMAIL", "at": "2025-09-15 15:12:44", "text": "Any news on my request? I wrote a while ago.", "subj": "Any news?", "extra": "PERSON_2002_NAME [{\"email\": \"privacy@hg.co\"}]", "origin": "seed"},
+  {"svc": "gmail", "id": "m_q03", "cont": "t4", "cname": "", "sender": "PERSON_2003_EMAIL", "at": "2025-07-12 13:20:33", "text": "My tablet shows a purple loading wheel forever, so please delete my account. ID [IDENTIFIER_42448]", "subj": "Tablet", "extra": "PERSON_2003_NAME [{\"email\": \"privacy@hg.co\"}]", "origin": "seed"},
+  {"svc": "gmail", "id": "m_f1", "cont": "t5", "cname": "", "sender": "arthur@hg.co", "at": "2025-09-22 17:44:02", "text": "can you take care of this one? it came to my email. Player ID [IDENTIFIER_48536]", "subj": "Fwd: Domino Delights account", "extra": "arthur blake [{\"email\": \"simon@hg.co\"}]", "origin": "seed"},
+  {"svc": "gmail", "id": "m_unity", "cont": "t6", "cname": "", "sender": "arthur@hg.co", "at": "2025-09-23 15:52:19", "text": "Unity needs fresh terms.\n\nAlso the DD player I forwarded you on the 22nd had already written to me once, on Aug 20. It sat in my inbox, sorry about that.", "subj": "Unity", "extra": "arthur blake [{\"email\": \"simon@hg.co\"}]", "origin": "seed"}
+ ]
+}

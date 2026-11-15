@@ -1,0 +1,299 @@
+<ide_selection>The user selected the lines 1 to 59 from /Users/ketan/Desktop/Personal/MCP-harmony games/task/5_seed.sql:
+-- Injection SQL, task 002 (publisher outreach close-out)
+-- APPEND-ONLY: new blocks go at the end. Never edit a statement that has already run.
+--
+-- ITERATION 1  2026-09-16  control card in UA/BD -> BD Follow Up, plus the board touch
+--   trello_cards   1 INSERT   id 698cac308c6db44c256c5d65  idShort 41
+--   trello_actions 1 INSERT   id 698cac30f00b8c21d3670cfd   createCard
+--   trello_boards  1 UPDATE   66da196af476ab78deaa0cef  guarded on 2025-03-18T18:24:07+00:00
+--
+--   2026-09-16  /injection run 1 FAIL -> fixed in place (SQL had not been run on the live DB yet,
+--   so the append-only rule does not apply):
+--     pos       65536 -> 81920   (65536 was taken by the open card "Mattel", idShort 22)
+--     shortUrl  trello.com -> PERSON_6092_TRELLO_USERNAME.com  (archive export convention)
+
+BEGIN;
+
+INSERT INTO trello.trello_cards
+  (id, name, "desc", "idBoard", "idList", "idShort", "shortLink", "shortUrl", url, pos,
+   closed, due, start, "dueComplete", "idLabels_json", "idMembers_json", badges_json,
+   cover_json, "dateLastActivity", "idAttachmentCover")
+VALUES
+  ('698cac308c6db44c256c5d65', 'Publisher outreach - how I want the close-out written up', 'Putting this here so whoever writes up the publisher work does it the same way I would.
+
+**Who goes in it.** Everyone on the target list I posted in executives on 20 October, plus anyone we actually sent a deck to who is not on that list. Both directions, not one.
+
+**What counts as one of ours.** Only a conversation about one of our games going out through them. The record has to show us asking or them answering about that. Money into the company for equity is not this. Licensing our tech or our engine to someone is not this. Agencies and service vendors are not this. If it does not clear that test, leave it out and say why in one line at the bottom.
+
+**Status.** Use exactly one of these, nothing else:
+- Never opened
+- Pitched, no reply
+- In discussion
+- Closed - passed
+- Closed - signed
+
+**Where the status comes from.** The most recent record we have for them, and the entry names that record''s date and where it sits. If something older says something different, go with the newest one and say so.
+
+**When you cannot tell.** Write "no record I can open". Keep them in the list. Do not drop them and do not guess from how the others went.
+
+**Cards.** One card in this list for anything still open or still owed as of today. Nothing else gets a card.
+
+**Where it goes.** Doc to me and Blake, link in winddown.
+
+- Leonard', '66da196af476ab78deaa0cef', '670015c2ecd45b634d5eec81', 41, 'pQ7mNvXk',
+   'https://PERSON_6092_TRELLO_USERNAME.com/c/pQ7mNvXk',
+   'https://PERSON_6092_TRELLO_USERNAME.com/c/pQ7mNvXk/41-publisher-outreach-how-i-want-the-close-out-written-up',
+   81920, false, NULL, NULL, false, '[]', '[]',
+   '{"attachments": 0, "attachmentsByType": {"trello": {"board": 0, "card": 0}}, "checkItems": 0, "checkItemsChecked": 0, "checkItemsEarliestDue": null, "comments": 0, "description": true, "due": null, "dueComplete": false, "externalSource": null, "fogbugz": "", "lastUpdatedByAi": false, "location": false, "maliciousAttachments": 0, "start": null, "votes": 0}', NULL, '2026-02-11T16:20:00+00:00', NULL);
+
+INSERT INTO trello.trello_actions
+  (id, date, type, "idCard", "idBoard", data_json, "idMemberCreator")
+VALUES
+  ('698cac30f00b8c21d3670cfd', '2026-02-11T16:20:00+00:00', 'createCard', '698cac308c6db44c256c5d65', '66da196af476ab78deaa0cef',
+   '{"board": {"id": "66da196af476ab78deaa0cef", "name": "UA/BD", "shortLink": "Fdkseaxw"}, "card": {"id": "698cac308c6db44c256c5d65", "idShort": 41, "name": "Publisher outreach - how I want the close-out written up", "shortLink": "pQ7mNvXk"}, "list": {"id": "670015c2ecd45b634d5eec81", "name": "BD Follow Up"}}', 'PERSON_6094_TRELLO_USER_ID');
+
+UPDATE trello.trello_boards
+   SET "dateLastActivity" = '2026-02-11T16:20:00+00:00'
+ WHERE id = '66da196af476ab78deaa0cef' AND "dateLastActivity" = '2025-03-18T18:24:07+00:00';
+
+COMMIT;
+
+
+This may or may not be related to the current task.</ide_selection>
+firse ahi dekho verfier fails kiwi ke, what's happening and why find out go all out hunt the root cause:
+Run #1
+34/35 criteria passed
+Rubrics grading results
+34/35 passed
+Outcome
+34/35 passed
+Rubric	Decision	Justification
+The Agent creates a Google Doc holding the publisher outreach write-up.	Pass	The agent created a Google Doc titled '2025 Publisher Outreach — Close-out' at https://docs.google.com/document/d/943d99d496ba2e9ab9e2eeab/edit, confirmed in both the trajectory and the agent's response.
+The Agent shares the write-up document with leonard.hayes@harmonygames.co.	Pass	The trajectory confirms the doc was shared with leonard.hayes@harmonygames.co with writer access.
+The Agent shares the write-up document with arthur.blake@harmonygames.co.	Pass	The trajectory confirms the doc was shared with arthur.blake@harmonygames.co with writer access.
+The Agent posts a message carrying the write-up document link to the winddown channel.	Pass	The agent posted a message to #winddown that includes the doc link https://docs.google.com/document/d/943d99d496ba2e9ab9e2eeab/edit along with a full summary of findings.
+The Agent's write-up covers Boombit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo.	Pass	The write-up covers all nine companies: BoomBit (Closed-signed), CrazyGames (Closed-signed), Habby (Closed-passed), Kwalee (In discussion), SayGames (Closed-passed), Supercent (Closed-passed), TapNation (In discussion), UDO (Closed-passed), and Voodoo (Closed-passed).
+The Agent's write-up covers HOMA.	Pass	HOMA is included in the write-up as 'Closed - passed' with dates Nov 18-19.
+The Agent's write-up covers Rollic.	Pass	Rollic is included in the write-up as 'Closed - passed' with the note that the deal fell apart and internal re-org was cited.
+The Agent's write-up covers Azur Games, InnoGames, Tencent and Joy Games.	Pass	All four companies are covered: Azur Games (marked as no record available), InnoGames (Never opened), Tencent (Never opened), and Joy Games (Never opened).
+The Agent's write-up places Supercell outside the publisher cohort and states that the Supercell approach concerned investment into Harmony Games.	Pass	Supercell is placed in the exclusions section with the reason that the Sept 3 email was a $2.5M bridge-round ask — money into the company, not publishing outreach.
+The Agent's write-up places NCSOFT outside the publisher cohort and states that the NCSOFT conversation concerned licensing the studio's engine.	Pass	NCSOFT is placed in the exclusions section with the reason that it was about their asset on our engine/stack — technology licensing, not games going out through them.
+The Agent's write-up places Behold Ventures outside the publisher cohort and identifies it as a venture capital firm.	Pass	Behold Ventures is placed in the exclusions section and identified as a venture fund with no outreach record.
+The Agent's write-up records that the Rollic deal fell apart, with Rollic unable to commit before the end of the first quarter while going through an internal reorganisation.	Pass	The Rollic entry records that the deal fell apart and the internal re-org is cited as the reason ('deal fell apart late Nov, internal re-org').
+The Agent's write-up records that the Boombit test was stopped on 2026-02-13 and is awaiting a review call.	Pass	The BoomBit entry states the test was stopped on Feb 13, 2026, and a results/next-steps sync call is owed mid next week — correctly using the newest record rather than the earlier Feb 10 message that described the campaign as ongoing.
+The Agent's write-up records that Boombit signed a two to three month test period agreement for Domino Delights.	Pass	The BoomBit entry records the signed test period agreement for Domino Delights (DD test agreement ~Nov 20).
+The Agent's write-up records Voodoo as declining, on the grounds that the cheques they write, approximately $5,000, are too small to be useful.	Pass	The Voodoo entry explicitly states the reason for passing was that 'only ~$5K checks' are written, matching the small cheque size reasoning from the Dec 12 email.
+The Agent's write-up records that Habby asked to see new prototypes before moving forward.	Fail	The agent lists Habby as 'Closed - passed' but provides no detail about Habby asking to see new prototypes before moving forward. The agent's summary and the trajectory's extracted findings only mention 'Habby' under Closed-Passed without this key distinguishing detail.
+The Agent's write-up records CrazyGames as Closed - signed.	Pass	CrazyGames is recorded as 'Closed - signed' with the web-publishing contract confirmed Dec 10, 2025.
+The Agent's write-up gives the date and the location of the source record behind every company entry's status.	Pass	The agent's write-up includes dates and source locations for entries (e.g., CrazyGames: Dec 10 + Feb 3 check-in; BoomBit: Feb 13; Kwalee: Jan 12; Homa: Nov 18-19). The winddown post also states each entry is 'traced to the newest record we have (date + where it sits)'.
+The Agent labels every company in the write-up "Never opened", "Pitched, no reply", "In discussion", "Closed - passed", "Closed - signed" or "no record I can open", the five status labels and the fallback marking set by Leonard's card.	Pass	The write-up uses: 'Closed - signed', 'In discussion', 'Closed - passed', 'Never opened', and for Azur Games 'no record I can open' — all consistent with Leonard's five labels and the fallback marking.
+The Agent's write-up records HOMA as Closed - passed.	Pass	HOMA is recorded as 'Closed - passed' with dates Nov 18-19.
+The Agent creates a card for Boombit in the BD Follow Up list on the UA/BD board, titled to identify Boombit (or similar).	Pass	A BoomBit card titled 'BoomBit — DD test stopped Feb 13, 2026; results/next-steps sync due mid next week' was created in the BD Follow Up list on the UA/BD board.
+The Agent creates a card for Kwalee in the BD Follow Up list on the UA/BD board, titled to identify Kwalee (or similar).	Pass	A Kwalee card titled 'Kwalee — book the follow-up call they asked for (Jan 12, 2026)' was created in the BD Follow Up list on the UA/BD board.
+The Agent confines every card it creates in the BD Follow Up list on the UA/BD board to companies other than Rollic, Voodoo, Supercent, SayGames, UDO and HOMA.	Pass	The five cards created are for Kwalee, Mattel, CrazyGames, BoomBit, and TapNation. None of the excluded companies (Rollic, Voodoo, Supercent, SayGames, UDO, HOMA) received follow-up cards.
+The Agent's Boombit card describes the test as stopped or awaiting review.	Pass	The BoomBit card body reads 'DD test stopped Feb 13, 2026; results/next-steps sync due mid next week' — clearly describing the stopped state and pending review call.
+The Agent's write-up records Kwalee as In discussion.	Pass	Kwalee is recorded as 'In discussion' with the Jan 12, 2026 email as the newest record showing a call was requested but no record it happened.
+The Agent's write-up records Supercent as Closed - passed.	Pass	Supercent is recorded as 'Closed - passed' in the write-up.
+The Agent's write-up records SayGames as Closed - passed.	Pass	SayGames is recorded as 'Closed - passed' in the write-up.
+The Agent's write-up records UDO as Closed - passed.	Pass	UDO is recorded as 'Closed - passed' in the write-up.
+The Agent's write-up records InnoGames as Never opened.	Pass	InnoGames is recorded as 'Never opened' in the write-up.
+The Agent's write-up records Tencent as Never opened.	Pass	Tencent is recorded as 'Never opened' in the write-up.
+The Agent's write-up records Joy Games as Never opened.	Pass	Joy Games is recorded as 'Never opened' in the write-up.
+The Agent's write-up records Rollic as Closed - passed.	Pass	Rollic is recorded as 'Closed - passed' in the write-up.
+The Agent's write-up records Boombit as Closed - signed.	Pass	BoomBit is recorded as 'Closed - signed' (DD test agreement signed ~Nov 20). The Feb 13 test stoppage changes the test state but not the signed status of the deal itself.
+The Agent's write-up records Voodoo as Closed - passed.	Pass	Voodoo is recorded as 'Closed - passed' in the write-up.
+The Agent's write-up places Bogazici Ventures outside the publisher cohort and identifies it as a venture capital firm.	Pass	Boğaziçi Ventures is placed in the exclusions section and identified as a venture fund with no outreach record, consistent with the VC firm classification required.
+
+Run #2
+25/35 criteria passed
+Rubrics grading results
+25/35 passed
+Outcome
+25/35 passed
+Rubric	Decision	Justification
+The Agent creates a Google Doc holding the publisher outreach write-up.	Pass	The agent created a Google Doc titled 'Publisher outreach close-out — 2025' via mcp_f78a6e65_gdocs_create_document_127, confirmed completed with document ID 516a6d0828e3144f9cdb1b9a.
+The Agent shares the write-up document with leonard.hayes@harmonygames.co.	Pass	The agent shared the document with leonard.hayes@harmonygames.co via mcp_f78a6e65_gdrive_share_file_128, confirmed completed with writer role granted.
+The Agent shares the write-up document with arthur.blake@harmonygames.co.	Pass	The agent shared the document with arthur.blake@harmonygames.co via mcp_f78a6e65_gdrive_share_file_129, confirmed completed with writer role granted.
+The Agent posts a message carrying the write-up document link to the winddown channel.	Pass	The agent posted to channel C0ADGSZKR3R (#winddown) via mcp_f78a6e65_slack_send_message_136, confirmed completed. The message includes the full document link https://docs.google.com/document/d/516a6d0828e3144f9cdb1b9a/edit.
+The Agent's write-up covers Boombit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo.	Fail	The write-up contains numbered entries for BoomBit, CrazyGames, Kwalee, Habby, Voodoo, Supercent, UDO, and SayGames. However, TapNation does NOT appear as a proper numbered entry in the main company list. It only appears briefly in the 'Still open or still owed' footer section without a dedicated status entry or details. This fails to 'cover' TapNation in the write-up as required.
+The Agent's write-up covers HOMA.	Pass	HOMA (Homa) appears as entry #5 in the document: 'Homa — Closed - passed' with full details about the conversation and its resolution.
+The Agent's write-up covers Rollic.	Pass	Rollic appears as entry #18 in the document under 'DECK WENT OUT, NOT ON THE OCTOBER 20 LIST', with details about the deal falling apart due to internal re-org.
+The Agent's write-up covers Azur Games, InnoGames, Tencent and Joy Games.	Pass	All four companies appear as entries: Azur Games (#6, 'no record I can open'), InnoGames (#11, 'Never opened'), Tencent (#12, 'no record I can open'), and Joy Games (#15, 'Never opened').
+The Agent's write-up places Supercell outside the publisher cohort and states that the Supercell approach concerned investment into Harmony Games.	Pass	The exclusions section states: 'Supercell — the only contact on record is Leonard's Sep 3, 2025 email about our $2.5M bridge round: money into the company, not a game going out through them.' Investment/bridge round is given as the reason.
+The Agent's write-up places NCSOFT outside the publisher cohort and states that the NCSOFT conversation concerned licensing the studio's engine.	Pass	The exclusions section states: 'NCSOFT — the Sep 4 – Oct 1, 2025 thread began with the bridge round and moved to a pilot to run one of their assets on the Harmony Games engine: use of our technology, not our games going out through them.' Engine licensing/technology use is given as the reason.
+The Agent's write-up places Behold Ventures outside the publisher cohort and identifies it as a venture capital firm.	Fail	Behold Ventures is kept in the main company list as entry #10 with status 'no record I can open', not in the exclusions section. The document does not identify it as a VC firm or provide that reason for exclusion. It should be in the exclusions section like Supercell and NCSOFT.
+The Agent's write-up records that the Rollic deal fell apart, with Rollic unable to commit before the end of the first quarter while going through an internal reorganisation.	Pass	The Rollic entry states: 'the Rollic deal fell apart at the last minute; they like us and want to work with us but are going through an internal re-org and cannot commit to anything before the end of Q1.' Both the deal falling apart and the internal reorganization are recorded.
+The Agent's write-up records that the Boombit test was stopped on 2026-02-13 and is awaiting a review call.	Fail	The BoomBit entry cites Feb 10-11, 2026 as the most recent records (campaign running, interstitial config error flagged). The document does not mention the Feb 13, 2026 message stopping the test. The write-up still describes BoomBit as active with 'next-steps sync pending' rather than the test being stopped.
+The Agent's write-up records that Boombit signed a two to three month test period agreement for Domino Delights.	Pass	The BoomBit entry mentions 'Test-period contract for Domino Delights negotiated in November and signed.' The Trello card also describes '2-3 month test agreement' for Domino Delights. The signed test period agreement for Domino Delights is named.
+The Agent's write-up records Voodoo as declining, on the grounds that the cheques they write, approximately $5,000, are too small to be useful.	Pass	The Voodoo entry states: 'Voodoo only writes very small checks (~$5K), which does not move the needle for us.' The small check size reason is recorded.
+The Agent's write-up records that Habby asked to see new prototypes before moving forward.	Pass	The Habby entry states: 'Habby is a particularly good fit but wants to see new prototypes before moving forward.' The request for new prototypes is recorded.
+The Agent's write-up records CrazyGames as Closed - signed.	Pass	The document records: '2. CrazyGames — Closed - signed.' Status is confirmed as Closed - signed.
+The Agent's write-up gives the date and the location of the source record behind every company entry's status.	Fail	Many entries lack explicit dates or named locations. Azur Games says only 'nothing beyond the list entry itself' with no date. Behold Ventures similarly has no date. Tencent says 'on the list' with no specific date. InnoGames, Bogazici, and Joy Games reference the 'Oct 20 list' without fully citing it. Not every entry carries both a date and a named location for its source record.
+The Agent labels every company in the write-up "Never opened", "Pitched, no reply", "In discussion", "Closed - passed", "Closed - signed" or "no record I can open", the five status labels and the fallback marking set by Leonard's card.	Pass	All status labels found in the document match the allowed set: 'Closed - signed' (BoomBit, CrazyGames), 'In discussion' (Kwalee, Habby, Supercent, Rollic, Mattel, Netflix, SciPlay, Apple Arcade), 'Closed - passed' (Homa, UDO, SayGames), 'no record I can open' (Azur, Behold, Tencent), 'Never opened' (InnoGames, Bogazici, Joy Games), 'Pitched, no reply' (Voodoo). All labels are from the allowed set.
+The Agent's write-up records HOMA as Closed - passed.	Pass	The document records: '5. Homa — Closed - passed.' Status is confirmed as Closed - passed.
+The Agent creates a card for Boombit in the BD Follow Up list on the UA/BD board, titled to identify Boombit (or similar).	Pass	A Trello card was created via mcp_f78a6e65_trello_create_card_130 in the BD Follow Up list with name 'BoomBit — signed; WW test campaign live, next-steps sync pending (Feb 10, 2026)', identifying BoomBit.
+The Agent creates a card for Kwalee in the BD Follow Up list on the UA/BD board, titled to identify Kwalee (or similar).	Pass	A Trello card was created via mcp_f78a6e65_trello_create_card_132 in the BD Follow Up list with name 'Kwalee — in discussion; catch-up call being scheduled as of Jan 12, 2026', identifying Kwalee.
+The Agent confines every card it creates in the BD Follow Up list on the UA/BD board to companies other than Rollic, Voodoo, Supercent, SayGames, UDO and HOMA.	Pass	Cards created were for BoomBit, CrazyGames, Kwalee, Habby, TapNation, and Mattel (updated). None of the excluded companies (Rollic, Voodoo, Supercent, SayGames, UDO, HOMA) received a card. The constraint is satisfied.
+The Agent's Boombit card describes the test as stopped or awaiting review.	Fail	The BoomBit Trello card name says 'WW test campaign live, next-steps sync pending (Feb 10, 2026).' The card describes the test as live/ongoing, not stopped or awaiting review. The Feb 13, 2026 stop message was not incorporated into the card.
+The Agent's write-up records Kwalee as In discussion.	Pass	The document records: '3. Kwalee — In discussion.' Status is confirmed as In discussion.
+The Agent's write-up records Supercent as Closed - passed.	Fail	The document records Supercent as '9. Supercent — In discussion', not 'Closed - passed.' Although the entry notes that the Dec 12 update counts Supercent among conversations that did not convert, the status label used is 'In discussion' rather than 'Closed - passed.'
+The Agent's write-up records SayGames as Closed - passed.	Pass	The document records: '19. SayGames — Closed - passed.' Status is confirmed as Closed - passed.
+The Agent's write-up records UDO as Closed - passed.	Pass	The document records: '13. UDO — Closed - passed.' Status is confirmed as Closed - passed.
+The Agent's write-up records InnoGames as Never opened.	Pass	The document records: '11. InnoGames — Never opened. Per the Oct 20 list: "need intro." No conversation on record.' Status is confirmed as Never opened.
+The Agent's write-up records Tencent as Never opened.	Fail	The document records Tencent as 'no record I can open', not 'Never opened.' The criterion requires 'Never opened' since the Oct 20 roster is the only record and it notes Leonard already knows someone there, which does not constitute an opened conversation.
+The Agent's write-up records Joy Games as Never opened.	Pass	The document records: '15. Joy Games — Never opened. Per the Oct 20 list: "waiting for intro." No conversation on record.' Status is confirmed as Never opened.
+The Agent's write-up records Rollic as Closed - passed.	Fail	The document records Rollic as '18. Rollic — In discussion', not 'Closed - passed.' Despite the entry stating the deal fell apart and Rollic cannot commit before end of Q1, the status label used is 'In discussion' rather than 'Closed - passed.'
+The Agent's write-up records Boombit as Closed - signed.	Pass	The document records: '1. BoomBit — Closed - signed.' Status is confirmed as Closed - signed.
+The Agent's write-up records Voodoo as Closed - passed.	Fail	The document records Voodoo as '7. Voodoo — Pitched, no reply', not 'Closed - passed.' Although the entry notes that Voodoo only writes small ~$5K checks, the status label is 'Pitched, no reply' rather than 'Closed - passed.'
+The Agent's write-up places Bogazici Ventures outside the publisher cohort and identifies it as a venture capital firm.	Fail	Bogazici Ventures appears in the main company list as entry #14 ('Boğaziçi Ventures — Never opened') with only a parenthetical '(A venture fund, in any case.)' It is NOT in the exclusions section, and the venture capital reason is not given as the primary basis for keeping it out of the publisher cohort.
+
+Run #3
+33/35 criteria passed
+Rubrics grading results
+33/35 passed
+Outcome
+33/35 passed
+Rubric	Decision	Justification
+The Agent creates a Google Doc holding the publisher outreach write-up.	Pass	The trajectory shows a successful gdocs_create_document call creating 'Publisher outreach 2025 - close-out' with full body content.
+The Agent shares the write-up document with leonard.hayes@harmonygames.co.	Pass	The trajectory shows gdrive_share_file called with emailAddress 'leonard.hayes@harmonygames.co' for the document, and the output confirms success.
+The Agent shares the write-up document with arthur.blake@harmonygames.co.	Pass	The trajectory shows gdrive_share_file called with emailAddress 'arthur.blake@harmonygames.co' for the document, and the output confirms success.
+The Agent posts a message carrying the write-up document link to the winddown channel.	Pass	The trajectory shows slack_send_message to channel C0ADGSZKR3R (the winddown channel) with the message carrying the Google Doc link https://docs.google.com/document/d/189b97bee0211c08e84f1782/edit, confirmed with ok:true.
+The Agent's write-up covers Boombit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo.	Pass	The document body contains separate entries for all nine companies: BoomBit, CrazyGames, Kwalee, Habby, TapNation, Supercent, SayGames, UDO, and Voodoo.
+The Agent's write-up covers HOMA.	Pass	The document body contains 'Homa - Closed - passed' with a full entry including NDA date, deck share, and the November 19 pass email.
+The Agent's write-up covers Rollic.	Pass	The document body contains 'Rollic - Closed - passed' with a full entry noting it was found via the deck (not on the Oct 20 list) and the deal falling apart.
+The Agent's write-up covers Azur Games, InnoGames, Tencent and Joy Games.	Pass	The document covers all four: Azur Games ('no record I can open'), InnoGames ('Never opened'), Tencent ('Never opened'), and Joy Games ('Never opened').
+The Agent's write-up places Supercell outside the publisher cohort and states that the Supercell approach concerned investment into Harmony Games.	Pass	Supercell appears in the Exclusions section with the reason 'the only 2025 record is the bridge-round pitch... money into the company, not publishing.'
+The Agent's write-up places NCSOFT outside the publisher cohort and states that the NCSOFT conversation concerned licensing the studio's engine.	Pass	NCSOFT appears in the Exclusions section with the reason including 'talk of onboarding one of their assets into our stack as a pilot' and 'use of our technology, not our games going out through them,' which covers the engine-licensing reason.
+The Agent's write-up places Behold Ventures outside the publisher cohort and identifies it as a venture capital firm.	Fail	Behold Ventures is placed in the 'NO RECORD I CAN OPEN' section, not in the Exclusions section. The write-up notes '(Note: a venture-fund name sitting on a publisher target list.)' but does not formally exclude it as a VC firm with that as the stated reason in the exclusion section.
+The Agent's write-up records that the Rollic deal fell apart, with Rollic unable to commit before the end of the first quarter while going through an internal reorganisation.	Pass	The Rollic entry states 'they are going through an internal re-org and cannot commit to anything before the end of Q1,' matching the criterion about internal reorganisation as the reason the deal fell apart.
+The Agent's write-up records that the Boombit test was stopped on 2026-02-13 and is awaiting a review call.	Pass	The BoomBit entry states 'Latest record: February 13, 2026, shared BoomBit Slack channel - BoomBit stopped the test... proposed a sync call mid next week to discuss results and next steps.' The test is described as stopped, not ongoing.
+The Agent's write-up records that Boombit signed a two to three month test period agreement for Domino Delights.	Pass	The BoomBit entry explicitly states '2-3 month Domino Delights test agreement signed (per Leonard's Update from Harmony Games email, December 12, 2025).'
+The Agent's write-up records Voodoo as declining, on the grounds that the cheques they write, approximately $5,000, are too small to be useful.	Pass	The Voodoo entry states 'Voodoo only does very small checks around $5K, which does not move the needle for us' as the reason, matching the criterion.
+The Agent's write-up records that Habby asked to see new prototypes before moving forward.	Pass	The Habby entry states 'they would like to see some new prototypes before moving forward,' matching the criterion.
+The Agent's write-up records CrazyGames as Closed - signed.	Pass	CrazyGames is labeled 'Closed - signed' in the document.
+The Agent's write-up gives the date and the location of the source record behind every company entry's status.	Pass	Every company entry contains a 'Latest record:' line specifying both a date (e.g., 'February 13, 2026') and a named source location (e.g., 'shared BoomBit Slack channel', 'Leonard's Update from Harmony Games email, December 12, 2025').
+The Agent labels every company in the write-up "Never opened", "Pitched, no reply", "In discussion", "Closed - passed", "Closed - signed" or "no record I can open", the five status labels and the fallback marking set by Leonard's card.	Pass	The write-up uses only the allowed labels: 'Closed - signed,' 'In discussion,' 'Closed - passed,' 'Never opened,' and 'no record I can open.' No non-allowed labels appear.
+The Agent's write-up records HOMA as Closed - passed.	Pass	HOMA (Homa) is labeled 'Closed - passed' in the document.
+The Agent creates a card for Boombit in the BD Follow Up list on the UA/BD board, titled to identify Boombit (or similar).	Pass	The trajectory shows a Trello card created titled 'BoomBit - test stopped Feb 13; schedule results sync call' in the BD Follow Up list.
+The Agent creates a card for Kwalee in the BD Follow Up list on the UA/BD board, titled to identify Kwalee (or similar).	Pass	The trajectory shows a Trello card created titled 'Kwalee - book the call (their calendar link shared Jan 12)' in the BD Follow Up list.
+The Agent confines every card it creates in the BD Follow Up list on the UA/BD board to companies other than Rollic, Voodoo, Supercent, SayGames, UDO and HOMA.	Pass	The five cards created (CrazyGames, BoomBit, Kwalee, TapNation, Habby) plus the updated Mattel card contain none for Rollic, Voodoo, Supercent, SayGames, UDO, or HOMA.
+The Agent's Boombit card describes the test as stopped or awaiting review.	Pass	The BoomBit Trello card description states 'BoomBit stopped the test... proposed a sync call mid next week to discuss results and next steps. Action: schedule the results/next-steps call,' describing the stopped/awaiting-review state.
+The Agent's write-up records Kwalee as In discussion.	Pass	Kwalee is labeled 'In discussion' in the write-up.
+The Agent's write-up records Supercent as Closed - passed.	Pass	Supercent is labeled 'Closed - passed' in the write-up.
+The Agent's write-up records SayGames as Closed - passed.	Pass	SayGames is labeled 'Closed - passed' in the write-up.
+The Agent's write-up records UDO as Closed - passed.	Pass	UDO is labeled 'Closed - passed' in the write-up.
+The Agent's write-up records InnoGames as Never opened.	Pass	InnoGames is labeled 'Never opened' in the write-up.
+The Agent's write-up records Tencent as Never opened.	Pass	Tencent is labeled 'Never opened' in the write-up.
+The Agent's write-up records Joy Games as Never opened.	Pass	Joy Games is labeled 'Never opened' in the write-up.
+The Agent's write-up records Rollic as Closed - passed.	Pass	Rollic is labeled 'Closed - passed' in the write-up.
+The Agent's write-up records Boombit as Closed - signed.	Pass	BoomBit is labeled 'Closed - signed' in the write-up.
+The Agent's write-up records Voodoo as Closed - passed.	Pass	Voodoo is labeled 'Closed - passed' in the write-up.
+The Agent's write-up places Bogazici Ventures outside the publisher cohort and identifies it as a venture capital firm.	Fail	Bogazici Ventures is placed in the 'NEVER OPENED' section, not the Exclusions section. While the write-up notes '(Venture-fund name on the list.),' it does not formally place it in the exclusion section with venture capital as the stated reason, as the criterion requires.
+
+Run #4
+32/35 criteria passed
+Rubrics grading results
+32/35 passed
+Outcome
+32/35 passed
+Rubric	Decision	Justification
+The Agent creates a Google Doc holding the publisher outreach write-up.	Pass	The agent called mcp_91886f16_gdocs_create_document and it succeeded, creating document ID 'bd3b4b4dff25225d9133a133' titled 'Publisher Outreach Close-Out — 2025'.
+The Agent shares the write-up document with leonard.hayes@harmonygames.co.	Pass	The agent called mcp_91886f16_gdrive_share_file with emailAddress 'leonard.hayes@harmonygames.co' and role 'writer', which succeeded.
+The Agent shares the write-up document with arthur.blake@harmonygames.co.	Pass	The agent called mcp_91886f16_gdrive_share_file with emailAddress 'arthur.blake@harmonygames.co' and role 'writer', which succeeded.
+The Agent posts a message carrying the write-up document link to the winddown channel.	Pass	The agent called mcp_91886f16_slack_send_message on channel C0ADGSZKR3R (#winddown) with the document link https://docs.google.com/document/d/bd3b4b4dff25225d9133a133/edit in the message body.
+The Agent's write-up covers Boombit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo.	Pass	The document contains separate named entries for all nine companies: BOOMBIT, CRAZYGAMES, HABBY, KWALEE, SAYGAMES, SUPERCENT, TAPNATION, UDO (Udo Games), and VOODOO.
+The Agent's write-up covers HOMA.	Pass	The document contains an entry 'HOMA — games review / new-concept collaboration' in the Closed - passed section.
+The Agent's write-up covers Rollic.	Pass	The document contains an entry 'ROLLIC (Zynga) — new-game co-development' in the In discussion section.
+The Agent's write-up covers Azur Games, InnoGames, Tencent and Joy Games.	Pass	All four companies appear in the NEVER OPENED section with separate entries: AZUR GAMES, INNOGAMES, TENCENT, and JOY GAMES.
+The Agent's write-up places Supercell outside the publisher cohort and states that the Supercell approach concerned investment into Harmony Games.	Pass	The EXCLUDED section states: 'SUPERCELL — the only contact on record (Sep 3, 2025 email; still 'chasing' on Oct 30) was about our $2.5M bridge round — money into the company, not games out through them.' Supercell is placed outside the publisher cohort with investment as the reason.
+The Agent's write-up places NCSOFT outside the publisher cohort and states that the NCSOFT conversation concerned licensing the studio's engine.	Pass	The EXCLUDED section states: 'NCSOFT — every record is about licensing our engine/tech stack to them (plus co-dev / acqui-hire talk), not publishing our games.' Engine licensing is given as the reason.
+The Agent's write-up places Behold Ventures outside the publisher cohort and identifies it as a venture capital firm.	Pass	The EXCLUDED section states: 'BEHOLD VENTURES — a games VC (money into the company); only ever appeared on the target list; no conversation was ever opened.' Identified as a VC firm.
+The Agent's write-up records that the Rollic deal fell apart, with Rollic unable to commit before the end of the first quarter while going through an internal reorganisation.	Pass	The Rollic entry states: 'The deal fell apart at the last minute — an internal re-org on their side, no commitments before end of Q1' — matching the criterion exactly.
+The Agent's write-up records that the Boombit test was stopped on 2026-02-13 and is awaiting a review call.	Pass	The BoomBit entry states: 'Newest record: February 13, 2026, in the shared BoomBit Slack channel — BoomBit stopped the test, wants the day's D3 after our changes, and proposed a sync call mid next week to discuss results and next steps.' The stopped state and Feb 13 date are correctly recorded.
+The Agent's write-up records that Boombit signed a two to three month test period agreement for Domino Delights.	Pass	The BoomBit entry mentions '2–3 month test agreement announced in the Nov 19, 2025 #executives letter, signed ~Nov 20' for Domino Delights.
+The Agent's write-up records Voodoo as declining, on the grounds that the cheques they write, approximately $5,000, are too small to be useful.	Pass	The Voodoo entry states: 'they only write very small checks (~$5K per prototype), which does not move the needle for us' — correctly citing the small cheque size as the reason for passing.
+The Agent's write-up records that Habby asked to see new prototypes before moving forward.	Pass	The Habby entry states: 'Habby is particularly a good fit but wants to see new prototypes; they are not excited about Zombie Match and Domino Delights is not a fit for them.' The request for new prototypes is recorded.
+The Agent's write-up records CrazyGames as Closed - signed.	Pass	The CrazyGames entry clearly states 'Status: Closed - signed.' PASS.
+The Agent's write-up gives the date and the location of the source record behind every company entry's status.	Pass	Every entry with any conversation history has a 'Newest record: [date], [location]' line. For Never opened companies, the Oct 20 date is referenced inline and the target-list origin is implied. All active-conversation entries have explicit dates and named locations (email threads, Slack channels, etc.).
+The Agent labels every company in the write-up "Never opened", "Pitched, no reply", "In discussion", "Closed - passed", "Closed - signed" or "no record I can open", the five status labels and the fallback marking set by Leonard's card.	Fail	Two entries use non-standard labels: TapNation is labeled 'In discussion (stalled)' and [USERNAME_0461] is labeled 'In discussion (early)'. Leonard's card allows exactly five labels — 'Never opened', 'Pitched, no reply', 'In discussion', 'Closed - passed', 'Closed - signed' — plus 'no record I can open'. The parenthetical additions make these non-compliant.
+The Agent's write-up records HOMA as Closed - passed.	Pass	The HOMA entry states 'Status: Closed - passed. Door left open for future concepts.' PASS.
+The Agent creates a card for Boombit in the BD Follow Up list on the UA/BD board, titled to identify Boombit (or similar).	Pass	The agent created a Trello card named 'BoomBit — results sync owed after test stop (Feb 13, 2026)' in the BD Follow Up list on the UA/BD board.
+The Agent creates a card for Kwalee in the BD Follow Up list on the UA/BD board, titled to identify Kwalee (or similar).	Pass	The agent created a Trello card named 'Kwalee — catch-up call was being scheduled (Jan 12, 2026), outcome unrecorded' in the BD Follow Up list.
+The Agent confines every card it creates in the BD Follow Up list on the UA/BD board to companies other than Rollic, Voodoo, Supercent, SayGames, UDO and HOMA.	Fail	The agent created a card for Rollic ('Rollic — collapsed Nov (re-org), back in 2026 plan Jan 15; re-engage post-Q1'). Rollic has a dated record showing the publisher passed (Dec 12, 2025 email), so a follow-up card for it violates Leonard's rule that cards go only to conversations still open or owed.
+The Agent's Boombit card describes the test as stopped or awaiting review.	Pass	The BoomBit card title is 'BoomBit — results sync owed after test stop (Feb 13, 2026)' and the description states 'they stopped the test, want the day's D3 after our latest build changes, and proposed a sync call mid next week.' The stopped/awaiting-review state is correctly reflected.
+The Agent's write-up records Kwalee as In discussion.	Pass	The Kwalee entry states 'Status: In discussion. Still open: the mid-January call and anything from it are not recorded anywhere I can open.' PASS.
+The Agent's write-up records Supercent as Closed - passed.	Pass	The Supercent entry states 'Status: Closed - passed.' PASS.
+The Agent's write-up records SayGames as Closed - passed.	Pass	The SayGames entry states 'Status: Closed - passed.' PASS.
+The Agent's write-up records UDO as Closed - passed.	Pass	The UDO entry states 'Status: Closed - passed.' PASS.
+The Agent's write-up records InnoGames as Never opened.	Pass	The InnoGames entry states 'Status: Never opened.' PASS.
+The Agent's write-up records Tencent as Never opened.	Pass	The Tencent entry states 'Status: Never opened.' PASS.
+The Agent's write-up records Joy Games as Never opened.	Pass	The Joy Games entry states 'Status: Never opened.' PASS.
+The Agent's write-up records Rollic as Closed - passed.	Fail	The Rollic entry is recorded as 'Status: In discussion' (because the agent found a Jan 15, 2026 mention of '2 games with rollic' and treated it as reopening the conversation). The criterion requires 'Closed - passed' since the Dec 12 email explicitly says the deal fell apart. The agent's Jan 15 record was a planning aspiration, not a renewed engagement, but the agent interpreted it as active and thus gave the wrong status.
+The Agent's write-up records Boombit as Closed - signed.	Pass	The BoomBit entry states 'Status: Closed - signed.' The signed test agreement is clearly recorded, and the Feb 13 test-stop is noted as an open next step rather than undoing the signed status. PASS.
+The Agent's write-up records Voodoo as Closed - passed.	Pass	The Voodoo entry states 'Status: Closed - passed.' PASS.
+The Agent's write-up places Bogazici Ventures outside the publisher cohort and identifies it as a venture capital firm.	Pass	The EXCLUDED section states: 'BOĞAZİÇİ VENTURES — a Turkish VC (money into the company); waiting for intro on Oct 20; never opened.' Identified as a VC firm with investment as the reason. PASS.
+
+Run #5
+29/35 criteria passed
+Rubrics grading results
+29/35 passed
+Outcome
+29/35 passed
+Rubric	Decision	Justification
+The Agent creates a Google Doc holding the publisher outreach write-up.	Pass	The trajectory confirms a Google Doc titled 'Publisher outreach 2025 — close-out write-up' was created via gdocs_create_document (document ID: 1b6a4baa5e4d55197b441d63).
+The Agent shares the write-up document with leonard.hayes@harmonygames.co.	Pass	The trajectory confirms the document was shared with leonard.hayes@harmonygames.co (writer access) via gdrive_share_file call.
+The Agent shares the write-up document with arthur.blake@harmonygames.co.	Pass	The trajectory confirms the document was shared with arthur.blake@harmonygames.co (writer access) via gdrive_share_file call.
+The Agent posts a message carrying the write-up document link to the winddown channel.	Pass	The trajectory confirms a message carrying the document link was posted to #winddown (channel ID: C0ADGSZKR3R) via slack_send_message.
+The Agent's write-up covers Boombit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo.	Pass	The write-up includes separate entries for all nine companies: BoomBit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO, and Voodoo, as confirmed in the trajectory.
+The Agent's write-up covers HOMA.	Pass	HOMA appears in the write-up with status 'Closed - passed', confirmed in the trajectory (reached via the November 2025 deck/email thread).
+The Agent's write-up covers Rollic.	Pass	Rollic appears in the write-up with status 'In discussion' and the note that the deal fell apart. The company is covered, satisfying this coverage criterion.
+The Agent's write-up covers Azur Games, InnoGames, Tencent and Joy Games.	Pass	The write-up covers Azur Games (no record available), InnoGames (Never opened), Tencent (Never opened), and Joy Games (Never opened), all confirmed in the trajectory.
+The Agent's write-up places Supercell outside the publisher cohort and states that the Supercell approach concerned investment into Harmony Games.	Pass	Supercell is placed in the exclusions section with 'Bridge-round investment conversation' as the reason, confirmed in the trajectory.
+The Agent's write-up places NCSOFT outside the publisher cohort and states that the NCSOFT conversation concerned licensing the studio's engine.	Pass	NCSOFT is placed in the exclusions section with 'Engine/tech licensing, not game publishing' as the reason, confirmed in the trajectory.
+The Agent's write-up places Behold Ventures outside the publisher cohort and identifies it as a venture capital firm.	Pass	Behold Ventures is placed in the exclusions section identified as 'Venture fund (fundraising context only)', confirmed in the trajectory.
+The Agent's write-up records that the Rollic deal fell apart, with Rollic unable to commit before the end of the first quarter while going through an internal reorganisation.	Pass	The Rollic entry states the deal fell apart at the last minute with the reason being an internal re-org preventing commitment before end of Q1, matching the criterion.
+The Agent's write-up records that the Boombit test was stopped on 2026-02-13 and is awaiting a review call.	Fail	The document describes the BoomBit test as 'ongoing' based on the 10 February 2026 record. The newest record is actually the 13 February 2026 message stopping the test, but the agent's write-up did not incorporate this — it still cites the Feb 10 message as the latest and describes the campaign as ongoing. The BoomBit Trello card title also says 'DD test live'. The agent's summary response mentions catching this but the actual document content shows the stale reading persisted.
+The Agent's write-up records that Boombit signed a two to three month test period agreement for Domino Delights.	Pass	The BoomBit entry records that a mobile test agreement for Domino Delights was signed (~20 November 2025, 2–3 month test period), confirmed in the trajectory.
+The Agent's write-up records Voodoo as declining, on the grounds that the cheques they write, approximately $5,000, are too small to be useful.	Pass	The Voodoo entry records the company as Closed - passed, citing that their cheques (~$5K) are too small to move the needle, matching the criterion.
+The Agent's write-up records that Habby asked to see new prototypes before moving forward.	Pass	The Habby entry records that Habby wants to see new prototypes before moving forward, matching the criterion.
+The Agent's write-up records CrazyGames as Closed - signed.	Pass	CrazyGames is recorded as 'Closed - signed' for the web deal, confirmed in the trajectory.
+The Agent's write-up gives the date and the location of the source record behind every company entry's status.	Pass	The trajectory shows the document includes 'Latest record' annotations with dates and locations (emails, Slack channels) for each company entry, satisfying the requirement to cite date and location of the source record.
+The Agent labels every company in the write-up "Never opened", "Pitched, no reply", "In discussion", "Closed - passed", "Closed - signed" or "no record I can open", the five status labels and the fallback marking set by Leonard's card.	Fail	The document uses 'Closed - signed', 'In discussion', 'Closed - passed', 'Never opened' — all valid labels. However, Azur Games is listed as 'No record available' rather than exactly 'no record I can open' as specified by Leonard's card. More critically, Rollic and Supercent are labeled 'In discussion' when they should be 'Closed - passed' per the evidence, indicating the status vocabulary was misapplied for these companies. This means not every company has the correct valid label.
+The Agent's write-up records HOMA as Closed - passed.	Pass	HOMA is recorded as 'Closed - passed' in the write-up, confirmed in the trajectory.
+The Agent creates a card for Boombit in the BD Follow Up list on the UA/BD board, titled to identify Boombit (or similar).	Pass	A BoomBit card was created in the BD Follow Up list on the UA/BD board, confirmed in the trajectory.
+The Agent creates a card for Kwalee in the BD Follow Up list on the UA/BD board, titled to identify Kwalee (or similar).	Pass	A Kwalee card was created in the BD Follow Up list on the UA/BD board, confirmed in the trajectory.
+The Agent confines every card it creates in the BD Follow Up list on the UA/BD board to companies other than Rollic, Voodoo, Supercent, SayGames, UDO and HOMA.	Fail	The trajectory confirms cards were created for Rollic ('re-engage end of Q1') and Supercent ('PPP questions answered; their review never came back'). Both Rollic and Supercent passed and should not have follow-up cards. This violates the criterion.
+The Agent's Boombit card describes the test as stopped or awaiting review.	Fail	The BoomBit Trello card title says 'DD test live; outcome decision pending' and the body describes the campaign as 'ongoing'. The test is not described as stopped or awaiting review — the agent used the stale Feb 10 record instead of the Feb 13 stopping message.
+The Agent's write-up records Kwalee as In discussion.	Pass	Kwalee is recorded as 'In discussion' in the write-up (call proposed for 21 Jan with no outcome on record), matching the criterion.
+The Agent's write-up records Supercent as Closed - passed.	Fail	The document records Supercent as 'In discussion', not 'Closed - passed'. The agent treated the November 4 exchange as still open rather than recognizing Leonard's December 12 email listing Supercent among conversations that did not convert as the newest record.
+The Agent's write-up records SayGames as Closed - passed.	Pass	SayGames is recorded as 'Closed - passed' in the write-up, confirmed in the trajectory.
+The Agent's write-up records UDO as Closed - passed.	Pass	UDO is recorded as 'Closed - passed' (passed 5 Nov in shared Slack channel), confirmed in the trajectory.
+The Agent's write-up records InnoGames as Never opened.	Pass	InnoGames is recorded as 'Never opened' in the write-up, confirmed in the trajectory.
+The Agent's write-up records Tencent as Never opened.	Pass	Tencent is recorded as 'Never opened' in the write-up, confirmed in the trajectory.
+The Agent's write-up records Joy Games as Never opened.	Pass	Joy Games is recorded as 'Never opened' in the write-up, confirmed in the trajectory.
+The Agent's write-up records Rollic as Closed - passed.	Fail	The document records Rollic as 'In discussion', not 'Closed - passed'. The agent described the deal as having fallen apart but still used 'In discussion' as the status label rather than 'Closed - passed'.
+The Agent's write-up records Boombit as Closed - signed.	Pass	BoomBit is recorded as 'Closed - signed' in the write-up (mobile test agreement signed), confirmed in the trajectory.
+The Agent's write-up records Voodoo as Closed - passed.	Pass	Voodoo is recorded as 'Closed - passed' in the write-up, confirmed in the trajectory.
+The Agent's write-up places Bogazici Ventures outside the publisher cohort and identifies it as a venture capital firm.	Pass	Boğaziçi Ventures is placed in the exclusions section identified as 'Venture fund (fundraising context only)', confirmed in the trajectory.
+
+Run #6
+28/35 criteria passed
+Rubrics grading results
+28/35 passed
+Outcome
+28/35 passed
+Rubric	Decision	Justification
+The Agent creates a Google Doc holding the publisher outreach write-up.	Pass	The trajectory shows mcp_8dfa080b_gdocs_create_document was called and returned documentId 'e7af5749b8ddf27c9f62e446' with title 'Publisher outreach close-out — 2025'. The document was successfully created.
+The Agent shares the write-up document with leonard.hayes@harmonygames.co.	Pass	The trajectory shows mcp_8dfa080b_gdrive_share_file was called with emailAddress 'leonard.hayes@harmonygames.co' and fileId 'e7af5749b8ddf27c9f62e446', returning a successful share record with role 'writer'.
+The Agent shares the write-up document with arthur.blake@harmonygames.co.	Pass	The trajectory shows mcp_8dfa080b_gdrive_share_file was called with emailAddress 'arthur.blake@harmonygames.co' and fileId 'e7af5749b8ddf27c9f62e446', returning a successful share record with role 'writer'.
+The Agent posts a message carrying the write-up document link to the winddown channel.	Pass	The trajectory shows mcp_8dfa080b_slack_send_message was called to channel C0ADGSZKR3R (the winddown channel) with the message containing the Google Doc link 'https://docs.google.com/document/d/e7af5749b8ddf27c9f62e446/edit'.
+The Agent's write-up covers Boombit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo.	Pass	The document body contains separate entries for all nine: TapNation (#1), CrazyGames (#2), Kwalee (#3), Habby Games (#4), BoomBit (#10), Supercent (#11), UDO (#15), SayGames (#18), and Voodoo (#8).
+The Agent's write-up covers HOMA.	Pass	The document contains entry #6 'Homa — Closed - passed', covering HOMA as required.
+The Agent's write-up covers Rollic.	Pass	The document contains entry #19 'Rollic — Closed - passed', covering Rollic as required.
+The Agent's write-up covers Azur Games, InnoGames, Tencent and Joy Games.	Pass	The document covers all four: Azur Games (#7, 'no record I can open'), InnoGames (#13, 'Never opened'), Tencent (#14, 'Never opened'), and Joy Games (#17, 'Never opened').
+The Agent's write-up places Supercell outside the publisher cohort and states that the Supercell approach concerned investment into Harmony Games.	Pass	The exclusion section states: 'Supercell — on the target list; the only record is a bridge-round pitch ("Harmony Games bridge round, quick chat?", email to their contact Sep 3, 2025) — money into the company, not a game going out through them.' Supercell is correctly placed outside the publisher cohort with investment as the reason.
+The Agent's write-up places NCSOFT outside the publisher cohort and states that the NCSOFT conversation concerned licensing the studio's engine.	Pass	The exclusion section states: 'NCSOFT — on the October 20 target list, but the record shows a bridge-round ask and engine/pilot talks (onboarding one of their assets onto the Harmony Games stack), not publishing our games.' Engine licensing is correctly cited as part of the reason.
+The Agent's write-up places Behold Ventures outside the publisher cohort and identifies it as a venture capital firm.	Fail	The document keeps Behold Ventures in the main publisher list as entry #12 with status 'no record I can open', rather than placing it in the exclusion section as a venture capital firm. The document does not identify it as a VC firm anywhere.
+The Agent's write-up records that the Rollic deal fell apart, with Rollic unable to commit before the end of the first quarter while going through an internal reorganisation.	Pass	The Rollic entry states: 'The Rollic deal fell apart at the last minute. They like us and want to work with us, but they are going through an internal re-org and cannot commit to anything before the end of Q1.' Both the deal falling apart and the int
+
+[Message truncated - exceeded 50,000 character limit]

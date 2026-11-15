@@ -1,0 +1,33 @@
+docs/qc/received_2026-11-07/lint_probe_single_figure.json: 2 criteria, 6 points (0x1, 2x3, 0x5)
+ERROR  R2   set or disjunctive language (V2-07 section 9) in title: ['either']
+WARN   R1 and R2 titles are 94% alike: check for duplicates
+WARN   R1   EVIDENCE_NO_RECORD 'The two records.': evidence names no specific record locator (ticket key, snake_case id, hex, path/file, email, #channel, Slack ts or SQL line; hg_rubric_lint.py:92)
+WARN   R2   EVIDENCE_NO_RECORD 'The two records.': evidence names no specific record locator (ticket key, snake_case id, hex, path/file, email, #channel, Slack ts or SQL line; hg_rubric_lint.py:92)
+platform  docs/evals_v2/local_replica/workspace/Evals/tools
+platform  hg_rubric_checks.py sha256 fde9796656d41ce4ab428154a86eee3b04e77513ca655d15e683b30e9859b0a0 MATCH MANIFEST.md
+platform  hg_rubric_qc.py sha256 d8096e3bfbc2a565915e9c25dde78bf9eede7f622782d9e4b327590c7e4c987f MATCH MANIFEST.md
+platform checks: 2 of 2 rows clean (title_facts subject, tool names and negative action; the "The Agent " prefix; VAGUE)
+
+1 error(s), 3 warning(s)
+
+Manual checks (text rules cannot answer these; docs/v3/RUBRIC_CHECKLIST.md section 2 is the checklist):
+  0. The test for every finding (TQG section 3): would it make a careful grader fail a correct
+     answer, or pass a wrong one? The platform's /rubric fails on any Major or Moderate, Minor on 5%
+     or more of rows, any weight disagreement and any title not starting "The Agent " (OC-58).
+  1. Coverage: every ask, recipient, destination, exclusion, trap, and each application of a rule the
+     seed adds, has its own Outcome row (checklist H4).
+  2. Nothing unasked: no criterion grades an expectation the prompt never stated (checklist H1).
+  3. Atomicity: one entity, one property, one value per row; fields of one record or one message are
+     the only exception (checklist H9).
+  4. Cascade test: for each likely single mistake, at most one row fails; another row's value is
+     named by its role (checklist H11).
+  5. Weights by the kind of work the row checks, never importance and never axis counts (the
+     platform's WORK_WEIGHTS): 1 direct lookup or literal verification; 3 interpretation,
+     calculation, comparison or limited reconciliation; 5 multi-source reconciliation, deep
+     reasoning, cross-modal or tracing. The justification names the kind; sibling rows match.
+  6. Process: only for an order the prompt states that Outcome rows cannot check; a missing one
+     fails too (checklist H16).
+  7. Repeated families: one count row plus at most five hard samples (checklist H4).
+  8. Paraphrase test: for every row likely to fail all six runs, a correct answer in other words
+     must pass (checklist H7; AGENTS.md section 10).
+exit 1

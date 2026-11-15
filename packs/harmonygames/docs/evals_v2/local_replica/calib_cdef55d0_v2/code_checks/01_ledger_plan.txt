@@ -1,0 +1,5 @@
+{
+  "mode": "FULL",
+  "reason": "No saved row ledger in this workspace (first run, or a new workspace without the previous ledger).",
+  "rows": 28
+}

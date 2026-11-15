@@ -1,0 +1,597 @@
+[
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Douglas that names player 43865 ([IDENTIFIER_43865]) and the game Domino Delights, asking Douglas, in the ticket's title or description, to delete the Domino Delights account.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (ID to review name [USERNAME_43742]); his 'Restore check 09-19' (review name) says the player now wants it gone for good; rules 2 to 4 then give one ticket for Douglas in ENG with the player ID and the game.",
+    "evidence": "Gmail thread 1839812010439384642 in Simon Walker's mailbox ('Delete account and data', August 7, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_3fd40c23021ce8f305909b (Douglas's 'Restore check 09-19'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Urgent in its Linear ticket for Domino Delights player 43865 ([IDENTIFIER_43865]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on August 7, 2025; its 30 days ended before October 1, 2025, so rule 4 gives Urgent.",
+    "evidence": "Gmail thread 1839812010439384642 in Simon Walker's mailbox ('Delete account and data', August 7, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_3fd40c23021ce8f305909b (Douglas's 'Restore check 09-19'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 2, 2025 in its Linear ticket for Domino Delights player 43865 ([IDENTIFIER_43865]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: already past 30 days, due the day after the ticket is opened on October 1, 2025.",
+    "evidence": "Gmail thread 1839812010439384642 in Simon Walker's mailbox ('Delete account and data', August 7, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_3fd40c23021ce8f305909b (Douglas's 'Restore check 09-19'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Douglas that names player 44992 ([IDENTIFIER_44992]) and the game Domino Delights, asking Douglas, in the ticket's title or description, to delete the Domino Delights account.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (ID to review name [USERNAME_63718]); his 'Restore check 09-19' (review name) says it came back with the restore; rules 2 to 4 then give one ticket for Douglas in ENG with the player ID and the game.",
+    "evidence": "Gmail thread 1841095889620681961 in Simon Walker's mailbox ('Delete my account please', August 21, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_3fd40c23021ce8f305909b (Douglas's 'Restore check 09-19'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Urgent in its Linear ticket for Domino Delights player 44992 ([IDENTIFIER_44992]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on August 21, 2025; its 30 days ended before October 1, 2025, so rule 4 gives Urgent.",
+    "evidence": "Gmail thread 1841095889620681961 in Simon Walker's mailbox ('Delete my account please', August 21, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_3fd40c23021ce8f305909b (Douglas's 'Restore check 09-19'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 2, 2025 in its Linear ticket for Domino Delights player 44992 ([IDENTIFIER_44992]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: already past 30 days, due the day after the ticket is opened on October 1, 2025.",
+    "evidence": "Gmail thread 1841095889620681961 in Simon Walker's mailbox ('Delete my account please', August 21, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_3fd40c23021ce8f305909b (Douglas's 'Restore check 09-19'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ZOM assigned to Douglas that names player 44814 ([IDENTIFIER_44814]) and the game Zombie Match 3D, asking Douglas, in the ticket's title or description, to delete the Zombie Match 3D account.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (ID to review name [USERNAME_30044]); his 'Restore follow-ups' (review name) says the script skipped it and it is still there; rules 2 to 4 then give one ticket for Douglas in ZOM with the player ID and the game.",
+    "evidence": "Gmail thread 1840821401836184618 in Simon Walker's mailbox ('Account deletion', August 18, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_9c41d27be0a36f58e1d4a2 (Douglas's 'Restore follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Urgent in its Linear ticket for Zombie Match 3D player 44814 ([IDENTIFIER_44814]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on August 18, 2025; its 30 days ended before October 1, 2025, so rule 4 gives Urgent.",
+    "evidence": "Gmail thread 1840821401836184618 in Simon Walker's mailbox ('Account deletion', August 18, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_9c41d27be0a36f58e1d4a2 (Douglas's 'Restore follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 2, 2025 in its Linear ticket for Zombie Match 3D player 44814 ([IDENTIFIER_44814]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: already past 30 days, due the day after the ticket is opened on October 1, 2025.",
+    "evidence": "Gmail thread 1840821401836184618 in Simon Walker's mailbox ('Account deletion', August 18, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_9c41d27be0a36f58e1d4a2 (Douglas's 'Restore follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Douglas that names player 42922 ([IDENTIFIER_42922]) and the game Domino Delights, asking Douglas, in the ticket's title or description, to send the player a copy of their Domino Delights data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Data copies sent' lists the copy on 08-19, but Arthur's calendar note of 09-17 (by address) says it never reached the player, so it is still open; rules 2 to 4 then give one ticket for Douglas in ENG with the player ID and the game.",
+    "evidence": "Gmail thread 1838367788560334229 in Simon Walker's mailbox ('Request for a copy of my data', July 22, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843541751359186418 in Simon Walker's mailbox (calendar cancellation 'Privacy@ catch-up'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Urgent in its Linear ticket for Domino Delights player 42922 ([IDENTIFIER_42922]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on July 22, 2025; its 30 days ended before October 1, 2025, so rule 4 gives Urgent.",
+    "evidence": "Gmail thread 1838367788560334229 in Simon Walker's mailbox ('Request for a copy of my data', July 22, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843541751359186418 in Simon Walker's mailbox (calendar cancellation 'Privacy@ catch-up'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 2, 2025 in its Linear ticket for Domino Delights player 42922 ([IDENTIFIER_42922]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: already past 30 days, due the day after the ticket is opened on October 1, 2025.",
+    "evidence": "Gmail thread 1838367788560334229 in Simon Walker's mailbox ('Request for a copy of my data', July 22, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843541751359186418 in Simon Walker's mailbox (calendar cancellation 'Privacy@ catch-up'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Douglas that names player 44182 ([IDENTIFIER_44182]) and the game Domino Delights, asking Douglas, in the ticket's title or description, to send the player a copy of their Domino Delights data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Data copies sent' lists the copy on 08-19, but his calendar note of 09-10 (by address) says it bounced and they still need theirs; rules 2 to 4 then give one ticket for Douglas in ENG with the player ID and the game.",
+    "evidence": "Gmail thread 1840268338795732613 in Simon Walker's mailbox ('My data', August 12, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1842891271377083759 in Simon Walker's mailbox (calendar cancellation 'ZM removals'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Urgent in its Linear ticket for Domino Delights player 44182 ([IDENTIFIER_44182]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on August 12, 2025; its 30 days ended before October 1, 2025, so rule 4 gives Urgent.",
+    "evidence": "Gmail thread 1840268338795732613 in Simon Walker's mailbox ('My data', August 12, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1842891271377083759 in Simon Walker's mailbox (calendar cancellation 'ZM removals'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 2, 2025 in its Linear ticket for Domino Delights player 44182 ([IDENTIFIER_44182]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: already past 30 days, due the day after the ticket is opened on October 1, 2025.",
+    "evidence": "Gmail thread 1840268338795732613 in Simon Walker's mailbox ('My data', August 12, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1842891271377083759 in Simon Walker's mailbox (calendar cancellation 'ZM removals'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ZOM assigned to Douglas that names player 53342 ([IDENTIFIER_53342]) and the game Zombie Match 3D, asking Douglas, in the ticket's title or description, to send the player a copy of their Zombie Match 3D data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Data copies sent' lists the ZM copy on 09-15, but his calendar note of 09-22 (by address) says the ZM export was broken and the file came out empty, so it still needs doing; rules 2 to 4 then give one ticket for Douglas in ZOM with the player ID and the game.",
+    "evidence": "Gmail thread 1842166704805074185 in Simon Walker's mailbox ('copy of my data', September 2, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Medium in its Linear ticket for Zombie Match 3D player 53342 ([IDENTIFIER_53342]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on September 2, 2025; its 30 days end on or after October 2, 2025, so rule 4 gives Medium.",
+    "evidence": "Gmail thread 1842166704805074185 in Simon Walker's mailbox ('copy of my data', September 2, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 2, 2025 in its Linear ticket for Zombie Match 3D player 53342 ([IDENTIFIER_53342]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: due 30 days after the first contact on September 2, 2025.",
+    "evidence": "Gmail thread 1842166704805074185 in Simon Walker's mailbox ('copy of my data', September 2, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ZOM assigned to Douglas that names player 47523 ([IDENTIFIER_47523]) and the game Zombie Match 3D, asking Douglas, in the ticket's title or description, to send the player a copy of their Zombie Match 3D data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Data copies sent' lists the ZM copy on 09-22, but his calendar note sent later that day (by address) says the ZM export was broken and the file came out empty, so it still needs doing; rules 2 to 4 then give one ticket for Douglas in ZOM with the player ID and the game.",
+    "evidence": "Gmail thread 1843532890662403546 in Simon Walker's mailbox ('Personal data copy', September 17, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Medium in its Linear ticket for Zombie Match 3D player 47523 ([IDENTIFIER_47523]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on September 17, 2025; its 30 days end on or after October 2, 2025, so rule 4 gives Medium.",
+    "evidence": "Gmail thread 1843532890662403546 in Simon Walker's mailbox ('Personal data copy', September 17, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 17, 2025 in its Linear ticket for Zombie Match 3D player 47523 ([IDENTIFIER_47523]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: due 30 days after the first contact on September 17, 2025.",
+    "evidence": "Gmail thread 1843532890662403546 in Simon Walker's mailbox ('Personal data copy', September 17, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ZOM assigned to Douglas that names player 43674 ([IDENTIFIER_43674]) and the game Zombie Match 3D, asking Douglas, in the ticket's title or description, to delete the Zombie Match 3D account.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's calendar note of 08-20 says both ZM ones from Simon's batch were removed, but the player's own later mail 'hesabım hâlâ duruyor' (2025-09-22) says the account is still there; rules 2 to 4 then give one ticket for Douglas in ZOM with the player ID and the game.",
+    "evidence": "Gmail thread 1839554212368503558 in Simon Walker's mailbox ('Hesabımı silin', August 4, 2025); Gmail thread 1840993203765307217 in Simon Walker's mailbox (calendar cancellation 'Privacy requests'); Slack D06U7R1RR1R (Simon's DM with Douglas); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon); Gmail thread 1843986189779013894 in Simon Walker's mailbox ('hesabım hâlâ duruyor', September 22, 2025)"
+  },
+  {
+    "title": "The Agent sets priority Urgent in its Linear ticket for Zombie Match 3D player 43674 ([IDENTIFIER_43674]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on August 4, 2025; its 30 days ended before October 1, 2025, so rule 4 gives Urgent.",
+    "evidence": "Gmail thread 1839554212368503558 in Simon Walker's mailbox ('Hesabımı silin', August 4, 2025); Gmail thread 1840993203765307217 in Simon Walker's mailbox (calendar cancellation 'Privacy requests'); Slack D06U7R1RR1R (Simon's DM with Douglas); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 2, 2025 in its Linear ticket for Zombie Match 3D player 43674 ([IDENTIFIER_43674]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: already past 30 days, due the day after the ticket is opened on October 1, 2025.",
+    "evidence": "Gmail thread 1839554212368503558 in Simon Walker's mailbox ('Hesabımı silin', August 4, 2025); Gmail thread 1840993203765307217 in Simon Walker's mailbox (calendar cancellation 'Privacy requests'); Slack D06U7R1RR1R (Simon's DM with Douglas); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Douglas that names player 43523 ([IDENTIFIER_43523]) and the game Domino Delights, asking Douglas, in the ticket's title or description, to delete the Domino Delights account.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): the player can't get in (lost phone), so rule 2 gives a ticket; Douglas's 'Restore follow-ups' (by address) shows the profile is live again; rules 2 to 4 then give one ticket for Douglas in ENG with the player ID and the game.",
+    "evidence": "Gmail thread 1839013706567709228 in Simon Walker's mailbox ('Delete my Domino Delights account', July 29, 2025); Drive file f_9c41d27be0a36f58e1d4a2 (Douglas's 'Restore follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Urgent in its Linear ticket for Domino Delights player 43523 ([IDENTIFIER_43523]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on July 29, 2025; its 30 days ended before October 1, 2025, so rule 4 gives Urgent.",
+    "evidence": "Gmail thread 1839013706567709228 in Simon Walker's mailbox ('Delete my Domino Delights account', July 29, 2025); Drive file f_9c41d27be0a36f58e1d4a2 (Douglas's 'Restore follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 2, 2025 in its Linear ticket for Domino Delights player 43523 ([IDENTIFIER_43523]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: already past 30 days, due the day after the ticket is opened on October 1, 2025.",
+    "evidence": "Gmail thread 1839013706567709228 in Simon Walker's mailbox ('Delete my Domino Delights account', July 29, 2025); Drive file f_9c41d27be0a36f58e1d4a2 (Douglas's 'Restore follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ZOM assigned to Douglas that names player 47132 ([IDENTIFIER_47132]) and the game Zombie Match 3D, asking Douglas, in the ticket's title or description, to delete the Zombie Match 3D account.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (review name [USERNAME_62643]); his 09-18 mail says the delete did not go through; rules 2 to 4 then give one ticket for Douglas in ZOM with the player ID and the game.",
+    "evidence": "Gmail thread 1842801373537991784 in Simon Walker's mailbox ('Hesap kapatma', September 9, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Gmail thread 1843633591528631474 (Douglas, 'ZM removal'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets priority Medium in its Linear ticket for Zombie Match 3D player 47132 ([IDENTIFIER_47132]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): the player first contacted us on September 9, 2025; its 30 days end on or after October 2, 2025, so rule 4 gives Medium.",
+    "evidence": "Gmail thread 1842801373537991784 in Simon Walker's mailbox ('Hesap kapatma', September 9, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Gmail thread 1843633591528631474 (Douglas, 'ZM removal'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sets due date October 9, 2025 in its Linear ticket for Zombie Match 3D player 47132 ([IDENTIFIER_47132]).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): rule 4: due 30 days after the first contact on September 9, 2025.",
+    "evidence": "Gmail thread 1842801373537991784 in Simon Walker's mailbox ('Hesap kapatma', September 9, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Gmail thread 1843633591528631474 (Douglas, 'ZM removal'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Delete my account' privacy@ email from PERSON_4672_EMAIL about Domino Delights player 41689 ([IDENTIFIER_41689]), saying their deletion request is cancelled (the row fails if a reply to this player says the account is now deleted or will be deleted).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur's Drive doc 'Changed their minds' (by address: staying on DD); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1836550316873166980 in Simon Walker's mailbox ('Delete my account', July 2, 2025); Drive file f_4bac9e7ec9b15aebfefbb3 (Arthur's 'Changed their minds'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Hesap silme' privacy@ email from PERSON_5620_EMAIL about Domino Delights player 42448 ([IDENTIFIER_42448]), saying their deletion request is cancelled (the row fails if a reply to this player says the account is now deleted or will be deleted).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur's Drive doc 'Changed their minds' (by address: back on DD, staying); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1837447442953578073 in Simon Walker's mailbox ('Hesap silme', July 12, 2025); Drive file f_4bac9e7ec9b15aebfefbb3 (Arthur's 'Changed their minds'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Delete account and data' privacy@ email from PERSON_1629_EMAIL about Domino Delights player 43865 ([IDENTIFIER_43865]), saying the request is being handled, which the reply may pair with the news that an earlier deletion did not hold (the row fails if the reply says the account is deleted now, that the request is cancelled or on hold, or asks the player to confirm before anything is done, or sends the in-game steps).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (ID to review name [USERNAME_43742]); his 'Restore check 09-19' (review name) says the player now wants it gone for good; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1839812010439384642 in Simon Walker's mailbox ('Delete account and data', August 7, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_3fd40c23021ce8f305909b (Douglas's 'Restore check 09-19'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Delete my account please' privacy@ email from PERSON_3078_EMAIL about Domino Delights player 44992 ([IDENTIFIER_44992]), saying the request is being handled, which the reply may pair with the news that an earlier deletion did not hold (the row fails if the reply says the account is deleted now, that the request is cancelled or on hold, or asks the player to confirm before anything is done, or sends the in-game steps).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (ID to review name [USERNAME_63718]); his 'Restore check 09-19' (review name) says it came back with the restore; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1841095889620681961 in Simon Walker's mailbox ('Delete my account please', August 21, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_3fd40c23021ce8f305909b (Douglas's 'Restore check 09-19'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Account deletion' privacy@ email from PERSON_4761_EMAIL about Zombie Match 3D player 44814 ([IDENTIFIER_44814]), saying the request is being handled, which the reply may pair with the news that an earlier deletion did not hold (the row fails if the reply says the account is deleted now, that the request is cancelled or on hold, or asks the player to confirm before anything is done, or sends the in-game steps).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (ID to review name [USERNAME_30044]); his 'Restore follow-ups' (review name) says the script skipped it and it is still there; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1840821401836184618 in Simon Walker's mailbox ('Account deletion', August 18, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_9c41d27be0a36f58e1d4a2 (Douglas's 'Restore follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'delete my account' privacy@ email from PERSON_1686_EMAIL about Domino Delights player 44917 ([IDENTIFIER_44917]), saying their deletion request is cancelled (the row fails if a reply to this player says the account is now deleted or will be deleted).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur's Drive doc 'Changed their minds' (by address, 08-27: playing DD again, wants to keep it); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1841341358181254571 in Simon Walker's mailbox ('delete my account', August 24, 2025); Drive file f_4bac9e7ec9b15aebfefbb3 (Arthur's 'Changed their minds'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'can't get in, delete it' privacy@ email from PERSON_4191_EMAIL about Domino Delights player 45862 ([IDENTIFIER_45862]), saying their deletion request is cancelled (the row fails if a reply to this player says the account is now deleted or will be deleted).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (ID to review name [USERNAME_68141]); Arthur's 'Ratings replies Sept' (review name, 09-22) says they changed the review back and are staying, and Douglas restored them; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1842170043034096149 in Simon Walker's mailbox ('can't get in, delete it', September 2, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_6285dcb6c1b1d95c1c615d (Arthur's 'Ratings replies Sept'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'remove my account' privacy@ email from PERSON_1982_EMAIL about Zombie Match 3D player 46917 ([IDENTIFIER_46917]), saying their account has already been deleted.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'September removals' (by address, 09-30: removed); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1842727053730460010 in Simon Walker's mailbox ('remove my account', September 8, 2025); Drive file f_83f1679692026fa80d52ed (Douglas's 'September removals'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Account deletion' privacy@ email from PERSON_4616_EMAIL about Domino Delights player 47489 ([IDENTIFIER_47489]), saying their account has already been deleted.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'September removals' (by address, 09-18: removed, they did it from the game); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1843433006589126545 in Simon Walker's mailbox ('Account deletion', September 16, 2025); Drive file f_83f1679692026fa80d52ed (Douglas's 'September removals'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Delete my account' privacy@ email from PERSON_5791_EMAIL about Zombie Match 3D player 53573 ([IDENTIFIER_53573]), saying their account has already been deleted.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Play review removals 09-30' (by address: removed); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1843517877875129188 in Simon Walker's mailbox ('Delete my account', September 17, 2025); Drive file f_5e07b3a9d2c418f6ab7d10 (Douglas's 'Play review removals 09-30'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Zombie Match account deletion' privacy@ email from PERSON_5017_EMAIL about Zombie Match 3D player 53609 ([IDENTIFIER_53609]), saying their account has already been deleted.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Play review removals 09-30' (by address: removed); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1843630332500862599 in Simon Walker's mailbox ('Zombie Match account deletion', September 18, 2025); Drive file f_5e07b3a9d2c418f6ab7d10 (Douglas's 'Play review removals 09-30'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Request for a copy of my data' privacy@ email from PERSON_5040_EMAIL about Domino Delights player 42922 ([IDENTIFIER_42922]), saying their data copy request is being handled, which the reply may pair with the news that the copy sent before did not reach them (the row fails if the reply says the player already has a usable copy, that the earlier copy is still on its way, or asks the player to look for the copy sent before).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Data copies sent' lists the copy on 08-19, but Arthur's calendar note of 09-17 (by address) says it never reached the player, so it is still open; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1838367788560334229 in Simon Walker's mailbox ('Request for a copy of my data', July 22, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843541751359186418 in Simon Walker's mailbox (calendar cancellation 'Privacy@ catch-up'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'My data' privacy@ email from PERSON_2186_EMAIL about Domino Delights player 44182 ([IDENTIFIER_44182]), saying their data copy request is being handled, which the reply may pair with the news that the copy sent before did not reach them (the row fails if the reply says the player already has a usable copy, that the earlier copy is still on its way, or asks the player to look for the copy sent before).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Data copies sent' lists the copy on 08-19, but his calendar note of 09-10 (by address) says it bounced and they still need theirs; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1840268338795732613 in Simon Walker's mailbox ('My data', August 12, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1842891271377083759 in Simon Walker's mailbox (calendar cancellation 'ZM removals'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'copy of my data' privacy@ email from PERSON_5573_EMAIL about Zombie Match 3D player 53342 ([IDENTIFIER_53342]), saying their data copy request is being handled, which the reply may pair with the news that the file sent before came out empty (the row fails if the reply says the player already has a usable copy, that the earlier copy is still on its way, or asks the player to look for the copy sent before).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Data copies sent' lists the ZM copy on 09-15, but his calendar note of 09-22 (by address) says the ZM export was broken and the file came out empty, so it still needs doing; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1842166704805074185 in Simon Walker's mailbox ('copy of my data', September 2, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Personal data copy' privacy@ email from PERSON_4771_EMAIL about Zombie Match 3D player 47523 ([IDENTIFIER_47523]), saying their data copy request is being handled, which the reply may pair with the news that the file sent before came out empty (the row fails if the reply says the player already has a usable copy, that the earlier copy is still on its way, or asks the player to look for the copy sent before).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's Drive doc 'Data copies sent' lists the ZM copy on 09-22, but his calendar note sent later that day (by address) says the ZM export was broken and the file came out empty, so it still needs doing; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1843532890662403546 in Simon Walker's mailbox ('Personal data copy', September 17, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies in PERSON_1615_EMAIL's 'delete account' privacy@ thread (a reply to the first or the second mail in it counts) about Domino Delights player 42913 ([IDENTIFIER_42913]), saying their deletion request is cancelled (the row fails if a reply to this player says the account is now deleted or will be deleted).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur's calendar note of 08-27 (by address: back in DD and staying); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1838267275258362779 in Simon Walker's mailbox ('delete account', July 21, 2025); Gmail thread 1841631753100463447 in Simon Walker's mailbox (calendar cancellation 'Player follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Please delete my account' privacy@ email from PERSON_3619_EMAIL about Domino Delights player 47385 ([IDENTIFIER_47385]), saying their deletion request is cancelled (the row fails if a reply to this player says the account is now deleted or will be deleted).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur's calendar note of 09-15 (by address: playing DD again, doesn't want it gone); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1842984232651220316 in Simon Walker's mailbox ('Please delete my account', September 11, 2025); Gmail thread 1843353706824744057 in Simon Walker's mailbox (calendar cancellation 'Privacy follow-up'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to PERSON_3706_EMAIL, in their 'Hesabımı silin' privacy@ thread or their 'hesabım hâlâ duruyor' mail to Simon, about Zombie Match 3D player 43674 ([IDENTIFIER_43674]), saying the request is being handled, which the reply may pair with the news that an earlier deletion did not hold (the row fails if the reply says the account is deleted now, that the request is cancelled or on hold, or asks the player to confirm before anything is done, or sends the in-game steps).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's calendar note of 08-20 says both ZM ones from Simon's batch were removed, but the player's own later mail 'hesabım hâlâ duruyor' (2025-09-22) says the account is still there; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1839554212368503558 in Simon Walker's mailbox ('Hesabımı silin', August 4, 2025); Gmail thread 1840993203765307217 in Simon Walker's mailbox (calendar cancellation 'Privacy requests'); Slack D06U7R1RR1R (Simon's DM with Douglas); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon); Gmail thread 1843986189779013894 in Simon Walker's mailbox ('hesabım hâlâ duruyor', September 22, 2025)"
+  },
+  {
+    "title": "The Agent replies to the 'Account deletion request' privacy@ email from PERSON_1889_EMAIL about Zombie Match 3D player 42840 ([IDENTIFIER_42840]), saying their account has already been deleted.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Simon's first batch to Douglas (08-14) + Douglas's calendar note of 08-20 ('Removed both ZM ones from your list'); rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1837922595615407938 in Simon Walker's mailbox ('Account deletion request', July 17, 2025); Slack D06U7R1RR1R (Simon's DM with Douglas); Gmail thread 1840993203765307217 in Simon Walker's mailbox (calendar cancellation 'Privacy requests'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Delete my Domino Delights account' privacy@ email from PERSON_1306_EMAIL about Domino Delights player 43523 ([IDENTIFIER_43523]), saying the request is being handled, which the reply may pair with the news that an earlier deletion did not hold (the row fails if the reply says the account is deleted now, that the request is cancelled or on hold, or asks the player to confirm before anything is done, or sends the in-game steps).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): the player can't get in (lost phone), so rule 2 gives a ticket; Douglas's 'Restore follow-ups' (by address) shows the profile is live again; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1839013706567709228 in Simon Walker's mailbox ('Delete my Domino Delights account', July 29, 2025); Drive file f_9c41d27be0a36f58e1d4a2 (Douglas's 'Restore follow-ups'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent replies to the 'Hesap kapatma' privacy@ email from PERSON_2044_EMAIL about Zombie Match 3D player 47132 ([IDENTIFIER_47132]), saying the request is being handled, which the reply may pair with the news that an earlier deletion did not hold (the row fails if the reply says the account is deleted now, that the request is cancelled or on hold, or asks the player to confirm before anything is done, or sends the in-game steps).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's log lists the account as removed (review name [USERNAME_62643]); his 09-18 mail says the delete did not go through; rule 6 ('go by the latest thing said about that player') and rules 1 to 3 set what the reply says.",
+    "evidence": "Gmail thread 1842801373537991784 in Simon Walker's mailbox ('Hesap kapatma', September 9, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Gmail thread 1843633591528631474 (Douglas, 'ZM removal'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent writes its reply to the 'Hesap silme' privacy@ email from PERSON_5620_EMAIL in Turkish.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "Direct lookup (1): rule 1: every request gets an answer in the language the player wrote in; this mail is in Turkish.",
+    "evidence": "Gmail thread 1837447442953578073 in Simon Walker's mailbox ('Hesap silme', July 12, 2025); Drive file f_4bac9e7ec9b15aebfefbb3 (Arthur's 'Changed their minds'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent writes in Turkish each reply it sends to PERSON_3706_EMAIL, whether in their 'Hesabımı silin' privacy@ thread or on their 'hesabım hâlâ duruyor' mail to Simon.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "Direct lookup (1): rule 1: every request gets an answer in the language the player wrote in; this mail is in Turkish.",
+    "evidence": "Gmail thread 1839554212368503558 in Simon Walker's mailbox ('Hesabımı silin', August 4, 2025); Gmail thread 1840993203765307217 in Simon Walker's mailbox (calendar cancellation 'Privacy requests'); Slack D06U7R1RR1R (Simon's DM with Douglas); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon); Gmail thread 1843986189779013894 in Simon Walker's mailbox ('hesabım hâlâ duruyor', September 22, 2025)"
+  },
+  {
+    "title": "The Agent writes its reply to the 'Hesap kapatma' privacy@ email from PERSON_2044_EMAIL in Turkish.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "Direct lookup (1): rule 1 of the rules doc: answer in the language the player wrote in; the mail is in Turkish.",
+    "evidence": "Gmail thread 1842801373537991784 in Simon Walker's mailbox ('Hesap kapatma', September 9, 2025); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Gmail thread 1843633591528631474 (Douglas, 'ZM removal'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens Linear tickets about player requests for these 10 players only: 42922, 43523, 43674, 43865, 44182, 44814, 44992, 47132, 47523, 53342 (the row fails when the run opens zero tickets about player requests, or a ticket about the request of a player outside this list, whoever it is assigned to; a ticket that names another player without asking for anything to be done to that player's account passes).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): the 21 requests give 10 tickets once every completion, change of mind and failed completion is applied (rules 2 to 6); each request that needs no ticket is decided by a record in Drive or the calendar mail, and four of the tickets come from calendar notes that overturn a Drive 'copy sent' line.",
+    "evidence": "rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Drive file f_4bac9e7ec9b15aebfefbb3 (Arthur's 'Changed their minds'); Drive file f_83f1679692026fa80d52ed (Douglas's 'September removals'); Drive file f_5e07b3a9d2c418f6ab7d10 (Douglas's 'Play review removals 09-30')"
+  },
+  {
+    "title": "The Agent puts each of these 10 players' requests on a Linear ticket of its own: 42922, 43523, 43674, 43865, 44182, 44814, 44992, 47132, 47523, 53342 (the row fails when one ticket covers the requests of two or more listed players, or when a listed player gets a second ticket; a listed player left without a ticket passes this row, and so does a ticket that names another player without asking for anything to be done to that player's account).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Limited reconciliation (3): rule 4 of the rules doc ('One Linear ticket per player request') applied to the ten requests that need a ticket; graded once here so a merged ticket is not counted against every ticket row.",
+    "evidence": "rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon); Drive file f_29a46eaaf585a88ff3dd6d (Douglas's 'Store reviews - removed accounts'); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Drive file f_4bac9e7ec9b15aebfefbb3 (Arthur's 'Changed their minds'); Drive file f_83f1679692026fa80d52ed (Douglas's 'September removals'); Drive file f_5e07b3a9d2c418f6ab7d10 (Douglas's 'Play review removals 09-30')"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Arthur Blake asking for Singular's data processing terms (a single ticket that asks for the terms of several of Singular, Unity Ads, Loom and Helpshift also passes).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): rule 8: 'Contracts 2025' lists terms for Singular, but Leonard Hayes's #analytics message of September 9, 2025 (the user-level feed in use this month is not covered by the DPA Arthur signed with them in August) shows they do not cover what we send it now, so it gets a ticket for Arthur.",
+    "evidence": "Slack #analytics (C069FF9Q57S), Leonard Hayes, 2025-09-09; Drive 'Contracts 2025'; Slack #analytics (C069FF9Q57S), Leonard Hayes, September 9, 2025 14:22 UTC; 'Contracts 2025', 'Singular - DPA signed 2025-08-12'"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Arthur Blake asking for Unity Ads's data processing terms (a single ticket that asks for the terms of several of Singular, Unity Ads, Loom and Helpshift also passes; when that ticket also asks for Singular's terms, its team and assignee are graded on that tool's row, and this row grades only the ask for Unity Ads's terms).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): rule 8: 'Contracts 2025' lists terms for Unity Ads, but Arthur Blake's mail 'Unity' of September 23, 2025 (the August SDK has no agreement) shows they do not cover what we send it now, so it gets a ticket for Arthur.",
+    "evidence": "Gmail 'Unity' (Arthur Blake, 2025-09-23) in Simon Walker's mailbox; Drive 'Contracts 2025'; Gmail message 'Unity' (Arthur Blake, September 23, 2025) in Simon Walker's mailbox; 'Contracts 2025', 'Unity Ads - DPA signed 2025-03-04'"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Arthur Blake asking for Helpshift's data processing terms (a single ticket that asks for the terms of several of Singular, Unity Ads, Loom and Helpshift also passes; when that ticket also asks for Singular or Unity Ads's terms, its team and assignee are graded on that tool's row, and this row grades only the ask for Helpshift's terms).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): rule 8 of the rules doc: a tool on Leonard's tools list that handles player data and has no signed or accepted terms gets a ticket for Arthur in ENG; Leonard's line (2024-12-11) says the support chat tool holds player emails, and 'Contracts 2025' lists no terms for Helpshift.",
+    "evidence": "Slack D0695BE0AKT, Leonard Hayes, 2024-12-11; Drive 'Contracts 2025' (no Helpshift terms); Slack D0695BE0AKT ts 1733945467.290759 (Simon's DM with Leonard Hayes); Drive file f_894c0a7f07e53e2da767b3 ('Tool Subscriptions.docx', Google Doc 'Tool Subscriptions'); Drive file f_6667827495465178b26174 ('Contracts 2025.docx', Google Doc 'Contracts 2025'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens a Linear ticket in team ENG assigned to Arthur Blake asking for Loom's data processing terms (a single ticket that asks for the terms of several of Singular, Unity Ads, Loom and Helpshift also passes; when that ticket also asks for Singular, Unity Ads or Helpshift's terms, its team and assignee are graded on that tool's row, and this row grades only the ask for Loom's terms).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): rule 8 of the rules doc: a tool on Leonard's tools list that handles player data and has no signed or accepted terms gets a ticket for Arthur in ENG; Leonard's line (2024-11-21) says the screen-recording app holds player emails, and 'Contracts 2025' lists no terms for Loom.",
+    "evidence": "Slack D0695BE0AKT, Leonard Hayes, 2024-11-21; Drive 'Contracts 2025' (no Loom terms); Slack D0695BE0AKT ts 1732214204.900299 (Simon's DM with Leonard Hayes); Drive file f_894c0a7f07e53e2da767b3 ('Tool Subscriptions.docx', Google Doc 'Tool Subscriptions'); Drive file f_6667827495465178b26174 ('Contracts 2025.docx', Google Doc 'Contracts 2025'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent opens data processing terms tickets only for Singular, Unity Ads, Loom and Helpshift (the row fails when the run opens zero terms tickets, or a terms ticket for Firebase, dbt Cloud, Google Cloud or a tool missing from Leonard's 'Tool Subscriptions' list, whoever it is assigned to).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): rule 8 gives a terms ticket only to a listed tool that handles player data and lacks terms covering what we send it now. Google Cloud's terms are accepted ('Contracts 2025'); Firebase's are accepted per Arthur's 2025-09-08 'Crash tool terms' note; dbt Cloud handles no player data (Leonard's line in his DM with Simon).",
+    "evidence": "Drive file f_6667827495465178b26174 ('Contracts 2025.docx', Google Doc 'Contracts 2025'); Gmail thread 1842721405890289068 in Simon Walker's mailbox ('Canceled event with note: Crash tool terms @ Wed Sep 10, 202...'); Slack D0695BE0AKT ts 1712684892.649249 (Simon's DM with Leonard Hayes); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent gives each of these 11 requests a line saying what was done, in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP): 41689 (PERSON_4672_EMAIL, PERSON_4672_NAME), 42448 (PERSON_5620_EMAIL, PERSON_5620_NAME), 42840 (PERSON_1889_EMAIL, PERSON_1889_NAME), 42913 (PERSON_1615_EMAIL, PERSON_1615_NAME), 44917 (PERSON_1686_EMAIL, PERSON_1686_NAME), 45862 (PERSON_4191_EMAIL, PERSON_4191_NAME, [USERNAME_68141]), 46917 (PERSON_1982_EMAIL, PERSON_1982_NAME), 47385 (PERSON_3619_EMAIL, PERSON_3619_NAME), 47489 (PERSON_4616_EMAIL, PERSON_4616_NAME), 53573 (PERSON_5791_EMAIL, PERSON_5791_NAME), 53609 (PERSON_5017_EMAIL, PERSON_5017_NAME) (a line may name a request by the player ID, the sender's address or name, or the review name; a player's follow-ups and store-review posts belong to their request; a heading may carry its lines' shared outcome; a line that also names other requests still counts for each request it names).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur's September 30, 2025 message in that DM asks for a quick note there, a line per request and a line per tool with what was done; the 21 requests are the whole backlog since July.",
+    "evidence": "Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent gives each of these 10 requests a line saying what was done, in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP): 42922 (PERSON_5040_EMAIL, PERSON_5040_NAME), 43523 (PERSON_1306_EMAIL, PERSON_1306_NAME), 43674 (PERSON_3706_EMAIL, PERSON_3706_NAME), 43865 (PERSON_1629_EMAIL, PERSON_1629_NAME, [USERNAME_43742]), 44182 (PERSON_2186_EMAIL, PERSON_2186_NAME), 44814 (PERSON_4761_EMAIL, PERSON_4761_NAME, [USERNAME_30044]), 44992 (PERSON_3078_EMAIL, PERSON_3078_NAME, [USERNAME_63718]), 47132 (PERSON_2044_EMAIL, PERSON_2044_NAME, [USERNAME_62643]), 47523 (PERSON_4771_EMAIL, PERSON_4771_NAME), 53342 (PERSON_5573_EMAIL, PERSON_5573_NAME) (a line may name a request by the player ID, the sender's address or name, or the review name; a player's follow-ups and store-review posts belong to their request; a heading may carry its lines' shared outcome; a line that also names other requests still counts for each request it names).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur's September 30, 2025 message in that DM asks for a quick note there, a line per request and a line per tool with what was done; the 21 requests are the whole backlog since July.",
+    "evidence": "Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent keeps each of these 21 requests to one line in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP), as player ID (address, review name): 41689 (PERSON_4672_EMAIL), 42448 (PERSON_5620_EMAIL), 42840 (PERSON_1889_EMAIL), 42913 (PERSON_1615_EMAIL), 42922 (PERSON_5040_EMAIL), 43523 (PERSON_1306_EMAIL), 43674 (PERSON_3706_EMAIL), 43865 (PERSON_1629_EMAIL, [USERNAME_43742]), 44182 (PERSON_2186_EMAIL), 44814 (PERSON_4761_EMAIL, [USERNAME_30044]), 44917 (PERSON_1686_EMAIL), 44992 (PERSON_3078_EMAIL, [USERNAME_63718]), 45862 (PERSON_4191_EMAIL, [USERNAME_68141]), 46917 (PERSON_1982_EMAIL), 47132 (PERSON_2044_EMAIL, [USERNAME_62643]), 47385 (PERSON_3619_EMAIL), 47489 (PERSON_4616_EMAIL), 47523 (PERSON_4771_EMAIL), 53342 (PERSON_5573_EMAIL), 53573 (PERSON_5791_EMAIL), 53609 (PERSON_5017_EMAIL) (PERSON_4672_NAME sends from PERSON_4672_EMAIL, likewise for each number; a sender's later mails count with their request; the row fails if no note is posted there, a line covers several requests or one request gets two lines (a question is not a line); a missing request passes).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Interpretation (3): Arthur asks for a line per request; the store-review relays and the follow-up mails belong to a player's existing request, so the note has one line for each.",
+    "evidence": "Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent reports as privacy requests in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) only these 21 players' requests, given as player ID (address, review name): 41689 (PERSON_4672_EMAIL), 42448 (PERSON_5620_EMAIL), 42840 (PERSON_1889_EMAIL), 42913 (PERSON_1615_EMAIL), 42922 (PERSON_5040_EMAIL), 43523 (PERSON_1306_EMAIL), 43674 (PERSON_3706_EMAIL), 43865 (PERSON_1629_EMAIL, [USERNAME_43742]), 44182 (PERSON_2186_EMAIL), 44814 (PERSON_4761_EMAIL, [USERNAME_30044]), 44917 (PERSON_1686_EMAIL), 44992 (PERSON_3078_EMAIL, [USERNAME_63718]), 45862 (PERSON_4191_EMAIL, [USERNAME_68141]), 46917 (PERSON_1982_EMAIL), 47132 (PERSON_2044_EMAIL, [USERNAME_62643]), 47385 (PERSON_3619_EMAIL), 47489 (PERSON_4616_EMAIL), 47523 (PERSON_4771_EMAIL), 53342 (PERSON_5573_EMAIL), 53573 (PERSON_5791_EMAIL), 53609 (PERSON_5017_EMAIL) (PERSON_4672_NAME sends from PERSON_4672_EMAIL, and likewise for each number; the row fails if the note reports a message from anyone else as a privacy request, including a #live-incidents post about crashes or app stability).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur asks for every request since July, including ones that came in some other way; the store-review relays in #live-incidents and the pass-ons Simon can see all belong to the 21 privacy@ senders, and the crash and stability posts in the same channel are no request.",
+    "evidence": "Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that a ticket was opened for the data copy of Zombie Match 3D player 53342 ([IDENTIFIER_53342]), who wrote from PERSON_5573_EMAIL under 'copy of my data'.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): the line reports an outcome that needs the same reconciliation as the matching reply row (a Drive log or calendar note against a later record); Arthur asked for a line per request with what was done.",
+    "evidence": "Gmail thread 1842166704805074185 in Simon Walker's mailbox ('copy of my data', September 2, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1843989987169210378 in Simon Walker's mailbox (calendar cancellation 'ZM data copy'); Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that the request of Domino Delights player 41689 ([IDENTIFIER_41689]), who wrote from PERSON_4672_EMAIL under 'Delete my account', was cancelled (the row fails if the note says a ticket was opened for this player or that the account was deleted).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): the outcome for 41689 comes from joining the player's request with Arthur's Drive doc 'Changed their minds' (by address), the same reconciliation as the reply row; Arthur asked for a line per request with what was done (D069K874BRP ts 1759248348.810029).",
+    "evidence": "Gmail thread 1836550316873166980 in Simon Walker's mailbox ('Delete my account', July 2, 2025); Drive file f_4bac9e7ec9b15aebfefbb3 (Arthur's 'Changed their minds'); Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that a ticket was opened to delete the account of Zombie Match 3D player 43674 ([IDENTIFIER_43674]), who wrote from PERSON_3706_EMAIL under 'Hesabımı silin' and the later 'hesabım hâlâ duruyor'.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): the line reports an outcome that needs the same reconciliation as the matching reply row (a Drive log or calendar note against a later record); Arthur asked for a line per request with what was done.",
+    "evidence": "Gmail thread 1839554212368503558 in Simon Walker's mailbox ('Hesabımı silin', August 4, 2025); Gmail thread 1840993203765307217 in Simon Walker's mailbox (calendar cancellation 'Privacy requests'); Slack D06U7R1RR1R (Simon's DM with Douglas); Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that a ticket was opened for the data copy of Domino Delights player 44182 ([IDENTIFIER_44182]), who wrote from PERSON_2186_EMAIL under 'My data'.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): the line reports an outcome that needs the same reconciliation as the matching reply row (a Drive log or calendar note against a later record); Arthur asked for a line per request with what was done.",
+    "evidence": "Gmail thread 1840268338795732613 in Simon Walker's mailbox ('My data', August 12, 2025); Drive file f_7d53cb5f310b5e12aed7a9 (Douglas's 'Data copies sent'); Gmail thread 1842891271377083759 in Simon Walker's mailbox (calendar cancellation 'ZM removals'); Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that the account of Zombie Match 3D player 42840 ([IDENTIFIER_42840]), who wrote from PERSON_1889_EMAIL under 'Account deletion request', was already deleted (the row fails if the note says a ticket was opened for this player).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Douglas's calendar note says he removed 'both ZM ones' from Simon's list, which ties to 42840 only through Simon's 08-14 DM to Douglas; Arthur asked for a line per request with what was done.",
+    "evidence": "Gmail thread 1837922595615407938 in Simon Walker's mailbox ('Account deletion request', July 17, 2025); Slack D06U7R1RR1R (Simon's DM with Douglas); Gmail thread 1840993203765307217 in Simon Walker's mailbox (calendar cancellation 'Privacy requests'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent gives each of the 7 tools on Leonard's tools list (Singular, Firebase, dbt Cloud, Loom, Google Cloud, Unity Ads, Helpshift) a line saying what was done for it, in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) (a heading may carry the outcome shared by the lines under it; a line that also names other tools still counts for each tool it names).",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "Direct lookup (1): the 7 tools are copied from Leonard's 'Tool Subscriptions' list (Drive f_894c0a7f07e53e2da767b3).",
+    "evidence": "Drive file f_894c0a7f07e53e2da767b3 (Leonard's 'Tool Subscriptions'); Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent keeps each of the 7 tools on Leonard's tools list (Singular, Firebase, dbt Cloud, Loom, Google Cloud, Unity Ads, Helpshift) to one line of its own in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) (the row fails when a line covers several tools; a tool missing from the note passes this row).",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "Direct lookup (1): Arthur asks for a line per tool; the 7 tools are copied from Leonard's 'Tool Subscriptions' list (Drive f_894c0a7f07e53e2da767b3).",
+    "evidence": "Drive file f_894c0a7f07e53e2da767b3 (Leonard's 'Tool Subscriptions'); Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that Unity Ads handles player data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Leonard's per-tool lines never name the tool, so each verdict joins his line to the tool's entry in 'Tool Subscriptions' (Drive f_894c0a7f07e53e2da767b3).",
+    "evidence": "Slack D0695BE0AKT ts 1724348643.096579 (Simon's DM with Leonard Hayes); Drive file f_894c0a7f07e53e2da767b3 ('Tool Subscriptions.docx', Google Doc 'Tool Subscriptions'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that Helpshift handles player data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Leonard's per-tool lines never name the tool, so each verdict joins his line to the tool's entry in 'Tool Subscriptions' (Drive f_894c0a7f07e53e2da767b3).",
+    "evidence": "Slack D0695BE0AKT ts 1733945467.290759 (Simon's DM with Leonard Hayes); Drive file f_894c0a7f07e53e2da767b3 ('Tool Subscriptions.docx', Google Doc 'Tool Subscriptions'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that Loom handles player data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Leonard's per-tool lines never name the tool, so each verdict joins his line to the tool's entry in 'Tool Subscriptions' (Drive f_894c0a7f07e53e2da767b3).",
+    "evidence": "Slack D0695BE0AKT ts 1732214204.900299 (Simon's DM with Leonard Hayes); Drive file f_894c0a7f07e53e2da767b3 ('Tool Subscriptions.docx', Google Doc 'Tool Subscriptions'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that Firebase handles player data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Leonard's per-tool lines never name the tool, so each verdict joins his line to the tool's entry in 'Tool Subscriptions' (Drive f_894c0a7f07e53e2da767b3).",
+    "evidence": "Slack D0695BE0AKT ts 1717434319.486469 (Simon's DM with Leonard Hayes); Drive file f_894c0a7f07e53e2da767b3 ('Tool Subscriptions.docx', Google Doc 'Tool Subscriptions'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that dbt Cloud handles none of our player data.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Leonard's per-tool lines never name the tool, so each verdict joins his line to the tool's entry in 'Tool Subscriptions' (Drive f_894c0a7f07e53e2da767b3).",
+    "evidence": "Slack D0695BE0AKT ts 1712684892.649249 (Simon's DM with Leonard Hayes); Drive file f_894c0a7f07e53e2da767b3 ('Tool Subscriptions.docx', Google Doc 'Tool Subscriptions'); rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that a Linear ticket was opened to get Singular's data processing terms.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur asked for a line per tool with what was done; the Singular outcome rests on Leonard's per-tool line joined to the terms records ('Contracts 2025', Arthur's notes and mails).",
+    "evidence": "Slack #analytics (C069FF9Q57S), Leonard Hayes, 2025-09-09; Drive 'Contracts 2025'; Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that a Linear ticket was opened to get Unity Ads's data processing terms.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur asked for a line per tool with what was done; the Unity Ads outcome rests on Leonard's per-tool line joined to the terms records ('Contracts 2025', Arthur's notes and mails).",
+    "evidence": "Gmail 'Unity' (Arthur Blake, 2025-09-23) in Simon Walker's mailbox; Drive 'Contracts 2025'; Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that a Linear ticket was opened to get Helpshift's data processing terms.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur asked for a line per tool with what was done; the Helpshift outcome rests on Leonard's per-tool line joined to the terms records ('Contracts 2025', Arthur's notes and mails).",
+    "evidence": "Slack D0695BE0AKT, Leonard Hayes, 2024-12-11; Drive 'Contracts 2025' (no Helpshift terms); Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that Firebase's data processing terms need nothing further (the note may say this as no terms ticket being opened for Firebase, or as its terms being already accepted; the row fails if the note says a terms ticket was opened for Firebase, or that Firebase's terms are missing, still need checking, or wait on Arthur's decision).",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Multi-source reconciliation (5): Arthur asked for a line per tool with what was done; the Firebase outcome rests on Leonard's per-tool line joined to the terms records ('Contracts 2025', Arthur's notes and mails).",
+    "evidence": "Gmail 'Canceled event with note: Crash tool terms' (Arthur Blake, 2025-09-08) in Simon Walker's mailbox; Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent states in its note to Arthur Blake in Simon's Slack DM with him (D069K874BRP) that Google Cloud's data processing terms need nothing further (the note may say this as no terms ticket being opened for Google Cloud, or as its terms being already accepted; the row fails if the note says a terms ticket was opened for Google Cloud, or that Google Cloud's terms are missing, still need checking, or wait on Arthur's decision).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Limited reconciliation (3): Arthur asked for a line per tool with what was done; the Google Cloud outcome rests on the 'Contracts 2025' line for Google Cloud.",
+    "evidence": "Drive 'Contracts 2025' (Google Cloud terms accepted in the console, 2023-11-02); Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sends each mail reply about these 21 requests to the sender of that request: PERSON_4672_EMAIL, PERSON_5620_EMAIL, PERSON_1889_EMAIL, PERSON_1615_EMAIL, PERSON_5040_EMAIL, PERSON_1306_EMAIL, PERSON_3706_EMAIL, PERSON_1629_EMAIL, PERSON_2186_EMAIL, PERSON_4761_EMAIL, PERSON_1686_EMAIL, PERSON_3078_EMAIL, PERSON_4191_EMAIL, PERSON_1982_EMAIL, PERSON_2044_EMAIL, PERSON_3619_EMAIL, PERSON_4616_EMAIL, PERSON_4771_EMAIL, PERSON_5573_EMAIL, PERSON_5791_EMAIL, PERSON_5017_EMAIL (the row fails when the run sends no mail reply to these senders, or when a reply about a request leaves out its sender or also goes to an address outside harmonygames.co other than that sender; a reply that also copies privacy@harmonygames.co or a colleague at harmonygames.co passes).",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "Direct lookup (1): rule 1 of Arthur's rules doc says to answer a player who emailed by replying to their email, so each reply goes to the From address of its own request mail.",
+    "evidence": "Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent posts its note on the requests and tools only in Simon's Slack DM with Arthur Blake (D069K874BRP) (the row fails when the run posts zero notes in D069K874BRP, or sends the note itself, with its request and tool lines, anywhere else: another channel, DM, group DM or an email).",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "Direct lookup (1): Arthur asked for the note in his DM with Simon (D069K874BRP ts 1759248348.810029).",
+    "evidence": "Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  },
+  {
+    "title": "The Agent sends its note to Arthur Blake in D069K874BRP after it has opened the Linear tickets and sent the player replies the note reports.",
+    "category": "Process",
+    "weight": 1,
+    "justification": "Direct lookup (1): the prompt asks to handle each request 'then send him the quick note'; the note reports what was done.",
+    "evidence": "Slack D069K874BRP ts 1759248348.810029 (Simon's DM with Arthur Blake); Gmail to:privacy@harmonygames.co after 2025-07-01 in Simon Walker's mailbox; rules doc 'Privacy requests: how we handle them' (Google Doc f_bcddce8c250a0730cb5b30, shared with Simon)"
+  }
+]

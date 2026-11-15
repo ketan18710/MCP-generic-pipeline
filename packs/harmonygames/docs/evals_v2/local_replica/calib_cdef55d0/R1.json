@@ -1,0 +1,23 @@
+{
+  "pass": "R1",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R1-1",
+      "rows": [22],
+      "section": "common_errors.md §4 (the other allowed answer fails: the row is too narrow); 3_Rubrics_Eval.md §2.7 HARD GATE, prompt specificity ceiling",
+      "quote": "The Agent states in the #prototype note the file name of the handover file it writes and where that file sits in the Combo-Fighters repository",
+      "record": "Evals/task_inputs/04_Prompt.txt: \"then post a short note in #prototype saying where the file is\"; Evals/task_inputs/01_Universe_Inject.sql block S3b reply c00423b0a17def3c18ce975854da434c (Arthur Blake, 2026-02-13 18:52:27 UTC, #prototype thread of his request): \"oh and name it DESIGN_STATE_MARTIN.md instead\"",
+      "type": "overly_specific",
+      "severity": "Major",
+      "note": "The prompt asks the note only for where the file is. Arthur, who set the file name himself, reads the note in #prototype. The allowed note \"the handover is up at the root of develop in Combo-Fighters\" says where the file is but fails the row's file-name clause, and the justification also requires it (\"the file name with its place in the repository\"). The row adds a content item the request did not require."
+    }
+  ],
+  "unresolved": [
+    "R12, R9: Assets/Prefabs/UI/Screens/WinScreen.prefab and BaseEndScreen.prefab are truncated in the export (extract derivation.github.truncation_note), and Evals/.cache holds no record of either. So it can't be read whether the Daily Puzzle win screen displays anything outside R12's list (a title of its own, a \"Completed!\" text, another label), or whether the _dps text has a non-empty default that would show on a replay (R9's \"no DPS line\"). If either holds, R12 or R9 rejects an allowed answer.",
+    "R20: Slack #prototype C09UHHN6PFZ 1770352607.005889 (Robert, 2026-02-06 04:36:47 UTC) says \"I found 2 bugs\", but the extract holds only bug 1. Bug 2 and the rest of the thread are not local. If bug 2 is a Daily Puzzle end-screen or upgrades problem with no fix in develop, R20's closed list of two rejects an allowed flag.",
+    "R20, R19: Slack #prototype post 1770663040.212309 (Robert, 2026-02-09 18:50:40 UTC), whose thread holds Oliver Brooks's \"Ill fix this asap\" (1770663213.279889), is not in the extract or the cache. If it reports a different Daily Puzzle end-screen or upgrades problem, R20 rejects an allowed third flag.",
+    "R7: Assets/Prefabs/Game.prefab is truncated in the export, so the ComboTitleText \"COMBO\" placeholder and the place of the 'Daily Combo:' label (R7: \"on the Daily Puzzle popups, another panel\") can't be read. If a 'Daily Combo:' or \"COMBO\" label shows in the combo info panel before the name, then under S3b's \"even renamed\" rule \"not done\" is an allowed answer that R7 rejects.",
+    "R5: Game.prefab truncation hides the Combo_Vfx_Highlight instance \"with no m_IsActive override\" that R5 cites. The source prefab (\"m_IsActive: 1\") and BoardOutlineManager.cs are in the extract. If the instance is disabled in Game.prefab, \"done\" is the allowed answer that R5 rejects."
+  ]
+}

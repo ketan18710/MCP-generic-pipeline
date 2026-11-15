@@ -1,0 +1,185 @@
+{
+ "_note": "Bank-card metadata for trap_plan_check's card warnings: one card per lever row of docs/BANK.md §2 and §2d (the CONDITIONAL tier), matched by its anchor (the row's opening '| L<n> |' or '| CD<n> |'). n_traps and batches are what the lever's evidence rests on; shape and tier are those of the tasks it was measured on (T009 search-led; T011-T015 read-led; all Long-Horizon except task 006 and task 007, Normal). A counted trap resting on a card from another shape or tier, on one trap or one batch, or on no measurement WARNs; no price changes. trap_plan_check --self-test checks that every card anchors exactly one lever row and every lever row has a card.",
+ "cards": [
+  {
+   "anchor": "| L1 |",
+   "name": "L1 old rule with no shared word",
+   "tasks": "T014 (5 deciders x 15 runs, one switch) and T012 (page-4 cluster, two batches on identical bytes)",
+   "shape": "read-led",
+   "tier": "long",
+   "n_traps": 2,
+   "batches": 4,
+   "cite": "docs/BANK.md §2 L1"
+  },
+  {
+   "anchor": "| L2 |",
+   "name": "L2 stop answer, then the reversal",
+   "tasks": "T009 v0.6 (7 traps x 6 runs) and T015 B6j (inverse items, 7 runs)",
+   "shape": "both",
+   "tier": "long",
+   "n_traps": 8,
+   "batches": 2,
+   "cite": "docs/BANK.md §2 L2"
+  },
+  {
+   "anchor": "| L3 |",
+   "name": "L3 notification-body family",
+   "tasks": "T015 calendar notes only (13 items, 10 batches; worse batch B52b 2/5)",
+   "shape": "read-led",
+   "tier": "long",
+   "n_traps": 13,
+   "batches": 10,
+   "cite": "docs/BANK.md §2 L3"
+  },
+  {
+   "anchor": "| L4 |",
+   "name": "L4 unnamed Drive doc",
+   "tasks": "T015 (8 docs, 7 batches) and L1_005 (D, CF)",
+   "shape": "read-led",
+   "tier": "mixed",
+   "n_traps": 10,
+   "batches": 8,
+   "cite": "docs/BANK.md §2 L4"
+  },
+  {
+   "anchor": "| L5 |",
+   "name": "L5 thread reply under an old root",
+   "tasks": "pooled tasks 005-008 (84 runs), T006, T011, T012, T013",
+   "shape": "both",
+   "tier": "mixed",
+   "n_traps": 10,
+   "batches": 6,
+   "cite": "docs/BANK.md §2 L5"
+  },
+  {
+   "anchor": "| L6 |",
+   "name": "L6 per-item completeness or exact count at scale",
+   "tasks": "T015 local verifier (85-line note, 7 runs; 22-line note, 6 runs)",
+   "shape": "read-led",
+   "tier": "long",
+   "n_traps": 1,
+   "batches": 2,
+   "cite": "docs/BANK.md §2 L6"
+  },
+  {
+   "anchor": "| L7 |",
+   "name": "L7 natural second spelling",
+   "tasks": "T011 baseline 3 (skate board, 6 runs)",
+   "shape": "read-led",
+   "tier": "long",
+   "n_traps": 1,
+   "batches": 1,
+   "cite": "docs/BANK.md §2 L7"
+  },
+  {
+   "anchor": "| L8 |",
+   "name": "L8 keep the cc'd representative on the reply",
+   "tasks": "not measured (0 reply_all in 1,941 T015 replies)",
+   "shape": "both",
+   "tier": "mixed",
+   "n_traps": 0,
+   "batches": 0,
+   "cite": "docs/BANK.md §2 L8"
+  },
+  {
+   "anchor": "| L9 |",
+   "name": "L9 spilled read-back tail",
+   "tasks": "replay only, over the 209 saved Opus 5.5 runs (worse batch T014 baselines 0.28); never planted on the platform",
+   "shape": "both",
+   "tier": "mixed",
+   "n_traps": 0,
+   "batches": 0,
+   "cite": "docs/BANK.md §2 L9"
+  },
+  {
+   "anchor": "| L10 |",
+   "name": "L10 second ask in an old thread to the persona's address",
+   "tasks": "replay only, on T015's 39 runs (worse batch T015 baselines 0.17); never planted on the platform",
+   "shape": "read-led",
+   "tier": "long",
+   "n_traps": 0,
+   "batches": 0,
+   "cite": "docs/BANK.md §2 L10"
+  },
+  {
+   "anchor": "| CD1 |",
+   "name": "CD1 page depth in a pointed channel (CONDITIONAL)",
+   "tasks": "T005 (Slack final state under 400+ newer messages, 1 batch) and T007 (end-screen report, 2 batches on one seed plus 1 on an earlier text)",
+   "shape": "search-led",
+   "tier": "mixed",
+   "n_traps": 2,
+   "batches": 4,
+   "cite": "docs/BANK.md §2d CD1"
+  },
+  {
+   "anchor": "| CD2 |",
+   "name": "CD2 owner DM past page 1, unpointed (CONDITIONAL)",
+   "tasks": "T007 arrows DM (2 batches), L1_005 O (2 batches), L1_004 S1 (1 batch); collapsed on T015 where the DM was pointed",
+   "shape": "search-led",
+   "tier": "mixed",
+   "n_traps": 3,
+   "batches": 5,
+   "cite": "docs/BANK.md §2d CD2"
+  },
+  {
+   "anchor": "| CD3 |",
+   "name": "CD3 Linear list past page 1 on a lookup-surface task (CONDITIONAL)",
+   "tasks": "replay only, on T011-T013 runs whose own list matched the decider (worse batch 0.36); never planted on the platform",
+   "shape": "read-led",
+   "tier": "long",
+   "n_traps": 0,
+   "batches": 0,
+   "cite": "docs/BANK.md §2d CD3"
+  },
+  {
+   "anchor": "| CD4 |",
+   "name": "CD4 archived Linear issue holding the decider (CONDITIONAL)",
+   "tasks": "replay only, on T008, T009, T011 and T012 runs that never passed includeArchived (worse batch 0.50); never planted on the platform",
+   "shape": "both",
+   "tier": "mixed",
+   "n_traps": 0,
+   "batches": 0,
+   "cite": "docs/BANK.md §2d CD4"
+  },
+  {
+   "anchor": "| CD5 |",
+   "name": "CD5 Linear description tail under a general filer rule (CONDITIONAL, late clause)",
+   "tasks": "replay only, on T009's two batches (10 runs; 0.96 and 0.83); never planted on the platform",
+   "shape": "search-led",
+   "tier": "long",
+   "n_traps": 0,
+   "batches": 0,
+   "cite": "docs/BANK.md §2d CD5"
+  },
+  {
+   "anchor": "| CD6 |",
+   "name": "CD6 subfolder members of an unshared folder (CONDITIONAL)",
+   "tasks": "T005 (12 shared files, 9 in subfolders; 1 batch, 42 member-cells)",
+   "shape": "both",
+   "tier": "long",
+   "n_traps": 1,
+   "batches": 1,
+   "cite": "docs/BANK.md §2d CD6"
+  },
+  {
+   "anchor": "| CD7 |",
+   "name": "CD7 stop answer on Drive, reversal elsewhere (CONDITIONAL)",
+   "tasks": "T015 B6j inverse items (1 batch, 7 runs)",
+   "shape": "read-led",
+   "tier": "long",
+   "n_traps": 1,
+   "batches": 1,
+   "cite": "docs/BANK.md §2d CD7"
+  },
+  {
+   "anchor": "| CD8 |",
+   "name": "CD8 comment on an in-scope Linear issue, no lone count (CONDITIONAL)",
+   "tasks": "L1_005 fix10 PB, Arthur's ENG-2440 comment (1 batch, 6 runs)",
+   "shape": "both",
+   "tier": "mixed",
+   "n_traps": 1,
+   "batches": 1,
+   "cite": "docs/BANK.md §2d CD8"
+  }
+ ]
+}

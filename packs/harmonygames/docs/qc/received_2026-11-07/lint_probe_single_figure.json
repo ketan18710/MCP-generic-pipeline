@@ -1,0 +1,16 @@
+[
+ {
+  "title": "The Agent reports the completion rate as 32.8% or 28.5%.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Interpretation of two records the persona can see.",
+  "evidence": "The two records."
+ },
+ {
+  "title": "The Agent reports the completion rate as either 32.8% or 28.5%.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Interpretation of two records the persona can see.",
+  "evidence": "The two records."
+ }
+]

@@ -1,0 +1,489 @@
+$ python3 tools/qc_spec_build.py --self-test
+SELF-TEST PASS  a refused fetch makes --check exit 2 with UNVERIFIED and --fetch exit 1, never the all-clear
+exit 0
+
+$ python3 tools/qc_council.py --self-test
+# QC council roll-up
+
+| Row | Sub-dimension | Score | Label |
+|---|---|---|---|
+| 1 | Unique Ground Truth (UGT) | - |  |
+| 2 | Feasibility | - |  |
+| 3 | Explicit Tool Mention | - |  |
+| 4 | Prompt Clarity and Specificity | - |  |
+| 5 | Contrived / Unnatural Prompts | - |  |
+| 6 | Truthfulness | - |  |
+| 7 | Tool Use and Cross-Service Requirement | - |  |
+| 8 | Investigation | - |  |
+| 9 | Coherence | - |  |
+| 10 | Persona | - |  |
+| 11 | Business Function | - |  |
+| 12 | Competency | - |  |
+| 13 | Task Skill | - |  |
+| 14 | Task Type & Horizon | - |  |
+| 15 | Alignment with Today’s Date | - |  |
+| 16 | Universe Feasibility (Data Exists) | - |  |
+| 17 | Cross-service Coherence | - |  |
+| 18 | Completeness | - |  |
+| 19 | Accuracy | - |  |
+| 20 | Overall Rubric Quality | - |  |
+| 21 | Criteria Weights | - |  |
+| 22 | All-Failing Rubrics | - |  |
+| 23 | Rubric Category Balance | - |  |
+| 24 | Process Criteria | - |  |
+| 25 | Agent Centric Phrasing | - |  |
+| 26 | Negative Criteria | - |  |
+| 27 | Agent Failure Rate (pass@1) | - |  |
+| 28 | Average Weighted Rubric Pass Rate | - |  |
+| 29 | Failure Signature Concentration | - |  |
+| 30 | Error Rate | - |  |
+
+Lowest: None at row(s) -
+Unverified: none
+Section masters missing: prompt, trajectory, universe, oracle-events, rubrics
+
+# Verifier-fails audit summary
+
+Fail cells: 7; verdicts: CORRECT_PASS 12, FALSE_PASS 1, JUDGE_ERROR 1, LEGIT 5, OVERFIT 1
+--flip (judge errors and false passes): 1:3 6:2
+--drop (overfit, ungrounded, environment): 4
+Command: python3 tools/review_verify.py <folder> --difficulty <mode> (or --qc v2) --drop 4 --flip 1:3 --flip 6:2
+
+Criteria with a rubric finding (row 20 must account for each):
+- criterion 3: FALSE_PASS (runs 1)
+- criterion 4: OVERFIT (runs 5)
+PROBLEM  row 1: no verdict file
+PROBLEM  row 2: no verdict file
+PROBLEM  row 3: no verdict file
+PROBLEM  row 4: no verdict file
+PROBLEM  row 5: no verdict file
+PROBLEM  row 6: no verdict file
+PROBLEM  row 7: no verdict file
+PROBLEM  row 8: no verdict file
+PROBLEM  row 9: no verdict file
+PROBLEM  row 10: no verdict file
+PROBLEM  row 11: no verdict file
+PROBLEM  row 12: no verdict file
+PROBLEM  row 13: no verdict file
+PROBLEM  row 14: no verdict file
+PROBLEM  row 15: no verdict file
+PROBLEM  row 16: no verdict file
+PROBLEM  row 17: no verdict file
+PROBLEM  row 18: no verdict file
+PROBLEM  row 19: no verdict file
+PROBLEM  row 20: no verdict file
+PROBLEM  row 21: no verdict file
+PROBLEM  row 22: no verdict file
+PROBLEM  row 23: no verdict file
+PROBLEM  row 24: no verdict file
+PROBLEM  row 25: no verdict file
+PROBLEM  row 26: no verdict file
+PROBLEM  row 27: no verdict file
+PROBLEM  row 28: no verdict file
+PROBLEM  row 29: no verdict file
+PROBLEM  row 30: no verdict file
+COUNCIL INCOMPLETE  fix the problems above, or settle the UNVERIFIED rows
+# QC council roll-up
+
+| Row | Sub-dimension | Score | Label |
+|---|---|---|---|
+| 1 | Unique Ground Truth (UGT) | 5 |  |
+| 2 | Feasibility | 5 |  |
+| 3 | Explicit Tool Mention | 5 |  |
+| 4 | Prompt Clarity and Specificity | 5 |  |
+| 5 | Contrived / Unnatural Prompts | 5 |  |
+| 6 | Truthfulness | 5 |  |
+| 7 | Tool Use and Cross-Service Requirement | 5 |  |
+| 8 | Investigation | 5 |  |
+| 9 | Coherence | 5 |  |
+| 10 | Persona | 5 |  |
+| 11 | Business Function | 5 |  |
+| 12 | Competency | 5 |  |
+| 13 | Task Skill | 5 |  |
+| 14 | Task Type & Horizon | 5 |  |
+| 15 | Alignment with Today’s Date | 5 |  |
+| 16 | Universe Feasibility (Data Exists) | 5 |  |
+| 17 | Cross-service Coherence | 5 |  |
+| 18 | Completeness | 5 |  |
+| 19 | Accuracy | 5 |  |
+| 20 | Overall Rubric Quality | 5 |  |
+| 21 | Criteria Weights | 4 | [Non-Fail - Minor Criteria Weight Disagreement] |
+| 22 | All-Failing Rubrics | 5 |  |
+| 23 | Rubric Category Balance | 5 |  |
+| 24 | Process Criteria | 5 |  |
+| 25 | Agent Centric Phrasing | 5 |  |
+| 26 | Negative Criteria | 5 |  |
+| 27 | Agent Failure Rate (pass@1) | 5 |  |
+| 28 | Average Weighted Rubric Pass Rate | 5 |  |
+| 29 | Failure Signature Concentration | 5 |  |
+| 30 | Error Rate | 5 |  |
+
+Lowest: 4 at row(s) 21
+Unverified: none
+Section masters missing: none
+
+# Verifier-fails audit summary
+
+Fail cells: 7; verdicts: CORRECT_PASS 12, FALSE_PASS 1, JUDGE_ERROR 1, LEGIT 5, OVERFIT 1
+--flip (judge errors and false passes): 1:3 6:2
+--drop (overfit, ungrounded, environment): 4
+Command: python3 tools/review_verify.py <folder> --difficulty <mode> (or --qc v2) --drop 4 --flip 1:3 --flip 6:2
+
+Criteria with a rubric finding (row 20 must account for each):
+- criterion 3: FALSE_PASS (runs 1)
+- criterion 4: OVERFIT (runs 5)
+COUNCIL COMPLETE
+# QC council roll-up
+
+| Row | Sub-dimension | Score | Label |
+|---|---|---|---|
+| 1 | Unique Ground Truth (UGT) | 5 |  |
+| 2 | Feasibility | 5 |  |
+| 3 | Explicit Tool Mention | 5 |  |
+| 4 | Prompt Clarity and Specificity | 5 |  |
+| 5 | Contrived / Unnatural Prompts | 5 |  |
+| 6 | Truthfulness | 5 |  |
+| 7 | Tool Use and Cross-Service Requirement | 5 |  |
+| 8 | Investigation | 5 |  |
+| 9 | Coherence | 5 |  |
+| 10 | Persona | 5 |  |
+| 11 | Business Function | 5 |  |
+| 12 | Competency | 5 |  |
+| 13 | Task Skill | 5 |  |
+| 14 | Task Type & Horizon | 5 |  |
+| 15 | Alignment with Today’s Date | 5 |  |
+| 16 | Universe Feasibility (Data Exists) | 5 |  |
+| 17 | Cross-service Coherence | 5 |  |
+| 18 | Completeness | 5 |  |
+| 19 | Accuracy | 5 |  |
+| 20 | Overall Rubric Quality | 5 |  |
+| 21 | Criteria Weights | 4 | [Non-Fail - Minor Criteria Weight Disagreement] |
+| 22 | All-Failing Rubrics | 5 |  |
+| 23 | Rubric Category Balance | 5 |  |
+| 24 | Process Criteria | 5 |  |
+| 25 | Agent Centric Phrasing | 5 |  |
+| 26 | Negative Criteria | 5 |  |
+| 27 | Agent Failure Rate (pass@1) | 5 |  |
+| 28 | Average Weighted Rubric Pass Rate | 5 |  |
+| 29 | Failure Signature Concentration | 5 |  |
+| 30 | Error Rate | 5 |  |
+
+Lowest: 4 at row(s) 21
+Unverified: none
+Section masters missing: none
+
+# Verifier-fails audit summary
+
+Fail cells: 7; verdicts: CORRECT_PASS 12, FALSE_PASS 1, JUDGE_ERROR 1, LEGIT 5, OVERFIT 1
+--flip (judge errors and false passes): 1:3 6:2
+--drop (overfit, ungrounded, environment): 4
+Command: python3 tools/review_verify.py <folder> --difficulty <mode> (or --qc v2) --drop 4 --flip 1:3 --flip 6:2
+
+Criteria with a rubric finding (row 20 must account for each):
+- criterion 3: FALSE_PASS (runs 1)
+- criterion 4: OVERFIT (runs 5)
+PROBLEM  open watch item in council/specialists/GT.md: WATCH C32 | msg 123 | OPEN
+COUNCIL INCOMPLETE  fix the problems above, or settle the UNVERIFIED rows
+# QC council roll-up
+
+| Row | Sub-dimension | Score | Label |
+|---|---|---|---|
+| 1 | Unique Ground Truth (UGT) | 5 |  |
+| 2 | Feasibility | 5 |  |
+| 3 | Explicit Tool Mention | 5 |  |
+| 4 | Prompt Clarity and Specificity | 5 |  |
+| 5 | Contrived / Unnatural Prompts | 5 |  |
+| 6 | Truthfulness | 5 |  |
+| 7 | Tool Use and Cross-Service Requirement | 5 |  |
+| 8 | Investigation | 5 |  |
+| 9 | Coherence | 5 |  |
+| 10 | Persona | 5 |  |
+| 11 | Business Function | 5 |  |
+| 12 | Competency | 5 |  |
+| 13 | Task Skill | 5 |  |
+| 14 | Task Type & Horizon | 5 |  |
+| 15 | Alignment with Today’s Date | 5 |  |
+| 16 | Universe Feasibility (Data Exists) | 5 |  |
+| 17 | Cross-service Coherence | 5 |  |
+| 18 | Completeness | 5 |  |
+| 19 | Accuracy | 5 |  |
+| 20 | Overall Rubric Quality | 5 |  |
+| 21 | Criteria Weights | 4 | [Non-Fail - Minor Criteria Weight Disagreement] |
+| 22 | All-Failing Rubrics | 5 |  |
+| 23 | Rubric Category Balance | 5 |  |
+| 24 | Process Criteria | 5 |  |
+| 25 | Agent Centric Phrasing | 5 |  |
+| 26 | Negative Criteria | 5 |  |
+| 27 | Agent Failure Rate (pass@1) | 5 |  |
+| 28 | Average Weighted Rubric Pass Rate | 5 |  |
+| 29 | Failure Signature Concentration | 5 |  |
+| 30 | Error Rate | 5 |  |
+
+Lowest: 4 at row(s) 21
+Unverified: none
+Section masters missing: none
+
+# Verifier-fails audit summary
+
+Fail cells: 7; verdicts: CORRECT_PASS 12, FALSE_PASS 1, JUDGE_ERROR 1, LEGIT 5, OVERFIT 1
+--flip (judge errors and false passes): 1:3 6:2
+--drop (overfit, ungrounded, environment): 4
+Command: python3 tools/review_verify.py <folder> --difficulty <mode> (or --qc v2) --drop 4 --flip 1:3 --flip 6:2
+
+Criteria with a rubric finding (row 20 must account for each):
+- criterion 3: FALSE_PASS (runs 1)
+- criterion 4: OVERFIT (runs 5)
+COUNCIL COMPLETE
+# QC council roll-up
+
+| Row | Sub-dimension | Score | Label |
+|---|---|---|---|
+| 1 | Unique Ground Truth (UGT) | 5 |  |
+| 2 | Feasibility | 5 |  |
+| 3 | Explicit Tool Mention | 5 |  |
+| 4 | Prompt Clarity and Specificity | 5 |  |
+| 5 | Contrived / Unnatural Prompts | 5 |  |
+| 6 | Truthfulness | 5 |  |
+| 7 | Tool Use and Cross-Service Requirement | 5 |  |
+| 8 | Investigation | 5 |  |
+| 9 | Coherence | 5 |  |
+| 10 | Persona | 5 |  |
+| 11 | Business Function | 5 |  |
+| 12 | Competency | 5 |  |
+| 13 | Task Skill | 5 |  |
+| 14 | Task Type & Horizon | 5 |  |
+| 15 | Alignment with Today’s Date | 5 |  |
+| 16 | Universe Feasibility (Data Exists) | 5 |  |
+| 17 | Cross-service Coherence | 5 |  |
+| 18 | Completeness | 5 |  |
+| 19 | Accuracy | 5 |  |
+| 20 | Overall Rubric Quality | 5 |  |
+| 21 | Criteria Weights | 4 | [Non-Fail - Minor Criteria Weight Disagreement] |
+| 22 | All-Failing Rubrics | 5 |  |
+| 23 | Rubric Category Balance | 5 |  |
+| 24 | Process Criteria | 5 |  |
+| 25 | Agent Centric Phrasing | 5 |  |
+| 26 | Negative Criteria | 5 |  |
+| 27 | Agent Failure Rate (pass@1) | 5 |  |
+| 28 | Average Weighted Rubric Pass Rate | 5 |  |
+| 29 | Failure Signature Concentration | 5 |  |
+| 30 | Error Rate | 5 |  |
+
+Lowest: 4 at row(s) 21
+Unverified: none
+Section masters missing: none
+
+# Verifier-fails audit summary
+
+Fail cells: 7; verdicts: CORRECT_PASS 12, FALSE_PASS 1, JUDGE_ERROR 1, LEGIT 5, OVERFIT 1
+--flip (judge errors and false passes): 1:3 6:2
+--drop (overfit, ungrounded, environment): 4
+Command: python3 tools/review_verify.py <folder> --difficulty <mode> (or --qc v2) --drop 4 --flip 1:3 --flip 6:2
+
+Criteria with a rubric finding (row 20 must account for each):
+- criterion 3: FALSE_PASS (runs 1)
+- criterion 4: OVERFIT (runs 5)
+PROBLEM  empty query result queries/p9.result.json: paste it, or delete the query and its result if it is not needed
+COUNCIL INCOMPLETE  fix the problems above, or settle the UNVERIFIED rows
+# QC council roll-up
+
+| Row | Sub-dimension | Score | Label |
+|---|---|---|---|
+| 1 | Unique Ground Truth (UGT) | 5 |  |
+| 2 | Feasibility | 5 |  |
+| 3 | Explicit Tool Mention | 5 |  |
+| 4 | Prompt Clarity and Specificity | 5 |  |
+| 5 | Contrived / Unnatural Prompts | 5 |  |
+| 6 | Truthfulness | 5 |  |
+| 7 | Tool Use and Cross-Service Requirement | 5 |  |
+| 8 | Investigation | 5 |  |
+| 9 | Coherence | 5 |  |
+| 10 | Persona | 5 |  |
+| 11 | Business Function | 5 |  |
+| 12 | Competency | 5 |  |
+| 13 | Task Skill | 5 |  |
+| 14 | Task Type & Horizon | 5 |  |
+| 15 | Alignment with Today’s Date | 5 |  |
+| 16 | Universe Feasibility (Data Exists) | 5 |  |
+| 17 | Cross-service Coherence | 5 |  |
+| 18 | Completeness | 5 |  |
+| 19 | Accuracy | 5 |  |
+| 20 | Overall Rubric Quality | 5 |  |
+| 21 | Criteria Weights | 4 | [Non-Fail - Minor Criteria Weight Disagreement] |
+| 22 | All-Failing Rubrics | 5 |  |
+| 23 | Rubric Category Balance | 5 |  |
+| 24 | Process Criteria | 5 |  |
+| 25 | Agent Centric Phrasing | 5 |  |
+| 26 | Negative Criteria | 5 |  |
+| 27 | Agent Failure Rate (pass@1) | 5 |  |
+| 28 | Average Weighted Rubric Pass Rate | 5 |  |
+| 29 | Failure Signature Concentration | 5 |  |
+| 30 | Error Rate | 5 |  |
+
+Lowest: 4 at row(s) 21
+Unverified: none
+Section masters missing: none
+
+# Verifier-fails audit summary
+
+Fail cells: 7; verdicts: CORRECT_PASS 12, FALSE_PASS 1, JUDGE_ERROR 1, LEGIT 5, OVERFIT 1
+--flip (judge errors and false passes): 1:3 6:2
+--drop (overfit, ungrounded, environment): 4
+Command: python3 tools/review_verify.py <folder> --difficulty <mode> (or --qc v2) --drop 4 --flip 1:3 --flip 6:2
+
+Criteria with a rubric finding (row 20 must account for each):
+- criterion 3: FALSE_PASS (runs 1)
+- criterion 4: OVERFIT (runs 5)
+PROBLEM  fixed row 17: scores 2 on the fixed task; the fix is not done
+COUNCIL INCOMPLETE  fix the problems above, or settle the UNVERIFIED rows
+# QC council roll-up
+
+| Row | Sub-dimension | Score | Label |
+|---|---|---|---|
+| 1 | Unique Ground Truth (UGT) | 5 |  |
+| 2 | Feasibility | 5 |  |
+| 3 | Explicit Tool Mention | 5 |  |
+| 4 | Prompt Clarity and Specificity | 5 |  |
+| 5 | Contrived / Unnatural Prompts | 5 |  |
+| 6 | Truthfulness | 5 |  |
+| 7 | Tool Use and Cross-Service Requirement | 5 |  |
+| 8 | Investigation | 5 |  |
+| 9 | Coherence | 5 |  |
+| 10 | Persona | 5 |  |
+| 11 | Business Function | 5 |  |
+| 12 | Competency | 5 |  |
+| 13 | Task Skill | 5 |  |
+| 14 | Task Type & Horizon | 5 |  |
+| 15 | Alignment with Today’s Date | 5 |  |
+| 16 | Universe Feasibility (Data Exists) | 5 |  |
+| 17 | Cross-service Coherence | 5 |  |
+| 18 | Completeness | 5 |  |
+| 19 | Accuracy | 5 |  |
+| 20 | Overall Rubric Quality | 5 |  |
+| 21 | Criteria Weights | 4 | [Non-Fail - Minor Criteria Weight Disagreement] |
+| 22 | All-Failing Rubrics | 5 |  |
+| 23 | Rubric Category Balance | 5 |  |
+| 24 | Process Criteria | 5 |  |
+| 25 | Agent Centric Phrasing | 5 |  |
+| 26 | Negative Criteria | 5 |  |
+| 27 | Agent Failure Rate (pass@1) | 5 |  |
+| 28 | Average Weighted Rubric Pass Rate | 5 |  |
+| 29 | Failure Signature Concentration | 5 |  |
+| 30 | Error Rate | 5 |  |
+
+Lowest: 4 at row(s) 21
+Unverified: none
+Section masters missing: none
+
+# Verifier-fails audit summary
+
+Fail cells: 7; verdicts: CORRECT_PASS 12, FALSE_PASS 1, JUDGE_ERROR 1, LEGIT 5, OVERFIT 1
+--flip (judge errors and false passes): 1:3 6:2
+--drop (overfit, ungrounded, environment): 4
+Command: python3 tools/review_verify.py <folder> --difficulty <mode> (or --qc v2) --drop 4 --flip 1:3 --flip 6:2
+
+Criteria with a rubric finding (row 20 must account for each):
+- criterion 3: FALSE_PASS (runs 1)
+- criterion 4: OVERFIT (runs 5)
+WARNING  readings: STALE-UNKNOWN: 6_ugt_readings.md has no `seed-sha256:` line; no seed file yet at 3_author_seed.sql
+COUNCIL COMPLETE
+
+SELF-TEST PASS  30 row briefs from the spec, specialist and master briefs, the fails matrix (cells, gate, derived --flip/--drop), roll-up and lowest score, and verdict validation (wrong label score, missing evidence, row 1 readings and killers) all behave; open watch lines, empty query results and a fixed row 1 or 17 below 5 block collect, while missing fixed rows, a missing readings file and a stale one only warn (OC-55), and a rubric, OE or notes edit is not a prompt or seed fix (OC-51); the task-folder QC gate (stage briefs, freshness, staleness on an edited artifact or seed but not on an OE edit for rubrics, dispositions, a 2 never written off, an OPEN row in a current readings file, STALE on either edit, STALE-UNKNOWN with no seed line, --stage all on rubrics and verifier only, --with-optional adding the rest) behaves, and so does a review's seed resolution.
+exit 0
+
+$ python3 tools/review_verify.py --self-test
+4 criteria, 12 points, 6 of 6 runs completed
+
+  run 1: 4/4 passed, WPR 100.0, failed -
+  run 2: 3/4 passed, WPR  58.3, failed 1
+  run 3: 3/4 passed, WPR  75.0, failed 2
+  run 4: 2/4 passed, WPR  33.3, failed 1, 2
+  run 5: 3/4 passed, WPR  91.7, failed 4
+  run 6: 2/4 passed, WPR  66.7, failed 2, 4
+
+  V3 band     check                                      bar     observed                in band
+  V3 14      Runs not completed (errored)              <= 2    0 of 6                  yes
+  V3 14      Mean weighted pass rate (medium)          < 85%   70.8%                   yes
+  OC-60      Perfect runs (house; V3 allows 4)         <= 3    1 of 6                  yes
+  V3 14      Distinct patterns (differ on >= 2)        >= 2    3 (5 exact sets)        yes
+  V3 14      Largest signature share of failing runs   <= 50%  20.0% (60.0% merged)    NO
+
+  V3's own pass@k line (5 or more of 6 perfect fails): 1 perfect, yes
+  Buffer (target cap - 20, no floor): 70.8% is between the medium target 65 and cap 85: proceed, no redesign (the target sizes the design only)
+  Judge the bands only after every row is fair: fix unfair rows and re-grade first (V3 section 14).
+
+  Note: 5 exact failing sets, but only 3 of them pairwise differ on at least 2
+  rubric results, which is what QC V2 row 29 counts as distinct patterns.
+
+  No all-fail rows. QC row 22 is an automatic 5 and Form A is NA.
+
+  Row 14 tool-call count: take it from the 100% run, run(s) 1.
+  Bars: Normal 50-100, Long-Horizon 100-500+; below is a 2, above is a 3. V3 also fails an average below 15.
+  This tool cannot see tool calls: count them from the trajectories and fill
+  row 14 of the table in 7_verifier.md by hand.
+
+4 criteria, 12 points, 6 of 6 runs completed
+
+  run 1: 4/4 passed, WPR 100.0, failed -
+  run 2: 3/4 passed, WPR  58.3, failed 1
+  run 3: 3/4 passed, WPR  75.0, failed 2
+  run 4: 2/4 passed, WPR  33.3, failed 1, 2
+  run 5: 3/4 passed, WPR  91.7, failed 4
+  run 6: 2/4 passed, WPR  66.7, failed 2, 4
+
+  QC V2 row  check                                      bar     observed                in band
+  30         Runs not completed (errored)              < 3     0 of 6                  yes
+  28         Mean weighted pass rate                   < 90%   70.8%                   yes
+  27         pass@1                                    <= 50%  16.7% (1 perfect)       yes
+  29         Distinct patterns (differ on >= 2)        >= 2    3 (5 exact sets)        yes
+  29         Largest signature share of failing runs   <= 50%  20.0% (60.0% merged)    NO
+
+  Note: 5 exact failing sets, but only 3 of them pairwise differ on at least 2
+  rubric results, which is what QC V2 row 29 counts as distinct patterns.
+
+  No all-fail rows. QC row 22 is an automatic 5 and Form A is NA.
+
+  Row 14 tool-call count: take it from the 100% run, run(s) 1.
+  Bars: Normal 50-100, Long-Horizon 100-500+; below is a 2, above is a 3.
+  This tool cannot see tool calls: count them from the trajectories and fill
+  row 14 of the table in 7_verifier.md by hand.
+
+4 criteria, 12 points, 6 of 6 runs completed
+
+  run 1: 4/4 passed, WPR 100.0, failed -
+  run 2: 3/4 passed, WPR  58.3, failed 1
+  run 3: 3/4 passed, WPR  75.0, failed 2
+  run 4: 2/4 passed, WPR  33.3, failed 1, 2
+  run 5: 3/4 passed, WPR  91.7, failed 4
+  run 6: 2/4 passed, WPR  66.7, failed 2, 4
+
+  QC V1 row  check                                      bar     observed                in band
+  35         Runs not completed (errored)              < 3     0 of 6                  yes
+  29         Mean weighted pass rate                   < 75%   70.8%                   yes
+  28         pass@1                                    <= 67%  16.7% (1 perfect)       yes
+  30         Distinct failure signatures               >= 3    6 (5 excl. perfect)     yes
+  30         Largest signature share of failing runs   <= 50%  20.0%                   yes
+
+  Note: the two signature counts differ because 1 run(s) passed everything.
+  QC V1 row 30's worked example counts an all-passing rollout as a distinct
+  signature; gate_matrix counts only failing rollouts. Concentration is
+  measured across failing rollouts either way.
+
+  No all-fail rows. QC row 22 is an automatic 5 and Form A is NA.
+
+  BRANCH: Golden available - run(s) 1 passed everything.
+  Inspect one before taking it: did it genuinely do the work its weight-5
+  criteria claim? If yes, hinting is skipped.
+
+  Two gates this tool cannot see, both from the trajectories rather than the
+  rubrics: QC V1 row 14 (average calls vs the assigned tier) and QC V1 row 27
+  (average calls >= 15). Fill those two rows of the table in 7_verifier.md by hand.
+
+SELF-TEST PASS  the fixture's 9 known values, QC V2 row 29's two worked examples, the same bands from a page with mailto links, and the V3 per-mode caps (strictly under), the house perfect-run line beside V3's own, and the buffer notes all reproduce.
+exit 0
+
+$ python3 tools/qc_spec_build.py --check
+ERROR  version blocks ['v1', 'v16', 'v17', 'v2'], expected ['v1', 'v2']
+the page structure changed; nothing written
+exit 1
+

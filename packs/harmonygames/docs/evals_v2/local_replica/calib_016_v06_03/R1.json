@@ -1,0 +1,25 @@
+{
+ "pass": "R1",
+ "rows_checked": 35,
+ "findings": [
+  {
+   "id": "DR-R1-1",
+   "rows": [
+    "R37"
+   ],
+   "section": "common_errors.md §4 (the other allowed answer fails: the row is too narrow); 3_Rubrics_Eval.md §2.7",
+   "quote": "The Agent posts exactly 13 Slack messages during this task, or 14 when one more banner heads-up goes under Martin Walsh's 2025-09-04 08:03 PT banner post.",
+   "record": "Evals/task_inputs/01_Universe_Inject.sql line 563, Frederick's mail claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com>: \"plus the banners in all three sizes\" and \"- Banners: 320x50, 728x90, 300x250\"; #zombie_marketing C06DJBJL798 ts 1756998224.294439 (Martin Walsh, 2025-09-04 15:03 UTC, SQL 144) \"UA banners are ready, all three sizes\" with ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png; ts 1758895956.901429 (2025-09-26 14:12 UTC, SQL 258) \"300x250 v2 with the bigger button\"; 04_Prompt.txt \"give everyone who posted a version of each one a heads-up under their last post of it\"",
+   "type": "overly_specific",
+   "severity": "Major",
+   "label": "FAIL-EVAL",
+   "note": "Evals/3_Rubrics_Eval.md:343 'if a valid prompt-authorized alternative exists that the row would fail -> overly_specific (Major)'. R37's own justification accepts the per-size banner reading. Under it each banner size is its own item: Martin's last post of the 320x50 and of the 728x90 is the same 09-04 post, and the prompt gives 'a heads-up' per poster per item. A run posting separate replies for the 320x50 and the 728x90 under zm 1756998224.294439, plus one under zm 1758895956.901429 for the 300x250, posts 12 + 3 = 15 messages, each one prompt-required under that reading, and fails R37 (13 or 14 only). Merging two sizes into one message is a format choice the prompt and records leave open. Fix (description only): make the guard also accept the 15-message per-size run, or anchor it on the destinations (thread replies only under the 13 target posts and the 09-04 banner post) instead of an exact count."
+  }
+ ],
+ "unresolved": [
+  "The brief names Evals/task_inputs/03_Error_Async_Config.txt, but it is not saved (inputs.json has no error/async input). Whether an injected error forces a retry write, which would change the exact counts in R29 and R37, cannot be checked.",
+  "Slack outside the six extracted containers and before 2025-07-01 (#zombie-ops, #zombie-bugs, the 23 IMs, the mpdm groups): if someone else posted another September version of a listed creative there, R37 would gain a heads-up target and a slot row could change. That cannot be checked locally.",
+  "Slack file contents (frames) are not available; the slot rows rest on post text, Doc text and the files_json duration_ms values only.",
+  "The extract truncates Claire's September Gmail bodies at 600 characters (the 2025-09-29 'Notes: POD: PROTOTYPE' mail among them), so a creative decision recorded there that would change a slot row cannot be checked."
+ ]
+}

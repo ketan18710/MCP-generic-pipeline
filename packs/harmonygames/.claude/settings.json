@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 tools/stage_gate.py task --hook claude",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

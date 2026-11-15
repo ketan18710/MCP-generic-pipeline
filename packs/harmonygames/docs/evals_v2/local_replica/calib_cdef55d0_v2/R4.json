@@ -1,0 +1,8 @@
+{
+  "pass": "R4",
+  "rows_checked": 28,
+  "findings": [],
+  "unresolved": [
+    "Game.prefab (the Combo_Vfx_Highlight instance and the ComboTitleText COMBO placeholder), WinScreen.prefab and BaseEndScreen.prefab (the You Win art, backgrounds, overlay and the HomeButton labelled Continue) are cut at 10,240 bytes in f1_source_extract.json (derivation.truncation_note). So the prefab steps of the traces that R5, R7 and R12's work kinds describe come from the rows and the author's evidence ledger. The weight verdicts do not depend on them: R5 and R7 still join Slack with GitHub code without the prefab, and R12 reconciles files within GitHub either way."
+  ]
+}

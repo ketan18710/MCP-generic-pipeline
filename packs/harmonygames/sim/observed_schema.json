@@ -1,0 +1,2330 @@
+{
+ "tools": [
+  "confluence_add_comment",
+  "confluence_add_label",
+  "confluence_create_page",
+  "confluence_create_space",
+  "confluence_delete_comment",
+  "confluence_delete_page",
+  "confluence_get_current_user",
+  "confluence_get_job_result",
+  "confluence_get_job_status",
+  "confluence_get_page",
+  "confluence_get_page_children",
+  "confluence_get_page_diff",
+  "confluence_get_page_history",
+  "confluence_get_page_version",
+  "confluence_get_space",
+  "confluence_get_user",
+  "confluence_list_attachments",
+  "confluence_list_comments",
+  "confluence_list_labels",
+  "confluence_list_pages",
+  "confluence_list_spaces",
+  "confluence_list_users",
+  "confluence_restore_page_version",
+  "confluence_search",
+  "confluence_search_user",
+  "confluence_submit_search",
+  "confluence_update_comment",
+  "confluence_update_page",
+  "contacts_add_new_contact",
+  "contacts_copy_other_contact_to_my_contacts",
+  "contacts_create_group",
+  "contacts_delete_contact",
+  "contacts_delete_group",
+  "contacts_edit_contact",
+  "contacts_get_contact",
+  "contacts_get_contacts",
+  "contacts_get_contacts_batch",
+  "contacts_get_current_user_details",
+  "contacts_get_group",
+  "contacts_list_groups",
+  "contacts_list_other_contacts",
+  "contacts_modify_group_members",
+  "contacts_search_contacts",
+  "contacts_update_group",
+  "gcal_clear_calendar",
+  "gcal_create_event",
+  "gcal_delete_acl",
+  "gcal_delete_calendar",
+  "gcal_delete_calendar_list_entry",
+  "gcal_delete_event",
+  "gcal_freebusy_query",
+  "gcal_get_acl",
+  "gcal_get_calendar",
+  "gcal_get_colors",
+  "gcal_get_event",
+  "gcal_get_setting",
+  "gcal_import_event",
+  "gcal_insert_acl",
+  "gcal_insert_calendar",
+  "gcal_insert_calendar_list_entry",
+  "gcal_list_acl",
+  "gcal_list_calendars",
+  "gcal_list_events",
+  "gcal_list_instances",
+  "gcal_move_event",
+  "gcal_patch_acl",
+  "gcal_patch_calendar",
+  "gcal_patch_calendar_list_entry",
+  "gcal_patch_event",
+  "gcal_respond_to_event",
+  "gcal_search_events",
+  "gcal_update_acl",
+  "gcal_update_calendar_list_entry",
+  "gcal_update_event",
+  "gdocs_batch_update",
+  "gdocs_create_document",
+  "gdocs_delete_document",
+  "gdocs_get_document",
+  "gdocs_get_document_text",
+  "gdocs_search_documents",
+  "gdrive_copy_file",
+  "gdrive_create_file",
+  "gdrive_create_folder",
+  "gdrive_delete_file",
+  "gdrive_get_file_metadata",
+  "gdrive_get_file_path",
+  "gdrive_get_job_result",
+  "gdrive_get_job_status",
+  "gdrive_list_folder",
+  "gdrive_list_recent_files",
+  "gdrive_list_sheets",
+  "gdrive_move_file",
+  "gdrive_read_file",
+  "gdrive_read_sheet_range",
+  "gdrive_restore_from_trash",
+  "gdrive_search",
+  "gdrive_share_file",
+  "gdrive_submit_search",
+  "gdrive_trash_file",
+  "gdrive_update_file_content",
+  "gdrive_update_file_metadata",
+  "get_time",
+  "github_add_comment_to_pending_review",
+  "github_add_issue_comment",
+  "github_add_reply_to_pull_request_comment",
+  "github_compare_commits",
+  "github_create_branch",
+  "github_create_issue",
+  "github_create_label",
+  "github_create_or_update_file",
+  "github_create_pull_request",
+  "github_create_pull_request_review",
+  "github_create_pull_request_review_comment",
+  "github_create_repository",
+  "github_delete_branch",
+  "github_delete_file",
+  "github_delete_label",
+  "github_fork_repository",
+  "github_get_blame",
+  "github_get_check_runs",
+  "github_get_commit",
+  "github_get_commit_files",
+  "github_get_file_contents",
+  "github_get_file_history",
+  "github_get_issue",
+  "github_get_issue_comments",
+  "github_get_job_result",
+  "github_get_job_status",
+  "github_get_label",
+  "github_get_latest_release",
+  "github_get_me",
+  "github_get_pull_request",
+  "github_get_pull_request_comments",
+  "github_get_pull_request_commits",
+  "github_get_pull_request_files",
+  "github_get_pull_request_reviews",
+  "github_get_pull_request_status",
+  "github_get_pull_request_timeline",
+  "github_get_release_by_tag",
+  "github_get_repository",
+  "github_get_repository_tree",
+  "github_get_tag",
+  "github_get_team_members",
+  "github_get_teams",
+  "github_get_user",
+  "github_issue_read",
+  "github_issue_write",
+  "github_label_write",
+  "github_list_branches",
+  "github_list_commit_statuses",
+  "github_list_commits",
+  "github_list_issue_fields",
+  "github_list_issue_types",
+  "github_list_issues",
+  "github_list_labels",
+  "github_list_pull_requests",
+  "github_list_releases",
+  "github_list_repository_collaborators",
+  "github_list_tags",
+  "github_merge_pull_request",
+  "github_pull_request_read",
+  "github_pull_request_review_write",
+  "github_push_files",
+  "github_remove_requested_reviewers",
+  "github_request_reviewers",
+  "github_search_code",
+  "github_search_commits",
+  "github_search_issues",
+  "github_search_pull_requests",
+  "github_search_repositories",
+  "github_search_users",
+  "github_sub_issue_write",
+  "github_submit_search_code",
+  "github_update_issue",
+  "github_update_label",
+  "github_update_pull_request",
+  "github_update_pull_request_branch",
+  "gmail_archive_thread",
+  "gmail_batch_delete_messages",
+  "gmail_batch_modify_message_labels",
+  "gmail_create_draft",
+  "gmail_create_label",
+  "gmail_delete_draft",
+  "gmail_delete_label",
+  "gmail_delete_message",
+  "gmail_delete_thread",
+  "gmail_get_attachment",
+  "gmail_get_draft",
+  "gmail_get_job_result",
+  "gmail_get_job_status",
+  "gmail_get_label",
+  "gmail_get_message",
+  "gmail_get_messages_batch",
+  "gmail_get_profile",
+  "gmail_get_thread",
+  "gmail_list_drafts",
+  "gmail_list_labels",
+  "gmail_list_messages",
+  "gmail_list_threads",
+  "gmail_list_users",
+  "gmail_modify_message_labels",
+  "gmail_modify_thread_labels",
+  "gmail_reply_to_message",
+  "gmail_search_messages",
+  "gmail_send_draft",
+  "gmail_send_message",
+  "gmail_submit_search_messages",
+  "gmail_trash_message",
+  "gmail_trash_thread",
+  "gmail_untrash_message",
+  "gmail_untrash_thread",
+  "gmail_update_draft",
+  "gmail_update_label",
+  "gsheets_batch_update",
+  "gsheets_create_spreadsheet",
+  "gsheets_delete_spreadsheet",
+  "gsheets_get_spreadsheet",
+  "gsheets_search_spreadsheets",
+  "gsheets_values_append",
+  "gsheets_values_batch_clear",
+  "gsheets_values_batch_get",
+  "gsheets_values_clear",
+  "gsheets_values_get",
+  "gsheets_values_update",
+  "gslides_batch_update",
+  "gslides_create_presentation",
+  "gslides_delete_presentation",
+  "gslides_get_page",
+  "gslides_get_presentation",
+  "gslides_get_presentation_text",
+  "gslides_search_presentations",
+  "linear_create_attachment",
+  "linear_create_attachment_from_upload",
+  "linear_create_comment",
+  "linear_create_issue",
+  "linear_create_issue_label",
+  "linear_create_project",
+  "linear_create_team",
+  "linear_create_user",
+  "linear_delete_attachment",
+  "linear_delete_comment",
+  "linear_delete_issue",
+  "linear_delete_project",
+  "linear_get_attachment",
+  "linear_get_attachments",
+  "linear_get_issue",
+  "linear_get_job_result",
+  "linear_get_job_status",
+  "linear_get_project",
+  "linear_get_team",
+  "linear_get_user",
+  "linear_get_workspace",
+  "linear_list_comments",
+  "linear_list_cycles",
+  "linear_list_issue_labels",
+  "linear_list_issue_statuses",
+  "linear_list_issues",
+  "linear_list_projects",
+  "linear_list_teams",
+  "linear_list_users",
+  "linear_prepare_attachment_upload",
+  "linear_restore_issue_label",
+  "linear_retire_issue_label",
+  "linear_submit_list_issues",
+  "linear_update_comment",
+  "linear_update_issue",
+  "linear_update_issue_label",
+  "linear_update_project",
+  "slack_add_reaction",
+  "slack_channels_list",
+  "slack_conversations_add_message",
+  "slack_conversations_history",
+  "slack_conversations_replies",
+  "slack_conversations_search_messages",
+  "slack_create_conversation",
+  "slack_get_conversation",
+  "slack_get_job_result",
+  "slack_get_job_status",
+  "slack_get_message_metadata",
+  "slack_get_reactions",
+  "slack_list_channel_members",
+  "slack_list_drafts",
+  "slack_list_files",
+  "slack_list_scheduled_messages",
+  "slack_read_channel",
+  "slack_read_file",
+  "slack_read_thread",
+  "slack_read_user_profile",
+  "slack_remove_reaction",
+  "slack_schedule_message",
+  "slack_search_channels",
+  "slack_search_emojis",
+  "slack_search_public",
+  "slack_search_public_and_private",
+  "slack_search_users",
+  "slack_send_message",
+  "slack_send_message_draft",
+  "slack_submit_search",
+  "snowflake_describe_table",
+  "snowflake_execute_query",
+  "snowflake_get_job_result",
+  "snowflake_get_job_status",
+  "snowflake_list_databases",
+  "snowflake_list_schemas",
+  "snowflake_list_tables",
+  "snowflake_query_history",
+  "snowflake_submit_query",
+  "trello_add_comment",
+  "trello_add_label_to_card",
+  "trello_add_member_to_card",
+  "trello_archive_all_cards",
+  "trello_archive_card",
+  "trello_archive_list",
+  "trello_create_board",
+  "trello_create_card",
+  "trello_create_check_item",
+  "trello_create_checklist",
+  "trello_create_label",
+  "trello_create_list",
+  "trello_delete_board",
+  "trello_delete_card",
+  "trello_delete_check_item",
+  "trello_delete_checklist",
+  "trello_delete_comment",
+  "trello_delete_label",
+  "trello_get_attachment",
+  "trello_get_attachments",
+  "trello_get_board",
+  "trello_get_board_actions",
+  "trello_get_board_members",
+  "trello_get_card",
+  "trello_get_card_actions",
+  "trello_get_cards_in_list",
+  "trello_get_cards_on_board",
+  "trello_get_checklist",
+  "trello_get_checklists_on_board",
+  "trello_get_comments",
+  "trello_get_job_result",
+  "trello_get_job_status",
+  "trello_get_labels_on_board",
+  "trello_get_lists",
+  "trello_get_me",
+  "trello_get_member",
+  "trello_get_member_cards",
+  "trello_list_boards",
+  "trello_move_all_cards",
+  "trello_move_card",
+  "trello_remove_label_from_card",
+  "trello_remove_member_from_card",
+  "trello_search",
+  "trello_submit_search",
+  "trello_update_board",
+  "trello_update_card",
+  "trello_update_check_item",
+  "trello_update_checklist",
+  "trello_update_comment",
+  "trello_update_label",
+  "trello_update_list"
+ ],
+ "observed_params": {
+  "gmail_search_messages": {
+   "query": {
+    "count": 238,
+    "type": "str"
+   },
+   "user_email": {
+    "count": 226,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 102,
+    "type": "int"
+   },
+   "page_token": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "gmail_get_message": {
+   "message_id": {
+    "count": 76,
+    "type": "str"
+   },
+   "user_email": {
+    "count": 72,
+    "type": "str"
+   },
+   "format": {
+    "count": 31,
+    "type": "str"
+   },
+   "metadata_headers": {
+    "count": 3,
+    "type": "list"
+   }
+  },
+  "slack_search_public_and_private": {
+   "query": {
+    "count": 3120,
+    "type": "str"
+   },
+   "filter_date_during": {
+    "count": 2,
+    "type": "str"
+   },
+   "limit": {
+    "count": 2414,
+    "type": "int"
+   },
+   "response_format": {
+    "count": 3055,
+    "type": "str"
+   },
+   "content_types": {
+    "count": 24,
+    "type": "str"
+   },
+   "after": {
+    "count": 947,
+    "type": "str"
+   },
+   "channel_types": {
+    "count": 293,
+    "type": "str"
+   },
+   "include_bots": {
+    "count": 10,
+    "type": "bool"
+   },
+   "cursor": {
+    "count": 31,
+    "type": "str"
+   },
+   "before": {
+    "count": 161,
+    "type": "str"
+   },
+   "sort_dir": {
+    "count": 48,
+    "type": "str"
+   },
+   "sort": {
+    "count": 24,
+    "type": "str"
+   },
+   "filter_date_on": {
+    "count": 2,
+    "type": "str"
+   },
+   "on_date": {
+    "count": 1,
+    "type": "str"
+   },
+   "on": {
+    "count": 1,
+    "type": "str"
+   },
+   "query_dummy": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "slack_search_channels": {
+   "query": {
+    "count": 116,
+    "type": "str"
+   },
+   "channel_types": {
+    "count": 106,
+    "type": "str"
+   },
+   "response_format": {
+    "count": 24,
+    "type": "str"
+   },
+   "include_archived": {
+    "count": 32,
+    "type": "bool"
+   },
+   "cursor": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "slack_channels_list": {
+   "channel_types": {
+    "count": 81,
+    "type": "str"
+   },
+   "limit": {
+    "count": 77,
+    "type": "int"
+   },
+   "cursor": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "slack_conversations_history": {
+   "channel_id": {
+    "count": 128,
+    "type": "str"
+   },
+   "oldest": {
+    "count": 113,
+    "type": "str"
+   },
+   "latest": {
+    "count": 47,
+    "type": "str"
+   },
+   "limit": {
+    "count": 128,
+    "type": "str"
+   },
+   "include_activity_messages": {
+    "count": 4,
+    "type": "bool"
+   },
+   "response_format": {
+    "count": 9,
+    "type": "str"
+   },
+   "cursor": {
+    "count": 15,
+    "type": "str"
+   }
+  },
+  "slack_read_thread": {
+   "channel_id": {
+    "count": 887,
+    "type": "str"
+   },
+   "message_ts": {
+    "count": 887,
+    "type": "str"
+   },
+   "response_format": {
+    "count": 862,
+    "type": "str"
+   },
+   "limit": {
+    "count": 34,
+    "type": "int"
+   },
+   "include_activity_messages": {
+    "count": 1,
+    "type": "bool"
+   },
+   "cursor": {
+    "count": 9,
+    "type": "str"
+   },
+   "oldest": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "gmail_get_messages_batch": {
+   "message_ids": {
+    "count": 163,
+    "type": "list"
+   },
+   "user_email": {
+    "count": 159,
+    "type": "str"
+   },
+   "format": {
+    "count": 137,
+    "type": "str"
+   },
+   "metadata_headers": {
+    "count": 39,
+    "type": "list"
+   }
+  },
+  "gdrive_search": {
+   "fullText": {
+    "count": 127,
+    "type": "str"
+   },
+   "modifiedAfter": {
+    "count": 52,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 137,
+    "type": "int"
+   },
+   "query": {
+    "count": 169,
+    "type": "str"
+   },
+   "mimeTypeNot": {
+    "count": 6,
+    "type": "str"
+   },
+   "ownerEmail": {
+    "count": 14,
+    "type": "str"
+   },
+   "sharedWithMe": {
+    "count": 42,
+    "type": "bool"
+   },
+   "mimeType": {
+    "count": 19,
+    "type": "str"
+   },
+   "modifiedBefore": {
+    "count": 1,
+    "type": "str"
+   },
+   "pageToken": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "confluence_search": {
+   "text": {
+    "count": 42,
+    "type": "str"
+   },
+   "cql": {
+    "count": 38,
+    "type": "str"
+   },
+   "limit": {
+    "count": 25,
+    "type": "int"
+   }
+  },
+  "trello_search": {
+   "query": {
+    "count": 154,
+    "type": "str"
+   },
+   "cards_filter": {
+    "count": 128,
+    "type": "str"
+   },
+   "modelTypes": {
+    "count": 125,
+    "type": "str"
+   },
+   "card_fields": {
+    "count": 61,
+    "type": "str"
+   },
+   "cards_limit": {
+    "count": 4,
+    "type": "int"
+   },
+   "idBoards": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "slack_list_files": {
+   "channel": {
+    "count": 4,
+    "type": "str"
+   },
+   "limit": {
+    "count": 16,
+    "type": "int"
+   },
+   "user": {
+    "count": 6,
+    "type": "str"
+   }
+  },
+  "linear_list_issue_labels": {
+   "name": {
+    "count": 12,
+    "type": "str"
+   },
+   "includeArchived": {
+    "count": 4,
+    "type": "bool"
+   },
+   "team": {
+    "count": 10,
+    "type": "str"
+   },
+   "limit": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "linear_list_issues": {
+   "team": {
+    "count": 89,
+    "type": "str"
+   },
+   "label": {
+    "count": 21,
+    "type": "str"
+   },
+   "limit": {
+    "count": 323,
+    "type": "int"
+   },
+   "fields": {
+    "count": 306,
+    "type": "list"
+   },
+   "updatedAt": {
+    "count": 31,
+    "type": "str"
+   },
+   "query": {
+    "count": 130,
+    "type": "str"
+   },
+   "maxDescriptionChars": {
+    "count": 56,
+    "type": "int"
+   },
+   "orderBy": {
+    "count": 41,
+    "type": "str"
+   },
+   "includeArchived": {
+    "count": 185,
+    "type": "bool"
+   },
+   "createdAt": {
+    "count": 49,
+    "type": "str"
+   },
+   "assignee": {
+    "count": 67,
+    "type": "str"
+   },
+   "parentId": {
+    "count": 13,
+    "type": "str"
+   },
+   "state": {
+    "count": 31,
+    "type": "str"
+   },
+   "cursor": {
+    "count": 41,
+    "type": "str"
+   },
+   "project": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "linear_create_issue": {
+   "team": {
+    "count": 956,
+    "type": "str"
+   },
+   "labels": {
+    "count": 366,
+    "type": "list"
+   },
+   "title": {
+    "count": 956,
+    "type": "str"
+   },
+   "description": {
+    "count": 956,
+    "type": "str"
+   },
+   "assignee": {
+    "count": 854,
+    "type": "str"
+   },
+   "state": {
+    "count": 401,
+    "type": "str"
+   },
+   "dueDate": {
+    "count": 535,
+    "type": "str"
+   },
+   "relatedTo": {
+    "count": 2,
+    "type": "list"
+   },
+   "priority": {
+    "count": 485,
+    "type": "int"
+   },
+   "parentId": {
+    "count": 210,
+    "type": "str"
+   }
+  },
+  "slack_send_message": {
+   "channel_id": {
+    "count": 297,
+    "type": "str"
+   },
+   "thread_ts": {
+    "count": 206,
+    "type": "str"
+   },
+   "message": {
+    "count": 297,
+    "type": "str"
+   },
+   "reply_broadcast": {
+    "count": 17,
+    "type": "bool"
+   }
+  },
+  "gmail_reply_to_message": {
+   "message_id": {
+    "count": 21,
+    "type": "str"
+   },
+   "user_email": {
+    "count": 19,
+    "type": "str"
+   },
+   "body": {
+    "count": 21,
+    "type": "str"
+   },
+   "reply_all": {
+    "count": 4,
+    "type": "bool"
+   }
+  },
+  "gmail_get_thread": {
+   "thread_id": {
+    "count": 137,
+    "type": "str"
+   },
+   "user_email": {
+    "count": 134,
+    "type": "str"
+   },
+   "format": {
+    "count": 41,
+    "type": "str"
+   },
+   "metadata_headers": {
+    "count": 2,
+    "type": "list"
+   }
+  },
+  "slack_read_channel": {
+   "channel_id": {
+    "count": 1582,
+    "type": "str"
+   },
+   "oldest": {
+    "count": 1217,
+    "type": "str"
+   },
+   "latest": {
+    "count": 419,
+    "type": "str"
+   },
+   "limit": {
+    "count": 469,
+    "type": "int"
+   },
+   "response_format": {
+    "count": 1485,
+    "type": "str"
+   },
+   "cursor": {
+    "count": 252,
+    "type": "str"
+   },
+   "include_activity_messages": {
+    "count": 3,
+    "type": "bool"
+   }
+  },
+  "slack_read_user_profile": {
+   "user_id": {
+    "count": 137,
+    "type": "str"
+   },
+   "response_format": {
+    "count": 132,
+    "type": "str"
+   }
+  },
+  "linear_get_issue": {
+   "id": {
+    "count": 475,
+    "type": "str"
+   },
+   "includeRelations": {
+    "count": 268,
+    "type": "bool"
+   },
+   "maxDescriptionChars": {
+    "count": 34,
+    "type": "int"
+   }
+  },
+  "gdocs_get_document_text": {
+   "documentId": {
+    "count": 45,
+    "type": "str"
+   }
+  },
+  "linear_list_comments": {
+   "issueId": {
+    "count": 970,
+    "type": "str"
+   },
+   "limit": {
+    "count": 495,
+    "type": "int"
+   },
+   "orderBy": {
+    "count": 8,
+    "type": "str"
+   }
+  },
+  "slack_get_message_metadata": {
+   "channel": {
+    "count": 71,
+    "type": "str"
+   },
+   "ts": {
+    "count": 71,
+    "type": "str"
+   }
+  },
+  "slack_list_channel_members": {
+   "channel_id": {
+    "count": 13,
+    "type": "str"
+   },
+   "response_format": {
+    "count": 12,
+    "type": "str"
+   },
+   "include_bots": {
+    "count": 1,
+    "type": "bool"
+   }
+  },
+  "slack_read_file": {
+   "file_id": {
+    "count": 2,
+    "type": "str"
+   },
+   "max_bytes": {
+    "count": 2,
+    "type": "int"
+   }
+  },
+  "gdocs_search_documents": {
+   "fullText": {
+    "count": 22,
+    "type": "str"
+   },
+   "query": {
+    "count": 13,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 3,
+    "type": "int"
+   }
+  },
+  "gcal_search_events": {
+   "q": {
+    "count": 11,
+    "type": "str"
+   },
+   "timeMin": {
+    "count": 10,
+    "type": "str"
+   },
+   "timeMax": {
+    "count": 10,
+    "type": "str"
+   }
+  },
+  "trello_get_card": {
+   "cardId": {
+    "count": 10,
+    "type": "str"
+   },
+   "actions": {
+    "count": 8,
+    "type": "str"
+   },
+   "checklists": {
+    "count": 6,
+    "type": "str"
+   }
+  },
+  "confluence_list_comments": {
+   "page_id": {
+    "count": 12,
+    "type": "str"
+   }
+  },
+  "linear_list_issue_statuses": {
+   "team": {
+    "count": 19,
+    "type": "str"
+   }
+  },
+  "linear_list_users": {
+   "query": {
+    "count": 12,
+    "type": "str"
+   },
+   "limit": {
+    "count": 4,
+    "type": "int"
+   }
+  },
+  "trello_get_card_actions": {
+   "cardId": {
+    "count": 4,
+    "type": "str"
+   },
+   "filter": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "gdrive_list_recent_files": {
+   "limit": {
+    "count": 27,
+    "type": "int"
+   },
+   "pageToken": {
+    "count": 15,
+    "type": "str"
+   }
+  },
+  "gdrive_read_file": {
+   "fileId": {
+    "count": 120,
+    "type": "str"
+   },
+   "length": {
+    "count": 4,
+    "type": "int"
+   }
+  },
+  "gdrive_get_file_metadata": {
+   "fileId": {
+    "count": 13,
+    "type": "str"
+   }
+  },
+  "gdrive_list_folder": {
+   "folderId": {
+    "count": 23,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 13,
+    "type": "int"
+   }
+  },
+  "gmail_list_messages": {
+   "user_email": {
+    "count": 12,
+    "type": "str"
+   },
+   "query": {
+    "count": 12,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 12,
+    "type": "int"
+   },
+   "include_spam_trash": {
+    "count": 5,
+    "type": "bool"
+   }
+  },
+  "linear_get_user": {
+   "query": {
+    "count": 8,
+    "type": "str"
+   }
+  },
+  "trello_list_boards": {
+   "fields": {
+    "count": 20,
+    "type": "str"
+   },
+   "filter": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "trello_get_board_actions": {
+   "boardId": {
+    "count": 13,
+    "type": "str"
+   },
+   "limit": {
+    "count": 11,
+    "type": "int"
+   },
+   "filter": {
+    "count": 6,
+    "type": "str"
+   },
+   "since": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "slack_conversations_search_messages": {
+   "filter_in_channel": {
+    "count": 37,
+    "type": "str"
+   },
+   "filter_date_during": {
+    "count": 10,
+    "type": "str"
+   },
+   "search_query": {
+    "count": 289,
+    "type": "str"
+   },
+   "limit": {
+    "count": 284,
+    "type": "int"
+   },
+   "filter_threads_only": {
+    "count": 18,
+    "type": "bool"
+   },
+   "filter_users_from": {
+    "count": 50,
+    "type": "str"
+   },
+   "filter_date_after": {
+    "count": 211,
+    "type": "str"
+   },
+   "filter_date_before": {
+    "count": 55,
+    "type": "str"
+   },
+   "sort": {
+    "count": 8,
+    "type": "str"
+   },
+   "filter_in_im_or_mpim": {
+    "count": 81,
+    "type": "str"
+   },
+   "filter_users_with": {
+    "count": 11,
+    "type": "str"
+   },
+   "sort_dir": {
+    "count": 18,
+    "type": "str"
+   },
+   "cursor": {
+    "count": 27,
+    "type": "str"
+   },
+   "filter_date_on": {
+    "count": 16,
+    "type": "str"
+   }
+  },
+  "slack_submit_search": {
+   "query": {
+    "count": 4,
+    "type": "str"
+   },
+   "limit": {
+    "count": 4,
+    "type": "int"
+   },
+   "response_format": {
+    "count": 4,
+    "type": "str"
+   },
+   "channel_types": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "slack_get_job_result": {
+   "job_id": {
+    "count": 14,
+    "type": "str"
+   }
+  },
+  "gsheets_search_spreadsheets": {
+   "query": {
+    "count": 9,
+    "type": "str"
+   }
+  },
+  "slack_get_job_status": {
+   "job_id": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "slack_get_conversation": {
+   "channel": {
+    "count": 34,
+    "type": "str"
+   }
+  },
+  "github_search_repositories": {
+   "query": {
+    "count": 94,
+    "type": "str"
+   },
+   "sort": {
+    "count": 1,
+    "type": "str"
+   },
+   "perPage": {
+    "count": 10,
+    "type": "int"
+   }
+  },
+  "github_search_commits": {
+   "query": {
+    "count": 221,
+    "type": "str"
+   },
+   "perPage": {
+    "count": 35,
+    "type": "int"
+   },
+   "fields": {
+    "count": 192,
+    "type": "list"
+   },
+   "page": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "github_list_commits": {
+   "owner": {
+    "count": 109,
+    "type": "str"
+   },
+   "repo": {
+    "count": 109,
+    "type": "str"
+   },
+   "since": {
+    "count": 50,
+    "type": "str"
+   },
+   "fields": {
+    "count": 107,
+    "type": "list"
+   },
+   "perPage": {
+    "count": 76,
+    "type": "int"
+   },
+   "author": {
+    "count": 10,
+    "type": "str"
+   },
+   "path": {
+    "count": 46,
+    "type": "str"
+   },
+   "until": {
+    "count": 7,
+    "type": "str"
+   },
+   "sha": {
+    "count": 13,
+    "type": "str"
+   },
+   "page": {
+    "count": 4,
+    "type": "int"
+   }
+  },
+  "github_list_pull_requests": {
+   "owner": {
+    "count": 63,
+    "type": "str"
+   },
+   "repo": {
+    "count": 63,
+    "type": "str"
+   },
+   "state": {
+    "count": 63,
+    "type": "str"
+   },
+   "perPage": {
+    "count": 59,
+    "type": "int"
+   },
+   "fields": {
+    "count": 58,
+    "type": "list"
+   },
+   "page": {
+    "count": 17,
+    "type": "int"
+   },
+   "base": {
+    "count": 4,
+    "type": "str"
+   },
+   "sort": {
+    "count": 3,
+    "type": "str"
+   },
+   "direction": {
+    "count": 3,
+    "type": "str"
+   }
+  },
+  "github_search_code": {
+   "query": {
+    "count": 709,
+    "type": "str"
+   },
+   "fields": {
+    "count": 697,
+    "type": "list"
+   },
+   "perPage": {
+    "count": 188,
+    "type": "int"
+   },
+   "page": {
+    "count": 2,
+    "type": "int"
+   }
+  },
+  "github_get_file_history": {
+   "owner": {
+    "count": 235,
+    "type": "str"
+   },
+   "repo": {
+    "count": 235,
+    "type": "str"
+   },
+   "path": {
+    "count": 235,
+    "type": "str"
+   },
+   "perPage": {
+    "count": 153,
+    "type": "int"
+   },
+   "follow_renames": {
+    "count": 89,
+    "type": "bool"
+   },
+   "page": {
+    "count": 2,
+    "type": "int"
+   },
+   "ref": {
+    "count": 56,
+    "type": "str"
+   }
+  },
+  "github_get_pull_request": {
+   "owner": {
+    "count": 99,
+    "type": "str"
+   },
+   "repo": {
+    "count": 99,
+    "type": "str"
+   },
+   "pullNumber": {
+    "count": 99,
+    "type": "int"
+   }
+  },
+  "github_get_pull_request_files": {
+   "owner": {
+    "count": 48,
+    "type": "str"
+   },
+   "repo": {
+    "count": 48,
+    "type": "str"
+   },
+   "pullNumber": {
+    "count": 48,
+    "type": "int"
+   },
+   "include_patch": {
+    "count": 47,
+    "type": "bool"
+   },
+   "perPage": {
+    "count": 44,
+    "type": "int"
+   }
+  },
+  "trello_get_cards_on_board": {
+   "boardId": {
+    "count": 20,
+    "type": "str"
+   },
+   "filter": {
+    "count": 19,
+    "type": "str"
+   },
+   "fields": {
+    "count": 20,
+    "type": "str"
+   },
+   "limit": {
+    "count": 20,
+    "type": "int"
+   }
+  },
+  "github_get_commit_files": {
+   "owner": {
+    "count": 121,
+    "type": "str"
+   },
+   "repo": {
+    "count": 121,
+    "type": "str"
+   },
+   "sha": {
+    "count": 121,
+    "type": "str"
+   },
+   "include_patch": {
+    "count": 103,
+    "type": "bool"
+   }
+  },
+  "github_compare_commits": {
+   "owner": {
+    "count": 10,
+    "type": "str"
+   },
+   "repo": {
+    "count": 10,
+    "type": "str"
+   },
+   "base": {
+    "count": 10,
+    "type": "str"
+   },
+   "head": {
+    "count": 10,
+    "type": "str"
+   },
+   "include_patch": {
+    "count": 10,
+    "type": "bool"
+   }
+  },
+  "github_list_branches": {
+   "owner": {
+    "count": 17,
+    "type": "str"
+   },
+   "repo": {
+    "count": 17,
+    "type": "str"
+   },
+   "perPage": {
+    "count": 6,
+    "type": "int"
+   },
+   "page": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "github_get_file_contents": {
+   "owner": {
+    "count": 465,
+    "type": "str"
+   },
+   "repo": {
+    "count": 465,
+    "type": "str"
+   },
+   "path": {
+    "count": 455,
+    "type": "str"
+   },
+   "fields": {
+    "count": 299,
+    "type": "list"
+   },
+   "ref": {
+    "count": 194,
+    "type": "str"
+   },
+   "format": {
+    "count": 115,
+    "type": "str"
+   },
+   "end_line": {
+    "count": 30,
+    "type": "int"
+   },
+   "start_line": {
+    "count": 28,
+    "type": "int"
+   }
+  },
+  "github_get_repository": {
+   "owner": {
+    "count": 13,
+    "type": "str"
+   },
+   "repo": {
+    "count": 13,
+    "type": "str"
+   }
+  },
+  "github_search_pull_requests": {
+   "query": {
+    "count": 154,
+    "type": "str"
+   },
+   "fields": {
+    "count": 150,
+    "type": "list"
+   },
+   "perPage": {
+    "count": 101,
+    "type": "int"
+   },
+   "sort": {
+    "count": 9,
+    "type": "str"
+   },
+   "page": {
+    "count": 52,
+    "type": "int"
+   },
+   "order": {
+    "count": 1,
+    "type": "str"
+   },
+   "owner": {
+    "count": 2,
+    "type": "str"
+   },
+   "repo": {
+    "count": 2,
+    "type": "str"
+   },
+   "state": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "github_get_pull_request_commits": {
+   "owner": {
+    "count": 3,
+    "type": "str"
+   },
+   "repo": {
+    "count": 3,
+    "type": "str"
+   },
+   "pullNumber": {
+    "count": 3,
+    "type": "int"
+   }
+  },
+  "github_get_commit": {
+   "owner": {
+    "count": 48,
+    "type": "str"
+   },
+   "repo": {
+    "count": 48,
+    "type": "str"
+   },
+   "sha": {
+    "count": 48,
+    "type": "str"
+   },
+   "detail": {
+    "count": 41,
+    "type": "str"
+   }
+  },
+  "github_get_repository_tree": {
+   "owner": {
+    "count": 44,
+    "type": "str"
+   },
+   "repo": {
+    "count": 44,
+    "type": "str"
+   },
+   "tree_sha": {
+    "count": 24,
+    "type": "str"
+   },
+   "recursive": {
+    "count": 40,
+    "type": "bool"
+   },
+   "perPage": {
+    "count": 33,
+    "type": "int"
+   }
+  },
+  "trello_get_lists": {
+   "boardId": {
+    "count": 23,
+    "type": "str"
+   },
+   "cards": {
+    "count": 6,
+    "type": "str"
+   },
+   "card_fields": {
+    "count": 6,
+    "type": "str"
+   },
+   "filter": {
+    "count": 22,
+    "type": "str"
+   }
+  },
+  "linear_update_issue": {
+   "id": {
+    "count": 158,
+    "type": "str"
+   },
+   "state": {
+    "count": 130,
+    "type": "str"
+   },
+   "dueDate": {
+    "count": 24,
+    "type": "str"
+   },
+   "title": {
+    "count": 7,
+    "type": "str"
+   },
+   "description": {
+    "count": 18,
+    "type": "str"
+   },
+   "status": {
+    "count": 3,
+    "type": "str"
+   },
+   "labels": {
+    "count": 4,
+    "type": "list"
+   },
+   "assignee": {
+    "count": 6,
+    "type": "str"
+   }
+  },
+  "slack_conversations_replies": {
+   "channel_id": {
+    "count": 15,
+    "type": "str"
+   },
+   "thread_ts": {
+    "count": 15,
+    "type": "str"
+   },
+   "response_format": {
+    "count": 5,
+    "type": "str"
+   },
+   "limit": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "slack_search_users": {
+   "query": {
+    "count": 23,
+    "type": "str"
+   },
+   "response_format": {
+    "count": 16,
+    "type": "str"
+   }
+  },
+  "contacts_search_contacts": {
+   "query": {
+    "count": 29,
+    "type": "str"
+   }
+  },
+  "gmail_get_attachment": {
+   "user_email": {
+    "count": 83,
+    "type": "str"
+   },
+   "message_id": {
+    "count": 83,
+    "type": "str"
+   },
+   "attachment_id": {
+    "count": 83,
+    "type": "str"
+   }
+  },
+  "linear_create_comment": {
+   "issueId": {
+    "count": 155,
+    "type": "str"
+   },
+   "body": {
+    "count": 155,
+    "type": "str"
+   }
+  },
+  "gmail_send_message": {
+   "user_email": {
+    "count": 175,
+    "type": "str"
+   },
+   "to": {
+    "count": 197,
+    "type": "list"
+   },
+   "subject": {
+    "count": 197,
+    "type": "str"
+   },
+   "body": {
+    "count": 197,
+    "type": "str"
+   },
+   "thread_id": {
+    "count": 49,
+    "type": "str"
+   },
+   "attachments": {
+    "count": 6,
+    "type": "list"
+   }
+  },
+  "gdocs_create_document": {
+   "title": {
+    "count": 31,
+    "type": "str"
+   },
+   "bodyText": {
+    "count": 31,
+    "type": "str"
+   }
+  },
+  "gdrive_share_file": {
+   "fileId": {
+    "count": 53,
+    "type": "str"
+   },
+   "emailAddress": {
+    "count": 53,
+    "type": "str"
+   },
+   "role": {
+    "count": 53,
+    "type": "str"
+   },
+   "type": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "gmail_get_profile": {
+   "user_email": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "confluence_get_page": {
+   "page_id": {
+    "count": 18,
+    "type": "str"
+   }
+  },
+  "snowflake_execute_query": {
+   "sql": {
+    "count": 67,
+    "type": "str"
+   },
+   "limit": {
+    "count": 35,
+    "type": "int"
+   }
+  },
+  "snowflake_describe_table": {
+   "table": {
+    "count": 26,
+    "type": "str"
+   }
+  },
+  "get_time": {
+   "time_zone": {
+    "count": 3,
+    "type": "str"
+   }
+  },
+  "snowflake_list_tables": {
+   "database": {
+    "count": 5,
+    "type": "str"
+   },
+   "schema": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "github_get_pull_request_reviews": {
+   "owner": {
+    "count": 41,
+    "type": "str"
+   },
+   "repo": {
+    "count": 41,
+    "type": "str"
+   },
+   "pullNumber": {
+    "count": 41,
+    "type": "int"
+   }
+  },
+  "linear_get_attachments": {
+   "issueId": {
+    "count": 50,
+    "type": "str"
+   }
+  },
+  "trello_get_board": {
+   "boardId": {
+    "count": 5,
+    "type": "str"
+   },
+   "checklists": {
+    "count": 5,
+    "type": "str"
+   },
+   "members": {
+    "count": 5,
+    "type": "str"
+   },
+   "fields": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "trello_get_cards_in_list": {
+   "listId": {
+    "count": 22,
+    "type": "str"
+   },
+   "filter": {
+    "count": 22,
+    "type": "str"
+   },
+   "fields": {
+    "count": 22,
+    "type": "str"
+   }
+  },
+  "gdrive_get_file_path": {
+   "fileId": {
+    "count": 339,
+    "type": "str"
+   }
+  },
+  "gdrive_list_sheets": {
+   "spreadsheetId": {
+    "count": 8,
+    "type": "str"
+   }
+  },
+  "gsheets_values_batch_get": {
+   "spreadsheetId": {
+    "count": 4,
+    "type": "str"
+   },
+   "ranges": {
+    "count": 4,
+    "type": "list"
+   }
+  },
+  "github_list_tags": {
+   "owner": {
+    "count": 1,
+    "type": "str"
+   },
+   "repo": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "gdocs_get_document": {
+   "documentId": {
+    "count": 2,
+    "type": "str"
+   },
+   "fields": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "gdocs_batch_update": {
+   "documentId": {
+    "count": 6,
+    "type": "str"
+   },
+   "requests": {
+    "count": 6,
+    "type": "list"
+   }
+  },
+  "contacts_get_contacts": {
+   "limit": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "gcal_freebusy_query": {
+   "calendarIds": {
+    "count": 2,
+    "type": "list"
+   },
+   "timeMin": {
+    "count": 2,
+    "type": "str"
+   },
+   "timeMax": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "gcal_create_event": {
+   "calendarId": {
+    "count": 5,
+    "type": "str"
+   },
+   "event": {
+    "count": 5,
+    "type": "dict"
+   },
+   "sendUpdates": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "gcal_import_event": {
+   "calendarId": {
+    "count": 1,
+    "type": "str"
+   },
+   "event": {
+    "count": 1,
+    "type": "dict"
+   }
+  },
+  "trello_get_labels_on_board": {
+   "boardId": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "gdrive_read_sheet_range": {
+   "spreadsheetId": {
+    "count": 9,
+    "type": "str"
+   },
+   "sheetIndex": {
+    "count": 4,
+    "type": "int"
+   }
+  },
+  "gslides_get_presentation_text": {
+   "presentationId": {
+    "count": 6,
+    "type": "str"
+   }
+  },
+  "gmail_list_labels": {
+   "user_email": {
+    "count": 3,
+    "type": "str"
+   }
+  },
+  "gsheets_get_spreadsheet": {
+   "spreadsheetId": {
+    "count": 2,
+    "type": "str"
+   },
+   "includeGridData": {
+    "count": 1,
+    "type": "bool"
+   }
+  },
+  "github_get_issue_comments": {
+   "owner": {
+    "count": 11,
+    "type": "str"
+   },
+   "repo": {
+    "count": 11,
+    "type": "str"
+   },
+   "issue_number": {
+    "count": 11,
+    "type": "int"
+   }
+  },
+  "gsheets_values_update": {
+   "spreadsheetId": {
+    "count": 2,
+    "type": "str"
+   },
+   "range": {
+    "count": 2,
+    "type": "str"
+   },
+   "valueInputOption": {
+    "count": 2,
+    "type": "str"
+   },
+   "values": {
+    "count": 2,
+    "type": "list"
+   }
+  },
+  "github_create_issue": {
+   "owner": {
+    "count": 1,
+    "type": "str"
+   },
+   "repo": {
+    "count": 1,
+    "type": "str"
+   },
+   "title": {
+    "count": 1,
+    "type": "str"
+   },
+   "body": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "gcal_respond_to_event": {
+   "calendarId": {
+    "count": 3,
+    "type": "str"
+   },
+   "eventId": {
+    "count": 3,
+    "type": "str"
+   },
+   "attendeeEmail": {
+    "count": 3,
+    "type": "str"
+   },
+   "responseStatus": {
+    "count": 3,
+    "type": "str"
+   },
+   "comment": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "confluence_add_comment": {
+   "page_id": {
+    "count": 1,
+    "type": "str"
+   },
+   "body": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "github_pull_request_read": {
+   "method": {
+    "count": 3,
+    "type": "str"
+   },
+   "owner": {
+    "count": 3,
+    "type": "str"
+   },
+   "repo": {
+    "count": 3,
+    "type": "str"
+   },
+   "pullNumber": {
+    "count": 3,
+    "type": "int"
+   }
+  },
+  "github_get_blame": {
+   "owner": {
+    "count": 1,
+    "type": "str"
+   },
+   "repo": {
+    "count": 1,
+    "type": "str"
+   },
+   "path": {
+    "count": 1,
+    "type": "str"
+   },
+   "ref": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "confluence_create_page": {
+   "space": {
+    "count": 4,
+    "type": "str"
+   },
+   "parentId": {
+    "count": 4,
+    "type": "str"
+   },
+   "title": {
+    "count": 4,
+    "type": "str"
+   },
+   "bodyFormat": {
+    "count": 3,
+    "type": "str"
+   },
+   "body": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "trello_update_check_item": {
+   "cardId": {
+    "count": 4,
+    "type": "str"
+   },
+   "checkItemId": {
+    "count": 4,
+    "type": "str"
+   },
+   "state": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "trello_add_comment": {
+   "cardId": {
+    "count": 2,
+    "type": "str"
+   },
+   "text": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "confluence_get_page_children": {
+   "page_id": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "confluence_list_pages": {
+   "space": {
+    "count": 1,
+    "type": "str"
+   },
+   "limit": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "github_list_issues": {
+   "owner": {
+    "count": 5,
+    "type": "str"
+   },
+   "repo": {
+    "count": 5,
+    "type": "str"
+   },
+   "state": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "github_search_issues": {
+   "query": {
+    "count": 3,
+    "type": "str"
+   },
+   "fields": {
+    "count": 3,
+    "type": "list"
+   },
+   "perPage": {
+    "count": 2,
+    "type": "int"
+   }
+  },
+  "gcal_list_events": {
+   "calendarId": {
+    "count": 4,
+    "type": "str"
+   },
+   "timeMin": {
+    "count": 4,
+    "type": "str"
+   },
+   "timeMax": {
+    "count": 2,
+    "type": "str"
+   },
+   "singleEvents": {
+    "count": 2,
+    "type": "bool"
+   },
+   "orderBy": {
+    "count": 2,
+    "type": "str"
+   },
+   "q": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "github_get_issue": {
+   "owner": {
+    "count": 9,
+    "type": "str"
+   },
+   "repo": {
+    "count": 9,
+    "type": "str"
+   },
+   "issue_number": {
+    "count": 9,
+    "type": "int"
+   }
+  },
+  "gcal_get_event": {
+   "calendarId": {
+    "count": 1,
+    "type": "str"
+   },
+   "eventId": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "github_create_or_update_file": {
+   "owner": {
+    "count": 6,
+    "type": "str"
+   },
+   "repo": {
+    "count": 6,
+    "type": "str"
+   },
+   "path": {
+    "count": 6,
+    "type": "str"
+   },
+   "branch": {
+    "count": 6,
+    "type": "str"
+   },
+   "message": {
+    "count": 6,
+    "type": "str"
+   },
+   "content": {
+    "count": 6,
+    "type": "str"
+   }
+  },
+  "linear_list_projects": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "trello_get_comments": {
+   "cardId": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "linear_update_comment": {
+   "id": {
+    "count": 3,
+    "type": "str"
+   },
+   "body": {
+    "count": 3,
+    "type": "str"
+   }
+  }
+ }
+}

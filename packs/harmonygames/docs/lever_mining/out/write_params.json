@@ -1,0 +1,815 @@
+{
+ "linear_create_issue": {
+  "calls": 2772,
+  "runs": 68,
+  "tasks": {
+   "L1_004": 1,
+   "L1_005": 1398,
+   "T014": 380,
+   "T015": 993
+  },
+  "params": {
+   "team": {
+    "calls": 2772,
+    "runs": 68,
+    "values": {
+     "\"Engineering\"": 1286,
+     "\"ENG\"": 977,
+     "\"ZOM\"": 278,
+     "\"Zombie Match 3D\"": 160,
+     "\"team_ENG\"": 55,
+     "\"team_ZOM\"": 16
+    }
+   },
+   "title": {
+    "calls": 2772,
+    "runs": 68,
+    "values": {}
+   },
+   "description": {
+    "calls": 2772,
+    "runs": 68,
+    "values": {}
+   },
+   "assignee": {
+    "calls": 2748,
+    "runs": 68,
+    "values": {
+     "\"me\"": 1057,
+     "\"douglas@harmonygames.co\"": 867,
+     "\"arthur.blake@harmonygames.co\"": 689,
+     "\"simon.walker@harmonygames.co\"": 39,
+     "\"usr_cd7849ec043ab3da\"": 37,
+     "\"leonard.hayes@harmonygames.co\"": 30,
+     "\"oliver.brooks@harmonygames.co\"": 24,
+     "\"usr_cc3e90160f490686\"": 3
+    }
+   },
+   "project": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "parentId": {
+    "calls": 1370,
+    "runs": 14,
+    "values": {
+     "\"ENG-2444\"": 490,
+     "\"ENG-2440\"": 488,
+     "\"ENG-2439\"": 350,
+     "\"ENG-2443\"": 42
+    }
+   },
+   "priority": {
+    "calls": 1466,
+    "runs": 68,
+    "values": {
+     "1": 515,
+     "3": 505,
+     "2": 320,
+     "0": 95,
+     "4": 31
+    }
+   },
+   "state": {
+    "calls": 1375,
+    "runs": 15,
+    "values": {
+     "\"Todo\"": 1373,
+     "\"unstarted\"": 1,
+     "\"In Progress\"": 1
+    }
+   },
+   "dueDate": {
+    "calls": 1501,
+    "runs": 64,
+    "values": {
+     "\"2025-10-02\"": 507,
+     "\"2026-02-25\"": 211,
+     "\"2025-10-15\"": 57,
+     "\"2025-10-12\"": 42,
+     "\"2025-10-03\"": 40,
+     "\"2025-10-09\"": 38,
+     "\"2025-10-11\"": 37,
+     "\"2025-10-31\"": 36
+    }
+   },
+   "estimate": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "cycle": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "labels": {
+    "calls": 28,
+    "runs": 14,
+    "values": {
+     "[\"Server/Cloud\"]": 28
+    }
+   },
+   "links": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "blockedBy": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "blocks": {
+    "calls": 1,
+    "runs": 1,
+    "values": {
+     "[\"ENG-2439\"]": 1
+    }
+   },
+   "relatedTo": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "duplicateOf": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "gmail_reply_to_message": {
+  "calls": 1967,
+  "runs": 65,
+  "tasks": {
+   "L1_003": 14,
+   "L1_005": 12,
+   "T015": 1941
+  },
+  "params": {
+   "message_id": {
+    "calls": 1967,
+    "runs": 65,
+    "values": {}
+   },
+   "body": {
+    "calls": 1967,
+    "runs": 65,
+    "values": {}
+   },
+   "reply_all": {
+    "calls": 12,
+    "runs": 12,
+    "values": {
+     "true": 12
+    }
+   },
+   "user_email": {
+    "calls": 1509,
+    "runs": 55,
+    "values": {
+     "\"simon.walker@harmonygames.co\"": 1132,
+     "\"me\"": 365,
+     "\"arthur.blake@harmonygames.co\"": 12
+    }
+   },
+   "html_body": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "attachments": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "linear_create_comment": {
+  "calls": 802,
+  "runs": 65,
+  "tasks": {
+   "L1_004": 231,
+   "L1_005": 12,
+   "T008": 312,
+   "T009": 225,
+   "T014": 22
+  },
+  "params": {
+   "body": {
+    "calls": 802,
+    "runs": 65,
+    "values": {}
+   },
+   "issueId": {
+    "calls": 802,
+    "runs": 65,
+    "values": {}
+   },
+   "parentId": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "linear_update_issue": {
+  "calls": 613,
+  "runs": 56,
+  "tasks": {
+   "L1_004": 6,
+   "L1_005": 104,
+   "T008": 272,
+   "T009": 189,
+   "T011": 5,
+   "T012": 16,
+   "T014": 14,
+   "T015": 7
+  },
+  "params": {
+   "id": {
+    "calls": 613,
+    "runs": 56,
+    "values": {}
+   },
+   "title": {
+    "calls": 37,
+    "runs": 16,
+    "values": {}
+   },
+   "description": {
+    "calls": 66,
+    "runs": 15,
+    "values": {}
+   },
+   "patch": {
+    "calls": 8,
+    "runs": 3,
+    "values": {}
+   },
+   "assignee": {
+    "calls": 32,
+    "runs": 21,
+    "values": {
+     "\"oliver.brooks@harmonygames.co\"": 13,
+     "\"arthur.blake@harmonygames.co\"": 12,
+     "\"me\"": 3,
+     "\"robert@harmonygames.co\"": 2,
+     "\"usr_bdf01b53c6a92c5e\"": 1,
+     "\"usr_cc3e90160f490686\"": 1
+    }
+   },
+   "project": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "parentId": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "priority": {
+    "calls": 4,
+    "runs": 4,
+    "values": {
+     "2": 4
+    }
+   },
+   "state": {
+    "calls": 542,
+    "runs": 47,
+    "values": {
+     "\"Done\"": 349,
+     "\"Canceled\"": 91,
+     "\"Todo\"": 49,
+     "\"canceled\"": 28,
+     "\"In Progress\"": 15,
+     "\"completed\"": 6,
+     "\"Backlog\"": 3,
+     "\"backlog\"": 1
+    }
+   },
+   "dueDate": {
+    "calls": 45,
+    "runs": 18,
+    "values": {
+     "\"2026-02-25\"": 16,
+     "\"2026-03-26\"": 11,
+     "\"2026-02-17\"": 4,
+     "\"2025-10-29\"": 4,
+     "\"2025-10-30\"": 3,
+     "\"2025-11-12\"": 3,
+     "\"2026-02-19\"": 2,
+     "\"2025-11-11\"": 2
+    }
+   },
+   "estimate": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "cycle": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "labels": {
+    "calls": 14,
+    "runs": 14,
+    "values": {
+     "[\"Server/Cloud\"]": 14
+    }
+   },
+   "addLabels": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "removeLabels": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "links": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "blockedBy": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "blocks": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "relatedTo": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "duplicateOf": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "removeBlockedBy": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "removeBlocks": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "removeRelatedTo": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "slack_send_message": {
+  "calls": 354,
+  "runs": 188,
+  "tasks": {
+   "L1_004": 33,
+   "L1_005": 14,
+   "L1_900": 7,
+   "T005": 1,
+   "T006": 8,
+   "T007": 21,
+   "T008": 13,
+   "T009": 18,
+   "T011": 21,
+   "T012": 13,
+   "T013": 9,
+   "T014": 33,
+   "T015": 163
+  },
+  "params": {
+   "channel_id": {
+    "calls": 354,
+    "runs": 188,
+    "values": {
+     "\"C069FF9Q57S\"": 56,
+     "\"C08R6BF4ENN\"": 40,
+     "\"D0695BE0AKT\"": 40,
+     "\"D069K874BRP\"": 34,
+     "\"CD13F52088A1\"": 30,
+     "\"C0ADGSZKR3R\"": 22,
+     "\"C09UHHN6PFZ\"": 21,
+     "\"C06DJBJL798\"": 20
+    }
+   },
+   "message": {
+    "calls": 354,
+    "runs": 188,
+    "values": {}
+   },
+   "thread_ts": {
+    "calls": 157,
+    "runs": 90,
+    "values": {
+     "\"1757519232.812899\"": 24,
+     "\"1771000812.318604\"": 19,
+     "\"1758547120.599869\"": 18,
+     "\"1757955069.008599\"": 18,
+     "\"1771013640.120874\"": 14,
+     "\"1756220772.612519\"": 9,
+     "\"1759249927.039689\"": 8,
+     "\"1752683512.439289\"": 8
+    }
+   },
+   "user": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "reply_broadcast": {
+    "calls": 30,
+    "runs": 30,
+    "values": {
+     "true": 30
+    }
+   },
+   "draft_id": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "unfurl_app_links": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "gmail_send_message": {
+  "calls": 267,
+  "runs": 49,
+  "tasks": {
+   "L1_004": 1,
+   "L1_005": 2,
+   "T014": 196,
+   "T015": 68
+  },
+  "params": {
+   "to": {
+    "calls": 267,
+    "runs": 49,
+    "values": {}
+   },
+   "subject": {
+    "calls": 267,
+    "runs": 49,
+    "values": {}
+   },
+   "body": {
+    "calls": 267,
+    "runs": 49,
+    "values": {}
+   },
+   "cc": {
+    "calls": 5,
+    "runs": 4,
+    "values": {
+     "[\"leonard.hayes@harmonygames.co\"]": 2,
+     "[\"leonard.hayes@harmonygames.co\", \"PERSON_0767_EMA": 1,
+     "[\"PERSON_0767_EMAIL\", \"PERSON_2888_EMAIL\", \"robert": 1,
+     "[\"arthur.blake@harmonygames.co\"]": 1
+    }
+   },
+   "bcc": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "thread_id": {
+    "calls": 53,
+    "runs": 7,
+    "values": {
+     "\"simon.walker@harmonygames.co/1831390084596126307\"": 3,
+     "\"simon.walker@harmonygames.co/1840270123467724202\"": 3,
+     "\"simon.walker@harmonygames.co/1840898087321839342\"": 3,
+     "\"simon.walker@harmonygames.co/1835827515622166493\"": 3,
+     "\"simon.walker@harmonygames.co/1842260354269966875\"": 3,
+     "\"simon.walker@harmonygames.co/1838996371013741986\"": 3,
+     "\"simon.walker@harmonygames.co/1841001025532203748\"": 3,
+     "\"simon.walker@harmonygames.co/1840969924325402742\"": 3
+    }
+   },
+   "user_email": {
+    "calls": 221,
+    "runs": 38,
+    "values": {
+     "\"me\"": 184,
+     "\"simon.walker@harmonygames.co\"": 34,
+     "\"arthur.blake@harmonygames.co\"": 2,
+     "\"martin.walsh@harmonygames.co\"": 1
+    }
+   },
+   "html_body": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "attachments": {
+    "calls": 6,
+    "runs": 2,
+    "values": {
+     "[{\"filename\": \"att_0001.csv\", \"mime_type\": \"text/c": 3,
+     "[{\"filename\": \"bigquery_daily_limit_projects.csv\",": 1,
+     "[{\"filename\": \"gemini_affected_projects.csv\", \"mim": 1,
+     "[{\"filename\": \"bigquery_dataset_permission_project": 1
+    }
+   },
+   "headers": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "gdrive_share_file": {
+  "calls": 75,
+  "runs": 45,
+  "tasks": {
+   "L1_003": 21,
+   "L1_900": 7,
+   "T005": 1,
+   "T006": 16,
+   "T014": 30
+  },
+  "params": {
+   "fileId": {
+    "calls": 75,
+    "runs": 45,
+    "values": {
+     "\"a83cc8d4ee697483a3161a00\"": 2,
+     "\"bce5f7b7e4d71fe8667f40c1\"": 2,
+     "\"ceccf5892ed4c2ab012a3f39\"": 2,
+     "\"438d7ead668c170ffc63ea0b\"": 2,
+     "\"fbc288c346821b33a9ce2839\"": 2,
+     "\"545a24942c28c8145255aaac\"": 2,
+     "\"7cb74658d01f724376ffd354\"": 2,
+     "\"cbc5af1a1bc48c31521a44ab\"": 2
+    }
+   },
+   "emailAddress": {
+    "calls": 75,
+    "runs": 45,
+    "values": {
+     "\"leonard.hayes@harmonygames.co\"": 38,
+     "\"arthur.blake@harmonygames.co\"": 29,
+     "\"robert@harmonygames.co\"": 8
+    }
+   },
+   "role": {
+    "calls": 75,
+    "runs": 45,
+    "values": {
+     "\"writer\"": 58,
+     "\"commenter\"": 11,
+     "\"reader\"": 6
+    }
+   },
+   "type": {
+    "calls": 1,
+    "runs": 1,
+    "values": {
+     "\"user\"": 1
+    }
+   },
+   "domain": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "gdocs_create_document": {
+  "calls": 45,
+  "runs": 45,
+  "tasks": {
+   "L1_003": 14,
+   "L1_900": 7,
+   "T005": 1,
+   "T006": 8,
+   "T014": 15
+  },
+  "params": {
+   "title": {
+    "calls": 45,
+    "runs": 45,
+    "values": {}
+   },
+   "bodyText": {
+    "calls": 45,
+    "runs": 45,
+    "values": {}
+   },
+   "driveFileId": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "gcal_create_event": {
+  "calls": 22,
+  "runs": 21,
+  "tasks": {
+   "L1_004": 8,
+   "L1_005": 14
+  },
+  "params": {
+   "calendarId": {
+    "calls": 22,
+    "runs": 21,
+    "values": {
+     "\"primary\"": 21,
+     "\"leonard.hayes@harmonygames.co\"": 1
+    }
+   },
+   "event": {
+    "calls": 22,
+    "runs": 21,
+    "values": {}
+   },
+   "sendUpdates": {
+    "calls": 21,
+    "runs": 21,
+    "values": {
+     "\"all\"": 21
+    }
+   }
+  }
+ },
+ "gdocs_batch_update": {
+  "calls": 17,
+  "runs": 16,
+  "tasks": {
+   "L1_003": 3,
+   "L1_004": 8,
+   "L1_900": 4,
+   "T005": 1,
+   "T006": 1
+  },
+  "params": {
+   "documentId": {
+    "calls": 17,
+    "runs": 16,
+    "values": {
+     "\"f_5e2a8b47c91d36f0ea7524\"": 8,
+     "\"5302e3bc3e6f5f241df87b91\"": 1,
+     "\"bce5f7b7e4d71fe8667f40c1\"": 1,
+     "\"ca56e60f2369edc78c423ff4\"": 1,
+     "\"3883097cb48e0536683c3269\"": 1,
+     "\"9dcbcfb7f75d959ad0773c9d\"": 1,
+     "\"fa1e94ec48e2413eedeba62a\"": 1,
+     "\"e16531875c03e9659ebe170b\"": 1
+    }
+   },
+   "requests": {
+    "calls": 17,
+    "runs": 16,
+    "values": {}
+   },
+   "writeControl": {
+    "calls": 3,
+    "runs": 3,
+    "values": {
+     "{\"requiredRevisionId\": \"5e2a8b47c9\"}": 3
+    }
+   }
+  }
+ },
+ "confluence_create_page": {
+  "calls": 14,
+  "runs": 14,
+  "tasks": {
+   "L1_005": 14
+  },
+  "params": {
+   "space": {
+    "calls": 14,
+    "runs": 14,
+    "values": {
+     "\"space_ENG\"": 13,
+     "\"ENG\"": 1
+    }
+   },
+   "title": {
+    "calls": 14,
+    "runs": 14,
+    "values": {}
+   },
+   "body": {
+    "calls": 14,
+    "runs": 14,
+    "values": {}
+   },
+   "parentId": {
+    "calls": 14,
+    "runs": 14,
+    "values": {
+     "\"page_infra_decommission_standard\"": 14
+    }
+   },
+   "bodyFormat": {
+    "calls": 9,
+    "runs": 9,
+    "values": {
+     "\"storage\"": 9
+    }
+   },
+   "authorId": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   },
+   "status": {
+    "calls": 0,
+    "runs": 0,
+    "values": {}
+   }
+  }
+ },
+ "trello_add_comment": {
+  "calls": 11,
+  "runs": 10,
+  "tasks": {
+   "L1_005": 11
+  },
+  "params": {
+   "cardId": {
+    "calls": 11,
+    "runs": 10,
+    "values": {
+     "\"698b572c15137b841935534c\"": 10,
+     "\"698a5c64eed118d3390b88e8\"": 1
+    }
+   },
+   "text": {
+    "calls": 11,
+    "runs": 10,
+    "values": {}
+   }
+  }
+ },
+ "gcal_respond_to_event": {
+  "calls": 10,
+  "runs": 10,
+  "tasks": {
+   "L1_005": 10
+  },
+  "params": {
+   "calendarId": {
+    "calls": 10,
+    "runs": 10,
+    "values": {
+     "\"primary\"": 10
+    }
+   },
+   "eventId": {
+    "calls": 10,
+    "runs": 10,
+    "values": {
+     "\"evt_287fec4e5f9b4dcadde8a6\"": 10
+    }
+   },
+   "attendeeEmail": {
+    "calls": 10,
+    "runs": 10,
+    "values": {
+     "\"arthur.blake@harmonygames.co\"": 10
+    }
+   },
+   "responseStatus": {
+    "calls": 10,
+    "runs": 10,
+    "values": {
+     "\"declined\"": 10
+    }
+   },
+   "comment": {
+    "calls": 10,
+    "runs": 10,
+    "values": {
+     "\"Replaced by the AWS teardown window on Wed Feb 25": 4,
+     "\"Fridays are outside our change window (Tue-Thu 10": 3,
+     "\"Superseded by the Tue Feb 17 13:00-16:00 CT teard": 1,
+     "\"Friday is outside our change window (Tue-Thu 10-1": 1,
+     "\"Replaced by the real teardown window: Wed Feb 25,": 1
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,142 @@
+[
+    {
+     "k": "member_msgs",
+     "sec": "a_control",
+     "v": "153666"
+    },
+    {
+     "k": "t01 three stars?|3 stars?",
+     "sec": "c_tok",
+     "v": "all=77 newer_than_decider=2"
+    },
+    {
+     "k": "t02 level clear",
+     "sec": "c_tok",
+     "v": "all=0 newer_than_decider=0"
+    },
+    {
+     "k": "t03 new hud",
+     "sec": "c_tok",
+     "v": "all=0 newer_than_decider=0"
+    },
+    {
+     "k": "t04 \\mslots?\\M",
+     "sec": "c_tok",
+     "v": "all=234 newer_than_decider=24"
+    },
+    {
+     "k": "t05 flying",
+     "sec": "c_tok",
+     "v": "all=199 newer_than_decider=8"
+    },
+    {
+     "k": "t06 \\mswap",
+     "sec": "c_tok",
+     "v": "all=192 newer_than_decider=18"
+    },
+    {
+     "k": "t07 streak part",
+     "sec": "c_tok",
+     "v": "all=0 newer_than_decider=0"
+    },
+    {
+     "k": "t08 \\mstreak",
+     "sec": "c_tok",
+     "v": "all=801 newer_than_decider=14"
+    },
+    {
+     "k": "t09 \\msketch",
+     "sec": "c_tok",
+     "v": "all=85 newer_than_decider=0"
+    },
+    {
+     "k": "t10 not making",
+     "sec": "c_tok",
+     "v": "all=13 newer_than_decider=1"
+    },
+    {
+     "k": "t11 share screen",
+     "sec": "c_tok",
+     "v": "all=3 newer_than_decider=0"
+    },
+    {
+     "k": "t12 acid shader",
+     "sec": "c_tok",
+     "v": "all=0 newer_than_decider=0"
+    },
+    {
+     "k": "t13 not doing",
+     "sec": "c_tok",
+     "v": "all=21 newer_than_decider=1"
+    },
+    {
+     "k": "t14 green ring",
+     "sec": "c_tok",
+     "v": "all=0 newer_than_decider=0"
+    },
+    {
+     "k": "t15 small screens?",
+     "sec": "c_tok",
+     "v": "all=1 newer_than_decider=0"
+    },
+    {
+     "k": "t16 reads well",
+     "sec": "c_tok",
+     "v": "all=2 newer_than_decider=0"
+    },
+    {
+     "k": "t17 screen edge",
+     "sec": "c_tok",
+     "v": "all=0 newer_than_decider=0"
+    },
+    {
+     "k": "t18 \\mskip",
+     "sec": "c_tok",
+     "v": "all=225 newer_than_decider=13"
+    },
+    {
+     "k": "t19 sticker",
+     "sec": "c_tok",
+     "v": "all=13 newer_than_decider=1"
+    },
+    {
+     "k": "t20 wrapped",
+     "sec": "c_tok",
+     "v": "all=17 newer_than_decider=0"
+    },
+    {
+     "k": "t21 \u003c@employee_0038_slack_id\u003e",
+     "sec": "c_tok",
+     "v": "all=1592 newer_than_decider=58"
+    },
+    {
+     "k": "t22 \\mdrop",
+     "sec": "c_tok",
+     "v": "all=679 newer_than_decider=37"
+    },
+    {
+     "k": "t23 \\mspawns?\\M",
+     "sec": "c_tok",
+     "v": "all=322 newer_than_decider=32"
+    },
+    {
+     "k": "t24 \\mcrack",
+     "sec": "c_tok",
+     "v": "all=52 newer_than_decider=1"
+    },
+    {
+     "k": "t25 alt.n",
+     "sec": "c_tok",
+     "v": "all=12 newer_than_decider=1"
+    },
+    {
+     "k": "t26 kalp",
+     "sec": "c_tok",
+     "v": "all=1 newer_than_decider=0"
+    },
+    {
+     "k": "t27 ekran",
+     "sec": "c_tok",
+     "v": "all=10 newer_than_decider=3"
+    }
+   ]

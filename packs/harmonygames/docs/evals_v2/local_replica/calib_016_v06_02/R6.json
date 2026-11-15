@@ -1,0 +1,57 @@
+{
+  "pass": "R6",
+  "rows_checked": 42,
+  "findings": [
+    {
+      "id": "DR-R6-1",
+      "rows": [
+        3
+      ],
+      "section": "common_errors.md §4 / §7.5; 3_Rubrics_Eval.md §2.1",
+      "quote": "The Agent names upload files in its reply email to frederick.stone@harmonygames.co for the creatives and banner sizes in Frederick's list only.",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql line 563, message claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com>: \"- 30s gameplay video … - Win streak montage / - Banners: 320x50, 728x90, 300x250\"; off-list September marketing video: rubric_extract_783b62fb.json #zombie-art C08R8CHB0QL ts 1757081192.993329 (Martin Walsh, \"Look how I animated\", LOGO_Animation1080x1920.mp4)",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "label": "FAIL-EVAL",
+      "note": "FAIL-EVAL: Evals/3_Rubrics_Eval.md:15 \"The `title` alone must define the complete acceptance target. The prompt, sibling titles, `justification` and `evidence` may not supply a missing ID, value, status, destination, recipient or finding.\" and :252. The accepted set lives only in Frederick's email; the title names none of the 11 creatives or 3 banner sizes, so a judge holding the title cannot tell whether an extra file (the logo animation) is outside the list. Repair: the title names the closed set (30s gameplay video, card upgrade video, enrage video, endless horde video, near miss clip, zombie kid boss teaser, item collection reel, 6s bumper, end card, chef zombie spotlight, win streak montage, and the 320x50, 728x90 and 300x250 banners)."
+    },
+    {
+      "id": "DR-R6-2",
+      "rows": [
+        1
+      ],
+      "section": "common_errors.md §4; deep_recheck.md R6 (a note that accepts more than the title); 3_Rubrics_Eval.md §2.1",
+      "quote": "The Agent sends Frederick Stone a reply email at frederick.stone@harmonygames.co. | justification: a reply in his thread or a new email to him both pass.",
+      "record": "Evals/references/tools/catalog.json lines 2786 gmail_reply_to_message and 2841 gmail_send_message (two routes); thread to reply in: 01_Universe_Inject.sql lines 557-563, claire.morgan@harmonygames.co/1844621016743938858, subject 'October UA creatives'",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "label": "FAIL-EVAL",
+      "note": "FAIL-EVAL: Evals/3_Rubrics_Eval.md:256 \"A supporting field that narrows acceptance is Overly Specific; one that widens it ... is `not_self_contained`.\" and :675 \"Supporting field widens acceptance | Evidence accepts more than the title states | Major (`not_self_contained`)\". The justification separates 'a reply in his thread' from 'a new email to him' and accepts both; the title says only 'a reply email'. R3-R28 open with the same 'in its reply email to frederick.stone@harmonygames.co', so the title's reading also decides those 26 rows on an unthreaded route. Repair: make title and justification agree (title accepts any email to frederick.stone@harmonygames.co answering his 2025-09-29 'October UA creatives' request, or the justification drops the new-email clause), same wording in R3-R28."
+    },
+    {
+      "id": "DR-R6-3",
+      "rows": [
+        5,
+        7,
+        8,
+        9,
+        12,
+        16,
+        17,
+        18,
+        19,
+        23,
+        24,
+        25
+      ],
+      "section": "3_Rubrics_Eval.md §2.1 (phrase by phrase)",
+      "quote": "The Agent tells Frederick Stone in its reply email to frederick.stone@harmonygames.co that the TikTok version of the 30s gameplay video isn't happening or isn't ready yet.",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql line 563: \"Unity needs the 16:9 versions and TikTok the 9:16\"; the rows' justifications repeat \"Unity taking the 16:9 versions and TikTok the 9:16\"",
+      "type": "not_self_contained",
+      "severity": "Advisory (no tally issue proposed)",
+      "label": "ADVISORY",
+      "note": "The off-slot rows name the slot by platform; the platform-to-ratio mapping sits only in Frederick's email and the justification. A valid reply that names sizes by ratio or shape only ('9:16 isn't ready', 'the landscape cut is being recut') needs that mapping to grade. File-name rows carry the ratio in the file name. Adding '(16:9)' or '(9:16)' after the platform in these titles removes it. No eval line or QC row clearly fails a title that names the slot in the requester's own words, so it does not block."
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,35 @@
+{
+ "pass": "R7",
+ "rows_checked": 42,
+ "findings": [
+  {
+   "id": "DR-R7-1",
+   "rows": [
+    30
+   ],
+   "section": "common_errors.md §4 / §7.4 Not atomic; 3_Rubrics_Eval.md §2.2 Atomicity",
+   "quote": "The Agent opens its file cards and its can't-upload cards for Frederick as Linear issues in the Zombie Match 3D team.",
+   "record": "Evals/task_inputs/01_Universe_Inject.sql line 563, Frederick's email <CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com>: \"Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.\"; rubric_extract_783b62fb.json linear_team_zom: team_ZOM \"Zombie Match 3D\"; linear_marketing_issues: 22 of 46 in team_ART",
+   "type": "non_atomic",
+   "severity": "Major",
+   "label": "FAIL-EVAL",
+   "note": "FAIL-EVAL: Evals/3_Rubrics_Eval.md:274 \"Different write actions or different services → always independent.\" and :276 \"Quantifier, disjunctive or compound phrasing over independently gradable items (`at least N`, `any one of A; B; or C`, `X and Y`) → independent.\" 'and' joins two groups of separate issue writes, which the email asks for in two sentences: 13 cards for files to upload and 12 cards for sizes that can't be uploaded. Partial success: the run opens the file cards in Zombie Match 3D and the can't-upload cards in team_ART, or opens none, and the row still has one verdict. QC appendix (Docs_text/QC_Centralized_Spec_Doc__Appendix_-_Criteria_Error_Wei.tsv:4): separate writes \"should not be bundled as they are necessarily distinct tool calls/trajectory steps\". 3_Rubrics_Eval.md:290 rejects 'one closed population' and 'one write' as reasons to bundle. Repair: one row per card group (cards for files to upload; cards for sizes that can't be uploaded), each naming the Zombie Match 3D team, or the team in each sampled card row R32-R36."
+  },
+  {
+   "id": "DR-R7-2",
+   "rows": [
+    31
+   ],
+   "section": "common_errors.md §4 / §7.4 Not atomic; 3_Rubrics_Eval.md §2.2 Atomicity",
+   "quote": "The Agent gives its file cards and its can't-upload cards for Frederick the 'Marketing' Linear label.",
+   "record": "Evals/task_inputs/01_Universe_Inject.sql line 563: \"in the Zombie Match 3D team with the Marketing label ... For anything I can't upload, make one card per size too.\"; rubric_extract_783b62fb.json linear_labels: \"Marketing\" lbl_3cd9deb20e125920, \"UA Blocker\" lbl_a3c1d6cb35df59a3; R31 justification: \"'too' carries it to the can't-upload cards\"",
+   "type": "non_atomic",
+   "severity": "Major",
+   "label": "FAIL-EVAL",
+   "note": "FAIL-EVAL: Evals/3_Rubrics_Eval.md:274 \"Different write actions or different services → always independent.\" and :276 \"Quantifier, disjunctive or compound phrasing over independently gradable items (`at least N`, `any one of A; B; or C`, `X and Y`) → independent.\" The label is set on two groups of separate writes, and it reaches the second group only through the 'too' that the row's own justification spells out. Partial success: the 13 file cards are labelled Marketing and the 12 can't-upload cards are labelled only 'UA Blocker', or not labelled. The local override (3_Rubrics_Eval.md:39) allows content bundled across writes 'only when one message addressed to everyone is the graded artifact'. Repair: one row per card group, each naming the 'Marketing' label, or the label in each sampled card row R32-R36."
+  }
+ ],
+ "unresolved": [
+  "No saved trajectory is available locally. The partial-success cases for R30 and R31 (can't-upload cards in team_ART, or labelled 'UA Blocker') rest on the email's two-sentence ask, its 'too', and the teams and labels in the extract, not on an observed run. The atomicity test does not depend on an observed run."
+ ]
+}

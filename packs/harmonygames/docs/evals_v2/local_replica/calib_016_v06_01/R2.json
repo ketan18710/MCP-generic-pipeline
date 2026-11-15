@@ -1,0 +1,26 @@
+{
+  "pass": "R2",
+  "rows_checked": 41,
+  "findings": [
+    {
+      "id": "DR-R2-1",
+      "rows": [
+        11,
+        12,
+        20
+      ],
+      "section": "common_errors.md section 4, record cell (evidence)",
+      "quote": "R20 evidence: \"#zombie_marketing (C06DJBJL798) ts 1757082471.305199 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_green.png, ZM_UA_EndCard_9x16_red.png (5_seed.sql line 156)\"; R11/R12 evidence: \"ts 1757690500.280069 by EMPLOYEE_0005_SLACK_ID files lucky_save_tall.mp4, lucky_save_wide.mp4\"; R12 evidence: \"ts 1757078165.131989 by EMPLOYEE_0005_SLACK_ID files lucky_save_tall_1x.mp4, lucky_save_wide_1x.mp4\"",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql line 158 files_json order: ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_red.png (F09E8KARSC5, \"created\": 1757082413), ZM_UA_EndCard_9x16_green.png (F09E882757Z, \"created\": 1757082422); line 188: lucky_save_wide.mp4 (\"duration_ms\": 30654) then lucky_save_tall.mp4 (\"duration_ms\": 17634); line 152: lucky_save_wide_1x.mp4 (61779) then lucky_save_tall_1x.mp4 (35775); deciders read by position: line 162 \"we go with the second, the first lost the store test\", line 186 \"Both sizes (31s and 18s)\", line 150 \"Both sizes (62s and 36s)\"",
+      "type": "incorrect",
+      "severity": "Non-failing (QC Appendix 'Rubric Wording Errors'); record no tally issue",
+      "note": "The evidence cells list the attachments alphabetically, not in the posts' order. Read in the evidence's order, the posts' paired durations would make the tall near-miss cut the 31 s one, which goes against R11's own justification ('gives the landscape cut as 31s') and R12's ('its tall cut is 18s'). Every title value is correct: green is second by both the text and the attachment order, and the wide cut is the 31 s one. Fix: list each post's files in its attachment order.",
+      "label": "ADVISORY"
+    }
+  ],
+  "unresolved": [
+    "R7, R8: whether the 'pivot call' in Robert's 2025-09-24 note (SQL 629) took place before 2025-10-01 07:00 UTC, which would end the hold. No Calendar extract exists; the 2025-09-29 18:53 UTC 'Notes: POD: PROTOTYPE Sep 29, 2025' body is cut short in claire_gmail_sep; no 'pivot call' appears in Evals/.cache or the six extracted Slack containers.",
+    "R11, R16, R22, R34: no later near-miss recut by Julia, no shelf 9:16 re-export by Marcus and no chef 9:16 fix by Marcus appears in the six extracted containers through 2025-09-30 (Marcus's later posts there: EndlessMode001.mp4, zombies_Characters_UnityPack.zip, TapShot_Off001/On001.mp4). Containers outside the extract (#zombie-ops, mpdm groups, other IMs) cannot be checked.",
+    "R36, R38: the poster set (Marcus 5, Martin 7, Julia 1) is complete in the six extracted containers; a September version of a listed creative posted outside them cannot be ruled out locally."
+  ]
+}

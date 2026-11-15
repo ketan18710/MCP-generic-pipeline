@@ -1,0 +1,637 @@
+[
+    {
+     "k": "member_msgs",
+     "sec": "a_control",
+     "v": "153666"
+    },
+    {
+     "k": "0002 C08R8CHB0QL 1754667641.256019",
+     "sec": "d_read",
+     "v": "2025-08-08 15:40 | \u003c@EMPLOYEE_0026_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SLACK_ID\u003e Hey!!! what's up! After you finish a level you get coins, we must show that when you get back to the menu screen, Later in the video you can see a different start position of the coins (above the bin)"
+    },
+    {
+     "k": "0002 C08R8CHB0QL 1755178879.792799",
+     "sec": "d_read",
+     "v": "2025-08-14 13:41 | Hey so check this out when u get back in the main menu scene you get rewarded coins and i also did now for gems as well, but for gems i've added a number as well its that ok \u003c@EMPLOYEE_0026_SLACK_ID\u003e ?"
+    },
+    {
+     "k": "0002 C09ATAJ220H 1755190884.004069",
+     "sec": "d_read",
+     "v": "2025-08-14 17:01 | \u003c@EMPLOYEE_0026_SLACK_ID\u003e hey, the powerups and perhaps any other things that pop up in main menu screen i can only make it above the bin, because if i make it to appear over the bin u cannot see it well. so i think that top zone it's our spawn zone."
+    },
+    {
+     "k": "0002 C09ATAJ220H 1755267688.073039",
+     "sec": "d_read",
+     "v": "2025-08-15 14:21 | Hey! Check it out \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0026_SLACK_ID\u003e, the delay between the boosts must be dinamic, i just put it like this for show because u never gona get all of them at the same time so mine its more like embeded, we need to adjust the deley depending on how many boosts you got "
+    },
+    {
+     "k": "0002 C09ATAJ220H 1757012124.913259",
+     "sec": "d_read",
+     "v": "2025-09-04 18:55 | If \u003c@EMPLOYEE_0026_SLACK_ID\u003e says should be fater by default then it should a hit faster [USERNAME_19058]"
+    },
+    {
+     "k": "0002 C09ATAJ220H 1757606231.169099",
+     "sec": "d_read",
+     "v": "2025-09-11 15:57 | hey what's up! So check out Zombie Lane animated, So from what i've understood it's that the icon its static until you got the exclamation sign, then when exclamation sign exists then the icon does an animation in a loop. \u003c@EMPLOYEE_0026_SLACK_ID\u003e i dont think we going to need a pulsating animation "
+    },
+    {
+     "k": "0002 C09ATAJ220H 1757611027.591629",
+     "sec": "d_read",
+     "v": "2025-09-11 17:17 | \u003c@EMPLOYEE_0026_SLACK_ID\u003e yes. A pause would be good! Thank you \u003c@EMPLOYEE_0026_SLACK_ID\u003e.! I will add in the pause as well"
+    },
+    {
+     "k": "0002 C09ATAJ220H 1757677393.992229",
+     "sec": "d_read",
+     "v": "2025-09-12 11:43 | but thank you for prioritizations \u003c@EMPLOYEE_0026_SLACK_ID\u003e"
+    },
+    {
+     "k": "0002 C09ATAJ220H 1758295653.551159",
+     "sec": "d_read",
+     "v": "2025-09-19 15:27 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0033_SLACK_ID\u003e \u003c@EMPLOYEE_0026_SLACK_ID\u003e hey some interesting animations over here if you would like to see, i still need to do the infinite boss one at the top left and the axe one that i havent found the button in main screen yet. But "
+    },
+    {
+     "k": "0002 C09ATAJ220H 1758555766.513909",
+     "sec": "d_read",
+     "v": "2025-09-22 15:42 | \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0026_SLACK_ID\u003e \u003c@EMPLOYEE_0033_SLACK_ID\u003e hey ! So i've done the boss arena icon! Now remember its going to be animated only when the red dot appears and when it's calling for action. I still have the axe icon but i will wait for the engeneers to make the button o"
+    },
+    {
+     "k": "0002 C09ATAJ220H 1758905604.787929",
+     "sec": "d_read",
+     "v": "2025-09-26 16:53 | \u003c@EMPLOYEE_0026_SLACK_ID\u003e i've included packages, an instalation text with what you need to do. and a video on how to play the animations. I've tested it in an empty project myself and thats how i recorded the video."
+    },
+    {
+     "k": "0002 C09ATAJ220H 1759162666.103599",
+     "sec": "d_read",
+     "v": "2025-09-29 16:17 | \u003c@EMPLOYEE_0026_SLACK_ID\u003e check this out? is it cool?"
+    },
+    {
+     "k": "0002 D076V3NB6P7 1755110065.233339",
+     "sec": "d_read",
+     "v": "2025-08-13 18:34 | so in order for an animation to go smooth from a place to another without interuption it needs to be in the same scene, when we swap the scene \u003c@EMPLOYEE_0026_SLACK_ID\u003e i'm lousing the animation at the time the scene changes. What i did now its basically in the main menu scene i make the coins appea"
+    },
+    {
+     "k": "0016 C05H8KVNU67 1712690930.338119",
+     "sec": "d_read",
+     "v": "2024-04-09 19:28 | WTch another ad, revive"
+    },
+    {
+     "k": "0016 C0880U9751A 1744409153.106759",
+     "sec": "d_read",
+     "v": "2025-04-11 22:05 | \u003c@EMPLOYEE_0032_SLACK_ID\u003e if you throw a second item before the kill cam item lands , the 2nd item will almost revive the boss and kill it again, making a looping death vfx effect."
+    },
+    {
+     "k": "0016 D04UP2L3E3S 1749531581.425299",
+     "sec": "d_read",
+     "v": "2025-06-10 04:59 | Need to revive it"
+    },
+    {
+     "k": "0038 C04S28HSD0U 1680239548.431809",
+     "sec": "d_read",
+     "v": "2023-03-31 05:12 | Yeah, teamwork was practically non-existent because you can practically 1-2 shot everyone with the right weapon. You die fast, you respawn fast on a massive map"
+    },
+    {
+     "k": "0038 C04UTBZL6AX 1680471416.982859",
+     "sec": "d_read",
+     "v": "2023-04-02 21:36 | as long as you hide the weird taste of fat either with acid, bread or something else, I will eat it lol"
+    },
+    {
+     "k": "0038 C04UTBZL6AX 1681948774.092709",
+     "sec": "d_read",
+     "v": "2023-04-19 23:59 | I need to prep some salad though. Salmon needs acidity "
+    },
+    {
+     "k": "0038 C04UTBZL6AX 1681948788.738299",
+     "sec": "d_read",
+     "v": "2023-04-19 23:59 | By itself it needs too heavy. You need to cut it with acid "
+    },
+    {
+     "k": "0038 C04UTBZL6AX 1693431673.612799",
+     "sec": "d_read",
+     "v": "2023-08-30 21:41 | a conversation we want to have when we chat in person regarding mini-game outsourcing vs building an in-house strike team - input from [PERSON_NAME_0019] is “Hey guys, I read your chat just now. I don’t know if I would call the Conveyor Belt hypercasual, I think it’s more a hybrid type in terms of c"
+    },
+    {
+     "k": "0038 C050WGU41HR 1691446105.167699",
+     "sec": "d_read",
+     "v": "2023-08-07 22:08 | \u003c@EMPLOYEE_0006_SLACK_ID\u003e - I think \u003c@EMPLOYEE_0005_SLACK_ID\u003e is updating the mini-game spec as well and she did a very nice summary of the changes *Spawn Ruleset:* The tiles will be generated very similarly to the current way we’re using, *however,* • We will make sure that identical pieces won’t s"
+    },
+    {
+     "k": "0038 C050WGU41HR 1725991676.180139",
+     "sec": "d_read",
+     "v": "2024-09-10 18:07 | • Level is not loaded when the key symbol cannot be spawned (make it a normal level without the domino chest if no key symbol is present) *(blocker) - \u003c@EMPLOYEE_0003_SLACK_ID\u003e* \u003chttps://linear.app/harmonygames-games/issue/ENG-1367/levels-are-not-loaded-if-key-symbol-couldnt-be-assigned-to-any-symbo"
+    },
+    {
+     "k": "0038 C05H8KVNU67 1717621775.173289",
+     "sec": "d_read",
+     "v": "2024-06-05 21:09 | Given the medieval Game of Thrones type setting and the target audience, you could call the tile *“Enchanted Tile”* or *“Mystic Tile.”* These names evoke a sense of magic and wonder that fits the theme. For visually representing the spawn action, you could use an animation where the Enchanted Tile o"
+    },
+    {
+     "k": "0038 C05H8KVNU67 1717625472.030889",
+     "sec": "d_read",
+     "v": "2024-06-05 22:11 | Here are five suggestions for naming the tile and how to visually represent the spawning action with a focus on transmutation without snapping: 1. *Alchemist’s Tile* *Name:* Alchemist’s Tile *Visual Representation:* The tile is decorated with alchemical symbols. When activated, it glows with a soft,"
+    },
+    {
+     "k": "0038 C05H8KVNU67 1717625682.708079",
+     "sec": "d_read",
+     "v": "2024-06-05 22:14 | 1. *Spawnling Tile* *Name:* Spawnling Tile *Visual Representation:* The tile has an ethereal glow with swirling patterns. Upon activation, the patterns begin to swirl faster, and the tile gently shimmers and splits into four smaller tiles, each with a faint glow, drifting outward smoothly."
+    },
+    {
+     "k": "0038 C05H8KVNU67 1724806951.889069",
+     "sec": "d_read",
+     "v": "2024-08-28 01:02 | 20% is too much on hero token spawn rate - can we please nerf it to 10%?"
+    },
+    {
+     "k": "0038 C05H8KVNU67 1727242045.638759",
+     "sec": "d_read",
+     "v": "2024-09-25 05:27 | acid potion someone else"
+    },
+    {
+     "k": "0038 C05H8KVNU67 1731611307.891179",
+     "sec": "d_read",
+     "v": "2024-11-14 19:08 | increase hero token spawn rate by 10% - I see how it’s defined"
+    },
+    {
+     "k": "0038 C05H8KVNU67 1735102815.577929",
+     "sec": "d_read",
+     "v": "2024-12-25 05:00 | *Gameplay Mechanics* • Learn to complete chapters by progressing through levels (Chapters 1–4). • Play levels with specific boosts active: ◦ +3 Tiles at the start. ◦ +2 Gold Tiles at the start. ◦ Infinite Rewind. ◦ Infinite Lives. • Use various boosts: ◦ +3 Tiles to add to your draw pile. ◦ Bomb Boo"
+    },
+    {
+     "k": "0038 C05KNDCHAAG 1694200642.772109",
+     "sec": "d_read",
+     "v": "2023-09-08 19:17 | Company Stand Up notes Friday, September 8th @ 11:14 AM | \u003chttps://supernorm.al/company-stand-up-bc7037f03096013c50a556cc587a1c09|View on \u003e\u003chttp://Supernormal.com|Supernormal.com\u003e The Gist Team discusses quality of MLS, use of filters/visual effects, celebrity/brand power, integrating new water envi"
+    },
+    {
+     "k": "0038 C05KNDCHAAG 1694453710.293089",
+     "sec": "d_read",
+     "v": "2023-09-11 17:35 | Company Stand Up notes Monday, September 11th @ 10:34 AM | \u003chttps://supernorm.al/company-stand-up-6f00916032f3013c6fe362bccb73392b|View on \u003e\u003chttp://Supernormal.com|Supernormal.com\u003e Meeting Participants • Blake • [PERSON_NAME_0055] • [PERSON_NAME_0099] • [PERSON_NAME_0029] • [PERSON_NAME_0040] • [PER"
+    },
+    {
+     "k": "0038 C05V5FNLB9V 1697657504.784049",
+     "sec": "d_read",
+     "v": "2023-10-18 19:31 | we will adjust the respawn frequency by player’s skill level anyhow via remote config"
+    },
+    {
+     "k": "0038 C05V5FNLB9V 1727404465.383899",
+     "sec": "d_read",
+     "v": "2024-09-27 02:34 | Acid animation also doesn’t look good - I can take a video next time "
+    },
+    {
+     "k": "0038 C05V5FNLB9V 1727405921.207799",
+     "sec": "d_read",
+     "v": "2024-09-27 02:58 | [PERSON_NAME_1711]’s gold tile has visual and sfx issues. The sound get chopped and the scene slows down. Is that known? Acid animation also doesn’t look good - I can take a video next time - these are also on likely you \u003c@EMPLOYEE_0021_SLACK_ID\u003e"
+    },
+    {
+     "k": "0038 C05V5FNLB9V 1734807465.154989",
+     "sec": "d_read",
+     "v": "2024-12-21 18:57 | like [PERSON_NAME_7904] does acid, acid animation stutters"
+    },
+    {
+     "k": "0038 C05V5FNLB9V 1734897217.352169",
+     "sec": "d_read",
+     "v": "2024-12-22 19:53 | the first time [PERSON_NAME_1711]’s acid triggers the game stuttered, it’s in one of the videos - I need to find the timing"
+    },
+    {
+     "k": "0038 C05V5FNLB9V 1734897248.650049",
+     "sec": "d_read",
+     "v": "2024-12-22 19:54 | so pre-caching of the acid animation maybe didn’t work? not sure"
+    },
+    {
+     "k": "0038 C05V5FNLB9V 1734903345.831799",
+     "sec": "d_read",
+     "v": "2024-12-22 21:35 | I need to find [PERSON_NAME_7904]’s first acide"
+    },
+    {
+     "k": "0038 C05V5FNLB9V 1741748143.892889",
+     "sec": "d_read",
+     "v": "2025-03-12 02:55 | just to get you started 1- Level 6 or 7, We introduce Sophies’s “add card” abilities in the tutorial. Both abilities looked choppy 2- Train level (I think it’s level 10), bundle tile, the first time the train moves things look choppy 3- Bomb tutorial Level (Ch 2 level 6-7ish), first bomb is choppy 4"
+    },
+    {
+     "k": "0038 C07C2866011 1726436723.775489",
+     "sec": "d_read",
+     "v": "2024-09-15 21:45 | 3 bugs on iOS. The bomb on tiledozer flashes intermittently in a weird way. [PERSON_NAME_7904]’s 5 streak acid removal and 6 streak card addition have visual bugs - pay attention to those moment where tiles flicker. Bundle tile in the also video got chopped off"
+    },
+    {
+     "k": "0038 C07C2866011 1755052694.618269",
+     "sec": "d_read",
+     "v": "2025-08-13 02:38 | Endless mode is kidna weird. Mosters die and you just wait for them to spawn \u003c@EMPLOYEE_0016_SLACK_ID\u003e I guess if that’s the direction we want to go we want to say something like wave 1 cleared etc? "
+    },
+    {
+     "k": "0038 C0861UQTUN9 1735102773.333209",
+     "sec": "d_read",
+     "v": "2024-12-25 04:59 | *Gameplay Mechanics* • Learn to complete chapters by progressing through levels (Chapters 1–4). • Play levels with specific boosts active: ◦ +3 Tiles at the start. ◦ +2 Gold Tiles at the start. ◦ Infinite Rewind. ◦ Infinite Lives. • Use various boosts: ◦ +3 Tiles to add to your draw pile. ◦ Bomb Boo"
+    },
+    {
+     "k": "0038 C0880U9751A 1744503966.769389",
+     "sec": "d_read",
+     "v": "2025-04-13 00:26 | the levels I played in 262, are they based on this algo? ere is what I was doing before: *Level Generation Breakdown* • *Seeded Randomness*: The level number seeds the RNG to keep generation consistent per level. • *Object Goal*: Fill the level with objects until their *total damage* reaches a targe"
+    },
+    {
+     "k": "0038 C08R27X0EAH 1755130317.612069",
+     "sec": "d_read",
+     "v": "2025-08-14 00:11 | the spawn time between monster waves is too long"
+    },
+    {
+     "k": "0038 C08R27X0EAH 1755137749.969619",
+     "sec": "d_read",
+     "v": "2025-08-14 02:15 | I’m guessing too many zombie spawn plus air strike kills the performance completely. FPS drops badly and game is not really enjoyable "
+    },
+    {
+     "k": "0038 C08R27X0EAH 1756923733.644019",
+     "sec": "d_read",
+     "v": "2025-09-03 18:22 | another zombie spawn and killed me"
+    },
+    {
+     "k": "0038 C08R27X0EAH 1756924462.020739",
+     "sec": "d_read",
+     "v": "2025-09-03 18:34 | \u003c@EMPLOYEE_0012_SLACK_ID\u003e \u003c@EMPLOYEE_0032_SLACK_ID\u003e what’s the situation with the zombies spawning after the nuke bug?"
+    },
+    {
+     "k": "0038 C090N54TG79 1754526678.876489",
+     "sec": "d_read",
+     "v": "2025-08-07 00:31 | I dug into the CSV and measured *level-to-level continuation* as users[L+1] ÷ users[L] within each A/B group, then related that to *win rate* and *average level duration* per level. *What the data says* 1. *Win rate matters more than duration, especially in the MF group.* ◦ In MF, win rate is a stro"
+    },
+    {
+     "k": "0038 C167FE0C691B 1743190000.971049",
+     "sec": "d_read",
+     "v": "2025-03-28 19:26 | :bricks: *Core Backend Systems (Non-Crypto)* 1. *Game State se[USERNAME_48780] (Contractor)* • Manages the global world map, player bases, outposts, troop movements, battles, etc. • Needs to support real-time and asynchronous updates (e.g., troop travel over time). 2. *World/Map Sharding \u0026amp; Seaso"
+    },
+    {
+     "k": "0038 C8E95DA7604C 1736968440.949779",
+     "sec": "d_read",
+     "v": "2025-01-15 19:14 | *Queue manager issues* • \u003chttps://linear.app/harmonygames-games/issue/ENG-2048/reward-animation-and-queue-manager-issues|Chapter rewards are not visible but :warning: \u003e \u003c@EMPLOYEE_0021_SLACK_ID\u003e ◦ \u003chttps://linear.app/harmonygames-games/issue/ENG-2048/reward-animation-and-queue-manager-issues|it's vi"
+    },
+    {
+     "k": "0038 D04UGG61DUM 1753575756.779019",
+     "sec": "d_read",
+     "v": "2025-07-27 00:22 | levelBoss startTime spawnCount levelMonsterHP levelDamage itemQuantity"
+    },
+    {
+     "k": "0038 D04UGG61DUM 1753575768.155809",
+     "sec": "d_read",
+     "v": "2025-07-27 00:22 | var levelDamage = Random.Range(600, 1200); // 2) Monsters arrive later \u0026amp; in smaller packs var spawnCount = Random.Range(1, 3); var startTime = Random.Range(15, 60); var endTime = startTime + Random.Range(10, 35); // 3) Smaller HP gap var levelMonsterHP = levelDamage + 150 + 100 * difficulty;"
+    },
+    {
+     "k": "0038 D04UGG61DUM 1756924234.029219",
+     "sec": "d_read",
+     "v": "2025-09-03 18:30 | a zombie spawned and killed me after the nuke was fired"
+    },
+    {
+     "k": "0038 D04UP2L3E3S 1699748749.351559",
+     "sec": "d_read",
+     "v": "2023-11-12 00:25 | Every 5 levels starting from level 10, will have a guaranteed character tile level. Once this guaranteed token is collected via the first win of that level, it will not appear again. The level will default back to the 10% and 5% chance of spawning 1 or 2 character tiles for any future replays."
+    },
+    {
+     "k": "0038 D04UP2L3E3S 1699748816.870769",
+     "sec": "d_read",
+     "v": "2023-11-12 00:26 | There is a also 10% chance that you will spawn a token"
+    },
+    {
+     "k": "0038 D04UP2L3E3S 1727406327.230739",
+     "sec": "d_read",
+     "v": "2024-09-27 03:05 | [USERNAME_40333] sfx choppy frame rate drops. Acid looks bad. [USERNAME_40333] fucks up the animation and end game "
+    },
+    {
+     "k": "0038 D04UP2L3E3S 1728596918.041949",
+     "sec": "d_read",
+     "v": "2024-10-10 21:48 | I made a streak with [PERSON_NAME_1711] and his acid removed the last tile when I ran out of tiles. It was magical "
+    },
+    {
+     "k": "0038 D04UP2L3E3S 1744585660.879699",
+     "sec": "d_read",
+     "v": "2025-04-13 23:07 | PvP - pre recorded competition with other players. Either compete on time, or directly attacking each other. Maybe tug o war style game where players can spawn cannon fodder zombies that absorbs enemy damage before their cannon takes damage - this is 100% new live ops - we do it after we finish othe"
+    },
+    {
+     "k": "0038 D04UP2L3E3S 1752705089.112779",
+     "sec": "d_read",
+     "v": "2025-07-16 22:31 | new spawning monsters after air strike will kill you right away"
+    },
+    {
+     "k": "0038 D050GG6KZT9 1697590014.873469",
+     "sec": "d_read",
+     "v": "2023-10-18 00:46 | I see. Can you then move up the spawning zone by 20% up on the screen? "
+    },
+    {
+     "k": "0038 D050GG6KZT9 1697590174.399789",
+     "sec": "d_read",
+     "v": "2023-10-18 00:49 | I’m not sure what the right solution is but I think the spawning happens 2 secs too late more or less imo "
+    },
+    {
+     "k": "0038 D05HB64NMQU 1694458568.008469",
+     "sec": "d_read",
+     "v": "2023-09-11 18:56 | hasta 13% [USERNAME_27688] spawn rate’i bir de you get one wild tile or respawn per row"
+    },
+    {
+     "k": "0038 D05HB64NMQU 1694458644.655409",
+     "sec": "d_read",
+     "v": "2023-09-11 18:57 | [USERNAME_27692] - you can get more than one helper tile per row - double the spawn rate"
+    },
+    {
+     "k": "0038 D05PX3R13QF 1754420781.518019",
+     "sec": "d_read",
+     "v": "2025-08-05 19:06 | random [USERNAME_26266] spawn time’lari falan degistirmemiz lazi"
+    },
+    {
+     "k": "s01 0012 C08R27X0EAH 1751377071.434749",
+     "sec": "e_samp",
+     "v": "2025-07-01 | 3 stars"
+    },
+    {
+     "k": "s01 0012 C08R27X0EAH 1751377375.593519",
+     "sec": "e_samp",
+     "v": "2025-07-01 | 3 stars"
+    },
+    {
+     "k": "s01 0012 C08R27X0EAH 1752157575.465049",
+     "sec": "e_samp",
+     "v": "2025-07-10 | level ending problems, i’m still working on them to find the repro st"
+    },
+    {
+     "k": "s01 0016 C0880U9751A 1748755441.639829",
+     "sec": "e_samp",
+     "v": "2025-06-01 | level ends prematurely? i don't think there were dots involved:"
+    },
+    {
+     "k": "s01 0016 C0880U9751A 1749080522.512689",
+     "sec": "e_samp",
+     "v": "2025-06-04 | level ends prematurely"
+    },
+    {
+     "k": "s01 0016 C0880U9751A 1749080965.503319",
+     "sec": "e_samp",
+     "v": "2025-06-04 | level end around 1 min mark video above, most likely dot poison relat"
+    },
+    {
+     "k": "s01 0016 C0880U9751A 1749591362.800969",
+     "sec": "e_samp",
+     "v": "2025-06-10 | level ending also happens even more often. (boss dies to dot and game"
+    },
+    {
+     "k": "s01 0016 C0880U9751A 1749620539.696629",
+     "sec": "e_samp",
+     "v": "2025-06-11 | level ends"
+    },
+    {
+     "k": "s01 0016 C0880U9751A 1749748258.969159",
+     "sec": "e_samp",
+     "v": "2025-06-12 | 3 star"
+    },
+    {
+     "k": "s01 0016 C0880U9751A 1749799937.645099",
+     "sec": "e_samp",
+     "v": "2025-06-13 | level ending bug still there"
+    },
+    {
+     "k": "s01 0016 C0880U9751A 1750973766.306649",
+     "sec": "e_samp",
+     "v": "2025-06-26 | level ended prematurely for me at least 3 times. end game screen come"
+    },
+    {
+     "k": "s01 0016 C08R27X0EAH 1751587929.968129",
+     "sec": "e_samp",
+     "v": "2025-07-04 | level ends, and i can't click it away. i have to go through level edi"
+    },
+    {
+     "k": "s01 0016 C08R27X0EAH 1752133162.653519",
+     "sec": "e_samp",
+     "v": "2025-07-10 | level endings and levels that simply impossible to end (video above) "
+    },
+    {
+     "k": "s01 0016 C08R27X0EAH 1752182133.430739",
+     "sec": "e_samp",
+     "v": "2025-07-10 | level ending is the last boss check is failing, and anecdotally it se"
+    },
+    {
+     "k": "s01 0016 C08R27X0EAH 1752304477.135379",
+     "sec": "e_samp",
+     "v": "2025-07-12 | level ends. i think in this single video we see all the variations of"
+    },
+    {
+     "k": "s01 0016 C08R6BF4ENN 1752949792.914739",
+     "sec": "e_samp",
+     "v": "2025-07-19 | level ends fast"
+    },
+    {
+     "k": "s01 0016 C08R6BF4ENN 1752949823.916129",
+     "sec": "e_samp",
+     "v": "2025-07-19 | level ends prematurely if you poison kill too fast"
+    },
+    {
+     "k": "s01 0032 C0880U9751A 1749221752.857379",
+     "sec": "e_samp",
+     "v": "2025-06-06 | level end and out of moves screens (reported by [person_name_0036], b"
+    },
+    {
+     "k": "s02 0016 C08R8CHB0QL 1753868566.694119",
+     "sec": "e_samp",
+     "v": "2025-07-30 | i have slots of multiple vfx"
+    },
+    {
+     "k": "s03 0002 C08R8CHB0QL 1754063628.023419",
+     "sec": "e_samp",
+     "v": "2025-08-01 | use if i put the attack keyframe at begining then the scree freezes. u dont see the explosion"
+    },
+    {
+     "k": "s03 0003 C0880U9751A 1751050025.234599",
+     "sec": "e_samp",
+     "v": "2025-06-27 | i'm not sure if we support `win streak freeze` \u003c@employee_0016_slack_id\u003e, do you know if we already have"
+    },
+    {
+     "k": "s03 0003 C08R6BF4ENN 1751649199.977039",
+     "sec": "e_samp",
+     "v": "2025-07-04 | have it yet. • all infinite rewards – except for win streak freeze (which doesn’t include “infinite” in its name). "
+    },
+    {
+     "k": "s03 0008 C0880U9751A 1749756163.839529",
+     "sec": "e_samp",
+     "v": "2025-06-12 | last part could be my personal bias. but i'd rather burn or freeze or zap or smash a zombie than poison one."
+    },
+    {
+     "k": "s03 0012 C0880U9751A 1754493271.370749",
+     "sec": "e_samp",
+     "v": "2025-08-06 | | 6 | 65 score_interval | 10 | 20 time_interval | 120 | 250 freeze_time | 300 | 800```"
+    },
+    {
+     "k": "s03 0012 C08R27X0EAH 1751892854.130879",
+     "sec": "e_samp",
+     "v": "2025-07-07 | /zom-354/bots-in-plague-race-doesnt-start-2nd-session-after-freeze-time|bots in plague race doesn't start 2nd session after f"
+    },
+    {
+     "k": "s03 0012 C08R27X0EAH 1751977201.120539",
+     "sec": "e_samp",
+     "v": "2025-07-08 | /zom-354/bots-in-plague-race-doesnt-start-2nd-session-after-freeze-time|bots in plague race doesn't start 2nd session after f"
+    },
+    {
+     "k": "s03 0016 C0880U9751A 1749484366.244099",
+     "sec": "e_samp",
+     "v": "2025-06-09 | not freeze though, i think freeze and shock slow is -"
+    },
+    {
+     "k": "s03 0016 C0880U9751A 1750289793.316779",
+     "sec": "e_samp",
+     "v": "2025-06-18 | and there is a win streak freeze which.. did we ever test?"
+    },
+    {
+     "k": "s03 0016 C08R27X0EAH 1752087367.838029",
+     "sec": "e_samp",
+     "v": "2025-07-09 | aside from some how hard freezing once, i had no other visible issues"
+    },
+    {
+     "k": "s03 0016 C08R27X0EAH 1753822788.608349",
+     "sec": "e_samp",
+     "v": "2025-07-29 |  level 20 asking for push notification, the background game freezes, is that intended?"
+    },
+    {
+     "k": "s03 0025 C0880U9751A 1750290274.074159",
+     "sec": "e_samp",
+     "v": "2025-06-18 | win streak freeze looks implemented"
+    },
+    {
+     "k": "s03 0025 C0880U9751A 1754420774.275509",
+     "sec": "e_samp",
+     "v": "2025-08-05 | on that needs to be marked as production otherwise the game freezes on startup. haven’t had time to figure out why. we also e"
+    },
+    {
+     "k": "s03 0031 C0880U9751A 1750874706.310739",
+     "sec": "e_samp",
+     "v": "2025-06-25 | rnado stun gun glue (15 min) trampoline (15 min) win streak freeze (15 min) infinite lives (30 min)``` but currently in the d"
+    },
+    {
+     "k": "s03 75_S C08R27X0EAH 1751908287.585279",
+     "sec": "e_samp",
+     "v": "2025-07-07 | \u003c@employee_0012_slack_id\u003e i’m looking at the freeze issue :[username_26053]: `prod` leaderboard rewards should"
+    },
+    {
+     "k": "s03 75_S C08R27X0EAH 1751922182.947669",
+     "sec": "e_samp",
+     "v": "2025-07-07 | bots should be waiting the correct freeze time on the dev environment "
+    },
+    {
+     "k": "s03 75_S C08R6BF4ENN 1753377419.694009",
+     "sec": "e_samp",
+     "v": "2025-07-24 | | 0 | 30 score_interval | 10 | 20 time_interval | 120 | 250 freeze_time | 60 | 150``` "
+    },
+    {
+     "k": "s04 0004 C08R27X0EAH 1756754704.518239",
+     "sec": "e_samp",
+     "v": "2025-09-01 | update this to a slider and be able to lock the winstreak value?"
+    },
+    {
+     "k": "s04 0004 C08R27X0EAH 1756767240.316219",
+     "sec": "e_samp",
+     "v": "2025-09-01 | \u003c@employee_0016_slack_id\u003e try this branch `samuel/lockedwinstreak`, i included a checkbox here to freeze the winstreak value."
+    },
+    {
+     "k": "s04 0004 C08R27X0EAH 1756768754.743989",
+     "sec": "e_samp",
+     "v": "2025-09-01 | branch. just make sure to uncheck it before setting the win streak, and then set the value."
+    },
+    {
+     "k": "s04 0004 C08R27X0EAH 1756770610.901469",
+     "sec": "e_samp",
+     "v": "2025-09-01 | if the checkbox is enabled, the streak value will not change. if you want to change the value usin"
+    },
+    {
+     "k": "s04 0012 C0880U9751A 1758216118.113509",
+     "sec": "e_samp",
+     "v": "2025-09-18 | the win streak tutorial is always on until the level is won. and in fact i"
+    },
+    {
+     "k": "s04 0012 C08R27X0EAH 1756924372.455989",
+     "sec": "e_samp",
+     "v": "2025-09-03 | because of the win streak, yeah it's close call definitely"
+    },
+    {
+     "k": "s04 0012 C08R27X0EAH 1758031982.956109",
+     "sec": "e_samp",
+     "v": "2025-09-16 | tc) \u003c@employee_0031_slack_id\u003e • rearrange rewards until win streak freezer duration is implemented \u003c@employee_0026_slack_id\u003e •"
+    },
+    {
+     "k": "s04 0016 C08R27X0EAH 1756753899.413789",
+     "sec": "e_samp",
+     "v": "2025-09-01 | nt you think you can engineer something where we set the winstreak at 0, and have the option to lock it at 0."
+    },
+    {
+     "k": "s04 0016 C08R27X0EAH 1756753919.202019",
+     "sec": "e_samp",
+     "v": "2025-09-01 | currently we set the winstreak in cheat menu, but every time the game wins, it increments,"
+    },
+    {
+     "k": "s04 0016 C08R27X0EAH 1756754432.663229",
+     "sec": "e_samp",
+     "v": "2025-09-01 | when you pull up set winstreak, it has like set 0, 1, 2, 3, 4, 5, 6, and we can have an op"
+    },
+    {
+     "k": "s04 0016 C08R27X0EAH 1756762597.182129",
+     "sec": "e_samp",
+     "v": "2025-09-01 | it should be a checkbox at the bottom that says \"lock winstreak\""
+    },
+    {
+     "k": "s04 0016 C08R27X0EAH 1756770190.909949",
+     "sec": "e_samp",
+     "v": "2025-09-01 | @employee_0005_slack_id\u003e when you check the \"lock\" box, the streak value will not change. so if you want to have it at 0, you "
+    },
+    {
+     "k": "s04 0016 C08R8CHB0QL 1758297635.462559",
+     "sec": "e_samp",
+     "v": "2025-09-19 | nk there is too much info now with both bars the mini map + streak bar"
+    },
+    {
+     "k": "s04 0033 C08R8CHB0QL 1758025808.721149",
+     "sec": "e_samp",
+     "v": "2025-09-16 | two proposals for the *frozen win-streak* with timer \u003c@employee_0026_slack_id\u003e \u003c@employee_0016_slack"
+    },
+    {
+     "k": "s04 0038 C05KNDCHAAG 1757704290.799329",
+     "sec": "e_samp",
+     "v": "2025-09-12 | • *axe arena* ([person_name_0092], [person_name_0022]): win-streak multiplier scoring; port dd rules, adapt ui, add event conf"
+    },
+    {
+     "k": "s04 0038 C08R27X0EAH 1756922205.601759",
+     "sec": "e_samp",
+     "v": "2025-09-03 | mission blocker but when you hit replay, you start with win-streak missiles - we regressed on that"
+    },
+    {
+     "k": "s04 0038 C08R27X0EAH 1756924329.873359",
+     "sec": "e_samp",
+     "v": "2025-09-03 | i think if you play the level without glue or streak you will lose"
+    },
+    {
+     "k": "s04 0038 C08R27X0EAH 1757473726.345509",
+     "sec": "e_samp",
+     "v": "2025-09-10 | i have carnage streak. i lost a level and it didn’t go away. not sure what will t"
+    },
+    {
+     "k": "s04 0038 C08R27X0EAH 1757474983.575529",
+     "sec": "e_samp",
+     "v": "2025-09-10 | yeah we can’t do 1 day streak freeze and don’t show the duration "
+    },
+    {
+     "k": "s04 0038 C08R27X0EAH 1758000132.434419",
+     "sec": "e_samp",
+     "v": "2025-09-16 | carnage streak freeze has no timer on the pre-level dialogue. remove it fr"
+    },
+    {
+     "k": "s05 0016 C0880U9751A 1745888029.249909",
+     "sec": "e_samp",
+     "v": "2025-04-29 | \u003c@employee_0032_slack_id\u003e just adding this on your radar"
+    },
+    {
+     "k": "s05 0016 C0880U9751A 1750370862.620709",
+     "sec": "e_samp",
+     "v": "2025-06-19 | s not a submission blocker, but just want to put it on your radar"
+    },
+    {
+     "k": "s05 0016 C0880U9751A 1752945606.515879",
+     "sec": "e_samp",
+     "v": "2025-07-19 | just something on your radar"
+    },
+    {
+     "k": "s05 0030 C05M9QYMZUN 1738688093.548029",
+     "sec": "e_samp",
+     "v": "2025-02-04 | \u003chttps://www.linkedin.com/posts/jakubremiar_review-radar"
+    },
+    {
+     "k": "s05 0038 C0880U9751A 1738610955.983389",
+     "sec": "e_samp",
+     "v": "2025-02-03 | i’m sure these tasks are already on your radar"
+    }
+   ]

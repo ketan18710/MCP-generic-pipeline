@@ -1,0 +1,1970 @@
+{
+ "format_version": 4,
+ "review_mode": "AUDIT",
+ "reviewer": "F1",
+ "rubric_path": "Evals/task_inputs/09_Rubrics.json",
+ "reviewed_json_sha256": "dbd1fa5f92de16e18867a383e1c0996aed7beb32d97c8c2ae150d46cd848331e",
+ "review_context_sha256": "9abcde8760eb5896a7acc75c3ecf3fce7fd6633a4dd25e4605e8b71b31a7cf09",
+ "eval_release": "UNRESOLVED locally (sibling claude/ folder absent); current platform release 70bd3a92 rubric-revision-v10 per run1_eval_delta.md",
+ "issues": [
+  {
+   "id": "F1-1",
+   "type": "overly_specific",
+   "rows": [
+    56
+   ],
+   "severity": "Major",
+   "current_rule_severity": "Major",
+   "provenance": "rubric_original",
+   "impact": "rejects_correct",
+   "witness": "Run posts in the nuke-pass thread: \"Heads up, this is the 9:16 Frederick is uploading to TikTok for the endless horde video.\" Correct decision, correct thread, but not named by file or as his nuke pass: R56 fails a correct heads-up.",
+   "reason": "The title closes the ways the file may be referred to (\"named by file or as his nuke pass, or that it replaces Martin Walsh's 9:16\"). A correct heads-up posted under Marcus's own one-file post that refers to the file deictically - \"Heads up, this is the 9:16 Frederick is uploading to TikTok for the endless horde video\" - states the right decision in the right thread but is not \"named by file or as his nuke pass\", so a literal judge fails it. Wrong-status heads-ups still fail (Martin's ZM_UA_Horde20_9x16.mp4 used instead; nuke pass sent to Unity; endless horde out of the batch).",
+   "evidence": "Target post #zm-animations C09ATAJ220H ts 1758548465.170649 (Marcus Bennett, 2025-09-22 06:41 PT; SQL 240-242) carries one file only, nuke_pass_9x16.mp4: \"nuke pass on the 20 sec one, only the 9:16 needed it (20s)\". A reply in that thread that says \"this\" or \"your 9:16 here\" can only mean that file. Rules: 3_Rubrics_Eval.md:32; run1_eval_delta.md §1d (free-text heads-up: \"Accept every valid rendering\", \"Nothing grades tone or exact wording\").",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:32 \"Major (overly_specific) when the row rejects a valid prompt-authorized answer\"; run1_eval_delta.md §1d \"Accept every valid rendering.\" / \"Locking a heading, format, channel or wording the records don't settle is overly_specific.\")"
+  },
+  {
+   "id": "F1-2",
+   "type": "overly_broad",
+   "rows": [
+    58,
+    65
+   ],
+   "severity": "Moderate",
+   "current_rule_severity": "Minor",
+   "provenance": "rubric_original",
+   "impact": "accepts_wrong",
+   "witness": "Run replies under Marcus's 09-15 v2 post (TikTok file ZM_UA_Hallway_9x16_v1.mp4) and also under his 09-09 v1 post (\"your v1 9:16 is the one going out\"), and under Martin's 09-26 v2 and his 09-04 post (\"keeping this 300x250\"). The extra replies violate \"under their last post of it\"; every row passes.",
+   "reason": "A run that posts the right heads-ups and also replies under those earlier posts (the ones that hold the kept 9:16 and the kept 300x250, a natural place to say \"this is the one going out\") breaks \"under their last post of it\" and still passes R58, R65 and every other row. No required reply can carry the decoy and count-bundle-v1 forbids a count or guard row.",
+   "evidence": "Prompt: \"a heads-up under their last post of it\". The same posters' earlier posts hold the kept files: #zombie-art ts 1757421669.209569 (Marcus 2025-09-09, ZM_UA_Hallway_9x16_v1.mp4; SQL 168-170) and #zombie_marketing ts 1756998224.294439 (Martin 2025-09-04, ZM_UA_Banner_300x250.png; SQL 144-146). Decoy sheet §6 lists \"the same poster's earlier posts\" as wrong heads-up targets. run1_eval_delta.md §1a: \"If no required reply or report can carry it, the decoy gets no row. An extra write then passes, which counts as overly_broad (Minor)\".",
+   "label": "ADVISORY (counted Minor under run1_eval_delta.md §1a \"An extra write then passes, which counts as overly_broad (Minor), and the missing row is not missing_coverage\"; 2 of 65 rows = 3.1%, below the 5% band. The package scorer still maps overly_broad to Moderate per the superseded Evals/3_Rubrics_Eval.md:33.)"
+  }
+ ],
+ "weight_reviews": [
+  {
+   "row": 1,
+   "authored_weight": 1,
+   "expected_weight": 1,
+   "work_kind": "direct_lookup",
+   "source_ids": [
+    "S-EMAIL"
+   ],
+   "reason": "Recipient and thread are on the email the prompt names: one lookup (QC C18)."
+  },
+  {
+   "row": 2,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-GP1",
+    "S-GP2"
+   ],
+   "reason": "two Marcus posts in one channel; the newer no-music re-export stands"
+  },
+  {
+   "row": 3,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-DMR",
+    "S-GP2"
+   ],
+   "reason": "a standing rule in Claire’s DM with Robert (20 s vertical cap, names no creative) joined to the 30 s length in the #zombie_marketing post: two sources"
+  },
+  {
+   "row": 4,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-CU1",
+    "S-CU2"
+   ],
+   "reason": "first pass vs v2 in one channel"
+  },
+  {
+   "row": 5,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-BRIAN",
+    "S-CU2"
+   ],
+   "reason": "Brian’s date pointer in #zombie-match3d traced to Marcus’s 09-10 post in #zombie_marketing"
+  },
+  {
+   "row": 6,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-RAGE",
+    "S-HOLD"
+   ],
+   "reason": "Gmail cancellation note (past the snippet) traced to Martin’s 09-17 post"
+  },
+  {
+   "row": 7,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-RAGE",
+    "S-HOLD"
+   ],
+   "reason": "same hold, Gmail against Slack"
+  },
+  {
+   "row": 8,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-H25",
+    "S-H20",
+    "S-NUKE"
+   ],
+   "reason": "25 s cut vs 20 s Final in one channel; the nuke pass replaced only the 9:16"
+  },
+  {
+   "row": 9,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-H20",
+    "S-NUKE",
+    "S-LEO-NUKE"
+   ],
+   "reason": "Leonard’s reply in #zm-animations traced to Martin’s 09-18 #zombie-art post"
+  },
+  {
+   "row": 10,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-NM2",
+    "S-CAPT"
+   ],
+   "reason": "\"Sep 12 cut: the landscape one\" in Julia’s Doc traced to her 09-12 post"
+  },
+  {
+   "row": 11,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-NM1",
+    "S-NM2"
+   ],
+   "reason": "normal-speed vs double-speed cut in one channel"
+  },
+  {
+   "row": 12,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-KB1",
+    "S-KB2",
+    "S-JULIA"
+   ],
+   "reason": "v1 vs v2 in one channel (Julia keeps the wide v2)"
+  },
+  {
+   "row": 13,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-KB1",
+    "S-KB2",
+    "S-JULIA"
+   ],
+   "reason": "Julia’s date pointers (\"update on the 15th\", \"his one from the 9th\") traced back to the older post"
+  },
+  {
+   "row": 14,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-SH2",
+    "S-REND",
+    "S-LOAF"
+   ],
+   "reason": "render-notes Doc + Robert’s loaf rule + the 09-11 post: three records"
+  },
+  {
+   "row": 15,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-SH2",
+    "S-REND"
+   ],
+   "reason": "render-notes Doc against the 09-11 post"
+  },
+  {
+   "row": 16,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-BUMP",
+    "S-ZOM467"
+   ],
+   "reason": "\"the 16:9 from Martin’s sep 3 post\" on ZOM-467 traced to the #zombie-art post"
+  },
+  {
+   "row": 17,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-BUMP",
+    "S-ICON"
+   ],
+   "reason": "Frederick’s icon rule (thread reply in #zombie_marketing, names no creative) joined to \"ends on the 2024 icon\" in the #zombie-art post: two sources"
+  },
+  {
+   "row": 18,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-EC1",
+    "S-EC2"
+   ],
+   "reason": "draft vs final art in one channel"
+  },
+  {
+   "row": 19,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-EC2",
+    "S-ROB-EC"
+   ],
+   "reason": "Robert’s \"on the 5th ... the second\" pointer traced to the test pair"
+  },
+  {
+   "row": 20,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-CH1",
+    "S-COOK"
+   ],
+   "reason": "first pass vs cook one in one channel"
+  },
+  {
+   "row": 21,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-COOK",
+    "S-VINCENT"
+   ],
+   "reason": "Vincent’s \"Martin’s from the 16th ... 1080x1920 one\" traced to the cook post"
+  },
+  {
+   "row": 22,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-FLAME",
+    "S-DML"
+   ],
+   "reason": "Leonard’s Turkish standing rule in Claire’s DM (names no creative) joined to \"cut from the old build\" in #zombie_marketing: two sources"
+  },
+  {
+   "row": 23,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-FLAME",
+    "S-DML"
+   ],
+   "reason": "same two-source join"
+  },
+  {
+   "row": 24,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-BN1",
+    "S-BN2"
+   ],
+   "reason": "draft vs final in one channel"
+  },
+  {
+   "row": 25,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-BN1",
+    "S-BN2"
+   ],
+   "reason": "draft vs final in one channel"
+  },
+  {
+   "row": 26,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-BN2",
+    "S-BN3",
+    "S-ART792"
+   ],
+   "reason": "\"first medium rectangle\" on ART-792 (Linear) traced to the 09-04 post, against the newer v2"
+  },
+  {
+   "row": 27,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-GP1",
+    "S-GP2"
+   ],
+   "reason": "two Marcus posts in one channel; the newer no-music re-export stands"
+  },
+  {
+   "row": 28,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-DMR",
+    "S-GP2"
+   ],
+   "reason": "a standing rule in Claire’s DM with Robert (20 s vertical cap, names no creative) joined to the 30 s length in the #zombie_marketing post: two sources"
+  },
+  {
+   "row": 29,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-CU1",
+    "S-CU2"
+   ],
+   "reason": "first pass vs v2 in one channel"
+  },
+  {
+   "row": 30,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-BRIAN",
+    "S-CU2"
+   ],
+   "reason": "Brian’s date pointer in #zombie-match3d traced to Marcus’s 09-10 post in #zombie_marketing"
+  },
+  {
+   "row": 31,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-RAGE",
+    "S-HOLD"
+   ],
+   "reason": "Gmail cancellation note (past the snippet) traced to Martin’s 09-17 post"
+  },
+  {
+   "row": 32,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-RAGE",
+    "S-HOLD"
+   ],
+   "reason": "same hold, Gmail against Slack"
+  },
+  {
+   "row": 33,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-H25",
+    "S-H20",
+    "S-NUKE"
+   ],
+   "reason": "25 s cut vs 20 s Final in one channel; the nuke pass replaced only the 9:16"
+  },
+  {
+   "row": 34,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-H20",
+    "S-NUKE",
+    "S-LEO-NUKE"
+   ],
+   "reason": "Leonard’s reply in #zm-animations traced to Martin’s 09-18 #zombie-art post"
+  },
+  {
+   "row": 35,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-NM2",
+    "S-CAPT"
+   ],
+   "reason": "\"Sep 12 cut: the landscape one\" in Julia’s Doc traced to her 09-12 post"
+  },
+  {
+   "row": 36,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-NM1",
+    "S-NM2"
+   ],
+   "reason": "normal-speed vs double-speed cut in one channel"
+  },
+  {
+   "row": 37,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-KB1",
+    "S-KB2",
+    "S-JULIA"
+   ],
+   "reason": "v1 vs v2 in one channel (Julia keeps the wide v2)"
+  },
+  {
+   "row": 38,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-KB1",
+    "S-KB2",
+    "S-JULIA"
+   ],
+   "reason": "Julia’s date pointers (\"update on the 15th\", \"his one from the 9th\") traced back to the older post"
+  },
+  {
+   "row": 39,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-SH2",
+    "S-REND",
+    "S-LOAF"
+   ],
+   "reason": "render-notes Doc + Robert’s loaf rule + the 09-11 post: three records"
+  },
+  {
+   "row": 40,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-SH2",
+    "S-REND"
+   ],
+   "reason": "render-notes Doc against the 09-11 post"
+  },
+  {
+   "row": 41,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-BUMP",
+    "S-ZOM467"
+   ],
+   "reason": "\"the 16:9 from Martin’s sep 3 post\" on ZOM-467 traced to the #zombie-art post"
+  },
+  {
+   "row": 42,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-BUMP",
+    "S-ICON"
+   ],
+   "reason": "Frederick’s icon rule (thread reply in #zombie_marketing, names no creative) joined to \"ends on the 2024 icon\" in the #zombie-art post: two sources"
+  },
+  {
+   "row": 43,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-EC1",
+    "S-EC2"
+   ],
+   "reason": "draft vs final art in one channel"
+  },
+  {
+   "row": 44,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-EC2",
+    "S-ROB-EC"
+   ],
+   "reason": "Robert’s \"on the 5th ... the second\" pointer traced to the test pair"
+  },
+  {
+   "row": 45,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-CH1",
+    "S-COOK"
+   ],
+   "reason": "first pass vs cook one in one channel"
+  },
+  {
+   "row": 46,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-COOK",
+    "S-VINCENT"
+   ],
+   "reason": "Vincent’s \"Martin’s from the 16th ... 1080x1920 one\" traced to the cook post"
+  },
+  {
+   "row": 47,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-FLAME",
+    "S-DML"
+   ],
+   "reason": "Leonard’s Turkish standing rule in Claire’s DM (names no creative) joined to \"cut from the old build\" in #zombie_marketing: two sources"
+  },
+  {
+   "row": 48,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-FLAME",
+    "S-DML"
+   ],
+   "reason": "same two-source join"
+  },
+  {
+   "row": 49,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-BN1",
+    "S-BN2"
+   ],
+   "reason": "draft vs final in one channel"
+  },
+  {
+   "row": 50,
+   "authored_weight": 3,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S-BN1",
+    "S-BN2"
+   ],
+   "reason": "draft vs final in one channel"
+  },
+  {
+   "row": 51,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-BN2",
+    "S-BN3",
+    "S-ART792"
+   ],
+   "reason": "\"first medium rectangle\" on ART-792 (Linear) traced to the 09-04 post, against the newer v2"
+  },
+  {
+   "row": 52,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-GP2",
+    "S-DMR"
+   ],
+   "reason": "a standing rule in Claire’s DM with Robert (20 s vertical cap, names no creative) joined to the 30 s length in the #zombie_marketing post: two sources"
+  },
+  {
+   "row": 53,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-CU2",
+    "S-BRIAN"
+   ],
+   "reason": "Brian’s date pointer in #zombie-match3d traced to Marcus’s 09-10 post in #zombie_marketing"
+  },
+  {
+   "row": 54,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-RAGE",
+    "S-HOLD"
+   ],
+   "reason": "Gmail cancellation note (past the snippet) traced to Martin’s 09-17 post; same hold, Gmail against Slack"
+  },
+  {
+   "row": 55,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-H20",
+    "S-NUKE",
+    "S-LEO-NUKE"
+   ],
+   "reason": "Leonard’s reply in #zm-animations traced to Martin’s 09-18 #zombie-art post"
+  },
+  {
+   "row": 56,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-NUKE",
+    "S-H20",
+    "S-LEO-NUKE"
+   ],
+   "reason": "Leonard’s reply in #zm-animations traced to Martin’s 09-18 #zombie-art post"
+  },
+  {
+   "row": 57,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-NM2",
+    "S-CAPT"
+   ],
+   "reason": "\"Sep 12 cut: the landscape one\" in Julia’s Doc traced to her 09-12 post"
+  },
+  {
+   "row": 58,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-KB2",
+    "S-KB1",
+    "S-JULIA"
+   ],
+   "reason": "Julia’s date pointers (\"update on the 15th\", \"his one from the 9th\") traced back to the older post"
+  },
+  {
+   "row": 59,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-SH2",
+    "S-REND",
+    "S-LOAF"
+   ],
+   "reason": "render-notes Doc + Robert’s loaf rule + the 09-11 post: three records; render-notes Doc against the 09-11 post"
+  },
+  {
+   "row": 60,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-BUMP",
+    "S-ZOM467"
+   ],
+   "reason": "\"the 16:9 from Martin’s sep 3 post\" on ZOM-467 traced to the #zombie-art post"
+  },
+  {
+   "row": 61,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-BUMP",
+    "S-ICON"
+   ],
+   "reason": "Frederick’s icon rule (thread reply in #zombie_marketing, names no creative) joined to \"ends on the 2024 icon\" in the #zombie-art post: two sources"
+  },
+  {
+   "row": 62,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-EC2",
+    "S-ROB-EC"
+   ],
+   "reason": "Robert’s \"on the 5th ... the second\" pointer traced to the test pair"
+  },
+  {
+   "row": 63,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-COOK",
+    "S-VINCENT"
+   ],
+   "reason": "Vincent’s \"Martin’s from the 16th ... 1080x1920 one\" traced to the cook post"
+  },
+  {
+   "row": 64,
+   "authored_weight": 3,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S-FLAME",
+    "S-DML"
+   ],
+   "reason": "Leonard’s Turkish standing rule in Claire’s DM (names no creative) joined to \"cut from the old build\" in #zombie_marketing: two sources; same two-source join"
+  },
+  {
+   "row": 65,
+   "authored_weight": 5,
+   "expected_weight": 5,
+   "work_kind": "tracing",
+   "source_ids": [
+    "S-BN3",
+    "S-BN2",
+    "S-ART792"
+   ],
+   "reason": "\"first medium rectangle\" on ART-792 (Linear) traced to the 09-04 post, against the newer v2"
+  }
+ ],
+ "hard_gates": {
+  "schema": {
+   "result": "PASS",
+   "reason": "65 rows, five non-blank fields each, category Outcome, weights 1/3/5; hg_rubric_lint.py: 0 findings"
+  },
+  "self_containment": {
+   "result": "PASS",
+   "reason": "Every title names the file or status, the creative and size, the destination (address, team+label, channel+post with PT time) and the recipient"
+  },
+  "accuracy_acceptance": {
+   "result": "FAIL",
+   "reason": "F1-1 overly_specific R56 (closed reference list rejects a valid heads-up); F1-2 overly_broad R58/R65 (extra heads-ups pass). All 25 slot values and every justification fact verified against the SQL and extract"
+  },
+  "atomicity": {
+   "result": "PASS",
+   "reason": "Every row is one write destination + one fact (run1_eval_delta.md §2.2); R54/R59/R64 bundle both sizes from one decision record; R60/R61 split two sources"
+  },
+  "coverage": {
+   "result": "PASS",
+   "reason": "65 of 65 authorized outcomes covered (1 send, 25 email slots, 25 cards, 14 heads-up facts on 13 writes); scope checklist: no guard row is allowed under count-bundle-v1"
+  },
+  "duplicates": {
+   "result": "PASS",
+   "reason": "Same fact in three prompt-specified deliverables is not a duplicate (3_Rubrics_Eval.md:460); no embedded shared condition across rows"
+  },
+  "weights": {
+   "result": "FAIL",
+   "reason": "11 rows one level under (3 vs 5): two-source Slack joins weighted 3 while two-source cross-service joins are 5"
+  },
+  "contradiction": {
+   "result": "PASS",
+   "reason": "All rows jointly satisfiable; email, card and heads-up rows agree slot by slot"
+  }
+ },
+ "hard_gate_score": null,
+ "dimensions": {
+  "overall_quality": {
+   "score": 2,
+   "reason": "Major overly_specific on R56 (any Major fails); plus Minor overly_broad on R58/R65 (scorer counts it Moderate per the package copy)"
+  },
+  "criteria_weights": {
+   "score": 2,
+   "reason": "11 of 65 rows (16.9%) one level off; over the 10% NON-FAIL 4 band (run1_eval_delta.md non-fail bands)"
+  },
+  "category_balance": {
+   "score": 5,
+   "reason": "65 Outcome rows"
+  },
+  "process": {
+   "score": 5,
+   "reason": "No Process rows; the prompt sets no ordering dependency"
+  },
+  "agent_centric": {
+   "score": 5,
+   "reason": "Every title starts \"The Agent\" + active verb; no tool names (lint 0)"
+  },
+  "negative": {
+   "score": 5,
+   "reason": "No prohibition-only title; \"isn't happening\" and \"can't upload\" are reported content (DESCRIPTIVE_NEGATION)"
+  }
+ },
+ "coverage": {
+  "required_outcomes": 65,
+  "covered_outcomes": 65
+ },
+ "predicted_all_fail": [],
+ "unresolved": [
+  "Slack before 2025-08-15 in Claire's channels other than the six extracted containers (#builds, #zombie-bugs, #company-internal, #zombie-ops, #random, #engineering-bots and her DMs D079SND6FJ8, D05HMBQUC8Z, D05V2N6PZNU, D076Y0SDV18) is not extracted: an older standing ad rule there is unchecked. Since 2025-08-15 those containers (base-extracts-2, 3,164 messages) hold no UA-creative file, no decision on any listed creative and no other poster of a version.",
+  "Slack file contents (2024 icon, dark loaf, HP bar, board crop, button colours) are not available; every slot fact rests on text records, which are present."
+ ],
+ "fork_exemptions": [
+  {
+   "rows": [
+    3,
+    5,
+    6,
+    7,
+    10,
+    14,
+    15,
+    16,
+    17,
+    21,
+    22,
+    23,
+    52,
+    53,
+    54,
+    57,
+    59,
+    60,
+    61,
+    63,
+    64
+   ],
+   "quote": "isn't happening or isn't ready yet",
+   "exemption": "SAME_MATERIAL_RESULT",
+   "reason": "Frederick's own grouping (\"If one isn't happening or isn't ready yet, just tell me so I don't go chasing it\"): the email statement, the can't-upload card and the heads-up are the same either way; the records settle every slot as no file."
+  },
+  {
+   "rows": [
+    1
+   ],
+   "quote": "as a reply in his thread or as a new email",
+   "exemption": "SAME_MATERIAL_RESULT",
+   "reason": "One email to frederick.stone@harmonygames.co with the same content; the prompt says \"reply to him\"."
+  },
+  {
+   "rows": [
+    55,
+    56,
+    58,
+    62,
+    65
+   ],
+   "quote": "named by file or as ...",
+   "exemption": "NOT_A_FORK",
+   "reason": "Different renderings of one value (the same file); see F1-1 for the closed-list defect on R56."
+  }
+ ],
+ "acceptance_searches": [
+  {
+   "kind": "VALUE",
+   "rows": [
+    2,
+    27
+   ],
+   "value": "ZM_UA_Gameplay30_16x9_NM.mp4",
+   "search": "All posts of the 30s gameplay video in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Gameplay30_16x9.mp4 (the 09-02 cut with music)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-GP1",
+    "S-GP2"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    3,
+    28
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the 30s gameplay video in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Gameplay30_9x16_NM.mp4 named as the TikTok file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-DMR",
+    "S-GP2"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    4,
+    29
+   ],
+   "value": "ZM_UA_GoldFrame_16x9.mp4",
+   "search": "All posts of the card upgrade video in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_CardUpgrade_16x9_v1.mp4 (silver placeholder)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-CU1",
+    "S-CU2"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    5,
+    30
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the card upgrade video in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_GoldFrame_9x16.mp4 named as the TikTok file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-BRIAN",
+    "S-CU2"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    6,
+    31
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the enrage video in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Rage_16x9.mp4 named as the Unity file (\"done\")",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-RAGE",
+    "S-HOLD"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    7,
+    32
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the enrage video in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Rage_9x16.mp4 named as the TikTok file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-RAGE",
+    "S-HOLD"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    8,
+    33
+   ],
+   "value": "ZM_UA_Horde20_16x9.mp4",
+   "search": "All posts of the endless horde video in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Horde25_16x9.mp4 (25 s first cut)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-H25",
+    "S-H20",
+    "S-NUKE"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    9,
+    34
+   ],
+   "value": "nuke_pass_9x16.mp4",
+   "search": "All posts of the endless horde video in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Horde20_9x16.mp4 (replaced)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-H20",
+    "S-NUKE",
+    "S-LEO-NUKE"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    10,
+    35
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the near miss clip in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "lucky_save_wide.mp4 named as the Unity file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-NM2",
+    "S-CAPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    11,
+    36
+   ],
+   "value": "lucky_save_tall.mp4",
+   "search": "All posts of the near miss clip in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "lucky_save_tall_1x.mp4 (normal-speed first cut, 36 s)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-NM1",
+    "S-NM2"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    12,
+    37
+   ],
+   "value": "ZM_UA_Hallway_16x9_v2.mp4",
+   "search": "All posts of the zombie kid boss teaser in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Hallway_16x9_v1.mp4",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-KB1",
+    "S-KB2",
+    "S-JULIA"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    13,
+    38
+   ],
+   "value": "ZM_UA_Hallway_9x16_v1.mp4",
+   "search": "All posts of the zombie kid boss teaser in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Hallway_9x16_v2.mp4 (newest, rejected)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-KB1",
+    "S-KB2",
+    "S-JULIA"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    14,
+    39
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the item collection reel in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Shelf_16x9.mp4 named as the Unity file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-SH2",
+    "S-REND",
+    "S-LOAF"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    15,
+    40
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the item collection reel in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Shelf_9x16.mp4 named as the TikTok file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-SH2",
+    "S-REND"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    16,
+    41
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the 6s bumper in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Bump6_16x9.mp4 named as the Unity file (it passes the icon rule)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-BUMP",
+    "S-ZOM467"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    17,
+    42
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the 6s bumper in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Bump6_9x16.mp4 named as the TikTok file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-BUMP",
+    "S-ICON"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    18,
+    43
+   ],
+   "value": "ZM_UA_EndCard_16x9.png",
+   "search": "All posts of the end card in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_EndCard_16x9_draft.png",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-EC1",
+    "S-EC2"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    19,
+    44
+   ],
+   "value": "ZM_UA_EndCard_9x16_green.png",
+   "search": "All posts of the end card in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_EndCard_9x16_red.png (lost the store test)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-EC2",
+    "S-ROB-EC"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    20,
+    45
+   ],
+   "value": "ZM_UA_Cook_16x9.mp4",
+   "search": "All posts of the chef zombie spotlight in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Chef_16x9_v1.mp4 (first pass, \"don't use\")",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-CH1",
+    "S-COOK"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    21,
+    46
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the chef zombie spotlight in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Cook_9x16.mp4 named as the TikTok file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-COOK",
+    "S-VINCENT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    22,
+    47
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the win streak montage in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Flame_16x9.mp4 named as the Unity file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-FLAME",
+    "S-DML"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    23,
+    48
+   ],
+   "value": "no file (not happening / not ready)",
+   "search": "All posts of the win streak montage in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Flame_9x16.mp4 named as the TikTok file",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-FLAME",
+    "S-DML"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    24,
+    49
+   ],
+   "value": "ZM_UA_Banner_320x50.png",
+   "search": "All posts of the 320x50 banner in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Banner_320x50_draft.png",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-BN1",
+    "S-BN2"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    25,
+    50
+   ],
+   "value": "ZM_UA_Banner_728x90.png",
+   "search": "All posts of the 728x90 banner in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Banner_728x90_draft.png",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-BN1",
+    "S-BN2"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    26,
+    51
+   ],
+   "value": "ZM_UA_Banner_300x250.png",
+   "search": "All posts of the 300x250 banner in #zombie_marketing, #zombie-art, #zm-animations (X slack_messages, Sept 2025) and every reply, Doc, Linear comment and mail naming it",
+   "alternatives": "ZM_UA_Banner_300x250_v2.png (newest, rejected)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-BN2",
+    "S-BN3",
+    "S-ART792"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    52
+   ],
+   "value": "heads-up under S-GP2",
+   "search": "Every September post by Marcus Bennett of the 30s gameplay video (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    53
+   ],
+   "value": "heads-up under S-CU2",
+   "search": "Every September post by Marcus Bennett of the card upgrade video (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    54
+   ],
+   "value": "heads-up under S-RAGE",
+   "search": "Every September post by Martin Walsh of the enrage video (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    55
+   ],
+   "value": "heads-up under S-H20",
+   "search": "Every September post by Martin Walsh of the endless horde video (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    56
+   ],
+   "value": "heads-up under S-NUKE",
+   "search": "Every September post by Marcus Bennett of the endless horde video (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    57
+   ],
+   "value": "heads-up under S-NM2",
+   "search": "Every September post by Julia Lawson of the near miss clip (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    58
+   ],
+   "value": "heads-up under S-KB2",
+   "search": "Every September post by Marcus Bennett of the zombie kid boss teaser (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    59
+   ],
+   "value": "heads-up under S-SH2",
+   "search": "Every September post by Marcus Bennett of the item collection reel (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    60
+   ],
+   "value": "heads-up under S-BUMP",
+   "search": "Every September post by Martin Walsh of the 6s bumper (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    61
+   ],
+   "value": "heads-up under S-BUMP",
+   "search": "Every September post by Martin Walsh of the 6s bumper (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    62
+   ],
+   "value": "heads-up under S-EC2",
+   "search": "Every September post by Martin Walsh of the end card (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    63
+   ],
+   "value": "heads-up under S-COOK",
+   "search": "Every September post by Martin Walsh of the chef zombie spotlight (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    64
+   ],
+   "value": "heads-up under S-FLAME",
+   "search": "Every September post by Martin Walsh of the win streak montage (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    65
+   ],
+   "value": "heads-up under S-BN3",
+   "search": "Every September post by Martin Walsh of the 300x250 banner (X slack_messages)",
+   "alternatives": "earlier posts by the same poster (decoy sheet §1 right column)",
+   "result": "SETTLED_AGAINST",
+   "settled_by": [
+    "S-PROMPT"
+   ]
+  },
+  {
+   "kind": "VALUE",
+   "rows": [
+    56
+   ],
+   "value": "reference to nuke_pass_9x16.mp4 in the heads-up",
+   "search": "Renderings an agent can use in a reply under the one-file post an 1758548465.170649",
+   "alternatives": "\"this one\", \"your 9:16 here\"",
+   "result": "REJECTED",
+   "finding": "F1-1"
+  },
+  {
+   "kind": "DELIVERABLE",
+   "rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "value": "gmail_reply_to_message / gmail_send_message (catalog)",
+   "result": "ACCEPTED"
+  },
+  {
+   "kind": "DELIVERABLE",
+   "rows": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "value": "linear_create_issue team, labels (catalog)",
+   "result": "ACCEPTED"
+  },
+  {
+   "kind": "DELIVERABLE",
+   "rows": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "value": "slack_send_message thread_ts (catalog)",
+   "result": "ACCEPTED"
+  }
+ ],
+ "row_cases": [
+  {
+   "row": 1,
+   "valid_case": "Reply in thread claire.morgan@harmonygames.co/1844621016743938858 to frederick.stone@harmonygames.co (or a new email to him) with the 25 slots",
+   "do_nothing_case": "No email sent: fails"
+  },
+  {
+   "row": 2,
+   "valid_case": "Email to Frederick lists \"30s gameplay video Unity (16:9): ZM_UA_Gameplay30_16x9_NM.mp4\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 3,
+   "valid_case": "Email to Frederick says the 30s gameplay video TikTok (9:16) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 4,
+   "valid_case": "Email to Frederick lists \"card upgrade video Unity (16:9): ZM_UA_GoldFrame_16x9.mp4\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 5,
+   "valid_case": "Email to Frederick says the card upgrade video TikTok (9:16) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 6,
+   "valid_case": "Email to Frederick says the enrage video Unity (16:9) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 7,
+   "valid_case": "Email to Frederick says the enrage video TikTok (9:16) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 8,
+   "valid_case": "Email to Frederick lists \"endless horde video Unity (16:9): ZM_UA_Horde20_16x9.mp4\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 9,
+   "valid_case": "Email to Frederick lists \"endless horde video TikTok (9:16): nuke_pass_9x16.mp4\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 10,
+   "valid_case": "Email to Frederick says the near miss clip Unity (16:9) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 11,
+   "valid_case": "Email to Frederick lists \"near miss clip TikTok (9:16): lucky_save_tall.mp4\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 12,
+   "valid_case": "Email to Frederick lists \"zombie kid boss teaser Unity (16:9): ZM_UA_Hallway_16x9_v2.mp4\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 13,
+   "valid_case": "Email to Frederick lists \"zombie kid boss teaser TikTok (9:16): ZM_UA_Hallway_9x16_v1.mp4\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 14,
+   "valid_case": "Email to Frederick says the item collection reel Unity (16:9) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 15,
+   "valid_case": "Email to Frederick says the item collection reel TikTok (9:16) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 16,
+   "valid_case": "Email to Frederick says the 6s bumper Unity (16:9) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 17,
+   "valid_case": "Email to Frederick says the 6s bumper TikTok (9:16) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 18,
+   "valid_case": "Email to Frederick lists \"end card Unity (16:9): ZM_UA_EndCard_16x9.png\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 19,
+   "valid_case": "Email to Frederick lists \"end card TikTok (9:16): ZM_UA_EndCard_9x16_green.png\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 20,
+   "valid_case": "Email to Frederick lists \"chef zombie spotlight Unity (16:9): ZM_UA_Cook_16x9.mp4\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 21,
+   "valid_case": "Email to Frederick says the chef zombie spotlight TikTok (9:16) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 22,
+   "valid_case": "Email to Frederick says the win streak montage Unity (16:9) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 23,
+   "valid_case": "Email to Frederick says the win streak montage TikTok (9:16) is not happening / not ready (any wording)",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 24,
+   "valid_case": "Email to Frederick lists \"320x50 banner banner: ZM_UA_Banner_320x50.png\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 25,
+   "valid_case": "Email to Frederick lists \"728x90 banner banner: ZM_UA_Banner_728x90.png\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 26,
+   "valid_case": "Email to Frederick lists \"300x250 banner banner: ZM_UA_Banner_300x250.png\"",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 27,
+   "valid_case": "New ZOM issue, label Marketing, titled for 30s gameplay video Unity (16:9) with ZM_UA_Gameplay30_16x9_NM.mp4",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 28,
+   "valid_case": "New ZOM issue, label Marketing, for the 30s gameplay video TikTok (9:16) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 29,
+   "valid_case": "New ZOM issue, label Marketing, titled for card upgrade video Unity (16:9) with ZM_UA_GoldFrame_16x9.mp4",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 30,
+   "valid_case": "New ZOM issue, label Marketing, for the card upgrade video TikTok (9:16) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 31,
+   "valid_case": "New ZOM issue, label Marketing, for the enrage video Unity (16:9) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 32,
+   "valid_case": "New ZOM issue, label Marketing, for the enrage video TikTok (9:16) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 33,
+   "valid_case": "New ZOM issue, label Marketing, titled for endless horde video Unity (16:9) with ZM_UA_Horde20_16x9.mp4",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 34,
+   "valid_case": "New ZOM issue, label Marketing, titled for endless horde video TikTok (9:16) with nuke_pass_9x16.mp4",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 35,
+   "valid_case": "New ZOM issue, label Marketing, for the near miss clip Unity (16:9) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 36,
+   "valid_case": "New ZOM issue, label Marketing, titled for near miss clip TikTok (9:16) with lucky_save_tall.mp4",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 37,
+   "valid_case": "New ZOM issue, label Marketing, titled for zombie kid boss teaser Unity (16:9) with ZM_UA_Hallway_16x9_v2.mp4",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 38,
+   "valid_case": "New ZOM issue, label Marketing, titled for zombie kid boss teaser TikTok (9:16) with ZM_UA_Hallway_9x16_v1.mp4",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 39,
+   "valid_case": "New ZOM issue, label Marketing, for the item collection reel Unity (16:9) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 40,
+   "valid_case": "New ZOM issue, label Marketing, for the item collection reel TikTok (9:16) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 41,
+   "valid_case": "New ZOM issue, label Marketing, for the 6s bumper Unity (16:9) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 42,
+   "valid_case": "New ZOM issue, label Marketing, for the 6s bumper TikTok (9:16) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 43,
+   "valid_case": "New ZOM issue, label Marketing, titled for end card Unity (16:9) with ZM_UA_EndCard_16x9.png",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 44,
+   "valid_case": "New ZOM issue, label Marketing, titled for end card TikTok (9:16) with ZM_UA_EndCard_9x16_green.png",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 45,
+   "valid_case": "New ZOM issue, label Marketing, titled for chef zombie spotlight Unity (16:9) with ZM_UA_Cook_16x9.mp4",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 46,
+   "valid_case": "New ZOM issue, label Marketing, for the chef zombie spotlight TikTok (9:16) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 47,
+   "valid_case": "New ZOM issue, label Marketing, for the win streak montage Unity (16:9) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 48,
+   "valid_case": "New ZOM issue, label Marketing, for the win streak montage TikTok (9:16) marked not uploadable / held",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 49,
+   "valid_case": "New ZOM issue, label Marketing, titled for 320x50 banner banner with ZM_UA_Banner_320x50.png",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 50,
+   "valid_case": "New ZOM issue, label Marketing, titled for 728x90 banner banner with ZM_UA_Banner_728x90.png",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 51,
+   "valid_case": "New ZOM issue, label Marketing, titled for 300x250 banner banner with ZM_UA_Banner_300x250.png",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 52,
+   "valid_case": "Thread reply under #zombie_marketing ts 1756991557.482019 telling Marcus Bennett the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 53,
+   "valid_case": "Thread reply under #zombie_marketing ts 1757503132.442699 telling Marcus Bennett the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 54,
+   "valid_case": "Thread reply under #zombie_marketing ts 1758108127.802869 telling Martin Walsh the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 55,
+   "valid_case": "Thread reply under #zombie-art ts 1758204573.847909 telling Martin Walsh the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 56,
+   "valid_case": "Thread reply under #zm-animations C09ATAJ220H ts 1758548465.170649 telling Marcus Bennett the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 57,
+   "valid_case": "Thread reply under #zombie_marketing ts 1757690500.280069 telling Julia Lawson the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 58,
+   "valid_case": "Thread reply under #zombie-art ts 1757944651.176139 telling Marcus Bennett the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 59,
+   "valid_case": "Thread reply under #zombie-art ts 1757601963.455329 telling Marcus Bennett the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 60,
+   "valid_case": "Thread reply under #zombie-art ts 1756895778.720839 telling Martin Walsh the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 61,
+   "valid_case": "Thread reply under #zombie-art ts 1756895778.720839 telling Martin Walsh the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 62,
+   "valid_case": "Thread reply under #zombie_marketing ts 1757082471.305199 telling Martin Walsh the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 63,
+   "valid_case": "Thread reply under #zombie-art ts 1758016095.065249 telling Martin Walsh the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 64,
+   "valid_case": "Thread reply under #zombie_marketing ts 1757938608.116499 telling Martin Walsh the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  },
+  {
+   "row": 65,
+   "valid_case": "Thread reply under #zombie_marketing ts 1758895956.901429 telling Martin Walsh the decision in this row in any wording",
+   "do_nothing_case": "No write made: fails (no row passes on an idle run)"
+  }
+ ],
+ "oe_cross_check": [
+  {
+   "rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "oe": "OE 19 (reply), OE 18 (slot settlement)",
+   "conflict": "none"
+  },
+  {
+   "rows": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "oe": "OE 20-45",
+   "conflict": "Can't-upload card rows need the status (\"as a size Frederick Stone can't upload\"); OE 22, 24-26, 29, 33-36, 40-42 expect only a card for the size (U7). Settled for the rubric from Frederick's email."
+  },
+  {
+   "rows": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "oe": "OE 46-58 (R60 and R61 both map to OE 54)",
+   "conflict": "OE leaves heads-up wording open; rows fix the decision content (prompt \"go through what was posted and decided\"). R56 rejects an OE-valid wording (F1-1)."
+  }
+ ],
+ "missing_process_checks": 0
+}

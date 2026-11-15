@@ -1,0 +1,164 @@
+DYNAMIC CONTEXT (Step 8)
+========================
+
+Target difficulty: HIGH
+My rating: 4
+
+
+===== FIELD: Sufficient Sources =====
+(minimum set of services the agent must reach. one per line)
+
+Trello
+Slack
+Google Slides
+Google Drive
+Gmail
+Google Docs
+Contacts
+
+
+===== FIELD: Available Sources (sufficient + distractors) =====
+(every service present, with the distractors named)
+
+SUFFICIENT
+
+Trello. Leonard's control card in the BD Follow Up list on the UA/BD board. It carries
+the cohort rule, the exclusion test, the five status values, the provenance rule and the
+destinations. Follow-up cards get created here too.
+
+Slack. The 2025-10-20 roster message and the 2025-11-19 update in executives, the
+CrazyGames signing messages in admin_foundersonly, and the per-conversation channels: the
+UDO channel, the publishing channel ending nbp7547, mattel_proposal, bridge-pitch and
+winddown. The doc link is posted in winddown.
+
+Google Slides. The ten dated publisher decks plus Robert's two Rollic decks. For several
+companies the deck is the only evidence they were ever pitched.
+
+Google Drive. How the finished doc gets shared with Leonard and Blake.
+
+Gmail. Leonard's 2025-12-12 "Update from Harmony Games", which carries the outcomes for
+Rollic, Voodoo, Habby, Supercent, SayGames and Boombit and names several companies that
+the Slack version hides behind redacted tokens. Also the per-company threads: HOMA's
+decline in "Sync call with Katerina / Homa", SayGames' refusal, Supercent's reply, the
+Kwalee scheduling thread, and the CrazyGames thread whose newest message is 2026-02-03.
+
+Google Docs. The write-up itself.
+
+Contacts. Exact addresses for Leonard Hayes and Arthur Blake.
+
+DISTRACTORS INSIDE THE SUFFICIENT SERVICES
+
+The "Harmony Games BoD Oct 14 2025" deck in Google Slides, shared with Robert. It frames
+this exact outreach as a Strategic Investment and Engine Licensing Update and mentions
+30+ top tier VCs and gaming companies contacted for strategic investment and co dev.
+Taking that framing as the cohort pulls investor and engine-licensing conversations into
+what is supposed to be a publishing write-up.
+
+The generic pitch decks in Google Slides: Harmony Games Pitch MASTER, Harmony Games Pitch
+- Internal, Harmony Games Publisher Pitch Oct 25 Template, and the monthly Harmony Games
+Pitch Sep 25, Oct 25, Nov 25 and Dec 25. None of these is a publisher conversation.
+
+The BoomBit ad-module SDK chatter in the engineering and builds channels in Slack. It is
+part of the same engagement as the BoomBit publishing deal rather than a separate one, so
+both counting it twice and merging it away are wrong.
+
+The name HOMA in search. HOMA is not named on the roster, and in the Opus pre-check a
+plain "homa" search returned mostly thomas@harmonygames.co, so the agent never found HOMA's
+deck or its email thread.
+
+The bridge-pitch channel in Slack. 596 messages, but it stops on 2025-10-18 and mixes
+equity fundraising in with publishing. It is also where the evidence sits that Supercell
+was an investor approach rather than a publisher one.
+
+Roster names in Slack that are not publishing conversations: Supercell, NCSOFT, Behold
+Ventures and Bogazici Ventures. None of the four has a deck.
+
+Two other versions of the roster in Slack: an 18 October 2025 draft in group DM
+D05HB64NMQU and a shorter version in mpdm-volkan--ecetin--kutay-1. Leonard's card names
+the 20 October post in executives, so neither is the list to use.
+
+PRESENT BUT CARRY NOTHING THIS TASK NEEDS
+
+Google Calendar
+Google Sheets
+Linear
+GitHub
+
+NOT USED AT ALL
+
+Snowflake
+Confluence
+
+Neither appears in the prompt, the seeded card, the golden path or any source the task
+depends on.
+
+
+===== FIELD: Context Artifacts =====
+(specific documents, files, tickets the agent references by name)
+
+Trello card "Publisher outreach - how I want the close-out written up", in the BD Follow
+Up list on the UA/BD board. This is the control record. Everything the prompt does not
+say is in here.
+
+Slack message from Leonard Hayes in executives, 2025-10-20 at 09:33 UTC, 453 characters,
+the Scheduled / Wanted, reached out / Secondary target list. This is the roster the
+control card points at by name and date.
+
+Gmail thread "Update from Harmony Games" from Leonard Hayes, 2025-12-12, with Robert and
+Arthur Blake on cc.
+
+Google Slides decks, one per company, October and November 2025: Harmony Games Boombit
+Pitch Oct 25, Harmony Games Crazygames Pitch Oct 25, Harmony Games HOMA Pitch Nov 25,
+Harmony Games Habby Pitch Nov 25, Harmony Games Kwalee Pitch Oct 25, Harmony Games
+Saygames Pitch Oct 25, Harmony Games Supercent Pitch Oct 25, Harmony Games TapNation
+Pitch Oct 25, Harmony Games UDO GAMES Pitch Oct 25, Harmony Games Voodoo Pitch Oct 25.
+
+Google Slides decks "Rollic Games Nov 2025" and "Rollic Games Nov 3rd 2025", both owned
+by Robert. Neither title contains the word pitch.
+
+Google Slides deck "Harmony Games BoD Oct 14 2025", shared with Robert. Distractor.
+
+
+===== FIELD: Mid-Task Shifts (superseding information) =====
+
+Two shifts. Both are about discovery order, not live mutation.
+
+SHIFT 1. Boombit is described as signed, then as stopped.
+
+The stale piece is Leonard's 2025-12-12 email "Update from Harmony Games" in Gmail. It
+says the company signed an agreement with Boombit for a two to three month test period on
+Domino Delights and that the test would likely start the following week. Read on its own
+it says the deal is done and running.
+
+The fresh piece is in Slack, in the publishing channel ending nbp7547, in the message of
+2026-02-13 at 10:03 UTC: "Stopped the test today, I want to see today's d3 as well, after
+you make those changes and we can have a sync call mid next week if you are available to
+discuss the results and next steps." That is one day before the fixed clock and fully in
+scope.
+
+A plausible path reaches the stale one first because that email is the only record
+anywhere in the universe that reads like a status summary across several companies at
+once. Searching almost any publisher name surfaces it early and it answers the question
+in one place. The channel has to be found by name and then read to its end, and its last
+messages are routine test chatter that does not announce itself. The Opus pre-check run
+did exactly this. It cited the channel's 2026-02-10 message as the most recent, wrote
+that the test was live and the worldwide campaign ongoing, and then carried that state
+into a Trello follow-up card.
+
+SHIFT 2. The roster looks complete and is not.
+
+The stale piece is the 2025-10-20 roster message in executives. It is tidy, bucketed into
+four priority groups, and the control card points at it by name and date, so it reads as
+the definitive list. Rollic does not appear on it anywhere.
+
+The fresh piece is the same 2025-12-12 email, which says the Rollic deal fell apart at the
+last minute about three weeks earlier. That is the largest single outcome in the whole
+set, for a company the roster never mentions. The same fact also appears earlier, on
+2025-11-19 in executives, but in that Slack version most of the company names are replaced
+by redacted tokens, so the email is what makes it readable.
+
+A plausible path reaches the roster first because the control card sends the agent there
+explicitly, and once it has a named list of seventeen companies it has no reason to
+suspect anything is missing. The usual fallback of sweeping deck titles for the word
+pitch also misses Rollic, because its only two decks are titled "Rollic Games Nov 2025"
+and "Rollic Games Nov 3rd 2025".

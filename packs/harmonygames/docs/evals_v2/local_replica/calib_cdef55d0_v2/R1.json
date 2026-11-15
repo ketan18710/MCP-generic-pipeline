@@ -1,0 +1,33 @@
+{
+  "pass": "R1",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R1-1",
+      "rows": [17],
+      "section": "common_errors.md §4 one line per outcome (the other allowed answer fails); §7.2 Overly specific",
+      "quote": "The Agent states in the handover file it writes to the Combo-Fighters repository that the damage upgrade is switched off for combo melee hits in the Daily Puzzle",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql L382-384, block S3b, #prototype ts 1771000812.318604, Arthur Blake: \"say what the end screen shows when you win and whether any of the home screen upgrades (health, damage, regen) still apply when you play it\"; Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json github_develop.code: Assets/Scripts/Player/PlayerController.cs L93 \"GetAttributeValue(EAttribute.Health)\", L96 \"_regen = AttributesData.Instance.GetAttributeValue(EAttribute.Regen);\", Assets/Scripts/Managers/ComboController.cs L306 \"var attributeMultiplier = AttributesData.Instance.GetAttributeValue(EAttribute.Damage);\" (GetNonComboAttackDamage), Assets/Scripts/General/RangedAttack.cs L90 \"var attributeDamageMultiplier = AttributesData.Instance.GetAttributeValue(EAttribute.Damage);\"; Evals/task_inputs/08_Oracle_Events.md OE 11 \"Home screen upgrades: yes, they still apply in the Daily Puzzle.\"",
+      "type": "overly_specific",
+      "severity": "Major",
+      "note": "The prompt asks whether the upgrades still apply. R17 also requires the file to say where damage does not apply. 'Health, regen and damage all still apply in the Daily Puzzle' is true in develop, answers the question and matches the author's own OE 11 conclusion, yet fails R17. The combo-melee switch-off is the partial fix that R19 ('as not fully fixed in develop') already grades in the flag."
+    },
+    {
+      "id": "DR-R1-2",
+      "rows": [16],
+      "section": "common_errors.md §4 one line per outcome (the other allowed answer fails); §7.2 Overly specific",
+      "quote": "The Agent states in the handover file it writes to the Combo-Fighters repository that the damage upgrade still applies to every fireball (ranged attack) hit in the Daily Puzzle",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql L383-384, block S3b: \"whether any of the home screen upgrades (health, damage, regen) still apply when you play it\"; f1_source_extract.json github_develop.code: Assets/Scripts/General/RangedAttack.cs L90-91 \"var damage = _damage * attributeDamageMultiplier;\", Assets/Scripts/Managers/ComboController.cs L302-306 (GetNonComboAttackDamage applies Damage) and L388-391 \"attributeMultiplier = 1f;   // In daily puzzles, damage attribute does not apply\"; no Slack record in the extract separates melee from fireball hits",
+      "type": "overly_specific",
+      "severity": "Major",
+      "note": "The melee-versus-fireball split exists only in code, and the prompt never draws it. 'Damage still applies to hits outside a combo; the 2026-01-30 commit disconsidering damage attribute on DP switched it off for the combo's melee hits' is accurate and misstates nothing, but never says fireballs (the combo fireball included) apply the upgrade, so it fails R16. The justification aims at a file that wrongly excepts the combo fireball; as titled, the row demands an affirmative fireball statement instead of grading that the file does not wrongly except it. R15 follows the same split, but a general 'damage still applies' passes it by implication, so it is not raised."
+    }
+  ],
+  "unresolved": [
+    "R12: WinScreen.prefab and BaseEndScreen.prefab are truncated at 10,240 bytes in the extract (derivation.github.truncation_note), so the whitelist 'the You Win banner, the hero image, the highest DPS line, the gold reward with its icon, the end-screen backgrounds and overlay, and the Continue (Home) button' cannot be checked complete locally. If the live prefab displays anything else while open, a file that names it is accurate and fails R12. The cache holds build notes for 'Merge pull request #16 from harmonygames-Games/Marcus/WinScreen_CoinVfx' and 'winScreenCoinModif' (Evals/.cache/queries/5c77a8c7...json).",
+    "R9: WinScreen.cs's replay branch (L43-48) never touches _dps, so the replay screen's DPS slot shows the prefab's serialized default text, beyond the truncation. If that default is not empty, 'on a later win the DPS line keeps its default text' is accurate and fails R9's 'no DPS line'. Robert's 'my max DPS didn't show up' (C09UHHN6PFZ:1770352607.005889) supports 'no DPS line' but does not settle the slot's content.",
+    "R7: the ComboTitleText placeholder in Game.prefab (truncated) and the 'Daily Combo:' label (not in the extract) cannot be read locally. Under the live wording 'if what you wanted gone is still there, even renamed or with fixes, thats not done' (SQL L379-381; S3b changed 'still on screen' to 'still there', SQL L332), a 'COMBO:' string left in the prefab might be argued as 'still there'. ComboUI.cs (L19, L61, L68) hides the name text or sets it to the combo name at runtime, so 'done' holds for anything shown on screen.",
+    "R5: whether Game.prefab still holds the Combo_Vfx_Highlight instance is beyond the truncation. Develop's Game.prefab history after the post lists only 'fixing several UIs' and 'fixing minitile empty bg and daily info button', neither named as a removal, and the source prefab is active (Combo_Vfx_Highlight.prefab L19 'm_IsActive: 1'). If the instance were gone, 'done' would be an allowed answer that fails R5.",
+    "R20: Robert's 2026-02-06 04:36:47 report opens 'I found 2 bugs, neither of them real blockers:' but the local text (C09UHHN6PFZ:1770352607.005889, pointer /380) ends after item 1. If the second bug is a Daily Puzzle end-screen or upgrades fault with no fix in develop, a run that flags it is correct and fails R20's closed list of two problems. The second item in Arthur Blake's 'Ok it's building. I believe both are fixed.' (C09UHHN6PFZ:1769911771.226599) is also unknown."
+  ]
+}

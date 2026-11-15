@@ -1,0 +1,407 @@
+[
+    {
+     "k": "zart_msgs_since_0601",
+     "sec": "a_control",
+     "v": "2250"
+    },
+    {
+     "k": "0002",
+     "sec": "g_link",
+     "v": "104"
+    },
+    {
+     "k": "0003",
+     "sec": "g_link",
+     "v": "37"
+    },
+    {
+     "k": "0004",
+     "sec": "g_link",
+     "v": "34"
+    },
+    {
+     "k": "0005",
+     "sec": "g_link",
+     "v": "65"
+    },
+    {
+     "k": "0006",
+     "sec": "g_link",
+     "v": "62"
+    },
+    {
+     "k": "0008",
+     "sec": "g_link",
+     "v": "9"
+    },
+    {
+     "k": "0009",
+     "sec": "g_link",
+     "v": "1"
+    },
+    {
+     "k": "0012",
+     "sec": "g_link",
+     "v": "330"
+    },
+    {
+     "k": "0016",
+     "sec": "g_link",
+     "v": "304"
+    },
+    {
+     "k": "0021",
+     "sec": "g_link",
+     "v": "60"
+    },
+    {
+     "k": "0025",
+     "sec": "g_link",
+     "v": "70"
+    },
+    {
+     "k": "0026",
+     "sec": "g_link",
+     "v": "80"
+    },
+    {
+     "k": "0028",
+     "sec": "g_link",
+     "v": "3"
+    },
+    {
+     "k": "0029",
+     "sec": "g_link",
+     "v": "1"
+    },
+    {
+     "k": "0030",
+     "sec": "g_link",
+     "v": "11"
+    },
+    {
+     "k": "0031",
+     "sec": "g_link",
+     "v": "23"
+    },
+    {
+     "k": "0032",
+     "sec": "g_link",
+     "v": "19"
+    },
+    {
+     "k": "0033",
+     "sec": "g_link",
+     "v": "7"
+    },
+    {
+     "k": "0038",
+     "sec": "g_link",
+     "v": "255"
+    },
+    {
+     "k": "0039",
+     "sec": "g_link",
+     "v": "1"
+    },
+    {
+     "k": "33_S",
+     "sec": "g_link",
+     "v": "1"
+    },
+    {
+     "k": "59_S",
+     "sec": "g_link",
+     "v": "1"
+    },
+    {
+     "k": "65_S",
+     "sec": "g_link",
+     "v": "25"
+    },
+    {
+     "k": "75_S",
+     "sec": "g_link",
+     "v": "5"
+    },
+    {
+     "k": "_000",
+     "sec": "g_link",
+     "v": "5"
+    },
+    {
+     "k": "0002 1758807988.993329",
+     "sec": "g_lsamp",
+     "v": "hey i made a ticket for you! \u003chttps://linear.app/harmonygames-games/issue/ZOM-565/endless-horde-start-screen-vfx\u003e"
+    },
+    {
+     "k": "0002 1759156465.719769",
+     "sec": "g_lsamp",
+     "v": "\u003chttps://linear.app/harmonygames-games/issue/ZOM-565/endless-horde-start-screen-vfx\u003e \u003c---- i wrote a comment on the linear task"
+    },
+    {
+     "k": "0012 1759250283.689209",
+     "sec": "g_lsamp",
+     "v": "can you have a look at the issue? \u003chttps://linear.app/harmonygames-games/issue/ZOM-563/teams-lives-golden-frames-and-names-not-working-on-prod-env\u003e"
+    },
+    {
+     "k": "0026 1758732011.029089",
+     "sec": "g_lsamp",
+     "v": "Hey! Here's the ticket. I’m thinking of not doing the pre-game booster tutorials as one-offs. It looks like There will be too much extra work because of the edg"
+    },
+    {
+     "k": "0026 1758808711.449829",
+     "sec": "g_lsamp",
+     "v": "\u003chttps://linear.app/[SOURCE_ORG_0001]-games/issue/ENG-2133/first-try-vfx-implementation\u003e"
+    },
+    {
+     "k": "0026 1759249591.803019",
+     "sec": "g_lsamp",
+     "v": "Hey [PERSON_NAME_0067]! I prepare the collect\u0026amp;Win logs \u003chttps://linear.app/harmonygames-games/issue/ZOM-566/collectandwin-analytics\u003e"
+    },
+    {
+     "k": "1752156727.739019 0033",
+     "sec": "i_bri",
+     "v": "rc=7 lr=1752157458.339279 n=1 last=07-10 14:19 jul=0 | In this case the button itself and the currencies need to go smaller"
+    },
+    {
+     "k": "1752615745.230509 0003",
+     "sec": "i_bri",
+     "v": "rc=25 lr=1752672870.904219 n=3 last=07-16 12:18 jul=1 | \u003c@EMPLOYEE_0033_SLACK_ID\u003e \u003c@EMPLOYEE_0026_SLACK_ID\u003e I need the visuals"
+    },
+    {
+     "k": "1753289372.811069 0033",
+     "sec": "i_bri",
+     "v": "rc=5 lr=1753352109.400629 n=2 last=07-23 16:58 jul=0 | *Locked icons on home screen* \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_003"
+    },
+    {
+     "k": "1755178879.792799 0002",
+     "sec": "i_bri",
+     "v": "rc=1 lr=1755181581.982089 n=1 last=08-14 14:26 jul=0 | Hey so check this out when u get back in the main menu scene you get r"
+    },
+    {
+     "k": "1751614369.319969",
+     "sec": "i_jul",
+     "v": "rc=11 lr=1751622588.303269 rob=7 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e This my final version. What do you think? It's the concept, I di"
+    },
+    {
+     "k": "1751618879.062629",
+     "sec": "i_jul",
+     "v": "rc=1 lr=1751621969.882949 rob=0 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e The trike kid, we're thinking the face from 2nd or the 3rd one a"
+    },
+    {
+     "k": "1751991907.811389",
+     "sec": "i_jul",
+     "v": "rc=6 lr=1751994808.858689 rob=0 | Hey, \u003c@EMPLOYEE_0002_SLACK_ID\u003e \u003c@EMPLOYEE_0009_SLACK_ID\u003e \u003c@EMPLOYEE_0033_SLACK_ID\u003e. Are yo"
+    },
+    {
+     "k": "1752048220.716159",
+     "sec": "i_jul",
+     "v": "rc=3 lr=1752055272.024549 rob=3 | \u003c@EMPLOYEE_0026_SLACK_ID\u003e \u003c@EMPLOYEE_0033_SLACK_ID\u003e The theme I made for the social, guys."
+    },
+    {
+     "k": "1752482626.089329",
+     "sec": "i_jul",
+     "v": "rc=10 lr=1752484698.239159 rob=6 | \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0033_SLACK_ID\u003e For the Rate us screen. I quite like t"
+    },
+    {
+     "k": "1752501590.870089",
+     "sec": "i_jul",
+     "v": "rc=3 lr=1752505023.839629 rob=0 | \u003c@EMPLOYEE_0033_SLACK_ID\u003e"
+    },
+    {
+     "k": "1752588954.723639",
+     "sec": "i_jul",
+     "v": "rc=4 lr=1752589809.513239 rob=2 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0008_SLACK_ID\u003e"
+    },
+    {
+     "k": "1752594692.925379",
+     "sec": "i_jul",
+     "v": "rc=10 lr=1752597009.376649 rob=1 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0008_SLACK_ID\u003e Cat lady concept from GPT. If the conc"
+    },
+    {
+     "k": "1752601573.551459",
+     "sec": "i_jul",
+     "v": "rc=4 lr=1752602811.714819 rob=0 | \u003c@EMPLOYEE_0002_SLACK_ID\u003e Can you make this video with the lighter background as well, ple"
+    },
+    {
+     "k": "1752606104.668829",
+     "sec": "i_jul",
+     "v": "rc=8 lr=1752607733.398879 rob=0 | The progress is, I was working on this first concept but the artists collectively vetoed i"
+    },
+    {
+     "k": "1752663451.482149",
+     "sec": "i_jul",
+     "v": "rc=3 lr=1752676471.071919 rob=1 | 9th zombie concepts, you guys wanted \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c"
+    },
+    {
+     "k": "1752768859.842859",
+     "sec": "i_jul",
+     "v": "rc=2 lr=1752770125.018479 rob=0 | Maybe I should just start illustrating these things lmao"
+    },
+    {
+     "k": "1752507382.426799 0033",
+     "sec": "i_leo",
+     "v": "rc=3 lr=1752508543.461009 n=1 last=07-14 15:55 jul=1 | *Splash \u0026amp; Home screen*, What do you guys think? \u003c@EMPLOYEE_0038_SL"
+    },
+    {
+     "k": "1752606104.668829 0005",
+     "sec": "i_leo",
+     "v": "rc=8 lr=1752607733.398879 n=6 last=07-15 19:27 jul=3 | The progress is, I was working on this first concept but the artists c"
+    },
+    {
+     "k": "1752663451.482149 0005",
+     "sec": "i_leo",
+     "v": "rc=3 lr=1752676471.071919 n=1 last=07-16 14:34 jul=2 | 9th zombie concepts, you guys wanted \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLO"
+    },
+    {
+     "k": "1752867099.168329 0002",
+     "sec": "i_leo",
+     "v": "rc=20 lr=1752871904.802969 n=1 last=07-18 20:46 jul=7 | \u003c@EMPLOYEE_0005_SLACK_ID\u003e hey here it's a level i made with all the ne"
+    },
+    {
+     "k": "1752915017.653329 0016",
+     "sec": "i_leo",
+     "v": "rc=15 lr=1752943760.110779 n=2 last=07-19 15:12 jul=0 | \u003c@EMPLOYEE_0009_SLACK_ID\u003e hate to bother you on the weekend but if you"
+    },
+    {
+     "k": "1753720293.871429 0006",
+     "sec": "i_leo",
+     "v": "rc=15 lr=1753730789.935159 n=6 last=07-28 18:49 jul=4 | So you need me to update Main navigation Page as well? or will be some"
+    },
+    {
+     "k": "1753801046.425799 0033",
+     "sec": "i_leo",
+     "v": "rc=3 lr=1753808060.573779 n=1 last=07-29 16:54 jul=1 | *Season Pass* - Artwork + related screens \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@"
+    },
+    {
+     "k": "1753801546.962259 0016",
+     "sec": "i_leo",
+     "v": "rc=14 lr=1753813594.181309 n=1 last=07-29 16:56 jul=0 | \u003c@EMPLOYEE_0033_SLACK_ID\u003e we need new icons for the mini map, based on"
+    },
+    {
+     "k": "1753980994.609239 0033",
+     "sec": "i_leo",
+     "v": "rc=5 lr=1754039229.472379 n=1 last=07-31 18:07 jul=0 | Home screen top part variants. What do you think \u003c@EMPLOYEE_0012_SLACK"
+    },
+    {
+     "k": "1754041571.702789 0033",
+     "sec": "i_leo",
+     "v": "rc=1 lr=1754060549.921349 n=1 last=08-01 15:02 jul=0 | After the *Collect \u0026amp; Win* conversation with \u003c@EMPLOYEE_0026_SLACK_"
+    },
+    {
+     "k": "1754077274.101399 0002",
+     "sec": "i_leo",
+     "v": "rc=14 lr=1754313930.347939 n=1 last=08-01 20:05 jul=4 | I feel that the best candidate for this is like the plumber guy. Cuz l"
+    },
+    {
+     "k": "1754325276.832559 0033",
+     "sec": "i_leo",
+     "v": "rc=26 lr=1754326413.507649 n=17 last=08-04 16:53 jul=0 | *Endless Horde* other icon \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_S"
+    },
+    {
+     "k": "1754667641.256019 0002",
+     "sec": "i_leo",
+     "v": "rc=4 lr=1754674639.847239 n=2 last=08-08 17:04 jul=0 | \u003c@EMPLOYEE_0026_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SL"
+    },
+    {
+     "k": "1752706946.217859 0016",
+     "sec": "i_vin",
+     "v": "rc=21 lr=1752708389.026309 n=2 last=07-16 23:18 jul=0 | \u003c@EMPLOYEE_0033_SLACK_ID\u003e hey what happens if we want something more i"
+    },
+    {
+     "k": "1752748474.088489 0033",
+     "sec": "i_vin",
+     "v": "rc=3 lr=1752748809.242319 n=1 last=07-17 10:36 jul=0 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e New Top UI"
+    },
+    {
+     "k": "1752854057.037389 0016",
+     "sec": "i_vin",
+     "v": "rc=33 lr=1752875191.886829 n=2 last=07-18 16:20 jul=0 | \u003c@EMPLOYEE_0009_SLACK_ID\u003e \u003c@EMPLOYEE_0002_SLACK_ID\u003e Did something chan"
+    },
+    {
+     "k": "1753290127.793149 0038",
+     "sec": "i_vin",
+     "v": "rc=17 lr=1753369448.585849 n=2 last=07-24 15:02 jul=0 | Souls reference. The take home lesson is they have a dedicated invento"
+    },
+    {
+     "k": "1753356961.937389 0033",
+     "sec": "i_vin",
+     "v": "rc=16 lr=1753362985.774859 n=6 last=07-24 13:04 jul=0 | *Items to Bones* first iteration: \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE"
+    },
+    {
+     "k": "1753980994.609239 0033",
+     "sec": "i_vin",
+     "v": "rc=5 lr=1754039229.472379 n=1 last=07-31 17:04 jul=0 | Home screen top part variants. What do you think \u003c@EMPLOYEE_0012_SLACK"
+    },
+    {
+     "k": "1754579213.783579 0033",
+     "sec": "i_vin",
+     "v": "rc=8 lr=1754579648.756479 n=3 last=08-07 15:12 jul=2 | *[USERNAME_35860]* \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SLACK_ID\u003e"
+    },
+    {
+     "k": "1756813716.024339 0012",
+     "sec": "i_vin",
+     "v": "rc=8 lr=1756823611.346249 n=2 last=09-02 11:50 jul=0 | There aren't much options other than spiky items. round pans ladle, sp"
+    },
+    {
+     "k": "1756826172.817549 0033",
+     "sec": "i_vin",
+     "v": "rc=32 lr=1757452490.926789 n=4 last=09-09 20:17 jul=0 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0012_SL"
+    },
+    {
+     "k": "1758016368.817159 0033",
+     "sec": "i_vin",
+     "v": "rc=5 lr=1758017476.762639 n=3 last=09-16 10:11 jul=0 | Settings menu *+ Sign In* \u003c@EMPLOYEE_0012_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SL"
+    },
+    {
+     "k": "1758209219.112109 0033",
+     "sec": "i_vin",
+     "v": "rc=75 lr=1758223955.729409 n=8 last=09-18 16:54 jul=0 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0012_SL"
+    },
+    {
+     "k": "0002 after 2025-07-30",
+     "sec": "j_vol",
+     "v": "zart=97 member_all=311"
+    },
+    {
+     "k": "0009 after 2025-07-23",
+     "sec": "j_vol",
+     "v": "zart=86 member_all=312"
+    },
+    {
+     "k": "0012 after 2025-08-26",
+     "sec": "j_vol",
+     "v": "zart=23 member_all=166"
+    },
+    {
+     "k": "0016 after 2025-07-17",
+     "sec": "j_vol",
+     "v": "zart=496 member_all=2122"
+    },
+    {
+     "k": "0016 after 2025-07-21",
+     "sec": "j_vol",
+     "v": "zart=396 member_all=1944"
+    },
+    {
+     "k": "0016 after 2025-08-08",
+     "sec": "j_vol",
+     "v": "zart=163 member_all=1137"
+    },
+    {
+     "k": "0026 after 2025-09-04",
+     "sec": "j_vol",
+     "v": "zart=0 member_all=68"
+    },
+    {
+     "k": "0033 after 2025-07-29",
+     "sec": "j_vol",
+     "v": "zart=108 member_all=170"
+    },
+    {
+     "k": "0038 after 2025-07-24",
+     "sec": "j_vol",
+     "v": "zart=51 member_all=808"
+    }
+   ]

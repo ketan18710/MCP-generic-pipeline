@@ -1,0 +1,197 @@
+{
+ "labels": [
+  "request_nouns_first",
+  "sender_sweep",
+  "action_word_search",
+  "whole_dm_read",
+  "language_switch",
+  "persisted_page_grep",
+  "counter_following"
+ ],
+ "tasks": {
+  "review_L1_002": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 0,
+    "language_switch": 0,
+    "persisted_page_grep": 7,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 5
+   },
+   "runs": 7,
+   "tags": []
+  },
+  "review_L1_003": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 0,
+    "language_switch": 0,
+    "persisted_page_grep": 2,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 0
+   },
+   "runs": 16,
+   "tags": []
+  },
+  "review_L1_004": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 0,
+    "language_switch": 0,
+    "persisted_page_grep": 12,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 2
+   },
+   "runs": 14,
+   "tags": []
+  },
+  "review_L1_005": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 0,
+    "language_switch": 0,
+    "persisted_page_grep": 14,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 5
+   },
+   "runs": 14,
+   "tags": []
+  },
+  "review_L1_900": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 1,
+    "language_switch": 0,
+    "persisted_page_grep": 7,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 4
+   },
+   "runs": 7,
+   "tags": []
+  },
+  "task005": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 1,
+    "language_switch": 0,
+    "persisted_page_grep": 1,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 1
+   },
+   "runs": 1,
+   "tags": []
+  },
+  "task006": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 3,
+    "language_switch": 0,
+    "persisted_page_grep": 8,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 0
+   },
+   "runs": 8,
+   "tags": []
+  },
+  "task007": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 11,
+    "language_switch": 0,
+    "persisted_page_grep": 15,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 10
+   },
+   "runs": 21,
+   "tags": []
+  },
+  "task008": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 0,
+    "language_switch": 0,
+    "persisted_page_grep": 13,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 6
+   },
+   "runs": 13,
+   "tags": []
+  },
+  "task009": {
+   "hits": {
+    "action_word_search": 0,
+    "counter_following": 1,
+    "language_switch": 0,
+    "persisted_page_grep": 12,
+    "request_nouns_first": 0,
+    "sender_sweep": 0,
+    "whole_dm_read": 9
+   },
+   "runs": 14,
+   "tags": [
+    "container-pointed",
+    "ticket-title"
+   ]
+  },
+  "task011": {
+   "hits": {
+    "action_word_search": 5,
+    "counter_following": 6,
+    "language_switch": 5,
+    "persisted_page_grep": 19,
+    "request_nouns_first": 21,
+    "sender_sweep": 12,
+    "whole_dm_read": 21
+   },
+   "runs": 21,
+   "tags": [
+    "closed-list",
+    "container-pointed",
+    "person-grouped"
+   ]
+  },
+  "task012": {
+   "hits": {
+    "action_word_search": 11,
+    "counter_following": 0,
+    "language_switch": 2,
+    "persisted_page_grep": 13,
+    "request_nouns_first": 13,
+    "sender_sweep": 7,
+    "whole_dm_read": 13
+   },
+   "runs": 13,
+   "tags": [
+    "closed-list",
+    "container-pointed",
+    "person-grouped"
+   ]
+  },
+  "task013": {
+   "hits": {
+    "action_word_search": 5,
+    "counter_following": 0,
+    "language_switch": 5,
+    "persisted_page_grep": 8,
+    "request_nouns_first": 7,
+    "sender_sweep": 1,
+    "whole_dm_read": 7
+   },
+   "runs": 8,
+   "tags": [
+    "closed-list",
+    "container-pointed",
+    "person-grouped"
+   ]
+  }
+ }
+}

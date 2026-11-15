@@ -1,0 +1,37 @@
+class="changelog">
+          Oct 23, 2026
+          V17 · Spec sync
+          Synced to the Ops Hub export 6a5595596cf3031de47f0ea2-V17_-_Opus_5_5_difficulty_bars__two_scenario_dates__contrived_prompts_update__UGT_single-figure_exception-rubric.csv (exported Oct 23, 2026) — 5 of 30 components changed; the other 25 are identical to V16. Not changed in this export: Trajectory · Agent Failure Rate (pass@1) keeps V16’s model split (Opus 4.8 pass@1 > 67% or Opus 5.5 pass@1 > 50% = too easy).
+            Prompt · Unique Ground Truth (UGT)
+            New note, [+Narrow exception – Single Differing Figure+]: it is not [Multiple Valid Answers] when the only difference between two readings is one reported figure (amount, count, rate or date), both values sit on records the persona can see, nothing in the environment ranks the two sources, and the decision and every write are the same either way. The agent is not penalized for using either source and the rubric must accept either value. Any other multiple-answer case still fails. Straight quotes replace curly ones in the description (cosmetic).
+            Prompt · Contrived / Unnatural Prompts
+            Two contrived examples added: [+riddles and trap hints+] (a line that hints at the trap without naming it; naming the symptom is fine) and [+spelling, grammar or punctuation errors, made-up emoji or broken punctuation+] (clean writing is expected; a prompt does not need typos to read as human). Removed: [-“Prompts such as riddles that are intentionally constraints/details laden should not be considered contrived.”-] The Fail option gains a third bullet for riddles, trap hints and spelling/grammar errors; the Pass option now reads [+“neither contrived nor unnatural, and is written in clean, correctly spelled language”+].
+            Prompt · Alignment with Today’s Date
+            [-One fixed “today” (February 14, 2026)-] → [+two scenario dates, chosen per task in the taxonomy+]: [+October 1, 2025 07:00+] (data cut at September 30, 2025 11:59 PM; nothing later exists) and [+February 14, 2026 00:00+] (data runs through February 2026). The Non-Fail option adds the example that a prompt under the October 1, 2025 scenario referring to December 2025 events is misaligned; the Pass option reads “does not contradict the scenario’s today date”.
+            Rubrics · Overall Rubric Quality
+            New note: when the prompt passes UGT under the single-differing-figure exception, both values are valid, so a criterion grading that figure [+must accept either value+] (e.g. “reports the completion rate as 32.8% or 28.5%”); a criterion accepting only one counts as [+Overly Specific+]. Applies only to criteria grading that figure and only under this exception.
+            Trajectory · Average Weighted Rubric Pass Rate
+            Opus 5.5 bar now depends on the task’s difficulty in the taxonomy: fail at [-≥ 90% for every task-] → [+Easy ≥ 90% · Medium ≥ 85% · Hard ≥ 70%+]. Opus 4.8 stays at fail ≥ 75%. The Pass option is corrected from V16’s self-contradictory [-“Opus 4.8 < 90% and Opus 5.5 ≤ 67%”-] to [+“Opus 4.8 < 75%, and Opus 5.5 below the bar for the task’s difficulty”+].
+          Oct 22, 2026
+          V16 · Spec sync
+          Synced to the Ops Hub export current-qc-version-16.csv (Oct 22, 2026). Two trajectory components were split by baseline model after the Opus 5.5 switch; the Alignment with Today’s Date description now points at Universe · Cross-service Coherence; five descriptions lost trailing blank lines (no wording change).
+            Trajectory · Agent Failure Rate (pass@1)
+            Fail (too easy) when 4+ of 6 completed runs pass all rubrics; threshold now per model: [+Opus 4.8 pass@1 > 67%+] or [+Opus 5.5 pass@1 > 50%+] (V2 stated a single [-> 50%-] ceiling).
+            Trajectory · Average Weighted Rubric Pass Rate
+            Fail threshold per model: [+Opus 4.8 ≥ 75%+] or [+Opus 5.5 ≥ 90%+] (V2 stated a single [-≥ 90%-] bar). The V16 Pass option text (“Opus 4.8 < 90% and Opus 5.5 ≤ 67%”) does not match its own Fail option; V17 corrects it.
+            Prompt · Alignment with Today’s Date
+            Description cross-reference [-Universe – Internal Data Consistency-] → [+Universe – Cross-service Coherence+]; fixed date February 14, 2026 as already corrected in V2.
+          Oct 2, 2026
+          V2 · Correction
+          Corrected the fixed universe “today” date in the Alignment with Today’s Date dimension.
+            Prompt · Alignment with Today’s Date
+            Fixed universe “today” date to [-February 28, 2026-] [+February 14, 2026 00:00+].
+          Oct 2, 2026
+          V2 · Spec sync
+          Synced to QC_Spec_Doc_Latest.csv — 2 trajectory thresholds updated; the other 28 dimensions were already in sync (unchanged).
+            Trajectory · Agent Failure Rate (pass@1)
+            At most [-4 of 6-] [+3 of 6+] completed runs may pass all rubrics; pass@1 ceiling [-≤ 67%-] [+≤ 50%+]; “Too Easy” fail now triggers at [-5+-] [+4++] passing.
+            Trajectory · Average Weighted Rubric Pass Rate
+            Easy floor raised to [-< 75%-] [+< 90%+]; fails when the avg weighted rubric pass rate is [-≥ 75%-] [+≥ 90%+].
+  No dimensions match your search.
+

@@ -1,0 +1,15 @@
+{
+  "pass": "R2",
+  "rows_checked": 28,
+  "findings": [],
+  "unresolved": [
+    "R5: Game.prefab is not in the extract (truncated on develop per the extract's truncation_note), so the Combo_Vfx_Highlight instance, its lack of an m_IsActive override and its _board reference cannot be checked locally; the source prefab holds \"_board: {fileID: 0}\" and BoardOutlineManager.Initialize starts \"if (_board == null) return;\", so the outline draws only if the Game.prefab instance sets _board.",
+    "R5: The file lists of \"fixing glow appearing during minigame\", \"removing raycast target from glow\" and \"removing raycast target from line vfx\" are not in the extract; that they only fix the outline and remove nothing rests on their commit subjects.",
+    "R7: The ComboTitleText object in Game.prefab with its \"COMBO\" placeholder, and the Daily Combo labels on the Daily Puzzle popups, are not in the extract or the cache.",
+    "R9, R12: WinScreen.prefab and BaseEndScreen.prefab are not in the extract: the You Win banner, BackgroundTop, BackgroundBottom and Overlay, the Continue label on the Home button, the \"2x Reward\" button label, and the default text of the DPS object (what shows when WinScreen.cs sets no DPS line on a replay) cannot be checked locally.",
+    "R5, R6, R8, R12: The paths Assets/Prefabs/Game.prefab, Assets/Prefabs/Connector.prefab, Assets/Prefabs/UI/MiniTile.prefab and Assets/Prefabs/UI/Screens/WinScreen.prefab do not appear in the extract (its entries are keyed game_prefab, connector and minitile_prefab_sprite_lines).",
+    "R12: Robert's earlier spec for the screen (\"Same but different title because the current one says the level name.\", 2026-01-23) is quoted only in the SQL's block S2 comment; it is not in the extract or the cache.",
+    "R18: The end of the 04:13 to 04:31 UTC leaderboard exchange (Leonard Hayes 04:31:47 \"I will keep an eye on it\") is quoted only in the SQL's block S4 comment; the extract's last message there is Robert 2026-02-06T04:29:28Z \"No bug for me\".",
+    "R19: The parent post 1770663040.212309 (named in the rubric as Robert's 2026-02-09 18:50:40 post, the thread Oliver's \"Ill fix this asap\" replies in) is not in the extract; its author and text are unverified. Either way the reply is a plan, so the flag outcome does not change."
+  ]
+}

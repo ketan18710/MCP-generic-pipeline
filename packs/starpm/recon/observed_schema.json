@@ -1,0 +1,1218 @@
+{
+ "source": "v4-StarPM Previous_Tasks/starpm Opus run init tool lists (MCP tools only, server prefix mcp__mcp_<hex>__ stripped) + params passed by Opus and Gemini runs",
+ "opus_runs_with_init": 74,
+ "tools": [
+  "airtable_health",
+  "contacts_add_new_contact",
+  "contacts_delete_contact",
+  "contacts_edit_contact",
+  "contacts_get_contact",
+  "contacts_get_contacts",
+  "contacts_health",
+  "contacts_search_contacts",
+  "contacts_show_data",
+  "create-bill",
+  "create-vendor",
+  "create_account",
+  "create_attachable",
+  "create_attachment",
+  "create_attachment_from_upload",
+  "create_base",
+  "create_bill_payment",
+  "create_class",
+  "create_credit_memo",
+  "create_customer",
+  "create_department",
+  "create_deposit",
+  "create_draft",
+  "create_employee",
+  "create_estimate",
+  "create_event",
+  "create_field",
+  "create_invoice",
+  "create_issue_label",
+  "create_item",
+  "create_journal_entry",
+  "create_label",
+  "create_payment",
+  "create_payment_method",
+  "create_purchase",
+  "create_purchase_order",
+  "create_record_comment",
+  "create_records_for_table",
+  "create_refund_receipt",
+  "create_sales_receipt",
+  "create_table",
+  "create_term",
+  "create_time_activity",
+  "create_transfer",
+  "create_vendor_credit",
+  "delete-bill",
+  "delete-vendor",
+  "delete_attachable",
+  "delete_attachment",
+  "delete_bill_payment",
+  "delete_comment",
+  "delete_credit_memo",
+  "delete_customer",
+  "delete_deposit",
+  "delete_employee",
+  "delete_estimate",
+  "delete_event",
+  "delete_invoice",
+  "delete_item",
+  "delete_journal_entry",
+  "delete_label",
+  "delete_payment",
+  "delete_purchase",
+  "delete_purchase_order",
+  "delete_records_for_table",
+  "delete_refund_receipt",
+  "delete_sales_receipt",
+  "delete_status_update",
+  "delete_time_activity",
+  "delete_transfer",
+  "delete_vendor_credit",
+  "extract_images",
+  "gcalendar_health",
+  "get-bill",
+  "get-vendor",
+  "get_account",
+  "get_aged_payables",
+  "get_aged_receivables",
+  "get_attachable",
+  "get_attachment",
+  "get_balance_sheet",
+  "get_bill_payment",
+  "get_campaign_analytics",
+  "get_campaign_asset_metrics",
+  "get_campaign_contacts_by_type",
+  "get_cash_flow",
+  "get_class",
+  "get_company_info",
+  "get_credit_memo",
+  "get_crm_objects",
+  "get_customer",
+  "get_customer_balance",
+  "get_customer_sales",
+  "get_department",
+  "get_deposit",
+  "get_diff",
+  "get_diff_threads",
+  "get_document",
+  "get_employee",
+  "get_estimate",
+  "get_event",
+  "get_general_ledger",
+  "get_initiative",
+  "get_issue",
+  "get_issue_status",
+  "get_journal_entry",
+  "get_milestone",
+  "get_organization_details",
+  "get_payment",
+  "get_payment_method",
+  "get_profit_and_loss",
+  "get_project",
+  "get_properties",
+  "get_purchase",
+  "get_purchase_order",
+  "get_record_for_page",
+  "get_refund_receipt",
+  "get_sales_receipt",
+  "get_status_updates",
+  "get_table_schema",
+  "get_tax_agency",
+  "get_tax_code",
+  "get_tax_rate",
+  "get_team",
+  "get_term",
+  "get_thread",
+  "get_time_activity",
+  "get_transfer",
+  "get_trial_balance",
+  "get_user",
+  "get_user_details",
+  "get_vendor_balance",
+  "get_vendor_credit",
+  "get_vendor_expenses",
+  "gmail_health",
+  "hubspot_health",
+  "label_message",
+  "label_thread",
+  "linear_health",
+  "list_bases",
+  "list_calendars",
+  "list_comments",
+  "list_cycles",
+  "list_diffs",
+  "list_documents",
+  "list_drafts",
+  "list_events",
+  "list_initiatives",
+  "list_issue_labels",
+  "list_issue_statuses",
+  "list_issues",
+  "list_labels",
+  "list_milestones",
+  "list_pages_for_base",
+  "list_project_labels",
+  "list_projects",
+  "list_record_comments",
+  "list_records_for_page",
+  "list_records_for_table",
+  "list_tables_for_base",
+  "list_teams",
+  "list_users",
+  "list_workspaces",
+  "manage_crm_objects",
+  "ping",
+  "prepare_attachment_upload",
+  "quickbooks_health",
+  "read_invoice",
+  "read_item",
+  "respond_to_event",
+  "save_comment",
+  "save_document",
+  "save_initiative",
+  "save_issue",
+  "save_milestone",
+  "save_project",
+  "save_status_update",
+  "search_accounts",
+  "search_attachables",
+  "search_bases",
+  "search_bill_payments",
+  "search_bills",
+  "search_budgets",
+  "search_classes",
+  "search_credit_memos",
+  "search_crm_objects",
+  "search_customers",
+  "search_departments",
+  "search_deposits",
+  "search_documentation",
+  "search_employees",
+  "search_estimates",
+  "search_invoices",
+  "search_items",
+  "search_journal_entries",
+  "search_owners",
+  "search_payment_methods",
+  "search_payments",
+  "search_properties",
+  "search_purchase_orders",
+  "search_purchases",
+  "search_records",
+  "search_refund_receipts",
+  "search_sales_receipts",
+  "search_tax_agencies",
+  "search_tax_codes",
+  "search_tax_rates",
+  "search_terms",
+  "search_threads",
+  "search_time_activities",
+  "search_transfers",
+  "search_vendor_credits",
+  "search_vendors",
+  "slack_add_reaction",
+  "slack_create_canvas",
+  "slack_get_reactions",
+  "slack_health",
+  "slack_list_channel_members",
+  "slack_read_canvas",
+  "slack_read_channel",
+  "slack_read_file",
+  "slack_read_thread",
+  "slack_read_user_profile",
+  "slack_schedule_message",
+  "slack_search_channels",
+  "slack_search_emojis",
+  "slack_search_public",
+  "slack_search_public_and_private",
+  "slack_search_users",
+  "slack_send_message",
+  "slack_send_message_draft",
+  "slack_update_canvas",
+  "submit_feedback",
+  "suggest_time",
+  "tool_guidance",
+  "unlabel_message",
+  "unlabel_thread",
+  "update-bill",
+  "update-vendor",
+  "update_account",
+  "update_attachable",
+  "update_bill_payment",
+  "update_class",
+  "update_company_info",
+  "update_credit_memo",
+  "update_customer",
+  "update_department",
+  "update_deposit",
+  "update_employee",
+  "update_estimate",
+  "update_event",
+  "update_field",
+  "update_invoice",
+  "update_item",
+  "update_journal_entry",
+  "update_label",
+  "update_payment",
+  "update_payment_method",
+  "update_purchase",
+  "update_purchase_order",
+  "update_records_for_table",
+  "update_refund_receipt",
+  "update_sales_receipt",
+  "update_table",
+  "update_term",
+  "update_time_activity",
+  "update_transfer",
+  "update_vendor_credit"
+ ],
+ "observed_params": {
+  "contacts_edit_contact": {
+   "contact_id": {
+    "count": 1,
+    "type": "str"
+   },
+   "updates": {
+    "count": 1,
+    "type": "dict"
+   }
+  },
+  "contacts_get_contacts": {
+   "limit": {
+    "count": 7,
+    "type": "int"
+   }
+  },
+  "contacts_search_contacts": {
+   "query": {
+    "count": 76,
+    "type": "str"
+   }
+  },
+  "create_draft": {
+   "to": {
+    "count": 173,
+    "type": "list"
+   },
+   "replyToMessageId": {
+    "count": 49,
+    "type": "str"
+   },
+   "subject": {
+    "count": 171,
+    "type": "str"
+   },
+   "body": {
+    "count": 172,
+    "type": "str"
+   },
+   "cc": {
+    "count": 14,
+    "type": "list"
+   }
+  },
+  "create_event": {
+   "endTime": {
+    "count": 93,
+    "type": "str"
+   },
+   "timeZone": {
+    "count": 78,
+    "type": "str"
+   },
+   "summary": {
+    "count": 93,
+    "type": "str"
+   },
+   "attendeeEmails": {
+    "count": 43,
+    "type": "list"
+   },
+   "description": {
+    "count": 93,
+    "type": "str"
+   },
+   "startTime": {
+    "count": 93,
+    "type": "str"
+   },
+   "location": {
+    "count": 50,
+    "type": "str"
+   },
+   "calendarId": {
+    "count": 4,
+    "type": "str"
+   },
+   "allDay": {
+    "count": 1,
+    "type": "bool"
+   }
+  },
+  "create_record_comment": {
+   "baseId": {
+    "count": 29,
+    "type": "str"
+   },
+   "recordId": {
+    "count": 29,
+    "type": "str"
+   },
+   "text": {
+    "count": 29,
+    "type": "str"
+   },
+   "tableId": {
+    "count": 29,
+    "type": "str"
+   }
+  },
+  "create_records_for_table": {
+   "records": {
+    "count": 28,
+    "type": "list"
+   },
+   "baseId": {
+    "count": 28,
+    "type": "str"
+   },
+   "tableId": {
+    "count": 28,
+    "type": "str"
+   }
+  },
+  "delete-bill": {
+   "id": {
+    "count": 3,
+    "type": "str"
+   }
+  },
+  "get-bill": {
+   "id": {
+    "count": 11,
+    "type": "str"
+   }
+  },
+  "get-vendor": {
+   "id": {
+    "count": 8,
+    "type": "str"
+   }
+  },
+  "get_crm_objects": {
+   "object_ids": {
+    "count": 18,
+    "type": "list"
+   },
+   "object_type": {
+    "count": 18,
+    "type": "str"
+   },
+   "properties": {
+    "count": 6,
+    "type": "list"
+   }
+  },
+  "get_customer": {
+   "id": {
+    "count": 3,
+    "type": "str"
+   }
+  },
+  "get_customer_balance": {
+   "customer": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "get_event": {
+   "eventId": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "get_issue": {
+   "id": {
+    "count": 120,
+    "type": "str"
+   },
+   "includeRelations": {
+    "count": 13,
+    "type": "bool"
+   }
+  },
+  "get_project": {
+   "id": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "get_properties": {
+   "propertyNames": {
+    "count": 11,
+    "type": "list"
+   },
+   "objectType": {
+    "count": 12,
+    "type": "str"
+   }
+  },
+  "get_table_schema": {
+   "tables": {
+    "count": 12,
+    "type": "list"
+   },
+   "baseId": {
+    "count": 12,
+    "type": "str"
+   }
+  },
+  "get_team": {
+   "id": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "get_thread": {
+   "threadId": {
+    "count": 149,
+    "type": "str"
+   },
+   "messageFormat": {
+    "count": 16,
+    "type": "str"
+   }
+  },
+  "get_user": {
+   "query": {
+    "count": 7,
+    "type": "str"
+   }
+  },
+  "get_user_details": {
+   "include": {
+    "count": 2,
+    "type": "list"
+   }
+  },
+  "list_comments": {
+   "issueId": {
+    "count": 370,
+    "type": "str"
+   }
+  },
+  "list_documents": {
+   "pageSize": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "list_drafts": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "list_events": {
+   "startTime": {
+    "count": 141,
+    "type": "str"
+   },
+   "fullText": {
+    "count": 86,
+    "type": "str"
+   },
+   "endTime": {
+    "count": 122,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 72,
+    "type": "int"
+   },
+   "timeZone": {
+    "count": 3,
+    "type": "str"
+   },
+   "calendarId": {
+    "count": 6,
+    "type": "str"
+   },
+   "pageToken": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "list_issue_statuses": {
+   "team": {
+    "count": 29,
+    "type": "str"
+   }
+  },
+  "list_issues": {
+   "query": {
+    "count": 371,
+    "type": "str"
+   },
+   "includeArchived": {
+    "count": 11,
+    "type": "bool"
+   },
+   "team": {
+    "count": 71,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 169,
+    "type": "int"
+   },
+   "parent": {
+    "count": 1,
+    "type": "str"
+   },
+   "assignee": {
+    "count": 22,
+    "type": "str"
+   },
+   "project": {
+    "count": 26,
+    "type": "str"
+   },
+   "cursor": {
+    "count": 19,
+    "type": "str"
+   }
+  },
+  "list_pages_for_base": {
+   "baseId": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "list_projects": {
+   "team": {
+    "count": 1,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 5,
+    "type": "int"
+   },
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "list_record_comments": {
+   "tableId": {
+    "count": 9,
+    "type": "str"
+   },
+   "recordId": {
+    "count": 9,
+    "type": "str"
+   },
+   "baseId": {
+    "count": 9,
+    "type": "str"
+   }
+  },
+  "list_records_for_table": {
+   "tableId": {
+    "count": 249,
+    "type": "str"
+   },
+   "baseId": {
+    "count": 249,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 83,
+    "type": "int"
+   },
+   "cursor": {
+    "count": 12,
+    "type": "str"
+   },
+   "recordIds": {
+    "count": 5,
+    "type": "list"
+   },
+   "filters": {
+    "count": 1,
+    "type": "dict"
+   }
+  },
+  "list_tables_for_base": {
+   "baseId": {
+    "count": 137,
+    "type": "str"
+   }
+  },
+  "list_users": {
+   "query": {
+    "count": 3,
+    "type": "str"
+   },
+   "cursor": {
+    "count": 5,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 3,
+    "type": "int"
+   }
+  },
+  "manage_crm_objects": {
+   "action": {
+    "count": 13,
+    "type": "str"
+   },
+   "object_type": {
+    "count": 13,
+    "type": "str"
+   },
+   "objects": {
+    "count": 13,
+    "type": "list"
+   }
+  },
+  "mcp094b1063_list_records_for_table": {
+   "tableId": {
+    "count": 1,
+    "type": "str"
+   },
+   "baseId": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "mcp_mcpfd8a2ae0_list_issues": {
+   "assignee": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "read_invoice": {
+   "invoice_id": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "save_comment": {
+   "issueId": {
+    "count": 221,
+    "type": "str"
+   },
+   "body": {
+    "count": 221,
+    "type": "str"
+   },
+   "wait_for_previous": {
+    "count": 15,
+    "type": "bool"
+   }
+  },
+  "save_issue": {
+   "state": {
+    "count": 232,
+    "type": "str"
+   },
+   "id": {
+    "count": 219,
+    "type": "str"
+   },
+   "wait_for_previous": {
+    "count": 33,
+    "type": "bool"
+   },
+   "team": {
+    "count": 62,
+    "type": "str"
+   },
+   "title": {
+    "count": 65,
+    "type": "str"
+   },
+   "assignee": {
+    "count": 65,
+    "type": "str"
+   },
+   "description": {
+    "count": 64,
+    "type": "str"
+   },
+   "project": {
+    "count": 41,
+    "type": "str"
+   },
+   "priority": {
+    "count": 35,
+    "type": "int"
+   },
+   "dueDate": {
+    "count": 7,
+    "type": "str"
+   },
+   "relatedTo": {
+    "count": 1,
+    "type": "list"
+   },
+   "addBlockedBy": {
+    "count": 2,
+    "type": "list"
+   },
+   "duplicateOf": {
+    "count": 1,
+    "type": "list"
+   }
+  },
+  "search_accounts": {
+   "query": {
+    "count": 12,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 3,
+    "type": "int"
+   }
+  },
+  "search_attachables": {
+   "query": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "search_bases": {
+   "searchQuery": {
+    "count": 29,
+    "type": "str"
+   }
+  },
+  "search_bill_payments": {
+   "query": {
+    "count": 14,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "search_bills": {
+   "query": {
+    "count": 106,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 19,
+    "type": "int"
+   },
+   "filters": {
+    "count": 6,
+    "type": "dict"
+   },
+   "start_position": {
+    "count": 2,
+    "type": "int"
+   }
+  },
+  "search_budgets": {
+   "max_results": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "search_channels": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "search_contacts": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "search_crm_objects": {
+   "query": {
+    "count": 93,
+    "type": "str"
+   },
+   "object_type": {
+    "count": 110,
+    "type": "str"
+   },
+   "properties": {
+    "count": 48,
+    "type": "list"
+   },
+   "limit": {
+    "count": 10,
+    "type": "int"
+   },
+   "filter_groups": {
+    "count": 3,
+    "type": "list"
+   },
+   "sorts": {
+    "count": 3,
+    "type": "list"
+   }
+  },
+  "search_customers": {
+   "query": {
+    "count": 17,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 2,
+    "type": "int"
+   }
+  },
+  "search_estimates": {
+   "query": {
+    "count": 7,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 2,
+    "type": "int"
+   }
+  },
+  "search_invoices": {
+   "filters": {
+    "count": 5,
+    "type": "dict"
+   },
+   "query": {
+    "count": 52,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 12,
+    "type": "int"
+   },
+   "start_position": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "search_issues": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "search_items": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "search_journal_entries": {
+   "max_results": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "search_owners": {
+   "searchQuery": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "search_payments": {
+   "query": {
+    "count": 6,
+    "type": "str"
+   }
+  },
+  "search_properties": {
+   "objectType": {
+    "count": 4,
+    "type": "str"
+   },
+   "keywords": {
+    "count": 3,
+    "type": "list"
+   }
+  },
+  "search_public": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "search_purchase_orders": {
+   "query": {
+    "count": 3,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 2,
+    "type": "int"
+   }
+  },
+  "search_purchases": {
+   "query": {
+    "count": 8,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 4,
+    "type": "int"
+   },
+   "filters": {
+    "count": 1,
+    "type": "dict"
+   }
+  },
+  "search_records": {
+   "baseId": {
+    "count": 31,
+    "type": "str"
+   },
+   "table": {
+    "count": 31,
+    "type": "str"
+   },
+   "query": {
+    "count": 31,
+    "type": "str"
+   }
+  },
+  "search_sales_receipts": {
+   "query": {
+    "count": 3,
+    "type": "str"
+   }
+  },
+  "search_slack_public": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   },
+   "limit": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "search_threads": {
+   "query": {
+    "count": 467,
+    "type": "str"
+   },
+   "pageSize": {
+    "count": 86,
+    "type": "int"
+   },
+   "pageToken": {
+    "count": 1,
+    "type": "str"
+   },
+   "includeTrash": {
+    "count": 1,
+    "type": "bool"
+   }
+  },
+  "search_vendor_credits": {
+   "max_results": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "search_vendors": {
+   "query": {
+    "count": 55,
+    "type": "str"
+   },
+   "max_results": {
+    "count": 4,
+    "type": "int"
+   }
+  },
+  "slack_read_channel": {
+   "channel_id": {
+    "count": 245,
+    "type": "str"
+   },
+   "limit": {
+    "count": 150,
+    "type": "int"
+   },
+   "cursor": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "slack_read_thread": {
+   "message_ts": {
+    "count": 14,
+    "type": "str"
+   },
+   "channel_id": {
+    "count": 14,
+    "type": "str"
+   }
+  },
+  "slack_search_channels": {
+   "query": {
+    "count": 238,
+    "type": "str"
+   },
+   "limit": {
+    "count": 6,
+    "type": "int"
+   }
+  },
+  "slack_search_public": {
+   "query": {
+    "count": 497,
+    "type": "str"
+   },
+   "limit": {
+    "count": 55,
+    "type": "int"
+   },
+   "response_format": {
+    "count": 1,
+    "type": "str"
+   },
+   "content_types": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "slack_search_public_and_private": {
+   "query": {
+    "count": 40,
+    "type": "str"
+   },
+   "cursor": {
+    "count": 1,
+    "type": "str"
+   },
+   "limit": {
+    "count": 25,
+    "type": "int"
+   }
+  },
+  "slack_search_threads": {
+   "query": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "slack_search_users": {
+   "query": {
+    "count": 39,
+    "type": "str"
+   }
+  },
+  "slack_send_message": {
+   "message": {
+    "count": 207,
+    "type": "str"
+   },
+   "channel_id": {
+    "count": 207,
+    "type": "str"
+   },
+   "thread_ts": {
+    "count": 9,
+    "type": "str"
+   },
+   "reply_broadcast": {
+    "count": 1,
+    "type": "bool"
+   }
+  },
+  "slack_send_message_draft": {
+   "message": {
+    "count": 2,
+    "type": "str"
+   },
+   "channel_id": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "update-bill": {
+   "id": {
+    "count": 84,
+    "type": "str"
+   },
+   "SyncToken": {
+    "count": 84,
+    "type": "str"
+   },
+   "properties": {
+    "count": 84,
+    "type": "dict"
+   }
+  },
+  "update_bill": {
+   "properties": {
+    "count": 2,
+    "type": "dict"
+   },
+   "id": {
+    "count": 2,
+    "type": "str"
+   },
+   "SyncToken": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "update_event": {
+   "eventId": {
+    "count": 43,
+    "type": "str"
+   },
+   "description": {
+    "count": 25,
+    "type": "str"
+   },
+   "addedAttendeeEmails": {
+    "count": 18,
+    "type": "list"
+   }
+  },
+  "update_invoice": {
+   "properties": {
+    "count": 24,
+    "type": "dict"
+   },
+   "id": {
+    "count": 24,
+    "type": "str"
+   },
+   "SyncToken": {
+    "count": 24,
+    "type": "str"
+   }
+  },
+  "update_records_for_table": {
+   "baseId": {
+    "count": 95,
+    "type": "str"
+   },
+   "records": {
+    "count": 95,
+    "type": "list"
+   },
+   "tableId": {
+    "count": 95,
+    "type": "str"
+   }
+  }
+ }
+}

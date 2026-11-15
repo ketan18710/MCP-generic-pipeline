@@ -1,0 +1,377 @@
+[
+    {
+     "k": "expect_14_roots",
+     "sec": "a_control",
+     "v": "14"
+    },
+    {
+     "k": "1752482626.089329",
+     "sec": "e_root",
+     "v": "0005 rc=10 lr=1752484698.239159 | \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0033_SLACK_ID\u003e For the Rate us screen. I quite like the background. If you don't like it for Rate us, it can become the background for \"Day Zero\" pop up offer. | files=[{\"created\": 1752482574, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F095H13FH5H\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1752790834.824279",
+     "sec": "e_root",
+     "v": "0016 rc=1 lr=1752820168.803969 | \u003c@EMPLOYEE_0009_SLACK_ID\u003e When you get a chance let me know what's left on your list? | files=[]"
+    },
+    {
+     "k": "1752867099.168329",
+     "sec": "e_root",
+     "v": "0002 rc=20 lr=1752871904.802969 | \u003c@EMPLOYEE_0005_SLACK_ID\u003e hey here it's a level i made with all the new zombies we got so far. I think im going to get the chef boss faster. Tomorow i will get the mayor and we gona have new boss | files=[{\"created\": 1752867011, \"display_as_bot\": false, \"duration_ms\": 95228, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"mp4\", \"has_rich_preview\": false, \"hls\": \"https://files.slack.com/files-tmb/T04RZ2JAMM0-F0976E94V4G-bb5ce5633b/file.m3u8?_xcb=b5cc3\u0026t=xoxb-REDACTED\", "
+    },
+    {
+     "k": "1753045309.024099",
+     "sec": "e_root",
+     "v": "0016 rc=22 lr=1753099595.924119 | OK I PR'ed the old colors in and switched all the prefabs to old colors, they do still look dark, so it's probably some texture. | files=[]"
+    },
+    {
+     "k": "1753289372.811069",
+     "sec": "e_root",
+     "v": "0033 rc=5 lr=1753352109.400629 | *Locked icons on home screen* \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0005_SLACK_ID\u003e \u003c@EMPLOYEE_0026_SLACK_ID\u003e I think it's simple and clear like this. No ribbons, padlocks etc. | files=[{\"created\": 1753289359, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F097TQT843A\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1753290127.793149",
+     "sec": "e_root",
+     "v": "0038 rc=17 lr=1753369448.585849 | Souls reference. The take home lesson is they have a dedicated inventory screen where you can review how many wild cards you have. For fusion when the wild cards are used, they have a dedicated flow because it’s a big thin. Relevant wildcards are shown as an option as fusing material | files=[{\"created\": 1753290010, \"display_as_bot\": false, \"duration_ms\": 219185, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"mp4\", \"has_rich_preview\": false, \"hls\": \"https://files.slack.com/files-tmb/T04RZ2JAMM0-F097TST8CF2-762a45b33f/file.m3u8?_xcb=6c666\u0026t=xoxb-REDACTED\","
+    },
+    {
+     "k": "1753356961.937389",
+     "sec": "e_root",
+     "v": "0033 rc=16 lr=1753362985.774859 | *Items to Bones* first iteration: \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e What do you think? | files=[{\"created\": 1753356930, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F097PCHULMP\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1753564688.518629",
+     "sec": "e_root",
+     "v": "0016 rc=15 lr=1753690072.596489 | \u003c@EMPLOYEE_0009_SLACK_ID\u003e Was this always the intended design for first aid backpack? | files=[{\"created\": 1753564685, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F097GM3PL83\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1753801046.425799",
+     "sec": "e_root",
+     "v": "0033 rc=3 lr=1753808060.573779 | *Season Pass* - Artwork + related screens \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0005_SLACK_ID\u003e \u003c@EMPLOYEE_0026_SLACK_ID\u003e | files=[{\"created\": 1753800983, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F097JHFNZGF\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1753868743.744179",
+     "sec": "e_root",
+     "v": "0002 rc=4 lr=1753868809.797849 | There is another way we can do it but requires a bit more work. We can attach the vfx to the head. That way no matter the head position and rotation the stars will always be on the head but this needs a bit of more work. Cuz I need to do it on all zombies | files=[]"
+    },
+    {
+     "k": "1753960472.302149",
+     "sec": "e_root",
+     "v": "0016 rc=121 lr=1753974770.929739 | I pulled from main, did our TV lose its shine too? | files=[{\"created\": 1753960468, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F0987QMS5JP\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1753980994.609239",
+     "sec": "e_root",
+     "v": "0033 rc=5 lr=1754039229.472379 | Home screen top part variants. What do you think \u003c@EMPLOYEE_0012_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e I like #2 | files=[{\"created\": 1753980928, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F098AJBNBSS\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1754579213.783579",
+     "sec": "e_root",
+     "v": "0033 rc=8 lr=1754579648.756479 | *[USERNAME_35860]* \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0012_SLACK_ID\u003e \u003c@EMPLOYEE_0005_SLACK_ID\u003e | files=[{\"created\": 1754579131, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F09A4FXF5DE\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1756826172.817549",
+     "sec": "e_root",
+     "v": "0033 rc=32 lr=1757452490.926789 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0012_SLACK_ID\u003e \u003c@EMPLOYEE_0002_SLACK_ID\u003e This is the progress for the items intro screens. With \u003c@EMPLOYEE_0005_SLACK_ID\u003e we also need to figure out how will look like the \"Splash\" and \"Multi Shot\" illustrations ... | files=[{\"created\": 1756826115, \"display_as_bot\": false, \"editable\": false, \"external_type\": \"\", \"file_access\": \"visible\", \"filetype\": \"png\", \"has_rich_preview\": false, \"id\": \"F09D0BRN24B\", \"is_external\": false, \"is_public\": true, \"is_starred\": false, \"media_display_type\": \"unknown\", \"mimetype\": \"image/png"
+    },
+    {
+     "k": "1752945064.935789 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:11 0016 | "
+    },
+    {
+     "k": "1752945097.209529 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:11 0016 | We should dissect this carefully and look at all the polished elements from UI to VFX \u003c@EMPLOYEE_0002_SLACK_ID\u003e \u003c@EMPLOYEE_0033_SLACK_ID\u003e"
+    },
+    {
+     "k": "1752945210.174219 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:13 0016 | Is this something that will require like 100 tech artists?"
+    },
+    {
+     "k": "1752945256.833369 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:14 0002 | i don't know but will defenetley require a lot of time for one"
+    },
+    {
+     "k": "1752945271.886049 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:14 0002 | i like how the vfx are so simpe and polished. effective"
+    },
+    {
+     "k": "1752945426.499749 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:17 0002 | the game objects have a \"trail\" when they get picked off the board. that's a particle effect or a line renderer(better performance) , and its activated just for a second or so . do u want that for our game?"
+    },
+    {
+     "k": "1752945464.926279 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:17 0002 | i did something similar but with ui particles for the infinity lifes animation , but that was for ui. this one needs to be 3d world"
+    },
+    {
+     "k": "1752945477.961209 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:17 0016 | yeah cool trail effect right? I was looking at it to see if it was a generic trail"
+    },
+    {
+     "k": "1752945483.809219 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:18 0016 | But it seems like it's dependent on the object color"
+    },
+    {
+     "k": "1752945498.662269 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:18 0016 | So red object have a reddish trail"
+    },
+    {
+     "k": "1752945516.240429 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:18 0016 | Home screen vfx are also good"
+    },
+    {
+     "k": "1752945521.156199 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:18 0016 | And even just the buttons"
+    },
+    {
+     "k": "1752945524.206139 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:18 0002 | this trail will be a prefab in all game objects, and can be custom color if we want [USERNAME_40474]"
+    },
+    {
+     "k": "1752945526.547019 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:18 0016 | So 3D look"
+    },
+    {
+     "k": "1752945543.924759 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:19 0038 | If you guys want something done please refer to a specific moment and exactly describe in detail what we want "
+    },
+    {
+     "k": "1752945561.277039 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:19 0038 | It will lead to less confusion and dissatisfaction "
+    },
+    {
+     "k": "1752945593.057339 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:19 0016 | Hence I said at some point we should dissect"
+    },
+    {
+     "k": "1752945595.503129 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:19 0016 | and [USERNAME_21047]"
+    },
+    {
+     "k": "1752945598.833029 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:19 0016 | Into finer points"
+    },
+    {
+     "k": "1752945602.306839 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:20 0016 | But for now, no action item"
+    },
+    {
+     "k": "1752945606.205359 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:20 0038 | Per our detail convo yesterday “we should dissect” is ambiguous "
+    },
+    {
+     "k": "1752945606.515879 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:20 0016 | Just something on your radar"
+    },
+    {
+     "k": "1752945612.066759 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:20 0002 | \u003c@EMPLOYEE_0038_SLACK_ID\u003e yah, but having an example it's already improuving :slightly_smiling_face:"
+    },
+    {
+     "k": "1752945615.244429 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:20 0038 | Who should dissect? "
+    },
+    {
+     "k": "1752945634.876079 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:20 0016 | No one, I don't think we have the time until zombies 2.0 are done"
+    },
+    {
+     "k": "1752945638.185569 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:20 0038 | Either assign it to someone and ask for dissection or you do it lol "
+    },
+    {
+     "k": "1752945654.996069 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:20 0016 | The bouncing platform is also neat"
+    },
+    {
+     "k": "1752945673.232629 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:21 0016 | But doesn't hurt to watch a video"
+    },
+    {
+     "k": "1752945678.244429 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:21 0002 | this game has like \u003chttp://magic.do|magic.do\u003e we want magic vfx in our game"
+    },
+    {
+     "k": "1752945683.810099 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:21 0016 | So we know what's out There and just up our general awareness"
+    },
+    {
+     "k": "1752945705.592219 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:21 0038 | Yeah if you guys want to chat about it that’s fine with me. As long as we have clarity on the next steps "
+    },
+    {
+     "k": "1752945711.243519 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:21 0016 | None"
+    },
+    {
+     "k": "1752945715.161369 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:21 0016 | Just envy"
+    },
+    {
+     "k": "1752945718.606319 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:21 0038 | Ok then say so lol "
+    },
+    {
+     "k": "1752945739.723209 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:22 0038 | We can’t on it - not priority but this is awesome. Add it to some backlog maybe? :)"
+    },
+    {
+     "k": "1752945750.063319 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:22 0002 | :[USERNAME_1653]: its good \u003c@EMPLOYEE_0016_SLACK_ID\u003e envy is good, give su motivation to be better, almost every week i browse trough artstation looking for stuff to get inspired. so thats cool"
+    },
+    {
+     "k": "1752945876.532079 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": "07-19 17:24 0002 | i think the first step should be focused on the game objects part and then ui menu etc. so for example that nice trail, polishing the one click items, having more one click items. etc.... make them stand out. making better merging vfx. etc. Also the vfx for the endles level thing \u003c@EMPLOYEE_0016_SLA"
+    },
+    {
+     "k": "1752946217.048279 p=1752945064.935789",
+     "sec": "f_trail",
+     "v": null
+    },
+    {
+     "k": "C0880U9751A 1746712640.133199",
+     "sec": "g_star",
+     "v": "2025-05-08 0016 | Can we make the star also clickable? Like it scrolls to the detailed level by level info if you click on it"
+    },
+    {
+     "k": "C0880U9751A 1746713672.601419",
+     "sec": "g_star",
+     "v": "2025-05-08 0016 | \u003c@EMPLOYEE_0033_SLACK_ID\u003e Just another suggestion, when you are browsing items, the only thing that gives indication of rarity is the card color, but if you set your profile on the detailed star stats and scroll left and"
+    },
+    {
+     "k": "C0880U9751A 1748618488.100719",
+     "sec": "g_star",
+     "v": "2025-05-30 0016 | Awesome. Should we remove the stars in the cards pulled?"
+    },
+    {
+     "k": "C0880U9751A 1748618539.293779",
+     "sec": "g_star",
+     "v": "2025-05-30 0016 | A lot of rpgs have these 3, 4 , 5 star hero recruits"
+    },
+    {
+     "k": "C0880U9751A 1748619041.273849",
+     "sec": "g_star",
+     "v": "2025-05-30 0016 | Better without stars for now"
+    },
+    {
+     "k": "C0880U9751A 1748620427.239559",
+     "sec": "g_star",
+     "v": "2025-05-30 0016 | I think we might have to increase the size of icons on the cards then, we also have to remove the stars in the card profile itself per feedback I gave yesterday. We also probably just need to design the stars and fill it"
+    },
+    {
+     "k": "C0880U9751A 1748938340.309269",
+     "sec": "g_star",
+     "v": "2025-06-03 0016 | \u003c@EMPLOYEE_0032_SLACK_ID\u003e Clicking on Stars allow players to toggle card star preview"
+    },
+    {
+     "k": "C0880U9751A 1749173061.885929",
+     "sec": "g_star",
+     "v": "2025-06-06 0016 | \u003c@EMPLOYEE_0032_SLACK_ID\u003e There is a bug with the star preview of an item. When you click on the 5th star of any item that gets more projectile, that line item in the stat sheet will disappear."
+    },
+    {
+     "k": "C0880U9751A 1749173631.053839",
+     "sec": "g_star",
+     "v": "2025-06-06 0016 | Conversely, at the start, There is splash damage for this item, so it should display it at level 1 star, right now There is default small splash, but it's not displayed, also misleading"
+    },
+    {
+     "k": "C0880U9751A 1749484749.446119",
+     "sec": "g_star",
+     "v": "2025-06-09 0016 | I had to do a lot of math around that yesterday. It is important that you buy packs and you don't end up with collecting the whole complete set of 5 star epics faster than you collect 5-star rares, or you complete all 5 "
+    },
+    {
+     "k": "C0880U9751A 1749484788.024229",
+     "sec": "g_star",
+     "v": "2025-06-09 0016 | had an issue where one would complete uncommons 5 stars faster than they would 5-star commons"
+    },
+    {
+     "k": "C0880U9751A 1749523641.366759",
+     "sec": "g_star",
+     "v": "2025-06-10 0016 | but let's remove the stars?"
+    },
+    {
+     "k": "C0880U9751A 1749523719.438719",
+     "sec": "g_star",
+     "v": "2025-06-10 0016 | \u003c@EMPLOYEE_0025_SLACK_ID\u003e get rid of the star bar at the home screen and the pop up offer and we're good to submit"
+    },
+    {
+     "k": "C0880U9751A 1750291428.900449",
+     "sec": "g_star",
+     "v": "2025-06-19 0016 | 1 star review here we come"
+    },
+    {
+     "k": "C0880U9751A 1751327100.711949",
+     "sec": "g_star",
+     "v": "2025-06-30 0016 | But we still have like the various overlay, like stars, maybe card name, etc."
+    },
+    {
+     "k": "C0880U9751A 1757615217.608499",
+     "sec": "g_star",
+     "v": "2025-09-11 0016 | Not sure what stars mean in this case but w/e for now"
+    },
+    {
+     "k": "D05HMBQUC8Z 1749223810.599549",
+     "sec": "g_star",
+     "v": "2025-06-06 0009 | A 2.5D vertical splash screen background for a casual mobile zombie game, viewed from a low, frontal angle looking slightly upward. The scene is a cracked cartoon city street that narrows toward the horizon in forced per"
+    },
+    {
+     "k": "D05HMBQUC8Z 1752149700.787179",
+     "sec": "g_star",
+     "v": "2025-07-10 0009 | A 2.5D vertical splash screen background for a casual mobile zombie game, viewed from a low, frontal angle looking slightly upward. The scene is a cracked cartoon city street that narrows toward the horizon in forced per"
+    },
+    {
+     "k": "D05HMBQUC8Z 1754557981.895689",
+     "sec": "h_tr",
+     "v": "2025-08-07 09:13 0009 | Kuzum sportsun altında Pool balls var bir de pool cue stick, beverages da sodalar var bir de cola, bir de miscellaneous diye bir klasör açtım yeni orada da harfler var. "
+    },
+    {
+     "k": "D05HMBQUC8Z 1758300701.692859",
+     "sec": "h_tr",
+     "v": "2025-09-19 16:51 0009 | Sen denk gelirsen bana match factory de sushi ekran görüntüsü atarsan süper olur"
+    },
+    {
+     "k": "D076Y0SDV18 1758716990.011079",
+     "sec": "h_tr",
+     "v": "2025-09-24 12:29 0009 | Rica ederiim, onu ekran görüntüsü atıcam da bugün unityde işim yok acelesi yoksa yarın falan atarım"
+    },
+    {
+     "k": "D079SND6FJ8 1755606794.756149",
+     "sec": "h_tr",
+     "v": "2025-08-19 12:33 0009 | Tamam sen deneyeceğin zaman bana yaz huddle'da ekran paylaşırken bakalım"
+    }
+   ]

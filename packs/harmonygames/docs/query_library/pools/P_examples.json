@@ -1,0 +1,9 @@
+{
+  "_note": "Example fills for tools/ql_check.py. Values are task 013's (Claire Morgan, universe 2025-10-01 07:00 UTC, home channel #zombie-art) from its saved results; a task fills its own from QL I3, round 1 and the entity ledger. WINDOW_EPOCH is WINDOW_START as Unix seconds.",
+  "P0_size.sql": {"PERSONA_SLACK_ID": "EMPLOYEE_0009_SLACK_ID", "YEAR_BEFORE_TS": "2024-10-01 07:00+00", "UNIVERSE_TS": "2025-10-01 07:00+00"},
+  "P1_vocab.sql": {"SENDERS_REGEX": "^EMPLOYEE_00(02|05|09|26|33)_SLACK_ID$", "YEAR_BEFORE_TS": "2024-10-01 07:00+00", "UNIVERSE_TS": "2025-10-01 07:00+00"},
+  "P2_profile.sql": {"PERSONA_SLACK_ID": "EMPLOYEE_0009_SLACK_ID", "HOME_CHANNEL_ID": "C08R8CHB0QL", "SENDERS_REGEX": "^EMPLOYEE_00(02|05|09|12|16|26|33|38)_SLACK_ID$", "YEAR_BEFORE_TS": "2024-10-01 07:00+00", "UNIVERSE_TS": "2025-10-01 07:00+00", "WINDOW_START": "2025-06-01 00:00+00"},
+  "P3_container_dump.sql": {"CHANNEL_ID": "C08R8CHB0QL", "RANGE_START": "2025-06-01 00:00+00", "RANGE_END": "2025-07-16 00:00+00"},
+  "P4a_window_times.sql": {"PERSONA_SLACK_ID": "EMPLOYEE_0009_SLACK_ID", "WINDOW_START": "2025-06-01 00:00+00", "UNIVERSE_TS": "2025-10-01 07:00+00", "WINDOW_EPOCH": "1748736000"},
+  "P4b_window_chunks.sql": {"PERSONA_SLACK_ID": "EMPLOYEE_0009_SLACK_ID", "WINDOW_START": "2025-06-01 00:00+00", "UNIVERSE_TS": "2025-10-01 07:00+00", "WINDOW_EPOCH": "1748736000", "CHUNK_PREDICATE": "p.tok ~ '^[a-g]'"}
+}

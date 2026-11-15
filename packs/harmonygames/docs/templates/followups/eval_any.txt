@@ -1,0 +1,10 @@
+Before I change anything, finish the search in one pass:
+
+1. List every issue a stricter reviewer would raise on these inputs, including ones not in your report. Walk every item in references/rules/common_errors.md and say PASS or the issue for each.
+2. For Unique Ground Truth, list every plausible alternative reading, not only the strongest. For each one, quote the prompt sentence or the record (path and quote) that rules it out, or mark it OPEN.
+3. For every issue and every OPEN reading, say what would have to be true for a PASS. Do not rewrite my text.
+4. Say which items you are unsure about, and why.
+
+One complete list, so that the next run has nothing new to find.
+
+Labels: start every issue you list with FAIL-EVAL (it fails this eval's text: quote the line, with file:line), FAIL-QC-ROW-n (it fails QC row n: give n) or ADVISORY (anything else, including what only a stricter reviewer might raise). Advisories never block a PASS.

@@ -1,0 +1,2443 @@
+[
+ {
+  "name": "slack_health",
+  "server": "slack",
+  "parameters": {},
+  "description": "Check the health of the service."
+ },
+ {
+  "name": "slack_channels_list",
+  "server": "slack",
+  "parameters": {
+   "channel_types": {
+    "required": "required",
+    "type": "string"
+   },
+   "cursor": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "sort": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "List channels, DMs, and Group DMs."
+ },
+ {
+  "name": "slack_conversations_history",
+  "server": "slack",
+  "parameters": {
+   "channel_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "cursor": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "include_activity_messages": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "Get messages in a channel or DM."
+ },
+ {
+  "name": "slack_conversations_replies",
+  "server": "slack",
+  "parameters": {
+   "channel_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "thread_ts": {
+    "required": "required",
+    "type": "string"
+   },
+   "cursor": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "include_activity_messages": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "Get an entire message thread."
+ },
+ {
+  "name": "slack_conversations_search_messages",
+  "server": "slack",
+  "parameters": {
+   "search_query": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "cursor": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "filter_date_on": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "filter_date_during": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "filter_date_after": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "filter_date_before": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "filter_in_channel": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "filter_in_im_or_mpim": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "filter_threads_only": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "filter_users_from": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "filter_users_with": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Search across messages."
+ },
+ {
+  "name": "slack_conversations_add_message",
+  "server": "slack",
+  "parameters": {
+   "channel_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "payload": {
+    "required": "required",
+    "type": "string"
+   },
+   "content_type": {
+    "required": "optional",
+    "type": "string"
+   },
+   "thread_ts": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "user_id": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Post a message to a channel or thread."
+ },
+ {
+  "name": "email_health",
+  "server": "email",
+  "parameters": {},
+  "description": "Check the health of the service."
+ },
+ {
+  "name": "email_list_emails",
+  "server": "email",
+  "parameters": {
+   "folder_name": {
+    "required": "optional",
+    "type": "string"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "List emails in a folder with pagination support."
+ },
+ {
+  "name": "email_get_email_by_id",
+  "server": "email",
+  "parameters": {
+   "email_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "folder_name": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "Get an email by its unique ID."
+ },
+ {
+  "name": "email_get_email_by_index",
+  "server": "email",
+  "parameters": {
+   "idx": {
+    "required": "required",
+    "type": "integer"
+   },
+   "folder_name": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "Get an email by its index position in a folder."
+ },
+ {
+  "name": "email_send_email",
+  "server": "email",
+  "parameters": {
+   "sender": {
+    "required": "required",
+    "type": "string"
+   },
+   "recipients": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "subject": {
+    "required": "optional",
+    "type": "string"
+   },
+   "content": {
+    "required": "optional",
+    "type": "string"
+   },
+   "cc": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "attachment_paths": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Send an email to the specified recipients."
+ },
+ {
+  "name": "email_reply_to_email",
+  "server": "email",
+  "parameters": {
+   "email_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "sender": {
+    "required": "required",
+    "type": "string"
+   },
+   "content": {
+    "required": "required",
+    "type": "string"
+   },
+   "folder_name": {
+    "required": "optional",
+    "type": "string"
+   },
+   "cc": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Reply to an existing email."
+ },
+ {
+  "name": "email_forward_email",
+  "server": "email",
+  "parameters": {
+   "email_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "sender": {
+    "required": "required",
+    "type": "string"
+   },
+   "recipients": {
+    "required": "required",
+    "type": "array"
+   },
+   "content": {
+    "required": "optional",
+    "type": "string"
+   },
+   "folder_name": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "Forward an existing email to new recipients."
+ },
+ {
+  "name": "email_move_email",
+  "server": "email",
+  "parameters": {
+   "email_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "from_folder": {
+    "required": "required",
+    "type": "string"
+   },
+   "to_folder": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Move an email from one folder to another."
+ },
+ {
+  "name": "email_delete_email",
+  "server": "email",
+  "parameters": {
+   "email_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "folder_name": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "Delete an email by moving it to the TRASH folder."
+ },
+ {
+  "name": "email_search_emails",
+  "server": "email",
+  "parameters": {
+   "query": {
+    "required": "required",
+    "type": "string"
+   },
+   "folder_name": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "Search for emails in a folder based on a query string."
+ },
+ {
+  "name": "email_show_data",
+  "server": "email",
+  "parameters": {
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Show raw email data as JSON."
+ },
+ {
+  "name": "email_list_jmap_emails",
+  "server": "email",
+  "parameters": {
+   "mailbox_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "List emails in RFC8621 JMAP format."
+ },
+ {
+  "name": "email_get_jmap_email",
+  "server": "email",
+  "parameters": {
+   "email_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get single email in RFC8621 JMAP format."
+ },
+ {
+  "name": "email_set_email_keywords",
+  "server": "email",
+  "parameters": {
+   "email_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "keywords": {
+    "required": "required",
+    "type": "object"
+   }
+  },
+  "description": "Update email keywords/flags ($seen, $flagged, etc.)."
+ },
+ {
+  "name": "email_list_mailboxes",
+  "server": "email",
+  "parameters": {},
+  "description": "Get all mailboxes with counts and metadata."
+ },
+ {
+  "name": "email_get_mailbox",
+  "server": "email",
+  "parameters": {
+   "mailbox_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get mailbox by ID with current counts."
+ },
+ {
+  "name": "email_get_thread",
+  "server": "email",
+  "parameters": {
+   "thread_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get conversation thread with all related emails."
+ },
+ {
+  "name": "email_get_email_threads",
+  "server": "email",
+  "parameters": {
+   "mailbox_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "List threads in a specific mailbox."
+ },
+ {
+  "name": "linear_health",
+  "server": "linear",
+  "parameters": {},
+  "description": "Check the health of the service."
+ },
+ {
+  "name": "linear_list_users",
+  "server": "linear",
+  "parameters": {
+   "query": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "team": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "includeDisabled": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "orderBy": {
+    "required": "optional",
+    "type": "string"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "after": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "before": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "List users in the workspace."
+ },
+ {
+  "name": "linear_get_user",
+  "server": "linear",
+  "parameters": {
+   "query": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a specific user."
+ },
+ {
+  "name": "linear_create_user",
+  "server": "linear",
+  "parameters": {
+   "email": {
+    "required": "required",
+    "type": "string"
+   },
+   "name": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Create a new user."
+ },
+ {
+  "name": "linear_list_teams",
+  "server": "linear",
+  "parameters": {
+   "query": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "includeArchived": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "orderBy": {
+    "required": "optional",
+    "type": "string"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "createdAt": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "updatedAt": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "List teams in the workspace."
+ },
+ {
+  "name": "linear_get_team",
+  "server": "linear",
+  "parameters": {
+   "query": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a specific team."
+ },
+ {
+  "name": "linear_create_team",
+  "server": "linear",
+  "parameters": {
+   "name": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Create a new team."
+ },
+ {
+  "name": "linear_list_projects",
+  "server": "linear",
+  "parameters": {
+   "query": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "team": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "member": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "includeArchived": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "orderBy": {
+    "required": "optional",
+    "type": "string"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "createdAt": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "updatedAt": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "List projects in the workspace."
+ },
+ {
+  "name": "linear_get_project",
+  "server": "linear",
+  "parameters": {
+   "query": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a specific project."
+ },
+ {
+  "name": "linear_create_project",
+  "server": "linear",
+  "parameters": {
+   "name": {
+    "required": "required",
+    "type": "string"
+   },
+   "team": {
+    "required": "required",
+    "type": "string"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "summary": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "lead": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "priority": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "startDate": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "targetDate": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "labels": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Create a new project."
+ },
+ {
+  "name": "linear_update_project",
+  "server": "linear",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   },
+   "name": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "summary": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "lead": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "priority": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "startDate": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "targetDate": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "labels": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Update an existing project."
+ },
+ {
+  "name": "linear_list_issues",
+  "server": "linear",
+  "parameters": {
+   "query": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "team": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "project": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "assignee": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "parentId": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "label": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "cycle": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "includeArchived": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "orderBy": {
+    "required": "optional",
+    "type": "string"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "createdAt": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "updatedAt": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "List issues in the workspace."
+ },
+ {
+  "name": "linear_get_issue",
+  "server": "linear",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a specific issue."
+ },
+ {
+  "name": "linear_create_issue",
+  "server": "linear",
+  "parameters": {
+   "team": {
+    "required": "required",
+    "type": "string"
+   },
+   "title": {
+    "required": "required",
+    "type": "string"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "assignee": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "project": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "parentId": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "priority": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "dueDate": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "cycle": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "labels": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "links": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Create a new issue."
+ },
+ {
+  "name": "linear_update_issue",
+  "server": "linear",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   },
+   "title": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "assignee": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "project": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "parentId": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "priority": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "dueDate": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "estimate": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "cycle": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "labels": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "links": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Update an existing issue."
+ },
+ {
+  "name": "linear_list_comments",
+  "server": "linear",
+  "parameters": {
+   "issueId": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "List comments for an issue."
+ },
+ {
+  "name": "linear_create_comment",
+  "server": "linear",
+  "parameters": {
+   "issueId": {
+    "required": "required",
+    "type": "string"
+   },
+   "body": {
+    "required": "required",
+    "type": "string"
+   },
+   "parentId": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a comment on an issue."
+ },
+ {
+  "name": "linear_show_data",
+  "server": "linear",
+  "parameters": {
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Show raw Linear data."
+ },
+ {
+  "name": "contacts_health",
+  "server": "contacts",
+  "parameters": {},
+  "description": "Check the health of the service."
+ },
+ {
+  "name": "contacts_get_contacts",
+  "server": "contacts",
+  "parameters": {
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Get contacts list with pagination."
+ },
+ {
+  "name": "contacts_get_contact",
+  "server": "contacts",
+  "parameters": {
+   "contact_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a specific contact by ID."
+ },
+ {
+  "name": "contacts_add_new_contact",
+  "server": "contacts",
+  "parameters": {
+   "first_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "last_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "gender": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "age": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "nationality": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "city_living": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "country": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "status": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "job": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "phone": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "email": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "address": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Add a new contact."
+ },
+ {
+  "name": "contacts_edit_contact",
+  "server": "contacts",
+  "parameters": {
+   "contact_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "updates": {
+    "required": "required",
+    "type": "object"
+   }
+  },
+  "description": "Edit a contact's fields."
+ },
+ {
+  "name": "contacts_delete_contact",
+  "server": "contacts",
+  "parameters": {
+   "contact_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Delete a contact."
+ },
+ {
+  "name": "contacts_search_contacts",
+  "server": "contacts",
+  "parameters": {
+   "query": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Search contacts by name, phone, or email."
+ },
+ {
+  "name": "contacts_show_data",
+  "server": "contacts",
+  "parameters": {
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Show raw contacts data."
+ },
+ {
+  "name": "calendar_health",
+  "server": "calendar",
+  "parameters": {},
+  "description": "Check the health of the service."
+ },
+ {
+  "name": "calendar_add_calendar_event",
+  "server": "calendar",
+  "parameters": {
+   "title": {
+    "required": "optional",
+    "type": "string"
+   },
+   "start_datetime": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "end_datetime": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "tag": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "location": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "attendees": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Add a calendar event."
+ },
+ {
+  "name": "calendar_get_calendar_event",
+  "server": "calendar",
+  "parameters": {
+   "event_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a calendar event by ID."
+ },
+ {
+  "name": "calendar_delete_calendar_event",
+  "server": "calendar",
+  "parameters": {
+   "event_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Delete a calendar event."
+ },
+ {
+  "name": "calendar_get_calendar_events_from_to",
+  "server": "calendar",
+  "parameters": {
+   "start_datetime": {
+    "required": "required",
+    "type": "string"
+   },
+   "end_datetime": {
+    "required": "required",
+    "type": "string"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Get events that overlap with a date range."
+ },
+ {
+  "name": "calendar_read_today_calendar_events",
+  "server": "calendar",
+  "parameters": {},
+  "description": "Read today's calendar events."
+ },
+ {
+  "name": "calendar_get_all_tags",
+  "server": "calendar",
+  "parameters": {},
+  "description": "Get all unique tags."
+ },
+ {
+  "name": "calendar_get_calendar_events_by_tag",
+  "server": "calendar",
+  "parameters": {
+   "tag": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get events by tag."
+ },
+ {
+  "name": "calendar_search_events",
+  "server": "calendar",
+  "parameters": {
+   "query": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Search events by query in title, description, location, and attendees."
+ },
+ {
+  "name": "calendar_edit_calendar_event",
+  "server": "calendar",
+  "parameters": {
+   "event_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "title": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "start_datetime": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "end_datetime": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "tag": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "location": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "attendees": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Edit a calendar event."
+ },
+ {
+  "name": "calendar_show_data",
+  "server": "calendar",
+  "parameters": {
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Show raw calendar data."
+ },
+ {
+  "name": "airtable_health",
+  "server": "airtable",
+  "parameters": {},
+  "description": "Check the health of the service."
+ },
+ {
+  "name": "airtable_list_bases",
+  "server": "airtable",
+  "parameters": {},
+  "description": "List all accessible Airtable bases."
+ },
+ {
+  "name": "airtable_list_tables",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "detail_level": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "List all tables in a specific base."
+ },
+ {
+  "name": "airtable_describe_table",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "detail_level": {
+    "required": "optional",
+    "type": "string"
+   }
+  },
+  "description": "Get detailed information about a specific table."
+ },
+ {
+  "name": "airtable_create_table",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "fields": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "Create a new table in a base."
+ },
+ {
+  "name": "airtable_update_table",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "name": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Update a table's schema (name and/or description)."
+ },
+ {
+  "name": "airtable_create_field",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "field": {
+    "required": "required",
+    "type": "object"
+   }
+  },
+  "description": "Create a new field in a table."
+ },
+ {
+  "name": "airtable_update_field",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "field_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "updates": {
+    "required": "required",
+    "type": "object"
+   }
+  },
+  "description": "Update a field in a table. Field type cannot be changed."
+ },
+ {
+  "name": "airtable_list_records",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "max_records": {
+    "required": "optional",
+    "type": "integer | null"
+   }
+  },
+  "description": "List records from a specified Airtable table."
+ },
+ {
+  "name": "airtable_get_record",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "record_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a specific record by ID."
+ },
+ {
+  "name": "airtable_create_record",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "fields": {
+    "required": "required",
+    "type": "object"
+   }
+  },
+  "description": "Create a new record in a table."
+ },
+ {
+  "name": "airtable_update_records",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "records": {
+    "required": "required",
+    "type": "array"
+   }
+  },
+  "description": "Update one or more records in a table (max 10 per call)."
+ },
+ {
+  "name": "airtable_delete_records",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "record_ids": {
+    "required": "required",
+    "type": "array"
+   }
+  },
+  "description": "Delete one or more records from a table."
+ },
+ {
+  "name": "airtable_search_records",
+  "server": "airtable",
+  "parameters": {
+   "base_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "table_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "field_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "value": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Search for records containing specific value in a field."
+ },
+ {
+  "name": "airtable_show_data",
+  "server": "airtable",
+  "parameters": {
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Show raw data as JSON for debugging."
+ },
+ {
+  "name": "crm_health",
+  "server": "crm",
+  "parameters": {},
+  "description": "Check the health of the service."
+ },
+ {
+  "name": "crm_search_contacts",
+  "server": "crm",
+  "parameters": {
+   "full_name": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Search contacts by full name."
+ },
+ {
+  "name": "crm_get_contact",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a contact by ID."
+ },
+ {
+  "name": "crm_create_contact",
+  "server": "crm",
+  "parameters": {
+   "full_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "email": {
+    "required": "required",
+    "type": "string"
+   },
+   "company_id": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "company": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "address": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "city": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "country": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "zip": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "phone": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "mobilephone": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "jobtitle": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "website": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a new contact."
+ },
+ {
+  "name": "crm_delete_contact",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Delete a contact by ID."
+ },
+ {
+  "name": "crm_search_companies",
+  "server": "crm",
+  "parameters": {
+   "name": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Search companies by name."
+ },
+ {
+  "name": "crm_get_company",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a company by ID."
+ },
+ {
+  "name": "crm_create_company",
+  "server": "crm",
+  "parameters": {
+   "name": {
+    "required": "required",
+    "type": "string"
+   },
+   "contact_ids": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "domain": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "address": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "address2": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "city": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "country": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "zip": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "phone": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "industry": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "annualrevenue": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "numberofemployees": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "type": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a new company."
+ },
+ {
+  "name": "crm_delete_company",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Delete a company by ID."
+ },
+ {
+  "name": "crm_search_deals",
+  "server": "crm",
+  "parameters": {
+   "dealname": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "company_id": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Search deals by name and/or company ID."
+ },
+ {
+  "name": "crm_get_deal",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a deal by ID."
+ },
+ {
+  "name": "crm_create_deal",
+  "server": "crm",
+  "parameters": {
+   "dealname": {
+    "required": "required",
+    "type": "string"
+   },
+   "dealstage": {
+    "required": "required",
+    "type": "string"
+   },
+   "pipeline": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "company_id": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "amount": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "closedate": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a new deal."
+ },
+ {
+  "name": "crm_update_deal_stage",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   },
+   "dealstage": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Update the stage of a deal."
+ },
+ {
+  "name": "crm_delete_deal",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Delete a deal by ID."
+ },
+ {
+  "name": "crm_create_lead",
+  "server": "crm",
+  "parameters": {
+   "full_name": {
+    "required": "required",
+    "type": "string"
+   },
+   "email": {
+    "required": "required",
+    "type": "string"
+   },
+   "company_id": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "phone": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "mobilephone": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "company": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "jobtitle": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "address": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "city": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "state": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "zip": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "country": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "website": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "industry": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "annualrevenue": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "numberofemployees": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "leadsource": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "rating": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "notes": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a new lead."
+ },
+ {
+  "name": "crm_search_leads",
+  "server": "crm",
+  "parameters": {
+   "full_name": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "company_id": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Search leads by name and/or company ID."
+ },
+ {
+  "name": "crm_get_lead",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a lead by ID."
+ },
+ {
+  "name": "crm_delete_lead",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Delete a lead by ID."
+ },
+ {
+  "name": "crm_create_engagement",
+  "server": "crm",
+  "parameters": {
+   "engagement_type": {
+    "required": "required",
+    "type": "string"
+   },
+   "body": {
+    "required": "required",
+    "type": "string"
+   },
+   "contact_ids": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "company_ids": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "title": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "phone": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a new engagement."
+ },
+ {
+  "name": "crm_list_engagements",
+  "server": "crm",
+  "parameters": {
+   "contact_ids": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "company_ids": {
+    "required": "optional",
+    "type": "array | null"
+   }
+  },
+  "description": "List engagements, optionally filtered by contact or company IDs."
+ },
+ {
+  "name": "crm_delete_engagement",
+  "server": "crm",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Delete an engagement by ID."
+ },
+ {
+  "name": "crm_show_data",
+  "server": "crm",
+  "parameters": {
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Show raw CRM data."
+ },
+ {
+  "name": "quickbooks_health",
+  "server": "quickbooks",
+  "parameters": {},
+  "description": "Check the health of the service."
+ },
+ {
+  "name": "quickbooks_create_customer",
+  "server": "quickbooks",
+  "parameters": {
+   "DisplayName": {
+    "required": "required",
+    "type": "string"
+   },
+   "GivenName": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "MiddleName": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "FamilyName": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "CompanyName": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "PrintOnCheckName": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "Active": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "PrimaryPhone": {
+    "required": "optional",
+    "type": "object | null"
+   },
+   "PrimaryEmailAddr": {
+    "required": "optional",
+    "type": "object | null"
+   },
+   "BillAddr": {
+    "required": "optional",
+    "type": "object | null"
+   },
+   "ShipAddr": {
+    "required": "optional",
+    "type": "object | null"
+   },
+   "Notes": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "Taxable": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "SalesTermRef": {
+    "required": "optional",
+    "type": "object | null"
+   }
+  },
+  "description": "Create a new customer in QuickBooks."
+ },
+ {
+  "name": "quickbooks_get_customer",
+  "server": "quickbooks",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a customer by ID."
+ },
+ {
+  "name": "quickbooks_search_customers",
+  "server": "quickbooks",
+  "parameters": {
+   "criteria": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "asc": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "desc": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "count": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "fetchAll": {
+    "required": "optional",
+    "type": "boolean"
+   }
+  },
+  "description": "Search for customers using flexible criteria."
+ },
+ {
+  "name": "quickbooks_create_vendor",
+  "server": "quickbooks",
+  "parameters": {
+   "DisplayName": {
+    "required": "required",
+    "type": "string"
+   },
+   "GivenName": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "FamilyName": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "CompanyName": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "Active": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "Vendor1099": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "PrimaryPhone": {
+    "required": "optional",
+    "type": "object | null"
+   },
+   "PrimaryEmailAddr": {
+    "required": "optional",
+    "type": "object | null"
+   },
+   "BillAddr": {
+    "required": "optional",
+    "type": "object | null"
+   }
+  },
+  "description": "Create a new vendor in QuickBooks."
+ },
+ {
+  "name": "quickbooks_get_vendor",
+  "server": "quickbooks",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a vendor by ID."
+ },
+ {
+  "name": "quickbooks_search_vendors",
+  "server": "quickbooks",
+  "parameters": {
+   "criteria": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "asc": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "desc": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "count": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "fetchAll": {
+    "required": "optional",
+    "type": "boolean"
+   }
+  },
+  "description": "Search for vendors using flexible criteria."
+ },
+ {
+  "name": "quickbooks_create_account",
+  "server": "quickbooks",
+  "parameters": {
+   "name": {
+    "required": "required",
+    "type": "string"
+   },
+   "type": {
+    "required": "required",
+    "type": "string"
+   },
+   "sub_type": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "description": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a new account in the Chart of Accounts."
+ },
+ {
+  "name": "quickbooks_update_account",
+  "server": "quickbooks",
+  "parameters": {
+   "account_id": {
+    "required": "required",
+    "type": "string"
+   },
+   "patch": {
+    "required": "required",
+    "type": "object"
+   }
+  },
+  "description": "Update an existing account."
+ },
+ {
+  "name": "quickbooks_search_accounts",
+  "server": "quickbooks",
+  "parameters": {
+   "criteria": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "asc": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "desc": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "count": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "fetchAll": {
+    "required": "optional",
+    "type": "boolean"
+   }
+  },
+  "description": "Search for accounts using flexible criteria."
+ },
+ {
+  "name": "quickbooks_create_invoice",
+  "server": "quickbooks",
+  "parameters": {
+   "customer_ref": {
+    "required": "required",
+    "type": "string"
+   },
+   "line_items": {
+    "required": "required",
+    "type": "array"
+   },
+   "txn_date": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "doc_number": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a new invoice with line items."
+ },
+ {
+  "name": "quickbooks_read_invoice",
+  "server": "quickbooks",
+  "parameters": {
+   "invoice_id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get an invoice by ID."
+ },
+ {
+  "name": "quickbooks_search_invoices",
+  "server": "quickbooks",
+  "parameters": {
+   "criteria": {
+    "required": "optional",
+    "type": "object | null"
+   }
+  },
+  "description": "Search for invoices using criteria."
+ },
+ {
+  "name": "quickbooks_create_bill",
+  "server": "quickbooks",
+  "parameters": {
+   "VendorRef": {
+    "required": "required",
+    "type": "object"
+   },
+   "Line": {
+    "required": "required",
+    "type": "array"
+   },
+   "DueDate": {
+    "required": "required",
+    "type": "string"
+   },
+   "Balance": {
+    "required": "required",
+    "type": "number"
+   },
+   "TotalAmt": {
+    "required": "required",
+    "type": "number"
+   },
+   "TxnDate": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "DocNumber": {
+    "required": "optional",
+    "type": "string | null"
+   }
+  },
+  "description": "Create a new bill (accounts payable)."
+ },
+ {
+  "name": "quickbooks_get_bill",
+  "server": "quickbooks",
+  "parameters": {
+   "id": {
+    "required": "required",
+    "type": "string"
+   }
+  },
+  "description": "Get a bill by ID."
+ },
+ {
+  "name": "quickbooks_search_bills",
+  "server": "quickbooks",
+  "parameters": {
+   "criteria": {
+    "required": "optional",
+    "type": "array | null"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer | null"
+   },
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "asc": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "desc": {
+    "required": "optional",
+    "type": "string | null"
+   },
+   "count": {
+    "required": "optional",
+    "type": "boolean"
+   },
+   "fetchAll": {
+    "required": "optional",
+    "type": "boolean"
+   }
+  },
+  "description": "Search for bills using flexible criteria."
+ },
+ {
+  "name": "quickbooks_show_data",
+  "server": "quickbooks",
+  "parameters": {
+   "offset": {
+    "required": "optional",
+    "type": "integer"
+   },
+   "limit": {
+    "required": "optional",
+    "type": "integer"
+   }
+  },
+  "description": "Show raw QuickBooks data."
+ }
+]

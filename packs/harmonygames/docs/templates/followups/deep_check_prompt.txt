@@ -1,0 +1,17 @@
+Deep check, before I change anything. Your report stands as it is; do not re-save it. Write everything below into ONE new markdown file (not the report path) and give me that file.
+
+Part 1. Your own report, re-read cold.
+- Every item you marked as an advisory, a note, optional, minor, PARTIAL, provisional or UNRESOLVED: rule now whether it fails a dimension or a QC row if a stricter reviewer read it. Say FAILS / DOES NOT FAIL, with the rule (file:line) and the record.
+- Any point in your report that contradicts itself, a fact you did not check against the data, a hard gate you passed without quoting its evidence, or a hash or file you did not actually verify: list it and redo the check now.
+
+Part 2. Four blind passes over the prompt and the SQL (use fresh subagents if you can; if not, re-read from the top for each pass and ignore the other passes' results):
+- P1 Persona and assignment: the persona can do this work and see every record it needs; the assigned business function, competency and task skill are what the work actually exercises (the competency is a hard gate).
+- P2 Unique Ground Truth: every plausible alternative reading, not only the strongest, of every item the agent must decide, flag, write or send; for each, the prompt sentence or the record (path and quote) that rules it out, or OPEN. Include terms that mean one thing in the code and another in the team's messages, and records that say the same thing twice. Also: every phrase that picks a set ("the upgrades", "which ones") and its scope; any item that fits two seeded labels or rules; any clause that sets one source against another; every question in the seeded message the prompt points at, and the record that settles it.
+- P3 Feasibility, truthfulness and coherence against the data: every premise the prompt states or implies is true at the universe date; every seeded record agrees with base records it touches (dates, names, references, counts, statuses, identifiers); a Confluence or Snowflake value is graded only if the persona can read it and no readable record contradicts it; repo file content reads the same wherever it is read.
+- P4 Naturalness and structure: voice against the persona's base messages; no step lists, tool names, pre-solving, rulings or ranking clauses typed into the prompt, no hint at the trap, no answer-key clause, no outcome labels or item lists written like a spec; absolute dates with the universe date as today; the destination named where the person would know it; then a cold pass over common_errors.md (prompt sections).
+
+Part 3. Adjudicate every pass finding. CONFIRM only with a record or rule you quote that shows it fails. REJECT with the reason. A point that only "a reviewer could read this way" goes to a GRAY list with what would remove the doubt.
+
+Part 4. Output: the verdict the prompt would get now and its lowest dimension; confirmed findings (dimension, severity, rule file:line, evidence, what a PASS needs); the per-pass table; the GRAY list. Do not rewrite the prompt; I write it. If a finding needs a universe change, you may draft guarded, append-only SQL for it in a separate block. End with the verdict as its own last line, exactly `FINAL VERDICT: PASS`, `FINAL VERDICT: NON-FAIL` or `FINAL VERDICT: FAIL`.
+
+Labels: start every issue you list with FAIL-EVAL (it fails this eval's text: quote the line, with file:line), FAIL-QC-ROW-n (it fails QC row n: give n) or ADVISORY (anything else, including what only a stricter reviewer might raise). Advisories never block a PASS.

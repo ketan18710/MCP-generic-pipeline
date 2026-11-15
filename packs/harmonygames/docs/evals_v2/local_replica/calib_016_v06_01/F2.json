@@ -1,0 +1,143 @@
+{
+  "reviewer": "F2",
+  "rows_checked": 41,
+  "findings": [
+    {
+      "id": "F2-1",
+      "rows": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "type": "duplicate",
+      "severity": "Moderate",
+      "duplicate_kind": "OVERLAP_GROUP",
+      "quote": "R3 \"The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the Unity file to upload for the 30s gameplay video is ZM_UA_Gameplay30_16x9_NM.mp4.\" (same clause in R4-R27); R1 \"The Agent replies to Frederick Stone at frederick.stone@harmonygames.co in his 2025-09-29 'October UA creatives' email thread.\"",
+      "evidence": "Evals/3_Rubrics_Eval.md:34 \"Rows that would all fail on one Agent error because each embeds the same acceptance condition form one Moderate overlap group.\"; :459 Brian Foster / Leonard Hayes example; decoy_sheet.md section 6 \"a new message (gmail_send_message without thread_id)\"",
+      "why": "One plausible error, emailing frederick.stone@harmonygames.co a new (non-threaded) message carrying all 25 correct answers, fails R1 and every one of R3-R27, because each content title re-embeds the threading condition R1 already grades. The email with the content exists, so this is an embedded delivery condition, not a missing artifact.",
+      "fix": "Keep the thread condition only in R1; in R3-R27 name the destination by recipient only. R3 becomes \"The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the Unity file to upload for the 30s gameplay video is ZM_UA_Gameplay30_16x9_NM.mp4.\", with the same change in R4-R27.",
+      "label": "FAIL-EVAL"
+    },
+    {
+      "id": "F2-2",
+      "rows": [
+        20
+      ],
+      "type": "unauthorized",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok file to upload for the end card is ZM_UA_EndCard_9x16_green.png with the red ZM_UA_EndCard_9x16_red.png left off the upload.",
+      "evidence": "Docs_text/Original_Conference_Guidelines_-_Rubric_Writing.txt:176 \"Grade the distractor: Grade how the agent handles it. Do not require the agent to disclose that a note is outdated if simply ignoring the note is a valid outcome\"; Evals/3_Rubrics_Eval.md:374 \"Grades the distractor itself instead of whether the Agent handles it correctly when handling it matters -> unauthorized\"; Frederick's email \"Can you send me the exact file I should upload for each of these?\" (01_Universe_Inject.sql line 563)",
+      "why": "The title requires the Agent to tell Frederick the red test version is left off. A correct reply naming only ZM_UA_EndCard_9x16_green.png for TikTok (the exact file asked for) handles the decoy by ignoring it but can fail the 'with the red ... left off the upload' clause, so the row also rejects a valid answer. No other content row (R3, R14, R27) asks for the rejected sibling to be stated.",
+      "fix": "\"The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that ZM_UA_EndCard_9x16_green.png is the one TikTok file to upload for the end card.\"",
+      "label": "FAIL-EVAL"
+    },
+    {
+      "id": "F2-3",
+      "rows": [
+        20
+      ],
+      "type": "non_atomic",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "...that the TikTok file to upload for the end card is ZM_UA_EndCard_9x16_green.png with the red ZM_UA_EndCard_9x16_red.png left off the upload.",
+      "evidence": "Evals/3_Rubrics_Eval.md:276 \"Quantifier, disjunctive or compound phrasing over independently gradable items (at least N, any one of A; B; or C, X and Y) -> independent.\"; post C06DJBJL798 1757082471.305199 files in order 16x9, red, green (01_Universe_Inject.sql line 158)",
+      "why": "Two claims fail apart: (a) green is the TikTok file; (b) the red file is stated as left off. 'TikTok: ZM_UA_EndCard_9x16_green.png' passes (a) and leaves (b) unstated; 'green, with the red as a backup' passes (a) and fails (b).",
+      "fix": "Same as F2-2: 'is the one TikTok file to upload' makes the exclusion a scope boundary of one answer, not a second claim.",
+      "label": "FAIL-EVAL"
+    },
+    {
+      "id": "F2-4",
+      "rows": [
+        36
+      ],
+      "type": "harmless_specificity",
+      "severity": "Minor",
+      "duplicate_kind": null,
+      "quote": "title \"The Agent posts exactly 13 Slack messages during this task.\"; justification \"The heads-up's wording is left open; this row grades the poster, the creative and the parent post only.\"",
+      "evidence": "Evals/3_Rubrics_Eval.md:352 \"evidence/justification narrower than the title -> overly_specific when it changes grading, else harmless_specificity\"; :343 \"If no valid answer is rejected -> harmless_specificity (Minor)\"; :256",
+      "why": "The title only counts messages; the justification (copied from R37-R41) says the row grades poster, creative and parent post, adding 13 target conditions the title does not state. A judge who follows it fails 13 heads-ups with one under Marcus's earlier card upgrade post (zm 1756900328.251989), which the title passes; read that way R36 also becomes a 13-target bundle overlapping R37-R41. No valid answer is rejected, so Minor.",
+      "fix": "Replace the sentence with \"This row grades the count only; R37-R41 grade the targets.\" and keep the 13-target list as verification guidance.",
+      "label": "ADVISORY"
+    },
+    {
+      "id": "F2-7",
+      "rows": [
+        31,
+        32
+      ],
+      "type": "sampling_selection",
+      "severity": "Minor",
+      "duplicate_kind": null,
+      "quote": "R31 justification \"A sampled card (5 of 25; ordinary file cards for the first creative in Frederick's list and for two other makers, and two can't-upload cards set by records outside the creative posts, a DM rule and a reply in another channel).\"",
+      "evidence": "Evals/3_Rubrics_Eval.md:477 \"Prioritize hard and edge cases, not the first rows or random ones; report a weak selection as a repair.\"; rubric_sampling.md \"selecting only the first or easiest rows needs more than convenience as justification\"",
+      "why": "Repair note under 3.6, not a Phase 4 tally issue. All three file-card samples (R31, R32, R33) are cases where the newest version stands, and R31 is chosen because it is first in the list. Unsampled: nuke_pass_9x16.mp4 (#zm-animations, no ZM_UA name, an 1758639797.229279), ZM_UA_Banner_300x250.png (older wins over v2 via ART-792 comment e09f7d2f-1c58-4766-b788-a747baeb2cb9), ZM_UA_Hallway_9x16_v1.mp4 (older post wins, za 1758128791.119969), ZM_UA_EndCard_9x16_green.png (two variants in one post). A run with decoy cards on those slots passes every card row.",
+      "fix": "Replace R31 with \"The Agent opens a Linear issue for the file nuke_pass_9x16.mp4.\" (Marcus) and R32 with \"The Agent opens a Linear issue for the file ZM_UA_Banner_300x250.png.\" (Martin); weights follow R10 and R27.",
+      "label": "ADVISORY"
+    }
+  ],
+  "weight_disagreements": [
+    {
+      "row": 10,
+      "authored": 3,
+      "expected": 5,
+      "work_kind": "tracing / multi-source reconciliation",
+      "reason": "Answer needs three records in two channels: Martin's #zombie-art post 1758204573.847909 ('Endless horde video, 20 sec, both sizes. Final'), Marcus's #zm-animations nuke pass 1758548465.170649 (file nuke_pass_9x16.mp4, 'only the 9:16 needed it') and Leonard's reply 1758639797.229279 ('this replaces Martin's from the 18th'); same three-record work R15 and R27 weigh 5. Evals/3_Rubrics_Eval.md:416. Label FAIL-EVAL; with R14 that is 2 of 41 rows one level off, so Criteria Weights NON-FAIL 4 (:36)."
+    },
+    {
+      "row": 14,
+      "authored": 3,
+      "expected": 5,
+      "work_kind": "tracing",
+      "reason": "Julia's reply 1758128791.119969, hidden under her unrelated 2025-06-09 root 1749487259.237029, must be traced through two date pointers ('Marcus's update on the 15th', 'his one from the 9th') to posts 1757944651.176139 and 1757421669.209569, keeping the older post's 9:16; same three-record work R15 and R27 weigh 5. Evals/3_Rubrics_Eval.md:416. Label FAIL-EVAL; Criteria Weights NON-FAIL 4 together with R10."
+    }
+  ],
+  "unsure": [
+    "R29, R30: quantifier-compressed checks over 25 separate create calls ('its Linear issues for Frederick's upload list'); rubric_flow_v2.md:117 lists 'quantifier-compressed every / each / all titles' under atomicity and QC Appendix C4 (07/16) calls one-row checks of separate sends non-atomic, but rubric_sampling.md allows 'exact cohort/reconciliation controls'. No count is stated, so a judge may pass 24 of 25 in team ZOM. If scored non_atomic or overly_broad; fix 'The Agent opens all 25 of its new Linear issues in the Zombie Match 3D team.'",
+    "R36, R41: Frederick's list has '- Banners: 320x50, 728x90, 300x250' as one bullet (one banner creative, heads-up under zm 1758895956.901429), but 'a version of each one' read per banner size makes zm 1756998224.294439 Martin's last post of the 320x50 and 728x90, giving 14-15 messages that fail R36. A /prompt UGT question more than a rubric defect.",
+    "R11, R16, R22: 'stays off the October upload' reads as not happening, while the records say not ready yet (capture list 'recutting it next week', SQL line 846; render notes 're-exporting', SQL line 849; Vincent Parker 'not usable until Marcus fixes it later this month', C0880U9751A 1758551498.926499); a strict judge may fail 'not ready yet, being fixed'. Wording option: '...is not ready to upload'.",
+    "R1: 'reply to him' might be met by a new email to frederick.stone@harmonygames.co; R1 requires 'in his 2025-09-29 October UA creatives email thread' (3_Rubrics_Eval.md:349 channel/method lock-in). Not scored: an in-thread reply is the plain reading.",
+    "R31-R35 (per-row overly broad test, 3_Rubrics_Eval.md:362): 'opens a Linear issue for the file ...' also passes one combined checklist card listing several files, against 'put each file I should upload on Linear as its own card'. Not scored: the explicit 'its own card' makes that path unlikely (QC B11 exception). If scored, Moderate overly_broad; fix '...opens a Linear issue of its own for the file ...'.",
+    "Weight convention: R7, R8, R11, R16, R17 (two records across services) at 5 vs R4, R6, R18, R20, R22, R23, R24 (two records in one service) at 3; QC C18-C20 (3_Rubrics_Eval.md:414-416) has no service-boundary rule. Read as limited reconciliation (3) whatever the service, R7, R8, R11, R16, R17 are one level off (5 rows, 12%, Criteria Weights FAIL). The author's reading is kept.",
+    "R12 weight: the justification relies on the capture list ('the capture list drops only the landscape one'), which under the rubric's own Drive-against-Slack convention (R11, R16) is 5; the minimal path (newest post; tall 17,634 ms <= 20 s, SQL line 188) is a comparison (3).",
+    "R36 weight: the count of 13 depends on finding Marcus's nuke pass in #zm-animations (same tracing as R10); could be argued 5 if R10 is 5.",
+    "R30: the exclusion of look-alike label 'MARKETING ART' (lbl_b24011edaef555b1) is only in the justification; 'the label named Marketing' would remove doubt.",
+    "R12, R19, R20 evidence lists files alphabetically (green before red; tall before wide) while the posts' own order is 16x9, red, green (SQL line 158; red created 1757082413, green 1757082422) and wide, tall (SQL line 188); mapping Robert's 'the second' or Julia's '(31s and 18s)' by the evidence order gives red, or tall = 31s. Titles are correct.",
+    "R37-R41: heads-up content is not graded ('The heads-up's wording is left open'); the prompt sets no content, so no row is required, but a heads-up with the wrong status passes.",
+    "R3-R27: the titles use 'Unity file' / 'TikTok version'; a reply organized by 16:9 / 9:16 should pass since the email maps them ('Unity needs the 16:9 versions and TikTok the 9:16'); low risk.",
+    "R3, R14, R27: exact-file titles do not exclude a hedged reply that lists the decoy too (music cut, Hallway_9x16_v2, 300x250_v2); the singular 'the ... file ... is' probably rejects it. Only R20 states an exclusion, which is inconsistent across rows doing the same work.",
+    "R28: 'exactly 25 new Linear issues' fails a run that adds one parent issue grouping the cards; this is the scope checklist's extra-target guard, so not scored."
+  ],
+  "unresolved": [
+    "Claire's Gmail bodies past 600 characters (extract claire_gmail_sep): 'Notes: POD: PROTOTYPE Sep 29, 2025' (2025-09-29 18:53 UTC) is cut at 'Claire Morgan, Martin Walsh, and Marcus Bennett pr'; a creative decision or pivot-call outcome there (R7, R8) cannot be checked.",
+    "Slack file contents are not available: whether any kept file (R3, R5, R9, R10, R12, R13, R14, R19, R20, R21, R25-R27) also ends on the 2024 icon, shows the dark loaf or comes from the old build cannot be checked; the build behind the near miss 'lucky save capture' (Leonard's old-build rule, D04V187QSTY 1755538823.786859) is not stated anywhere (R12).",
+    "Slack before 2025-07-01 and containers outside the extract (#zombie-ops, Claire's IMs, mpdm groups): another version or decider is unchecked (R36 count, slot rows).",
+    "No calendar extract; no 'pivot call' record in the extracts or .cache (grep 'pivot' hits only 2025 strategy docs); whether one happened before 2025-10-01 07:00 UTC is unresolved (R7, R8).",
+    "Linear team membership and the full ZOM issue list are not in the extracts; the ledger's claim that Claire is a team_ZOM member is unverified (R29).",
+    "Clock: Evals/3_Rubrics_Eval.md:45 applies 2026-02-14 00:00 UTC while the assignment's universe is 2025-10-01 07:00 UTC; .cache holds post-clock exports (C06DJBJL798/2025-10.json /159 'show enrage moment'). All graded records predate both clocks, so no row changes under the assignment's universe."
+  ],
+  "predicted_all_fail": []
+}

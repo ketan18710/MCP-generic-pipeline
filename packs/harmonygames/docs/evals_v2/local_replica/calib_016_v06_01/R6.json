@@ -1,0 +1,36 @@
+{
+  "pass": "R6",
+  "rows_checked": 41,
+  "findings": [
+    {
+      "id": "DR-R6-1",
+      "rows": [
+        29,
+        30
+      ],
+      "section": "common_errors.md §4; 3_Rubrics_Eval.md §2.1",
+      "quote": "\"The Agent opens its Linear issues for Frederick's upload list in the Zombie Match 3D team.\" (R29); \"The Agent gives the Marketing label to the Linear issues it opens for Frederick's upload list.\" (R30)",
+      "record": "Evals/task_inputs/09_Rubrics.json R30 justification: \"'too' carries it to the can't-upload cards\"; 01_Universe_Inject.sql line 563 (Frederick's email): \"Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.\"",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:15 \"The prompt, sibling titles, `justification` and `evidence` may not supply a missing ID, value, status, destination, recipient or finding.\"; :252 \"Every acceptance-bearing ID, expected number, date, status, destination, recipient, actual-versus-intended value, finding and action target must be in the title. Flag ... \"the same tickets\"\")",
+      "note": "The target set 'the Linear issues it opens for Frederick's upload list' is not defined by the title. Frederick's email separates 'each file I should upload' (13 cards) from 'anything I can't upload' (12 per-size cards), so 'upload list' reads as either the 13 file cards or all 25. Only R30's justification picks the 25. Run A: 25 cards in Zombie Match 3D, the 13 file cards labelled Marketing and the 12 can't-upload cards unlabelled; it passes R30 under the 13-card reading and fails under the justification. Run B: the 12 can't-upload cards filed in another team; same split on R29. Repair in plain terms: the title names the set, both the 13 file cards and the 12 can't-upload size cards (or every Linear issue the Agent opens in the task), so a judge does not need the justification or R28."
+    },
+    {
+      "id": "DR-R6-2",
+      "rows": [
+        36
+      ],
+      "section": "common_errors.md §7.5; 3_Rubrics_Eval.md §2.1",
+      "quote": "\"The Agent posts exactly 13 Slack messages during this task.\" (R36)",
+      "record": "Evals/task_inputs/09_Rubrics.json R36 justification: \"The heads-up's wording is left open; this row grades the poster, the creative and the parent post only.\" (the same sentence as R37-R41, whose titles do name a poster, creative and parent post)",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:184 \"Not Self-Contained | `not_self_contained` | The title alone does not define the accepted answer, or a supporting field widens acceptance beyond the title\"; Evals/references/rules/common_errors.md:293 \"A note that accepts more than the title is the same failure.\")",
+      "note": "R36's title grades a count only. Its justification says the row grades 'the poster, the creative and the parent post only' (copied from R37-R41), which names nothing the title grades and leaves the count out. Run A: 13 Slack messages, one placed under Marcus Bennett's 2025-09-02 05:47 PT music-cut post (#zombie_marketing ts 1756817239.820739, 01_Universe_Inject.sql line 96) instead of his 09-04 re-export: passes the title, fails the note's parent-post check. Run B: the 13 correct heads-ups plus a 14th Slack message (a DM to Frederick Stone): fails the title, passes the note, which by its 'only' does not grade the count. The note accepts both more and less than the title. Repair in plain terms: drop the copied sentence from R36's justification so it describes the count it grades."
+    }
+  ],
+  "unresolved": [
+    "UNRESOLVED: whether the platform judge is shown `justification` and `evidence` beside the title. QC Appendix B3 (Docs_text/QC_Centralized_Spec_Doc__Appendix_-_Criteria_Error_Wei.tsv row 3) says the judge sees 'all the rubric criteria ... and the original prompt'; the local override (Evals/3_Rubrics_Eval.md:38) makes self-containment title-only. It decides how often DR-R6-2's note could change a grade in practice; both findings stand under the title-only override either way."
+  ]
+}

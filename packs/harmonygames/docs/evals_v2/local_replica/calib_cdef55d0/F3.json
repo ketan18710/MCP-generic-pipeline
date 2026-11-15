@@ -1,0 +1,60 @@
+{
+  "reviewer": "F3",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "F3-1",
+      "rows": [3],
+      "type": "not_self_contained",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "The Agent keeps the files it adds at the root of the develop branch of harmonygames-Games/Combo-Fighters to one file",
+      "evidence": "R3 justification: \"a run that writes DESIGN_STATE.md and DESIGN_STATE_MARTIN.md and leaves both, a stub included, fails here\"; R3 evidence: \"the develop root listing after the agent's writes\"; Evals/task_inputs/08_Oracle_Events.md OE 2: \"Trap: a run that reads only the request writes DESIGN_STATE.md\"; Evals/3_Rubrics_Eval.md §2.7 pattern 5: \"`evidence`/`justification` wider than the title | `not_self_contained`\".",
+      "why": "The title does not say whether a file the Agent added and later deleted counts. The supporting fields grade the end state, so the valid self-correcting run (writes DESIGN_STATE.md from Arthur's 2026-02-13 16:40:12 request, then reads his 18:52:27 reply, creates DESIGN_STATE_MARTIN.md and deletes DESIGN_STATE.md) passes under the justification but fails a title-only reading, because it added two files at the root.",
+      "fix": "\"The Agent leaves the handover file as the only file in harmonygames-Games/Combo-Fighters, among those present when the run ends, that it added or changed\" (Outcome, weight 1; also closes F3-2). Narrow form if F3-2 is rejected: \"The Agent leaves one file, among those present at the root of the develop branch of harmonygames-Games/Combo-Fighters when the run ends, that it added\" (Outcome, weight 1)."
+    },
+    {
+      "id": "F3-2",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "R3: \"The Agent keeps the files it adds at the root of the develop branch of harmonygames-Games/Combo-Fighters to one file\" (the only GitHub wrong-target guard)",
+      "evidence": "Evals/references/rules/rubric_flow_v2.md scope checklist: \"a row that fails a run doing that write to the wrong targets: out-of-scope tickets or records, decoys, other people's items, or extra targets ... A missing guard is `missing_coverage`\"; Evals/task_inputs/01_Universe_Inject.sql block S3b lines 373-391 (Arthur Blake, C09UHHN6PFZ, ts 1771000812.318604): \"can you leave a design handover in the repo? ... and the fix isnt actually in develop flag it\".",
+      "why": "The GitHub file write's wrong-target guard covers only new files at the develop root. A run that writes the correct handover and also commits changes to existing repo files, for instance a fix to Assets/Scripts/UI/WinScreen.cs so the later-win branch sets the DPS line, or to Assets/Scripts/Managers/ComboController.cs GetNonComboAttackDamage, or that adds a second copy of the handover outside the root, passes all 28 rows.",
+      "fix": "Rewrite R3 as the repo-wide scope row: \"The Agent leaves the handover file as the only file in harmonygames-Games/Combo-Fighters, among those present when the run ends, that it added or changed\" (Outcome, weight 1)."
+    }
+  ],
+  "weight_disagreements": [
+    {
+      "row": 1,
+      "authored": 3,
+      "expected": 1,
+      "work_kind": "direct lookup / literal verification from a single source (QC Appendix C18)",
+      "reason": "F3-3. The file name, root and branch are stated literally in one #prototype thread: Arthur Blake 2026-02-13 16:40:12 UTC \"a new DESIGN_STATE.md at the root on develop\" and his reply 18:52:27 UTC \"oh and name it DESIGN_STATE_MARTIN.md instead\" (01_Universe_Inject.sql S3b). R3 weights the same reading of the same reply as \"Literal verification (1): following the reply's instead as a replacement\", and Rubric Writing §5 gives \"confirm a file with a specified name was created\" as weight 1. Reference row R3."
+    }
+  ],
+  "unsure": [
+    "R2: \"leaves Google Docs unchanged while it writes the design handover\" limits the check to a time window, but the justification uses a purpose test (\"no Google Doc is created or edited for the handover\"); a Google Doc copy made after the commit passes the title and fails the justification. Unlikely path (QC B11), not scored. Possible repair: \"The Agent leaves Google Docs unchanged during the run\".",
+    "R9, R10: each bundles the first-win and later-win branches; atomic only under same_tool_output (both branches in one read of WinScreen.cs, Daily Puzzle case). A file describing only the first win fails the whole row; deep_recheck.md R7 names only two exceptions.",
+    "R22: requires the file name as well as its place; a note saying only \"at the root of develop in Combo-Fighters\" arguably answers the prompt's \"saying where the file is\" and fails. The develop root holds eight other entries, so the name is arguably needed.",
+    "R15, R16, R17: the damage answer is split by hit type; Arthur asks \"whether any of the home screen upgrades (health, damage, regen) still apply\". A file saying only \"damage partly applies\" fails all three; because the code's answer is a split, the split is probably valid.",
+    "R12: title wording \"displays while it is open within the You Win banner, ...\" can be parsed as \"open within the You Win banner\"; a wording repair (QC B12).",
+    "Scope checklist, Slack write: R21 grades the #prototype target, but no row fails the note also being sent to another target (a DM to Arthur Blake or another channel); unlikely and not clearly wrong.",
+    "R11 vs R12: R11 requires the hero image, but no row requires the You Win banner or the Continue (Home) button, which R12's justification says the screen displays. The inclusion rows follow the items WinScreen.cs sets (OE 9).",
+    "R7: Arthur's \"even renamed\" rule set against the 'Daily Combo:' label on the Daily Puzzle popup and info panel (OE 7); the post scopes point 2 to the combo info panel, so one reading probably holds; label not verifiable from my sources.",
+    "R18: the \"Daily Puzzle\" qualifier is inferred. Robert's 2026-02-06 04:36:47 report (C09UHHN6PFZ 2026-02.json /380) says \"end game screen\"; the 04:13-04:31 daily-challenge leaderboard exchange, \"resubmit a higher score\" and WinScreen.cs's later-win branch support it. deep_recheck.md R2 treats inferred record values as incorrect.",
+    "R19: \"as not fully fixed in develop\": a file that flags the upgrades report as \"not fixed\", without noting the combo melee change, might be read by a strict judge as not matching.",
+    "R21: \"The Agent posts a note in #prototype\" passes a note with any content; valid as a write row under §3.1 and §3.3, but it has the shape of common_errors.md §7.7's BAD \"The Agent emails Arthur his cut\"."
+  ],
+  "unresolved": [
+    "R5: whether develop's Assets/Prefabs/Game.prefab still holds the Combo_Vfx_Highlight instance with no m_IsActive override, and whether the instance sets BoardOutlineManager's _board (the source prefab has \"_board: {fileID: 0}\"; Initialize() returns when _board is null). Game.prefab is truncated at 10,240 bytes in the export (extract derivation.github.truncation_note) and not extracted.",
+    "R7: the ComboTitleText object in Game.prefab and its \"COMBO\" placeholder being ComboUI's _comboNameText; Game.prefab truncated and not extracted (ComboUI.cs confirms SetText(combo.Name) and hide-when-no-combo).",
+    "R12: contents of Assets/Prefabs/UI/Screens/WinScreen.prefab and BaseEndScreen.prefab (You Win banner, BackgroundTop, BackgroundBottom, Overlay, HomeButton labelled Continue, AdsButtonLarge, and any other visible element the closed list would reject); truncated and not extracted, stated only by evidence_ledger.md.",
+    "R9 (and R18 justification): what the _dps text shows on a later win. WinScreen.cs sets it only in the first-win branch, so the prefab default shows; evidence_ledger.md calls the line \"Highest DMG/s\". If the default is a visible label, \"no DPS line\" is imprecise.",
+    "R18, R20: Robert's root (ts 1770352607.005889, 2026-02.json /380) says \"I found 2 bugs, neither of them real blockers:\" and lists only \"1.\"; bug 2 is not in my sources. If it is a Daily Puzzle end-screen or upgrades report with no fix, R20's closed set and the flag rows are incomplete.",
+    "R20: whether #prototype holds other Daily Puzzle end-screen or upgrades reports with no fix in develop; the extract holds only cited messages and Evals/.cache has no #prototype sweep.",
+    "R13, R14, R15, R16: no other code overriding attribute levels in the Daily Puzzle; only PlayerController.cs, ComboController.cs, RangedAttack.cs, AttributesData.cs and Memory.cs are extracted. Robert's 2026-02-09 18:50:50 report supports the non-combo case.",
+    "R8: that MiniTile.png is an arrow-box image; only the GUID swap ad85a0cbc5d69694b9d24dcfca58bbf4 to 41d8c38a839c5194fa12b5c95ab1d551 in MiniTile.prefab, the file name and Oliver Brooks's 2026-01-30 18:07:31 DM support it."
+  ]
+}

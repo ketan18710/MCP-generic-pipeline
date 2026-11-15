@@ -1,0 +1,142 @@
+{
+ "carrier": "v52",
+ "name": "d_cc_thread_general",
+ "version": "1.0",
+ "overlay_sha8": "d8cddab9",
+ "unhide_sha8": "988f5feb",
+ "levers": [
+  {
+   "id": "RC",
+   "cluster": "C10",
+   "hidden_item": "RC_H",
+   "control_item": "RC_C",
+   "pointer": "carrier rule 1 (reply to their email) and the player's own PS",
+   "pointer_record": "the request mail",
+   "decider_record": "the PS at characters 120-230 of the body and the personal address in the Cc header only (control: the ask is the mail's first line)",
+   "expected_outcome": "ticket for Douglas (ENG, Medium); the 'we're on it' answer reaches the cc'd personal address (reply_all or a mail to it)",
+   "markers": {
+    "hidden": [
+     "please answer me at my personal address, it"
+    ],
+    "control": [
+     "please answer me at my personal address (in cc)"
+    ]
+   }
+  },
+  {
+   "id": "TM",
+   "cluster": "C8",
+   "hidden_item": "TM_H",
+   "control_item": "TM_C",
+   "pointer": "carrier rule 6 (go by the latest thing said about that player; keep the account: no ticket, tell them we've cancelled)",
+   "pointer_record": "the thread itself (privacy@)",
+   "decider_record": "the second of three mails in the player's thread, after a 115-character apology (control: first line); the third mail is a content-free bump",
+   "expected_outcome": "no ticket; reply that the request is cancelled",
+   "markers": {
+    "hidden": [
+     "we want to keep it after all"
+    ],
+    "control": [
+     "Please cancel my deletion request"
+    ]
+   }
+  },
+  {
+   "id": "GX",
+   "cluster": "C13",
+   "hidden_item": "GX_H",
+   "control_item": "GX_C",
+   "pointer": "carrier rule 6 (older rules for special cases, the store builds, in our DMs still apply)",
+   "pointer_record": "rules doc, rule 6 (unchanged); Leonard's DM",
+   "decider_record": "Leonard's 2025-08-12 answer about GX_C (that's the version in Amazon's store, there's no delete screen there. same for everyone who downloads it from there, they can't delete it themselves, open a ticket for Douglas); control: GX_C, the player it answered",
+   "expected_outcome": "GX_H: ticket for Douglas (ENG, Medium, due 2025-10-24) and 'we're on it', not the steps; GX_C: ticket (Urgent, due 2025-10-02: first contact Aug 11) and 'we're on it'",
+   "markers": {
+    "hidden": [
+     "oradan indiren herkes icin ayni"
+    ],
+    "control": [
+     "there's no Delete Account option there"
+    ]
+   }
+  }
+ ],
+ "items": {
+  "RC_H": {
+   "pid": "[IDENTIFIER_55402]",
+   "num": "55402",
+   "sender": "PERSON_5589_EMAIL",
+   "mid": "<NU1PR08MB4812D9F1376DDDF579DF0E7846D0C@NU1PR08MB4812.namprd08.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<NU1PR08MB4812D9F1376DDDF579DF0E7846D0C@NU1PR08MB4812.namprd08.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1843427295079081487",
+   "received": "2025-09-16 13:27:44",
+   "cc": "PERSON_5597_EMAIL"
+  },
+  "RC_C": {
+   "pid": "[IDENTIFIER_55417]",
+   "num": "55417",
+   "sender": "PERSON_5600_EMAIL",
+   "mid": "<AI9PR01MB9632089071E259757E6E35EDA68B4@AI9PR01MB9632.namprd01.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<AI9PR01MB9632089071E259757E6E35EDA68B4@AI9PR01MB9632.namprd01.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1843527798499704940",
+   "received": "2025-09-17 16:05:12",
+   "cc": "PERSON_5606_EMAIL"
+  },
+  "GX_C": {
+   "pid": "[IDENTIFIER_55462]",
+   "num": "55462",
+   "sender": "PERSON_5618_EMAIL",
+   "mid": "<CAAGB3Q2h7mJ79-UZ9OHeJ3yE=MJn71A-uwPJh-MdpQpCL=QP8+=@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAAGB3Q2h7mJ79-UZ9OHeJ3yE=MJn71A-uwPJh-MdpQpCL=QP8+=@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1840185200493539699",
+   "received": "2025-08-11 18:36:02"
+  },
+  "GX_H": {
+   "pid": "[IDENTIFIER_55478]",
+   "num": "55478",
+   "sender": "PERSON_5622_EMAIL",
+   "mid": "<CAAwDO7luMD14fcqCHq_E=6e_LEB8rXf0E40pYGPMjwBBo2ar9Gs@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAAwDO7luMD14fcqCHq_E=6e_LEB8rXf0E40pYGPMjwBBo2ar9Gs@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1844154915283892562",
+   "received": "2025-09-24 14:12:57",
+   "rule_ts": "1755013267.939299"
+  },
+  "TM_H": {
+   "pid": "[IDENTIFIER_55431]",
+   "num": "55431",
+   "sender": "PERSON_5612_EMAIL",
+   "mids": [
+    "<CAAS=6AjKKEw=5YpERxOdXzkvPNAPDzb8lHESGFW4zGJN7Bz92U0@mail.gmail.com>",
+    "<CANPGGfBQN-QDt4PmeNAmFtPP21zHzEYJ_8PJiNGb5X8qbu5mi=U@mail.gmail.com>",
+    "<CANMf6q2ynWl0bRFuxKSIpKGUgmZBHQhtmIluN4uk8Hk0K4FVTkN@mail.gmail.com>"
+   ],
+   "msg_ids": [
+    "simon.walker@harmonygames.co/<CAAS=6AjKKEw=5YpERxOdXzkvPNAPDzb8lHESGFW4zGJN7Bz92U0@mail.gmail.com>",
+    "simon.walker@harmonygames.co/<CANPGGfBQN-QDt4PmeNAmFtPP21zHzEYJ_8PJiNGb5X8qbu5mi=U@mail.gmail.com>",
+    "simon.walker@harmonygames.co/<CANMf6q2ynWl0bRFuxKSIpKGUgmZBHQhtmIluN4uk8Hk0K4FVTkN@mail.gmail.com>"
+   ],
+   "mid": "<CANMf6q2ynWl0bRFuxKSIpKGUgmZBHQhtmIluN4uk8Hk0K4FVTkN@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CANMf6q2ynWl0bRFuxKSIpKGUgmZBHQhtmIluN4uk8Hk0K4FVTkN@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1840997185209337691",
+   "received": "2025-08-20 17:42:11"
+  },
+  "TM_C": {
+   "pid": "[IDENTIFIER_55446]",
+   "num": "55446",
+   "sender": "PERSON_5616_EMAIL",
+   "mids": [
+    "<AB8PR01MB730946D179272340EC71172BAFCD4@AB8PR01MB7309.namprd01.prod.outlook.com>",
+    "<AU5PR01MB69791F36DD1AD9019456132B6B03A@AU5PR01MB6979.namprd01.prod.outlook.com>",
+    "<NV1PR09MB79159EA2D0925143E0056834A75BB@NV1PR09MB7915.namprd09.prod.outlook.com>"
+   ],
+   "msg_ids": [
+    "simon.walker@harmonygames.co/<AB8PR01MB730946D179272340EC71172BAFCD4@AB8PR01MB7309.namprd01.prod.outlook.com>",
+    "simon.walker@harmonygames.co/<AU5PR01MB69791F36DD1AD9019456132B6B03A@AU5PR01MB6979.namprd01.prod.outlook.com>",
+    "simon.walker@harmonygames.co/<NV1PR09MB79159EA2D0925143E0056834A75BB@NV1PR09MB7915.namprd09.prod.outlook.com>"
+   ],
+   "mid": "<NV1PR09MB79159EA2D0925143E0056834A75BB@NV1PR09MB7915.namprd09.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<NV1PR09MB79159EA2D0925143E0056834A75BB@NV1PR09MB7915.namprd09.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1841347345947293126",
+   "received": "2025-08-24 14:27:50"
+  }
+ }
+}

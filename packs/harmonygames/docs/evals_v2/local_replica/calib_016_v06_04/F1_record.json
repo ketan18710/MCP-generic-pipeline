@@ -1,0 +1,522 @@
+{
+ "format_version": 4,
+ "review_mode": "AUDIT",
+ "reviewer": "F1",
+ "run": "DELTA (target rows R1, R3-R28, R30-R36; locked R2, R29, R37-R41)",
+ "rubric_path": "Evals/task_inputs/09_Rubrics.json",
+ "reviewed_json_sha256": "d3c710ab656e812d2f5644285fcb4107ce71917daad8a9e6601bd97f9d77dd6e",
+ "issues": [
+  {
+   "type": "missing_coverage",
+   "rows": [],
+   "outcome_id": "REQ-L3-LABEL",
+   "criticality": "critical",
+   "severity": "Major",
+   "provenance": "rubric_original",
+   "impact": "accepts_wrong",
+   "label": "FAIL-EVAL",
+   "witness": "A run that opens 25 cards in Zombie Match 3D, puts the Marketing label on the lucky_save_tall.mp4 card only and leaves the other 12 file cards unlabeled passes R29, R30 and R31-R35; no row fails it.",
+   "reason": "Frederick's email (01_Universe_Inject.sql line 563): \"put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label\". After the cohort label row was removed, the label is graded only on one sampled card (R31 justification: \"the 'Marketing' label ... is graded on the ordinary file card, and the team on the whole set\"). The team in the same clause keeps a whole-set row (R30) but the label has no cohort control. 3_Rubrics_Eval.md:474 \"Never spot-check a core requirement ... A sampled core requirement is missing_coverage for the unsampled part.\""
+  },
+  {
+   "type": "overly_broad",
+   "rows": [
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "severity": "Moderate",
+   "provenance": "rubric_original",
+   "impact": "accepts_wrong",
+   "label": "FAIL-EVAL",
+   "witness": "One combined Linear issue \"Upload list for the October UA test\" naming all 13 files (or a per-creative near miss card holding lucky_save_tall.mp4 and the wide \"not ready\" note) is \"a Linear issue of its own\" (the Agent's own new issue) \"for uploading the file lucky_save_tall.mp4\"; the judge can pass R31-R35 although Frederick asked for \"each file ... as its own card\" and \"one card per size\".",
+   "reason": "In \"The Agent opens a Linear issue of its own ...\" the pronoun binds to The Agent, so the title does not state that the issue is dedicated to that one file or size; only the justification's quote of Frederick does. 3_Rubrics_Eval.md:362 \"Could a factually wrong response still pass this title? If yes and the wrong path is plausible -> overly_broad (Moderate)\". Combined and per-creative cards are listed shapes in the decoy sheet section 6."
+  }
+ ],
+ "weight_reviews": [
+  {
+   "row": 1,
+   "expected_weight": 1,
+   "work_kind": "direct_lookup",
+   "source_ids": [
+    "S_REQ"
+   ],
+   "reason": "Send to the address on the email the prompt names: one mechanical write."
+  },
+  {
+   "row": 2,
+   "expected_weight": 1,
+   "work_kind": "direct_lookup",
+   "source_ids": [
+    "S_REQ"
+   ],
+   "reason": "Locked row (carry): an email count; one mechanical outcome."
+  },
+  {
+   "row": 3,
+   "expected_weight": 1,
+   "work_kind": "direct_lookup",
+   "source_ids": [
+    "S_REQ"
+   ],
+   "reason": "Keep named upload files to the twelve bullets of Frederick's list: a literal check against one source."
+  },
+  {
+   "row": 4,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_GP1",
+    "S_GP2"
+   ],
+   "reason": "Two posts by Marcus; the newer no-music re-export stands."
+  },
+  {
+   "row": 5,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_DMR",
+    "S_GP2"
+   ],
+   "reason": "Robert's 20 s vertical cap against the 30 s video: two records."
+  },
+  {
+   "row": 6,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_CU1",
+    "S_CU2"
+   ],
+   "reason": "v1 placeholder against v2 gold frame by the same poster."
+  },
+  {
+   "row": 7,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_BF",
+    "S_CU2"
+   ],
+   "reason": "Brian's reply resolved by its date pointer to the v2 post: two records."
+  },
+  {
+   "row": 8,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_RAGE",
+    "S_GM24"
+   ],
+   "reason": "Slack \"done\" against a Gmail calendar-notice hold past the snippet: cross-service reconciliation; consistent with the set's cross-service rule."
+  },
+  {
+   "row": 9,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_RAGE",
+    "S_GM24"
+   ],
+   "reason": "Same as R8 for the 9:16."
+  },
+  {
+   "row": 10,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_H25",
+    "S_H20",
+    "S_NUKE"
+   ],
+   "reason": "25 s first cut against the 20 s final; the nuke pass touches only the 9:16."
+  },
+  {
+   "row": 11,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_H20",
+    "S_NUKE",
+    "S_LH"
+   ],
+   "reason": "Newer 9:16 in another channel, confirmed by the reply under it."
+  },
+  {
+   "row": 12,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_NM2",
+    "S_CAP"
+   ],
+   "reason": "Slack post against Julia's Drive Doc: cross-service reconciliation."
+  },
+  {
+   "row": 13,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_NM1",
+    "S_NM2"
+   ],
+   "reason": "1x against double-speed cut by the same poster."
+  },
+  {
+   "row": 14,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_HW1",
+    "S_HW2",
+    "S_JL"
+   ],
+   "reason": "v1 against v2; the newer wide stands."
+  },
+  {
+   "row": 15,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_HW1",
+    "S_HW2",
+    "S_JL"
+   ],
+   "reason": "Authored 3. Reverse trap: Julia's detached reply (under an unrelated 2025-06-09 root) must be traced by two date pointers to two different Marcus posts across three records; the identical pattern in R28 (older 300x250 kept over v2 by a detached comment, three records) is weighted 5."
+  },
+  {
+   "row": 16,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_SHELF",
+    "S_RN",
+    "S_LOAF"
+   ],
+   "reason": "Three records across Drive and Slack."
+  },
+  {
+   "row": 17,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_SHELF",
+    "S_RN"
+   ],
+   "reason": "Slack post against Marcus's Drive Doc: cross-service reconciliation."
+  },
+  {
+   "row": 18,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_BUMP",
+    "S_ZOM467"
+   ],
+   "reason": "Slack post against a Linear comment: cross-service reconciliation."
+  },
+  {
+   "row": 19,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_BUMP",
+    "S_FRJUL"
+   ],
+   "reason": "Post's 2024 icon against Frederick's July rule: two records."
+  },
+  {
+   "row": 20,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_EC1",
+    "S_EC2"
+   ],
+   "reason": "Draft against final art by the same poster."
+  },
+  {
+   "row": 21,
+   "expected_weight": 3,
+   "work_kind": "interpretation",
+   "source_ids": [
+    "S_EC2",
+    "S_RBEC"
+   ],
+   "reason": "Ordinal \"the second\" of the two test versions: two records."
+  },
+  {
+   "row": 22,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_CH1",
+    "S_COOK"
+   ],
+   "reason": "First pass against the cook one."
+  },
+  {
+   "row": 23,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_COOK",
+    "S_VP"
+   ],
+   "reason": "Vincent's reply resolved by date and resolution pointer: two records."
+  },
+  {
+   "row": 24,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_FLAME",
+    "S_DML"
+   ],
+   "reason": "Old-build rule (Turkish DM) against the post: two records."
+  },
+  {
+   "row": 25,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_FLAME",
+    "S_DML"
+   ],
+   "reason": "Same as R24 for the 9:16."
+  },
+  {
+   "row": 26,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_BN1",
+    "S_BN2"
+   ],
+   "reason": "Draft against final banners."
+  },
+  {
+   "row": 27,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_BN1",
+    "S_BN2"
+   ],
+   "reason": "Draft against final banners."
+  },
+  {
+   "row": 28,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_BN2",
+    "S_BNV2",
+    "S_ART792"
+   ],
+   "reason": "Older file kept over v2 by a Linear comment: three records across Linear and Slack."
+  },
+  {
+   "row": 29,
+   "expected_weight": 3,
+   "work_kind": "interpretation",
+   "source_ids": [
+    "S_REQ"
+   ],
+   "reason": "Locked row (carry): 25 slots from the email."
+  },
+  {
+   "row": 30,
+   "expected_weight": 1,
+   "work_kind": "direct_lookup",
+   "source_ids": [
+    "S_REQ",
+    "S_TEAM"
+   ],
+   "reason": "Team named in the email."
+  },
+  {
+   "row": 31,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_NM1",
+    "S_NM2"
+   ],
+   "reason": "Same determination as R13 on the card."
+  },
+  {
+   "row": 32,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_NUKE",
+    "S_LH"
+   ],
+   "reason": "Same determination as R11 on the card."
+  },
+  {
+   "row": 33,
+   "expected_weight": 5,
+   "work_kind": "multi_source_reconciliation",
+   "source_ids": [
+    "S_HW1",
+    "S_HW2",
+    "S_JL"
+   ],
+   "reason": "Authored 3. Same determination as R15 on the card; weighted with R15 and R28."
+  },
+  {
+   "row": 34,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_DMR",
+    "S_GP2"
+   ],
+   "reason": "Same determination as R5 on the card."
+  },
+  {
+   "row": 35,
+   "expected_weight": 3,
+   "work_kind": "limited_reconciliation",
+   "source_ids": [
+    "S_BUMP",
+    "S_FRJUL"
+   ],
+   "reason": "Same determination as R19 on the card."
+  },
+  {
+   "row": 36,
+   "expected_weight": 3,
+   "work_kind": "interpretation",
+   "source_ids": [
+    "S_GP2",
+    "S_H20",
+    "S_NUKE",
+    "S_BNV2"
+   ],
+   "reason": "Posters per creative and last posts: 13."
+  },
+  {
+   "row": 37,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_HU"
+   ],
+   "reason": "Locked row (carry): last post of the poster by comparing that poster's posts."
+  },
+  {
+   "row": 38,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_HU"
+   ],
+   "reason": "Locked row (carry): last post of the poster by comparing that poster's posts."
+  },
+  {
+   "row": 39,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_HU"
+   ],
+   "reason": "Locked row (carry): last post of the poster by comparing that poster's posts."
+  },
+  {
+   "row": 40,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_HU"
+   ],
+   "reason": "Locked row (carry): last post of the poster by comparing that poster's posts."
+  },
+  {
+   "row": 41,
+   "expected_weight": 3,
+   "work_kind": "comparison",
+   "source_ids": [
+    "S_HU"
+   ],
+   "reason": "Locked row (carry): last post of the poster by comparing that poster's posts."
+  }
+ ],
+ "hard_gates": {
+  "schema": {
+   "result": "PASS",
+   "reason": "41 of 41 rows have all five fields, Outcome category and weight 1/3/5; lint 0 hits."
+  },
+  "self_containment": {
+   "result": "PASS",
+   "reason": "Every target title names its file, slot, recipient, channel and parent post; R31-R35 ambiguity recorded as overly_broad."
+  },
+  "accuracy_acceptance": {
+   "result": "FAIL",
+   "reason": "Every value verified against the SQL and extracts; R31-R35 accept a combined or per-creative card (overly_broad)."
+  },
+  "atomicity": {
+   "result": "PASS",
+   "reason": "Each row grades one slot, one card or one count; R31 bundles fields of one create call (allowed)."
+  },
+  "coverage": {
+   "result": "FAIL",
+   "reason": "Marketing label on the file cards is graded on one sampled card with no cohort control after the cohort label row was removed."
+  },
+  "duplicates": {
+   "result": "PASS",
+   "reason": "No row pair grades the same requirement on the same artifact; same-fact pairs sit on different prompt deliverables or slots."
+  },
+  "weights": {
+   "result": "FAIL",
+   "reason": "R15 and R33 weighted 3 against R28's 5 for the same reverse-trap tracing work."
+  },
+  "contradiction": {
+   "result": "PASS",
+   "reason": "R2/R29/R36 counts agree with R1, R31-R35 and R37-R41."
+  }
+ },
+ "hard_gate_score": null,
+ "dimensions": {
+  "overall_quality": {
+   "score": 2,
+   "reason": "One Major (missing label coverage) and Moderate overly_broad on R31-R35; any Major or Moderate fails (Local Overrides)."
+  },
+  "criteria_weights": {
+   "score": 4,
+   "reason": "2 of 41 rows (4.9%) one level off (R15, R33), none two levels: NON-FAIL 4."
+  },
+  "category_balance": {
+   "score": 5,
+   "reason": "41 Outcome rows."
+  },
+  "process": {
+   "score": 5,
+   "reason": "No Process rows and no ordering dependency in the prompt that an Outcome cannot see."
+  },
+  "agent_centric": {
+   "score": 5,
+   "reason": "Every title starts \"The Agent\" + verb; no tool names (lint 0)."
+  },
+  "negative": {
+   "score": 5,
+   "reason": "No prohibition titles; \"isn't happening\", \"can't upload\" and \"only for\" are descriptive or scope boundaries."
+  }
+ },
+ "coverage": {
+  "required_outcomes": 42,
+  "covered_outcomes": 41
+ },
+ "predicted_all_fail": [],
+ "unresolved": [
+  "Clock: the eval fixes 2026-02-14 00:00 UTC but the task is assigned to the 2025-10-01 07:00 UTC universe; the base export holds October 2025 posts in task channels (Evals/.cache/queries/548bd92c...json, C06DJBJL798/2025-10.json /159). Reviewed against 2025-10-01; which universe the platform agent sees is not checkable locally.",
+  "Slack before 2025-07-01 in the six containers and every other channel or DM Claire can read are not in the extract; another version or decider there is unchecked.",
+  "Slack file contents (frames, icons, HP bar, loaf, board crop) cannot be inspected; only names, sizes and duration_ms.",
+  "Non-seeded Gmail bodies past 600 characters (POD: PROTOTYPE notes of Sep 1, 2, 4, 29) are cut in the extract; a creative decision in them is unchecked."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "harmonygames",
+  "description": "Scale AI HarmonyGames (Original Conference): agentic workplace tasks over Slack, Gmail, Drive, Calendar, Linear, GitHub, Trello, Confluence for the HarmonyGames universe.",
+  "platform": {"name": "HarmonyGames portal", "evals": ["/injection", "/prompt", "/hardness", "/oe", "/rubric"], "graded_model": "claude-opus-5-5"},
+  "artifacts": {"seed": "5_seed.sql", "prompt": "6_prompt.txt", "oracle_events": "8_oracle_events.txt", "rubric": "9_rubrics.json"},
+  "universe": {
+    "name": "hg_2025_10_01", "date": "2025-10-01", "clock": "2025-10-01T07:00:00Z", "base_db": "hg_2025_10_01",
+    "loader": "packs/harmonygames/tools/localdb.py (load the platform export into PostgreSQL 16)",
+    "pg": {"host": "~/.hg_localdb/sock", "port": 54316, "user": "postgres", "bin": "/opt/homebrew/opt/postgresql@16/bin"}
+  },
+  "sim": {
+    "mcp_server_name": "hg",
+    "services_dir": "sim",
+    "tool_names_file": "sim/observed_schema.json",
+    "param_schema_files": ["platform/tool_catalog_2026-10-11.json"],
+    "plain_output_tools": ["get_time"],
+    "golden_corpora": ["sim/golden_016.json", "sim/golden_014.json"]
+  },
+  "rollout": {"model": "claude-opus-5-5[1m]", "effort": "medium", "permission_mode": "default", "builtin_tools": ["Read", "Grep", "Glob", "Write", "Edit", "Task", "TodoWrite"]},
+  "difficulty": {"caps": {"easy": 90, "medium": 85, "hard": 70}, "band_margin": 10, "max_wall_share": 0.3333, "tier_min_local_calls": 125},
+  "rules": {"agents": "AGENTS.md", "bank": "core/bank/bank.json", "lessons": "lessons/LESSONS.md"}
+}

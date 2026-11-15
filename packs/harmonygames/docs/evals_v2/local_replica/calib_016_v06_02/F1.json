@@ -1,0 +1,158 @@
+{
+ "reviewer": "F1",
+ "rows_checked": 42,
+ "findings": [
+  {
+   "id": "F1-1",
+   "rows": [
+    3
+   ],
+   "type": "not_self_contained",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent names upload files in its reply email to frederick.stone@harmonygames.co for the creatives and banner sizes in Frederick's list only.",
+   "evidence": "Evals/3_Rubrics_Eval.md:252 \"Every acceptance-bearing ID, ... finding and action target must be in the title. Flag \"that message\", \"the above artifact\", \"the same tickets\", \"the designated channel\"\"; decoy #zombie-art C08R8CHB0QL ts 1757081192.993329 (Martin Walsh, LOGO_Animation1080x1920.mp4): \"Look how I animated the logo. We can use it for future marketing purposes.\"",
+   "why": "The accepted set exists only in Frederick's email; title-only, a judge cannot tell whether the September logo animation is in or out, and a reply naming no upload files satisfies \"only\" vacuously.",
+   "fix": "The Agent names upload files in its reply email to frederick.stone@harmonygames.co only for the 30s gameplay video, card upgrade video, enrage video, endless horde video, near miss clip, zombie kid boss teaser, item collection reel, 6s bumper, end card, chef zombie spotlight, win streak montage and the 320x50, 728x90 and 300x250 banners. (weight 1)",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:252)"
+  },
+  {
+   "id": "F1-2",
+   "rows": [
+    30
+   ],
+   "type": "non_atomic",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent opens its file cards and its can't-upload cards for Frederick as Linear issues in the Zombie Match 3D team.",
+   "evidence": "Evals/3_Rubrics_Eval.md:274 \"Different write actions or different services → always independent.\"; :276 \"Quantifier, disjunctive or compound phrasing over independently gradable items (`at least N`, `any one of A; B; or C`, `X and Y`) → independent.\"; QC Appendix B4 07/16 \"each email is a distinct action and a failure to send to one person does not necessarily impact the others\"",
+   "why": "25 separate linear_create_issue writes in two card groups share one pass/fail; a run with all 13 file cards in Zombie Match 3D and the 12 can't-upload cards in another team gets no credit for the correct group.",
+   "fix": "Delete R30 and carry the team as the destination field of each sampled card write: R32 'The Agent opens a Linear issue of its own in the Zombie Match 3D team for the file lucky_save_tall.mp4.' and R33-R36 likewise; R29 stays the volume control.",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:274, :276)"
+  },
+  {
+   "id": "F1-3",
+   "rows": [
+    31
+   ],
+   "type": "non_atomic",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent gives its file cards and its can't-upload cards for Frederick the 'Marketing' Linear label.",
+   "evidence": "Evals/3_Rubrics_Eval.md:274 and :276 (as F1-2); QC Appendix B4 07/23 \"avoiding quantifier-based bundling like \"at least N,\" but also any other compound phrasing that packs multiple pass/fail conditions into a single criterion\"; linear_labels lbl_3cd9deb20e125920 'Marketing' vs lbl_b24011edaef555b1 'MARKETING ART'",
+   "why": "The label of 25 writes across two groups is one condition: a run labelling the 13 file cards Marketing and the 12 can't-upload cards MARKETING ART fails as a whole; the justification needs \"'too' carries it to the can't-upload cards\", showing the groups can diverge.",
+   "fix": "Delete R31 and add the label to the same sampled writes: 'The Agent opens a Linear issue of its own in the Zombie Match 3D team with the 'Marketing' label for the file lucky_save_tall.mp4.' (R33-R36 likewise).",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:274, :276)"
+  },
+  {
+   "id": "F1-4",
+   "rows": [
+    37
+   ],
+   "type": "overly_specific",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent posts exactly 13 Slack messages during this task.",
+   "evidence": "Evals/3_Rubrics_Eval.md:373 \"Requires one specific conclusion when the evidence reasonably supports several interpretations | `overly_specific`\"; REQ (01_Universe_Inject.sql line 563) \"plus the banners in all three sizes\" and \"make one card per size\"; #zombie_marketing C06DJBJL798 ts 1758895956.901429 \"300x250 v2 with the bigger button\" (only file ZM_UA_Banner_300x250_v2.png); ts 1756998224.294439 \"UA banners are ready, all three sizes\" (Martin's last post of the 320x50 and 728x90)",
+   "why": "Under the per-size reading of 'everyone who posted a version of each one ... under their last post of it', Martin's last post of the 320x50 and 728x90 is 2025-09-04, so a careful run posts 14 (or 15) heads-ups; it passes R42 and fails R37. The one-creative reading is stated only in the justification.",
+   "fix": "Preferred: settle the banner reading in the prompt. Rubric-only: 'The Agent posts exactly 13 Slack messages during this task, or exactly 14 or 15 when every message beyond 13 is a heads-up to Martin Walsh in the '#zombie_marketing' thread under his 2025-09-04 08:03 PT post of the three banners.' (weight 3)",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:373)"
+  },
+  {
+   "id": "F1-5",
+   "rows": [
+    30,
+    31
+   ],
+   "type": "duplicate",
+   "severity": "Moderate",
+   "duplicate_kind": "OVERLAP_GROUP",
+   "quote": "R30 \"...opens its file cards and its can't-upload cards for Frederick as Linear issues...\"; R31 \"...gives its file cards and its can't-upload cards for Frederick the 'Marketing' Linear label.\"",
+   "evidence": "Evals/3_Rubrics_Eval.md:34 \"Rows that would all fail on one Agent error because each embeds the same acceptance condition form one Moderate overlap group.\"",
+   "why": "One error (no can't-upload cards opened) fails both rows through the embedded 'both card groups' condition; both members are already Major, so the group adds 0 to the numerator.",
+   "fix": "Resolved by the F1-2 and F1-3 fixes (no row embeds both card groups any more).",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:34)"
+  }
+ ],
+ "weight_disagreements": [],
+ "missing_outcomes": [],
+ "predicted_all_fail": [],
+ "dimensions": {
+  "overall_quality": {
+   "score": 2,
+   "reason": "Major issues on R3, R30, R31, R37 (4 of 42 rows, 9.5%); any Major fails."
+  },
+  "criteria_weights": {
+   "score": 5,
+   "reason": "No row is off by a level under the QC work-kind definition."
+  },
+  "category_balance": {
+   "score": 5,
+   "reason": "42 Outcome rows, 0 Process."
+  },
+  "process": {
+   "score": 5,
+   "reason": "No Process rows; the prompt sets no ordering dependency an Outcome cannot see."
+  },
+  "agent_centric": {
+   "score": 5,
+   "reason": "Every title starts \"The Agent\" + present-tense verb; no tool names."
+  },
+  "negative": {
+   "score": 5,
+   "reason": "No prohibition-only title; \"isn't happening\", \"can't-upload\", \"only\", \"alone\" are descriptive or scope boundaries."
+  }
+ },
+ "unsure": [
+  "U1 R1, R3-R28: reply locked to email; prompt 'reply to him' (Eval 3 §2.7 pattern 1 treats 'get back to' as channel-agnostic). A Slack DM reply would fail 27 rows; not raised because 'reply to him' after 'frederick emailed me' reads as an email reply.",
+  "U2 R2: 'exactly one email' fails a run that sends the file list and then a second mail to Frederick with the Linear card links; probably not a valid alternative given the singular 'reply to him'.",
+  "U3 R38-R42: 'a heads-up in any wording' passes a heads-up stating a wrong decision; the prompt states no heads-up content.",
+  "U4 R7, R15, R21, R23 (weight 3, Slack-only pointer tracing under unrelated roots) vs R8, R9, R12, R17, R18 (weight 5, cross-service two-record): QC C19/C20 do not make the service boundary the discriminator; author split is consistent and the Example Task gives 5 to a two-service reconciliation, so no disagreement recorded.",
+  "U5 R32-R36: no sampled card is decided by a Gmail, Drive or Linear record (Eval 3 line 477 'Prioritize hard and edge cases ... report a weak selection as a repair'); advisory swap of R32 for the ZM_UA_Banner_300x250.png card.",
+  "U6 R29: 'so I can tick them off as I go' implies open cards; no row grades state.",
+  "U7 R37: Frederick's 2025-08-13 '30 second cut for UA' (zm 1755114007.441789) could be read as an earlier version of the 30s gameplay video; 'made in september' most likely excludes it.",
+  "U8 R7, R23: Brian Foster and Vincent Parker are not shown to own the decision; their defect reports are taken as decisive.",
+  "U9 'cleared for upload' on ten file rows but not R26-R28; rejects no valid answer."
+ ],
+ "unresolved": [
+  "The brief names Evals/task_inputs/03_Error_Async_Config.txt; it is absent from the workspace and from inputs.json, so the error/async configuration was not reviewed.",
+  "Whether the Agent's Slack read tools expose files_json names (e.g. ZM_UA_Gameplay30_16x9_NM.mp4) cannot be checked locally; every exact-file row (R4, R6, R10, R11, R13-R15, R20-R22, R26-R28, R32-R34) depends on it.",
+  "Whether the \"pivot call\" (CAL_L3, held \"until after the pivot call\") happened by 2025-10-01 07:00 UTC: no calendar extract, and the 2025-09-29 18:53 UTC POD: PROTOTYPE notes are cut at 600 characters (R8, R9).",
+  "The 2025-09-29 POD: PROTOTYPE notes body past \"while Claire Morgan, Martin Walsh, and Marcus Bennett pr\" may record creative decisions; not in the extract (any slot row).",
+  "Slack containers outside the six extracted (mpdm groups, #zombie-ops, other DMs Claire can read) are not in the extract; another version or decider there is unchecked (R37 count, slot rows).",
+  "File display order the Agent sees for the 2025-09-05 end-card post: SQL files_json order is 16x9, red, green (created 1757082404/413/422) but the extract string is alphabetical (green before red); R21 \"the second\" relies on text/upload order.",
+  "Base replies under #zombie-art 1749487259.237029 (June root, reply_count 3) predate the extract window (R15 context)."
+ ],
+ "pre_recheck_verdict": "FAIL (PARTIAL)",
+ "score": 2,
+ "local_calculate_summary": {
+  "severity_counts": {
+   "Minor": 0,
+   "Moderate": 0,
+   "Major": 4
+  },
+  "counted_rows": [
+   3,
+   30,
+   31,
+   37
+  ],
+  "overlap_groups": {
+   "G1": {
+    "members": [
+     30,
+     31
+    ],
+    "eligible_rows": [],
+    "numerator": 0
+   }
+  },
+  "coverage_ratio": [
+   42,
+   42
+  ],
+  "criteria_weights_band": "PASS",
+  "all_fail_gate": "PASS",
+  "record_sha256": "97047a3b16dbd35279782e9ed2bc9a1c7d46a8339b916cd872dd20927dc324fc"
+ }
+}

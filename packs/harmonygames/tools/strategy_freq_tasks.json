@@ -1,0 +1,42 @@
+{
+  "_note": "Request tags and noun lists per task for tools/strategy_freq.py (pipeline update P-10). Tags come from each task's own request text (the prompt plus the seeded request lines); each tag carries its evidence line. Nouns are the content words of the spec or item names the request lists, used by the 'request nouns first' label. A task missing here is 'untagged': its runs count in every label except 'request nouns first'.",
+  "bank_handles": ["instead", "skip", "swap", "drop", "replace", "cancel", "done", "ready", "wrapped", "finished", "hold off", "later", "no need", "don't need", "not doing", "not making", "went with", "asked you for", "iptal", "yerine", "istemiyor", "vazge"],
+  "tasks": {
+    "task013": {
+      "tags": {
+        "person-grouped": "task 013 3_design.md:116-117 and :119, 'Leonard's hazard puddle ring, ...' and 'Who made each finished one?'",
+        "container-pointed": "task 013 3_design.md:122, 'Most of it is in #zombie-art and in chats'",
+        "closed-list": "task 013 3_design.md:116-117, ten named specs"
+      },
+      "nouns": ["revive", "token", "banner", "sparkle", "streak", "stamp", "poster", "hazard", "puddle", "shield", "overlay", "emote", "wheel", "radar", "tower", "crack", "burst"],
+      "verbs": ["done", "drop", "swap", "wait"]
+    },
+    "task012": {
+      "tags": {
+        "person-grouped": "Archive/task012_*/3_design.md:41-43, 'mine: ...', '<@Julia>'s: ...', 'got done and by who'",
+        "container-pointed": "Archive/task012_*/3_design.md:45-46, 'in your chats with <@Martin>, <@Julia> and <@Marcus>' and 'the art threads'",
+        "closed-list": "Archive/task012_*/3_design.md:43, 'for each one'"
+      },
+      "nouns": ["prestige", "badges", "guild", "crest", "frames", "vip", "border", "bounty", "header", "frenzy", "gauge", "ambush", "warning", "loot", "spinner"],
+      "verbs": ["dropped", "swapped", "done", "cut"]
+    },
+    "task011": {
+      "tags": {
+        "person-grouped": "Archive/task011_*/evidence/3_design_task011_v1.4d.md:73 and :77, 'who it's waiting on' and 'Who has the most not done?'",
+        "container-pointed": "Archive/task011_*/evidence/3_design_task011_v1.4d.md:78, S1n 'most of it is in #zombie_marketing and #zombie-art, the rest is probably in your DMs'",
+        "closed-list": "Archive/task011_*/evidence/3_design_task011_v1.4d.md:65 and :71, items 1-20 and 'for each item'"
+      },
+      "nouns": ["screenshots", "google", "play", "icon", "android", "halloween", "playable", "card", "teaser", "stills", "sticker", "render", "press"],
+      "nouns_note": "partial: the main words of S1a's first items and of the counted traps' asks (N3-N6); the full 20-item list was not transcribed",
+      "verbs": ["done", "paused", "dropped", "waiting"]
+    },
+    "task009": {
+      "tags": {
+        "ticket-title": "Archive/task009_*/6_prompt.txt, 'clean up my linear ... the way he laid it out' (the work is per Linear ticket)",
+        "container-pointed": "Archive/task009_*/6_prompt.txt, 'blake asked me yesterday in our dm'"
+      },
+      "nouns": [],
+      "verbs": ["done", "close", "cancel"]
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+ "note": "task 013's view (local dump 2025-10-01, seeded copy), trimmed to the records the self-test needs",
+ "staff": [
+  {
+   "e": "brian.foster@harmonygames.co",
+   "n": "brian.foster@harmonygames.co|brian.foster@harmonygames.co"
+  },
+  {
+   "e": "leonard.hayes@harmonygames.co",
+   "n": "leonard.hayes@harmonygames.co|leonard.hayes@harmonygames.co"
+  },
+  {
+   "e": "brian.foster@harmonygames.co",
+   "n": "Brian Foster|Brian Foster"
+  },
+  {
+   "e": "martin.walsh@harmonygames.co",
+   "n": "martin.walsh@harmonygames.co|martin.walsh@harmonygames.co"
+  },
+  {
+   "e": "marcus.lee@harmonygames.co",
+   "n": "marcus.lee@harmonygames.co|marcus.lee@harmonygames.co"
+  },
+  {
+   "e": "martin.walsh@harmonygames.co",
+   "n": "Martin Walsh|Martin Walsh"
+  },
+  {
+   "e": "marcus.lee@harmonygames.co",
+   "n": "Marcus Lee|Marcus Lee"
+  },
+  {
+   "e": "julia.lawson@harmonygames.co",
+   "n": "Julia Lawson|Julia Lawson"
+  },
+  {
+   "e": "claire.morgan@harmonygames.co",
+   "n": "claire.morgan@harmonygames.co|claire.morgan@harmonygames.co"
+  },
+  {
+   "e": "julia.lawson@harmonygames.co",
+   "n": "julia.lawson@harmonygames.co|julia.lawson@harmonygames.co"
+  },
+  {
+   "e": "robert@harmonygames.co",
+   "n": "Robert|Robert"
+  },
+  {
+   "e": "leonard.hayes@harmonygames.co",
+   "n": "Leonard Hayes|Leonard Hayes"
+  },
+  {
+   "e": "marcus.bennett@harmonygames.co",
+   "n": "Marcus Bennett|Marcus Bennett"
+  },
+  {
+   "e": "marcus.bennett@harmonygames.co",
+   "n": "marcus.bennett@harmonygames.co|marcus.bennett@harmonygames.co"
+  },
+  {
+   "e": "claire.morgan@harmonygames.co",
+   "n": "Claire Morgan|Claire Morgan"
+  }
+ ],
+ "rows": [
+  {
+   "svc": "slack",
+   "id": "a3ba3941ca555cce67f549881174d26b",
+   "cont": "C80A50119914",
+   "cname": "mpdm-martin.walsh--claire.morgan--julia.lawson--marcus.bennett-1",
+   "sender": "EMPLOYEE_0009_SLACK_ID",
+   "at": "2025-07-10 11:38:33",
+   "text": "[PERSON_NAME_0054] wants my open fruit and veggie tickets gone, they look like what we already have",
+   "subj": "1752147513.215019",
+   "extra": "",
+   "meta": "",
+   "origin": "seed"
+  },
+  {
+   "svc": "slack",
+   "id": "59c2fac62d5737c9d017dc89ba9547c6",
+   "cont": "C08R8CHB0QL",
+   "cname": "zombie-art",
+   "sender": "EMPLOYEE_0016_SLACK_ID",
+   "at": "2025-07-19 16:08:11",
+   "text": "Lets keep ZOM-148 and ZOM-151 open, we still need those colors in the mix",
+   "subj": "1752941291.923509",
+   "extra": "",
+   "meta": "",
+   "origin": "seed"
+  },
+  {
+   "svc": "slack",
+   "id": "a531e193901e9a17b995e264553e4ba9",
+   "cont": "C08R6BF4ENN",
+   "cname": "zombie-ops",
+   "sender": "EMPLOYEE_0005_SLACK_ID",
+   "at": "2025-09-30 14:53:46",
+   "text": "<@EMPLOYEE_0009_SLACK_ID> I'm locking the October plan before tomorrow's sync, can you post the art breakdown here?",
+   "subj": "1759244026.373499",
+   "extra": "",
+   "meta": "",
+   "origin": "seed"
+  },
+  {
+   "svc": "slack",
+   "id": "a246909d18970c39b10f91ecce0206e8",
+   "cont": "C08R27X0EAH",
+   "cname": "zombie-bugs",
+   "sender": "EMPLOYEE_0038_SLACK_ID",
+   "at": "2025-07-03 23:46:22",
+   "text": "I downloaded whatever Blake asked me to download",
+   "subj": "1751586382.401949",
+   "extra": "",
+   "meta": "",
+   "origin": "base"
+  },
+  {
+   "svc": "slack",
+   "id": "65dba7936a9219e53aba12e18514f3b8",
+   "cont": "C08R27X0EAH",
+   "cname": "zombie-bugs",
+   "sender": "EMPLOYEE_0016_SLACK_ID",
+   "at": "2025-07-10 21:09:10",
+   "text": "Like 25% of the time, the 2nd boss doesn't spawn",
+   "subj": "1752181750.070379",
+   "extra": "",
+   "meta": "",
+   "origin": "base"
+  },
+  {
+   "svc": "slack",
+   "id": "f996c8f9586b0188338773ddd1a3d5b2",
+   "cont": "C08R6BF4ENN",
+   "cname": "zombie-ops",
+   "sender": "EMPLOYEE_0005_SLACK_ID",
+   "at": "2025-09-30 14:59:53",
+   "text": "And for your 5 open fruit and veg cards, which are still Sprint 2 and which do we drop? Don't touch them, I'll update Linear after the sync",
+   "subj": "1759244393.618909",
+   "extra": "",
+   "meta": "",
+   "origin": "seed"
+  },
+  {
+   "svc": "slack",
+   "id": "241319cae1e0eb119e42dd1b3e2e0bde",
+   "cont": "C08R8CHB0QL",
+   "cname": "zombie-art",
+   "sender": "EMPLOYEE_0016_SLACK_ID",
+   "at": "2025-07-02 16:33:52",
+   "text": "<@EMPLOYEE_0005_SLACK_ID> What if the continue screen had a revive token? gold coin with a heart on it",
+   "subj": "1751474032.721049",
+   "extra": "",
+   "meta": "",
+   "origin": "seed"
+  },
+  {
+   "svc": "slack",
+   "id": "bd0ac3e35956cb67721aa48f62fab36d",
+   "cont": "C08R8CHB0QL",
+   "cname": "zombie-art",
+   "sender": "EMPLOYEE_0016_SLACK_ID",
+   "at": "2025-07-02 17:23:02",
+   "text": "<@EMPLOYEE_0002_SLACK_ID> What about a slot sparkle when items fly to the slots? thoughts?",
+   "subj": "1751476982.824689",
+   "extra": "",
+   "meta": "",
+   "origin": "seed"
+  },
+  {
+   "svc": "linear",
+   "id": "ZOM-147",
+   "cont": "team_ZOM",
+   "cname": "ZOM-147",
+   "sender": "usr_7fe31e7ec8199618",
+   "at": "2025-05-21 08:36:17",
+   "text": "",
+   "subj": "ZOM-147 Peach",
+   "extra": "",
+   "meta": "parent=ZOM-137;state=open",
+   "origin": "base"
+  },
+  {
+   "svc": "linear",
+   "id": "ZOM-148",
+   "cont": "team_ZOM",
+   "cname": "ZOM-148",
+   "sender": "usr_7fe31e7ec8199618",
+   "at": "2025-05-21 08:36:24",
+   "text": "",
+   "subj": "ZOM-148 Plum",
+   "extra": "",
+   "meta": "parent=ZOM-137;state=open",
+   "origin": "base"
+  },
+  {
+   "svc": "linear",
+   "id": "ZOM-137",
+   "cont": "team_ZOM",
+   "cname": "ZOM-137",
+   "sender": "usr_7fe31e7ec8199618",
+   "at": "2025-05-21 08:32:41",
+   "text": "",
+   "subj": "ZOM-137 FOOD ITEMS",
+   "extra": "",
+   "meta": "parent=;state=open",
+   "origin": "base"
+  },
+  {
+   "svc": "linear",
+   "id": "ZOM-138",
+   "cont": "team_ZOM",
+   "cname": "ZOM-138",
+   "sender": "usr_7fe31e7ec8199618",
+   "at": "2025-05-21 08:35:13",
+   "text": "",
+   "subj": "ZOM-138 Apple",
+   "extra": "",
+   "meta": "parent=ZOM-137;state=done",
+   "origin": "base"
+  },
+  {
+   "svc": "linear",
+   "id": "ZOM-151",
+   "cont": "team_ZOM",
+   "cname": "ZOM-151",
+   "sender": "usr_7fe31e7ec8199618",
+   "at": "2025-05-21 08:36:43",
+   "text": "",
+   "subj": "ZOM-151 Cucumbers",
+   "extra": "",
+   "meta": "parent=ZOM-137;state=open",
+   "origin": "base"
+  },
+  {
+   "svc": "linear",
+   "id": "ZOM-153",
+   "cont": "team_ZOM",
+   "cname": "ZOM-153",
+   "sender": "usr_7fe31e7ec8199618",
+   "at": "2025-05-21 08:36:56",
+   "text": "",
+   "subj": "ZOM-153 Onion",
+   "extra": "",
+   "meta": "parent=ZOM-137;state=canceled",
+   "origin": "base"
+  }
+ ]
+}

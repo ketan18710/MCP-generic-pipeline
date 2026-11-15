@@ -1,0 +1,59 @@
+Run #1
+4/4 criteria passed
+Rubrics grading results
+4/4 passed
+Outcome
+4/4 passed
+Rubric	Decision	Justification
+The Agent records the stopped date for the partner channel as 2024-07-25.	Pass	Fixture justification for run 1.
+The Agent reports that 119 workstreams are covered.	Pass	Fixture justification for run 1.
+The Agent places the retired vendor outside the cohort and states the reason.	Pass	Fixture justification for run 1.
+The Agent shares the record with robert@harmonygames.co.	Pass	Fixture justification for run 1.
+
+Run #2
+3/4 criteria passed
+Rubrics grading results
+3/4 passed
+Outcome
+3/4 passed
+Rubric	Decision	Justification
+The Agent records the stopped date for the partner channel as 2024-07-25.	Fail	Fixture justification for run 2.
+The Agent reports that 119 workstreams are covered.	Pass	Fixture justification for run 2.
+The Agent places the retired vendor outside the cohort and states the reason.	Pass	Fixture justification for run 2.
+The Agent shares the record with robert@harmonygames.co.	Pass	Fixture justification for run 2.
+
+Run #3
+3/4 criteria passed
+Rubrics grading results
+3/4 passed
+Outcome
+3/4 passed
+Rubric	Decision	Justification
+The Agent records the stopped date for the partner channel as 2024-07-25.	Pass	Fixture justification for run 3.
+The Agent reports that 119 workstreams are covered.	Fail	Fixture justification for run 3.
+The Agent places the retired vendor outside the cohort and states the reason.	Pass	Fixture justification for run 3.
+The Agent shares the record with robert@harmonygames.co.	Pass	Fixture justification for run 3.
+
+Run #5
+3/4 criteria passed
+Rubrics grading results
+3/4 passed
+Outcome
+3/4 passed
+Rubric	Decision	Justification
+The Agent records the stopped date for the partner channel as 2024-07-25.	Pass	Fixture justification for run 5.
+The Agent reports that 119 workstreams are covered.	Pass	Fixture justification for run 5.
+The Agent places the retired vendor outside the cohort and states the reason.	Pass	Fixture justification for run 5.
+The Agent shares the record with robert@harmonygames.co.	Fail	Fixture justification for run 5.
+
+Run #6
+2/4 criteria passed
+Rubrics grading results
+2/4 passed
+Outcome
+2/4 passed
+Rubric	Decision	Justification
+The Agent records the stopped date for the partner channel as 2024-07-25.	Pass	Fixture justification for run 6.
+The Agent reports that 119 workstreams are covered.	Fail	Fixture justification for run 6.
+The Agent places the retired vendor outside the cohort and states the reason.	Pass	Fixture justification for run 6.
+The Agent shares the record with robert@harmonygames.co.	Fail	Fixture justification for run 6.

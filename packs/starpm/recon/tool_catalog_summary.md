@@ -1,0 +1,287 @@
+# StarPM tool catalog (268 tools, 8 servers)
+# Source: git show v4-StarPM:StarPM_Base_Universe/7_Server_Tools_Details.json (copy: recon/7_Server_Tools_Details.json)
+# '*' = required. Descriptions truncated at 150 chars; the full text is in the JSON.
+
+## airtable (22 tools)
+- airtable_health() :: Check the health and connectivity status of the Airtable server.
+- ping() :: Send a ping request to verify the Airtable server is responsive.
+- list_workspaces(offset, pageSize) :: List all available Airtable workspaces, with optional pagination via offset and pageSize.
+- list_bases(offset, pageSize) :: List all Airtable bases accessible to the current user, with optional pagination.
+- search_bases(searchQuery*) :: Search for Airtable bases by name or keyword using a search query string.
+- list_tables_for_base(baseId*) :: List all tables within a specified Airtable base.
+- get_table_schema(baseId*, tables*) :: Retrieve the schema (field definitions, types, and configurations) for one or more tables in a base.
+- list_records_for_table(baseId*, tableId*, cursor, fieldIds, filters, pageSize, recordIds, sort) :: List records from a specific table in a base, with support for filtering, sorting, field selection, pagination, and fetching specific record IDs.
+- search_records(baseId*, table*, query*, fields) :: Search for records in a specific table using a text query, optionally restricting results to specific fields.
+- create_records_for_table(baseId*, tableId*, records*, typecast, fieldIds) :: Create one or more new records in a specified table, with optional typecast for automatic field value conversion.
+- update_records_for_table(baseId*, tableId*, records*, typecast, fieldIds, performUpsert) :: Update one or more existing records in a specified table, with optional typecast and upsert behavior.
+- delete_records_for_table(baseId*, tableId*, recordIds*) :: Delete one or more records from a specified table by their record IDs.
+- list_record_comments(baseId*, tableId*, recordId*, pageSize, offset) :: List all comments on a specific record in a table, with optional pagination.
+- create_record_comment(baseId*, tableId*, recordId*, text*, parentCommentId) :: Add a new comment to a specific record, optionally as a reply to an existing comment via parentCommentId.
+- list_pages_for_base(baseId*) :: List all interface designer pages available in a specified base.
+- list_records_for_page(baseId*, pageId*, filters, elementId, pageSize, cursor) :: List records associated with a specific interface page, with optional filtering, element targeting, and pagination.
+- get_record_for_page(baseId*, path*) :: Retrieve a specific record as rendered within an interface page, using a path object to identify it.
+- create_base(workspaceId*, name*, tables) :: Create a new Airtable base in a specified workspace, optionally pre-configured with tables.
+- create_table(baseId*, name*, fields*, description) :: Create a new table in a base with a name, required fields array, and an optional description.
+- update_table(baseId*, tableId*, name, description) :: Update a table's name or description within a specified base.
+- create_field(baseId*, tableId*, field*) :: Add a new field (column) to a table with a specified field configuration object.
+- update_field(baseId*, tableId*, fieldId*, name, description, options) :: Update an existing field's name, description, or type-specific options by fieldId.
+
+## contacts (8 tools)
+- contacts_health() :: Check the health and connectivity status of the Contacts server.
+- contacts_get_contacts(limit, cursor) :: Retrieve a paginated list of all contacts, with optional limit and cursor for pagination.
+- contacts_get_contact(contact_id*) :: Retrieve the full details of a single contact by its unique contact_id.
+- contacts_add_new_contact(first_name*, last_name*, gender, age, nationality, city_living, country, status, job, description, phone, email, address) :: Create a new contact with required first_name and last_name, plus optional fields including gender, age, nationality, city_living, country, status, jo
+- contacts_edit_contact(contact_id*, updates*) :: Update an existing contact's information by its contact_id, passing the changed fields via an updates object.
+- contacts_delete_contact(contact_id*) :: Permanently delete a contact by its unique contact_id.
+- contacts_search_contacts(query*, limit, cursor) :: Search for contacts using a text query string, with optional limit and cursor for pagination.
+- contacts_show_data(limit, cursor) :: List and display raw contact data entries, with optional limit and cursor for pagination.
+
+## gcalendar (9 tools)
+- gcalendar_health() :: Check the health and connectivity status of the Google Calendar server.
+- list_calendars(pageSize, pageToken) :: List all calendars accessible to the current user, with optional pagination via pageSize and pageToken.
+- list_events(calendarId, startTime, endTime, timeZone, pageSize, pageToken, orderBy, fullText, eventTypeFilter) :: List events from a calendar with optional filtering by time range (startTime/endTime), text search (fullText), event type (eventTypeFilter), ordering 
+- get_event(eventId*, calendarId) :: Retrieve the full details of a specific calendar event by its eventId, with an optional calendarId.
+- create_event(summary*, startTime*, endTime*, calendarId, description, location, allDay, attendeeEmails, addGoogleMeetUrl, googleMeetUrl, colorId, notificationLevel, overrideReminders, recurrenceData, visibility, timeZone) :: Create a new calendar event with required summary, startTime, and endTime, plus optional calendarId, description, location, allDay flag, attendeeEmail
+- update_event(eventId*, calendarId, summary, description, location, startTime, endTime, addedAttendeeEmails, removedAttendeeEmails, addGoogleMeetUrl, googleMeetUrl, colorId, notificationLevel, overrideReminders, visibility, timeZone) :: Update an existing calendar event by eventId, with optional changes to summary, description, location, start/end times, added/removed attendees, Googl
+- delete_event(eventId*, calendarId, notificationLevel) :: Delete a specific event by eventId, with optional calendarId and notificationLevel to control cancellation notices.
+- respond_to_event(eventId*, responseStatus*, calendarId, notificationLevel, responseComment) :: Respond to a calendar event invitation with a responseStatus (accepted, declined, tentative), with optional calendarId, notificationLevel, and respons
+- suggest_time(attendeeEmails*, startTime*, endTime*, durationMinutes, preferences, timeZone) :: Find available time slots by checking the free/busy status of specified attendeeEmails within a startTime-to-endTime range, with optional durationMinu
+
+## gmail (13 tools)
+- gmail_health() :: Check the health and connectivity status of the Gmail server.
+- search_threads(query, pageSize, pageToken, includeTrash) :: Search for email threads using an optional query string (Gmail search syntax), with optional pageSize, pageToken for pagination, and includeTrash flag
+- get_thread(threadId*, messageFormat) :: Retrieve the full details of a specific email thread by its threadId, with optional messageFormat to control output format.
+- list_drafts(query, pageSize, pageToken) :: List email drafts in the mailbox, with optional query filter, pageSize, and pageToken for pagination.
+- create_draft(to, cc, bcc, subject, body, htmlBody, replyToMessageId, attachments) :: Create a new email draft with optional to, cc, bcc recipient arrays, subject, body (plain text), htmlBody (HTML), replyToMessageId for threading, and 
+- list_labels(pageSize, pageToken) :: List all Gmail labels (both system and user-created) in the mailbox, with optional pagination.
+- create_label(displayName*, color, messageListVisibility, labelListVisibility) :: Create a new Gmail label with a required displayName, plus optional color, messageListVisibility, and labelListVisibility settings.
+- update_label(labelId*, displayName, color, messageListVisibility, labelListVisibility) :: Update an existing Gmail label by labelId, with optional changes to displayName, color, messageListVisibility, and labelListVisibility.
+- delete_label(labelId*) :: Permanently delete a Gmail label by its labelId. System labels cannot be deleted.
+- label_thread(threadId*, labelIds*) :: Apply one or more labels (by labelIds array) to an entire email thread identified by threadId.
+- unlabel_thread(threadId*, labelIds*) :: Remove one or more labels (by labelIds array) from an entire email thread identified by threadId.
+- label_message(messageId*, labelIds*) :: Apply one or more labels (by labelIds array) to a specific email message identified by messageId.
+- unlabel_message(messageId*, labelIds*) :: Remove one or more labels (by labelIds array) from a specific email message identified by messageId.
+
+## hubspot (14 tools)
+- hubspot_health() :: Check the health and connectivity status of the HubSpot CRM server.
+- get_user_details(include) :: Retrieve the profile and details of the current HubSpot user, with an optional include array to specify additional data sections.
+- get_organization_details(include) :: Retrieve details about the current HubSpot organization/portal, with an optional include array to specify additional data sections.
+- search_crm_objects(object_type*, filter_groups, query, sorts, properties, limit, after) :: Search for CRM objects of a specified object_type (contacts, companies, deals, tickets, etc.) using optional filter_groups, query string, sorts, prope
+- get_crm_objects(object_type*, object_ids*, properties) :: Retrieve one or more CRM objects by their object_ids for a specified object_type, with optional property selection.
+- manage_crm_objects(object_type*, action*, objects*) :: Create, update, or delete CRM objects of a specified object_type by providing an action and an objects array with the relevant properties.
+- search_properties(objectType*, keywords, query, limit) :: Search for CRM property definitions for a required objectType, using optional keywords array, query string, and limit.
+- get_properties(objectType*, propertyNames) :: Retrieve detailed property definitions for a required objectType, optionally filtered to specific propertyNames.
+- search_owners(searchQuery, ownerIds, limit, offset) :: Search for HubSpot owners (assignable users) using an optional searchQuery or specific ownerIds, with pagination via limit and offset.
+- get_campaign_contacts_by_type(campaignId*, contactType*, limit, offset, startDate, endDate) :: Retrieve contacts associated with a marketing campaign (by campaignId) filtered by a required contactType (e.g., opened, clicked), with optional pagin
+- get_campaign_analytics(campaignIds*, metricType) :: Retrieve performance analytics and metrics for one or more marketing campaigns specified by campaignIds array, with optional metricType filter.
+- get_campaign_asset_metrics(campaignCrmObjectId*, assetType*, crmObjectIds) :: Retrieve metrics for individual assets of a specified assetType within a campaign (by campaignCrmObjectId), with optional crmObjectIds filter.
+- submit_feedback(feedback, feedback_text, category) :: Submit feedback about the HubSpot CRM tools, with optional feedback value, feedback_text, and category.
+- tool_guidance(toolNames*) :: Retrieve contextual guidance and documentation for specified HubSpot CRM tools by providing a toolNames array.
+
+## linear (42 tools)
+- linear_health() :: Check the health and connectivity status of the Linear project management server.
+- list_issues(assignee, team, project, cycle, label, priority, query, parent, state, createdAfter, createdBefore, dueAfter, dueBefore, includeArchived, pageSize, cursor) :: List issues with optional filtering by assignee, team, project, cycle, label, priority, query text, parent, state, and date ranges (createdAfter/Befor
+- get_issue(id, includeRelations, includeCustomerNeeds, includeReleases) :: Retrieve the full details of a specific issue by its issue ID, including optional sub-issue expansion.
+- save_issue(id, title, description, team, assignee, priority, state, project, cycle, milestone, labels, links, parentId, dueDate, estimate, blockedBy, blocks, relatedTo, duplicateOf, removeBlockedBy, removeBlocks, removeRelatedTo) :: Create or update an issue with fields such as title, description, status, assignee, team, project, priority, labels, due date, estimate, parent issue,
+- list_projects(team, member, initiative, label, state, includeArchived, query, pageSize, cursor) :: List projects with optional filtering by team, status, lead, date ranges, health, and text search, with pagination.
+- get_project(id, includeMembers, includeMilestones, includeResources) :: Retrieve the full details of a specific project by its project ID.
+- save_project(id, name, summary, description, state, priority, startDate, targetDate, lead, addTeams, removeTeams, setTeams, addMembers, removeMembers, setMembers, addInitiatives, removeInitiatives, setInitiatives, addLabels, removeLabels, setLabels) :: Create or update a project with fields such as name, description, status, lead, teams, dates, health, priority, and content.
+- list_teams(query, pageSize, cursor) :: List all teams in the Linear workspace, with optional filtering and pagination.
+- get_team(id*) :: Retrieve the full details of a specific team by its team ID.
+- list_users(query, pageSize, cursor) :: List all users in the Linear workspace, with optional filtering and pagination.
+- get_user(query*) :: Retrieve the full details of a specific user by their user ID.
+- list_comments(issueId, projectId, initiativeId, documentId, milestoneId, pageSize, cursor) :: List comments on issues or projects, with optional filtering by author, creation date, and body content, with pagination.
+- save_comment(id, body, parentId, issueId, projectId, initiativeId, documentId, milestoneId, quotedText) :: Create or update a comment on an issue or project, with support for markdown body and document content.
+- delete_comment(id*) :: Permanently delete a comment by its comment ID.
+- list_issue_statuses(team*) :: List all available issue workflow statuses, optionally filtered by team.
+- get_issue_status(team*, name*, id) :: Retrieve the details of a specific issue status by ID, or find a status by name and team.
+- list_issue_labels(team) :: List all issue labels available in the workspace, with optional team filtering.
+- create_issue_label(name*, color, team, parent, isGroup, description) :: Create a new issue label with a specified name, color, description, and optional team/parent assignment.
+- list_project_labels() :: List all project-specific labels available in the workspace.
+- list_initiatives(owner, parentInitiative, status, query, includeArchived, includeProjects, includeSubInitiatives, pageSize, cursor) :: List strategic initiatives with optional filtering by status, date ranges, and text search, with pagination.
+- get_initiative(id*) :: Retrieve the full details of a specific initiative by its ID.
+- save_initiative(id, name, description, status, owner, targetDate, parentInitiatives) :: Create or update an initiative with fields such as name, description, status, owner, dates, and sort order.
+- list_milestones(project*, pageSize, cursor) :: List project milestones with optional filtering by name and date ranges, with pagination.
+- get_milestone(project*, id, name) :: Retrieve the full details of a specific milestone by ID, optionally looked up by name.
+- save_milestone(project*, id, name, description, targetDate, sortOrder) :: Create or update a milestone with fields such as name, description, dates, and sort order.
+- list_documents(project, initiative, creator, includeArchived, pageSize, cursor) :: List documents with optional filtering by project, creator, date, title, and content search, with pagination.
+- get_document(id, slug) :: Retrieve the full details of a specific document by its document ID.
+- save_document(id, title, content, icon, color, project, issue, initiative, cycle) :: Create or update a document with title, content (markdown), project association, icon, and color.
+- search_documentation(query*) :: Search across all Linear documentation and documents using a text query.
+- list_cycles(teamId*, type, pageSize, cursor) :: List team cycles (sprints) with optional filtering by team, date range, status, and completion metrics.
+- get_status_updates(type, id, project, initiative, user, startedAfter, startedBefore, pageSize, cursor) :: Retrieve status updates (project check-ins) with optional filtering by project, initiative, author, date, and health status.
+- save_status_update(type*, id, body, health, project, initiative) :: Create or update a status update for a project or initiative, including health, body content, and associated reactions.
+- delete_status_update(id*, type) :: Permanently delete a status update by its ID.
+- create_attachment(issue*, title*, contentBase64*, contentType, subtitle) :: Create a new attachment linked to an issue, using a URL, title, subtitle, icon, and metadata.
+- prepare_attachment_upload(issue*, filename*, contentType*, size*) :: Prepare a file upload by requesting a pre-signed upload URL for a file of specified size and type.
+- create_attachment_from_upload(issue*, assetUrl*, title*, subtitle, contentType) :: Create an attachment on an issue from a previously uploaded file, with title, subtitle, and metadata.
+- get_attachment(id*) :: Retrieve the details of a specific attachment by its attachment ID.
+- delete_attachment(id*) :: Permanently delete an attachment by its attachment ID.
+- extract_images(content*) :: Extract all image URLs embedded within a specified issue's description or comments.
+- list_diffs(owner, repo, status, query, pageSize, cursor) :: List code diffs (pull request references) linked to issues, with optional filtering by issue, status, author, and date.
+- get_diff(query*) :: Retrieve the full details of a specific diff (pull request reference) by its ID.
+- get_diff_threads(query*, resolved) :: Retrieve review comment threads associated with a specific diff.
+
+## quickbooks (141 tools)
+- quickbooks_health() :: Check the health and connectivity status of the QuickBooks accounting server.
+- create_account(properties) :: Create a new chart-of-accounts entry (e.g., bank, expense, revenue account) in QuickBooks.
+- create_attachable(properties) :: Upload and attach a file or note to a QuickBooks transaction or entity.
+- create_bill_payment(properties) :: Record a payment made against one or more vendor bills.
+- create-bill(properties) :: Create a new vendor bill representing money owed for goods or services received.
+- create_class(properties) :: Create a new class for categorizing transactions across departments or business segments.
+- create_credit_memo(properties) :: Create a credit memo to record a credit issued to a customer.
+- create_customer(properties) :: Create a new customer record in QuickBooks with contact and billing details.
+- create_department(properties) :: Create a new department for organizational reporting and tracking.
+- create_deposit(properties) :: Record a bank deposit, grouping one or more payments or other funds.
+- create_employee(properties) :: Create a new employee record with personal and employment details.
+- create_estimate(properties) :: Create a new estimate (quote or proposal) for a customer.
+- create_invoice(properties) :: Create a new invoice to bill a customer for products or services.
+- create_item(properties) :: Create a new product or service item used on invoices, bills, and other transactions.
+- create_journal_entry(properties) :: Create a manual journal entry with debit and credit lines.
+- create_payment_method(properties) :: Create a new payment method type (e.g., cash, check, credit card).
+- create_payment(properties) :: Record a customer payment received against one or more invoices.
+- create_purchase_order(properties) :: Create a new purchase order to request goods or services from a vendor.
+- create_purchase(properties) :: Record a purchase transaction (expense or check) for goods or services.
+- create_refund_receipt(properties) :: Create a refund receipt to record a refund given to a customer.
+- create_sales_receipt(properties) :: Create a sales receipt for a point-of-sale transaction where payment is received immediately.
+- create_term(properties) :: Create new payment terms (e.g., Net 30, Due on Receipt) for invoices and bills.
+- create_time_activity(properties) :: Record a time activity entry for an employee or vendor, tracking billable or non-billable hours.
+- create_transfer(properties) :: Record a funds transfer between two bank or financial accounts.
+- create_vendor_credit(properties) :: Create a vendor credit representing a credit received from a vendor.
+- create-vendor(properties) :: Create a new vendor record with contact and payment details.
+- delete_attachable(id*) :: Delete an attachment or linked note from a QuickBooks entity.
+- delete_bill_payment(id*) :: Delete a previously recorded bill payment.
+- delete-bill(id*) :: Delete a vendor bill from QuickBooks.
+- delete_credit_memo(id*) :: Delete a credit memo issued to a customer.
+- delete_customer(id*) :: Delete or deactivate a customer record.
+- delete_deposit(id*) :: Delete a bank deposit record.
+- delete_employee(id*) :: Delete or deactivate an employee record.
+- delete_estimate(id*) :: Delete an estimate (quote) from QuickBooks.
+- delete_invoice(id*) :: Delete an invoice from QuickBooks.
+- delete_item(id*) :: Delete or deactivate a product or service item.
+- delete_journal_entry(id*) :: Delete a manual journal entry.
+- delete_payment(id*) :: Delete a recorded customer payment.
+- delete_purchase_order(id*) :: Delete a purchase order.
+- delete_purchase(id*) :: Delete a purchase transaction (expense or check).
+- delete_refund_receipt(id*) :: Delete a refund receipt.
+- delete_sales_receipt(id*) :: Delete a sales receipt.
+- delete_time_activity(id*) :: Delete a time activity entry.
+- delete_transfer(id*) :: Delete a funds transfer between accounts.
+- delete_vendor_credit(id*) :: Delete a vendor credit record.
+- delete-vendor(id*) :: Delete or deactivate a vendor record.
+- get_account(id*) :: Retrieve the full details of a specific chart-of-accounts entry by its ID.
+- get_aged_payables(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate an aged payables report showing outstanding bills grouped by aging period, with optional date range, vendor filters, accounting method, and r
+- get_aged_receivables(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate an aged receivables report showing outstanding invoices grouped by aging period, with optional date range, customer filters, accounting metho
+- get_attachable(id*) :: Retrieve the details of a specific attachment or linked note by its ID.
+- get_balance_sheet(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a balance sheet report showing assets, liabilities, and equity, with optional date range, accounting method, department, and reporting filter
+- get_bill_payment(id*) :: Retrieve the full details of a specific bill payment by its ID.
+- get-bill(id*) :: Retrieve the full details of a specific vendor bill by its ID.
+- get_cash_flow(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a cash flow statement showing operating, investing, and financing activities, with optional date range, accounting method, department, and re
+- get_class(id*) :: Retrieve the full details of a specific class by its ID.
+- get_company_info(id) :: Retrieve the company profile and settings for the connected QuickBooks company.
+- get_credit_memo(id*) :: Retrieve the full details of a specific credit memo by its ID.
+- get_customer_balance(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a customer balance summary or detail report, with optional date range, customer filters, and reporting preferences.
+- get_customer_sales(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a sales-by-customer report, with optional date range, customer filters, and reporting preferences.
+- get_customer(id*) :: Retrieve the full details of a specific customer by its ID.
+- get_department(id*) :: Retrieve the full details of a specific department by its ID.
+- get_deposit(id*) :: Retrieve the full details of a specific bank deposit by its ID.
+- get_employee(id*) :: Retrieve the full details of a specific employee by their ID.
+- get_estimate(id*) :: Retrieve the full details of a specific estimate (quote) by its ID.
+- get_general_ledger(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a general ledger report showing all transactions posted to accounts, with optional date range, account filters, and reporting preferences.
+- get_journal_entry(id*) :: Retrieve the full details of a specific journal entry by its ID.
+- get_payment_method(id*) :: Retrieve the full details of a specific payment method by its ID.
+- get_payment(id*) :: Retrieve the full details of a specific customer payment by its ID.
+- get_profit_and_loss(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a profit and loss (income statement) report, with optional date range, accounting method, customer, vendor, department, and reporting filters
+- get_purchase_order(id*) :: Retrieve the full details of a specific purchase order by its ID.
+- get_purchase(id*) :: Retrieve the full details of a specific purchase transaction by its ID.
+- get_refund_receipt(id*) :: Retrieve the full details of a specific refund receipt by its ID.
+- get_sales_receipt(id*) :: Retrieve the full details of a specific sales receipt by its ID.
+- get_tax_agency(id*) :: Retrieve the full details of a specific tax agency by its ID.
+- get_tax_code(id*) :: Retrieve the full details of a specific tax code by its ID.
+- get_tax_rate(id*) :: Retrieve the full details of a specific tax rate by its ID.
+- get_term(id*) :: Retrieve the full details of a specific payment term by its ID.
+- get_time_activity(id*) :: Retrieve the full details of a specific time activity entry by its ID.
+- get_transfer(id*) :: Retrieve the full details of a specific funds transfer by its ID.
+- get_trial_balance(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a trial balance report showing debit and credit totals for all accounts, with optional date range, accounting method, department, and reporti
+- get_vendor_balance(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a vendor balance summary or detail report, with optional date range, vendor filters, and reporting preferences.
+- get_vendor_credit(id*) :: Retrieve the full details of a specific vendor credit by its ID.
+- get_vendor_expenses(date_macro, start_date, end_date, accounting_method, customer, vendor, columns) :: Generate a vendor expense report showing purchases and bills by vendor, with optional date range, vendor filters, and reporting preferences.
+- get-vendor(id*) :: Retrieve the full details of a specific vendor by its ID.
+- read_invoice(invoice_id*) :: Read and parse the full content of an invoice, including line items and payment status.
+- read_item(item_id*) :: Read and parse the full content of a product or service item definition.
+- search_accounts(query, max_results, start_position, active, filters) :: Search for chart-of-accounts entries using an optional query string, with active status filter, filters object, and pagination (max_results, start_pos
+- search_attachables(query, max_results, start_position, active, filters) :: Search for attachments and linked notes using an optional query string, with active status filter, filters object, and pagination (max_results, start_
+- search_bill_payments(query, max_results, start_position, active, filters) :: Search for bill payment records using an optional query string, with active status filter, filters object, and pagination (max_results, start_position
+- search_bills(query, max_results, start_position, active, filters) :: Search for vendor bills using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_budgets(query, max_results, start_position, active, filters) :: Search for budget records using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_classes(query, max_results, start_position, active, filters) :: Search for classes using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_credit_memos(query, max_results, start_position, active, filters) :: Search for credit memos using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_customers(query, max_results, start_position, active, filters) :: Search for customer records using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_departments(query, max_results, start_position, active, filters) :: Search for departments using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_deposits(query, max_results, start_position, active, filters) :: Search for bank deposits using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_employees(query, max_results, start_position, active, filters) :: Search for employee records using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_estimates(query, max_results, start_position, active, filters) :: Search for estimates (quotes) using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_invoices(query, max_results, start_position, active, filters) :: Search for invoices using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_items(query, max_results, start_position, active, filters) :: Search for product or service items using an optional query string, with active status filter, filters object, and pagination (max_results, start_posi
+- search_journal_entries(query, max_results, start_position, active, filters) :: Search for journal entries using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_payment_methods(query, max_results, start_position, active, filters) :: Search for payment methods using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_payments(query, max_results, start_position, active, filters) :: Search for customer payments using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_purchase_orders(query, max_results, start_position, active, filters) :: Search for purchase orders using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_purchases(query, max_results, start_position, active, filters) :: Search for purchase transactions using an optional query string, with active status filter, filters object, and pagination (max_results, start_positio
+- search_refund_receipts(query, max_results, start_position, active, filters) :: Search for refund receipts using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_sales_receipts(query, max_results, start_position, active, filters) :: Search for sales receipts using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_tax_agencies(query, max_results, start_position, active, filters) :: Search for tax agencies using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_tax_codes(query, max_results, start_position, active, filters) :: Search for tax codes using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_tax_rates(query, max_results, start_position, active, filters) :: Search for tax rates using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_terms(query, max_results, start_position, active, filters) :: Search for payment terms using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_time_activities(query, max_results, start_position, active, filters) :: Search for time activity entries using an optional query string, with active status filter, filters object, and pagination (max_results, start_positio
+- search_transfers(query, max_results, start_position, active, filters) :: Search for funds transfers using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_vendor_credits(query, max_results, start_position, active, filters) :: Search for vendor credits using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- search_vendors(query, max_results, start_position, active, filters) :: Search for vendor records using an optional query string, with active status filter, filters object, and pagination (max_results, start_position).
+- update_account(id, SyncToken, properties) :: Update an existing chart-of-accounts entry with new property values, using optional id, SyncToken, and properties object.
+- update_attachable(id, SyncToken, properties) :: Update an existing attachment's metadata or linked content, using optional id, SyncToken, and properties object.
+- update_bill_payment(id, SyncToken, properties) :: Update an existing bill payment record, using optional id, SyncToken, and properties object.
+- update-bill(id, SyncToken, properties) :: Update an existing vendor bill, using optional id, SyncToken, and properties object.
+- update_class(id, SyncToken, properties) :: Update an existing class definition, using optional id, SyncToken, and properties object.
+- update_company_info(id, properties) :: Update the company profile and settings for the connected QuickBooks company.
+- update_credit_memo(id, SyncToken, properties) :: Update an existing credit memo, using optional id, SyncToken, and properties object.
+- update_customer(id, SyncToken, properties) :: Update an existing customer record, using optional id, SyncToken, and properties object.
+- update_department(id, SyncToken, properties) :: Update an existing department, using optional id, SyncToken, and properties object.
+- update_deposit(id, SyncToken, properties) :: Update an existing bank deposit, using optional id, SyncToken, and properties object.
+- update_employee(id, SyncToken, properties) :: Update an existing employee record, using optional id, SyncToken, and properties object.
+- update_estimate(id, SyncToken, properties) :: Update an existing estimate (quote), using optional id, SyncToken, and properties object.
+- update_invoice(id, SyncToken, properties) :: Update an existing invoice, using optional id, SyncToken, and properties object.
+- update_item(id, SyncToken, properties) :: Update an existing product or service item, using optional id, SyncToken, and properties object.
+- update_journal_entry(id, SyncToken, properties) :: Update an existing journal entry, using optional id, SyncToken, and properties object.
+- update_payment_method(id, SyncToken, properties) :: Update an existing payment method, using optional id, SyncToken, and properties object.
+- update_payment(id, SyncToken, properties) :: Update an existing customer payment, using optional id, SyncToken, and properties object.
+- update_purchase_order(id, SyncToken, properties) :: Update an existing purchase order, using optional id, SyncToken, and properties object.
+- update_purchase(id, SyncToken, properties) :: Update an existing purchase transaction, using optional id, SyncToken, and properties object.
+- update_refund_receipt(id, SyncToken, properties) :: Update an existing refund receipt, using optional id, SyncToken, and properties object.
+- update_sales_receipt(id, SyncToken, properties) :: Update an existing sales receipt, using optional id, SyncToken, and properties object.
+- update_term(id, SyncToken, properties) :: Update an existing payment term, using optional id, SyncToken, and properties object.
+- update_time_activity(id, SyncToken, properties) :: Update an existing time activity entry, using optional id, SyncToken, and properties object.
+- update_transfer(id, SyncToken, properties) :: Update an existing funds transfer, using optional id, SyncToken, and properties object.
+- update_vendor_credit(id, SyncToken, properties) :: Update an existing vendor credit, using optional id, SyncToken, and properties object.
+- update-vendor(id, SyncToken, properties) :: Update an existing vendor record, using optional id, SyncToken, and properties object.
+
+## slack (19 tools)
+- slack_health() :: Check the health and connectivity status of the Slack server.
+- slack_search_public(query*, limit, cursor, content_types, response_format, include_context, sort, sort_dir) :: Search for messages across all public Slack channels using a required query string, with optional limit, cursor, content_types, response_format, inclu
+- slack_search_public_and_private(query*, limit, cursor, content_types, response_format, include_context, sort, sort_dir) :: Search for messages across both public and private Slack channels the user can access, using a required query string, with optional limit, cursor, con
+- slack_search_users(query*, limit, cursor, response_format) :: Search for Slack users by a required query string, with optional limit, cursor, and response_format.
+- slack_search_channels(query*, limit, cursor, channel_types, include_archived, response_format) :: Search for Slack channels using a required query string, with optional limit, cursor, channel_types filter, include_archived flag, and response_format
+- slack_search_emojis(query*) :: Search for custom emoji in the Slack workspace by a required query string.
+- slack_read_channel(channel_id*, limit, cursor, response_format) :: Read messages from a specific Slack channel by required channel_id, with optional limit, cursor, and response_format.
+- slack_read_thread(channel_id*, message_ts*, limit, cursor, response_format) :: Read all replies in a specific Slack message thread, identified by required channel_id and message_ts, with optional limit, cursor, and response_forma
+- slack_read_file(file_id*) :: Retrieve the content and metadata of a specific file shared in Slack by its required file_id.
+- slack_read_user_profile(user_id, include_locale, response_format) :: Retrieve the full profile information of a Slack user by optional user_id, with optional include_locale flag and response_format.
+- slack_list_channel_members(channel_id*, limit, cursor, include_bots, include_deleted, response_format) :: List all members of a specific Slack channel by required channel_id, with optional limit, cursor, include_bots, include_deleted flags, and response_fo
+- slack_read_canvas(canvas_id*) :: Read the content of a Slack canvas (collaborative document) by its required canvas_id.
+- slack_get_reactions(channel_id*, message_ts*) :: Retrieve all emoji reactions on a specific Slack message, identified by required channel_id and message_ts.
+- slack_send_message(channel_id*, message*, thread_ts, reply_broadcast, draft_id) :: Send a new message to a Slack channel by required channel_id with required message text, plus optional thread_ts for replies, reply_broadcast flag, an
+- slack_send_message_draft(channel_id*, message*, thread_ts) :: Save a message draft in a Slack channel by required channel_id with required message text, plus optional thread_ts for threading.
+- slack_schedule_message(channel_id*, message*, post_at, thread_ts, reply_broadcast) :: Schedule a message to be sent to a Slack channel by required channel_id with required message text, plus optional post_at timestamp, thread_ts for thr
+- slack_add_reaction(channel_id*, message_ts*, emoji*) :: Add an emoji reaction to a specific Slack message by required channel_id, message_ts, and emoji name.
+- slack_create_canvas(title*, content*) :: Create a new Slack canvas (collaborative document) with required title and content.
+- slack_update_canvas(canvas_id*, action*, content*, section_id) :: Update an existing Slack canvas by required canvas_id, with required action and content, plus optional section_id targeting.

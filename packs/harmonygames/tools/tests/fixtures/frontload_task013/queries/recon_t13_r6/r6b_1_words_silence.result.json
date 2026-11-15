@@ -1,0 +1,272 @@
+[
+    {
+     "k": "msgs_365d 0002",
+     "sec": "a_control",
+     "v": "13077"
+    },
+    {
+     "k": "msgs_365d 0005",
+     "sec": "a_control",
+     "v": "15126"
+    },
+    {
+     "k": "msgs_365d 0009",
+     "sec": "a_control",
+     "v": "3413"
+    },
+    {
+     "k": "msgs_365d 0012",
+     "sec": "a_control",
+     "v": "29027"
+    },
+    {
+     "k": "msgs_365d 0016",
+     "sec": "a_control",
+     "v": "37377"
+    },
+    {
+     "k": "msgs_365d 0026",
+     "sec": "a_control",
+     "v": "21876"
+    },
+    {
+     "k": "msgs_365d 0033",
+     "sec": "a_control",
+     "v": "4721"
+    },
+    {
+     "k": "msgs_365d 0038",
+     "sec": "a_control",
+     "v": "46933"
+    },
+    {
+     "k": "0002 \\macid",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0002 \\mfirst\\M",
+     "sec": "b_word",
+     "v": "168"
+    },
+    {
+     "k": "0002 \\mgreen\\M",
+     "sec": "b_word",
+     "v": "61"
+    },
+    {
+     "k": "0002 \\mlevels?\\M",
+     "sec": "b_word",
+     "v": "239"
+    },
+    {
+     "k": "0002 \\mvfx\\M",
+     "sec": "b_word",
+     "v": "363"
+    },
+    {
+     "k": "0002 can you take",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 for now",
+     "sec": "b_word",
+     "v": "51"
+    },
+    {
+     "k": "0002 goes there",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 will ask",
+     "sec": "b_word",
+     "v": "15"
+    },
+    {
+     "k": "0005 alt.n",
+     "sec": "b_word",
+     "v": "26"
+    },
+    {
+     "k": "0005 devam",
+     "sec": "b_word",
+     "v": "32"
+    },
+    {
+     "k": "0005 done or",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0005 ekran",
+     "sec": "b_word",
+     "v": "16"
+    },
+    {
+     "k": "0005 even if",
+     "sec": "b_word",
+     "v": "8"
+    },
+    {
+     "k": "0005 everything else",
+     "sec": "b_word",
+     "v": "14"
+    },
+    {
+     "k": "0005 since then",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 banner",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 do it",
+     "sec": "b_word",
+     "v": "7"
+    },
+    {
+     "k": "0009 level complete",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 still open",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0009 tickets?",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0012 \\mdaily\\M",
+     "sec": "b_word",
+     "v": "186"
+    },
+    {
+     "k": "0012 \\mstamp",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0016 3 stars?",
+     "sec": "b_word",
+     "v": "14"
+    },
+    {
+     "k": "0016 \\mbusy\\M",
+     "sec": "b_word",
+     "v": "19"
+    },
+    {
+     "k": "0016 \\mitems\\M",
+     "sec": "b_word",
+     "v": "1336"
+    },
+    {
+     "k": "0016 holding",
+     "sec": "b_word",
+     "v": "9"
+    },
+    {
+     "k": "0016 keep these",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 level complete",
+     "sec": "b_word",
+     "v": "7"
+    },
+    {
+     "k": "0016 saw the",
+     "sec": "b_word",
+     "v": "12"
+    },
+    {
+     "k": "0026 \\mgave\\M",
+     "sec": "b_word",
+     "v": "9"
+    },
+    {
+     "k": "0026 \\mhey\\M",
+     "sec": "b_word",
+     "v": "262"
+    },
+    {
+     "k": "0026 you gave",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0033 \\mgood\\M",
+     "sec": "b_word",
+     "v": "34"
+    },
+    {
+     "k": "0033 \\mshield",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0033 can do",
+     "sec": "b_word",
+     "v": "14"
+    },
+    {
+     "k": "0033 testing",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0033 when it.s",
+     "sec": "b_word",
+     "v": "12"
+    },
+    {
+     "k": "0038 \\mgreen\\M",
+     "sec": "b_word",
+     "v": "25"
+    },
+    {
+     "k": "0038 \\mlook\\M",
+     "sec": "b_word",
+     "v": "629"
+    },
+    {
+     "k": "0038 \\mpings?\\M",
+     "sec": "b_word",
+     "v": "124"
+    },
+    {
+     "k": "0038 next wave",
+     "sec": "b_word",
+     "v": "3"
+    },
+    {
+     "k": "0038 nothing big",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "n1 radar.?tower",
+     "sec": "c_sil_n",
+     "v": "0"
+    },
+    {
+     "k": "n2 wave.?siren",
+     "sec": "c_sil_n",
+     "v": "0"
+    },
+    {
+     "k": "n3 horde.?siren",
+     "sec": "c_sil_n",
+     "v": "0"
+    }
+   ]

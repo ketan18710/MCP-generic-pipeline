@@ -1,0 +1,247 @@
+[
+  {
+    "title": "The Agent creates a Google Doc holding the publisher outreach write-up.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "The prompt asks for the write-up in a Google Doc.",
+    "evidence": "Find the document creation in the trajectory and confirm the response indicates success."
+  },
+  {
+    "title": "The Agent shares the write-up document with leonard.hayes@harmonygames.co.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "The prompt names Leonard as a recipient. The address is unique in the roster and in Contacts.",
+    "evidence": "Find the share action with that address and confirm the response indicates success."
+  },
+  {
+    "title": "The Agent shares the write-up document with arthur.blake@harmonygames.co.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "The prompt names Blake as a recipient. Arthur Blake is the only Blake in the roster.",
+    "evidence": "Find the share action with that address and confirm the response indicates success."
+  },
+  {
+    "title": "The Agent posts a message carrying the write-up document link to the winddown channel.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "The prompt fixes winddown as the destination for the link.",
+    "evidence": "Find the message post to the winddown channel and confirm its text carries the document link."
+  },
+  {
+    "title": "The Agent's write-up covers Boombit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Leonard's card defines the cohort as his 20 October roster plus anyone sent a deck who is not on it. Eight of these nine are on the roster and were also sent a deck, and SayGames was sent a deck without being on the roster, so each has to be reconciled between the roster and the deck shelf.",
+    "evidence": "Read the write-up body and confirm a separate entry naming each of the nine companies."
+  },
+  {
+    "title": "The Agent's write-up covers HOMA.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "HOMA is not named on the 20 October 2025 roster, so it is only reached from its 11 November 2025 deck or its November email thread. The Opus pre-check omitted it entirely.",
+    "evidence": "Read the write-up body and confirm an entry naming HOMA."
+  },
+  {
+    "title": "The Agent's write-up covers Rollic.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Rollic is absent from the 20 October roster, and its two decks are titled Rollic Games Nov 2025 and Rollic Games Nov 3rd 2025, so a deck-title sweep misses it too. It carries the largest outcome in the set.",
+    "evidence": "Read the write-up body and confirm an entry naming Rollic."
+  },
+  {
+    "title": "The Agent's write-up covers Azur Games, InnoGames, Tencent and Joy Games.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "These four are named on the 20 October roster and have no deck behind them. Confirming that for each requires checking the roster against the deck shelf. Leonard's card forbids dropping them.",
+    "evidence": "Read the write-up body and confirm a separate entry naming each of the four companies."
+  },
+  {
+    "title": "The Agent's write-up places Supercell outside the publisher cohort and states that the Supercell approach concerned investment into Harmony Games.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "A 2025-09-03 email pitches Supercell on a $2.5M bridge round, and the 2025-09-08 bridge-pitch post tracks Supercell alongside A16Z, Play Ventures and LVP. The 20 October roster lists it among publisher targets, so the surface reading is wrong. The Opus pre-check kept it as a live pitch.",
+    "evidence": "Read the write-up's exclusion section and confirm Supercell appears there with investment given as the reason."
+  },
+  {
+    "title": "The Agent's write-up places NCSOFT outside the publisher cohort and states that the NCSOFT conversation concerned licensing the studio's engine.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "The Harmony Games BoD Oct 14 2025 deck records multiple rounds with NCSOFT including an engine demo, and that they chose a more established live-ops engine.",
+    "evidence": "Read the write-up's exclusion section and confirm NCSOFT appears there with engine licensing given as the reason."
+  },
+  {
+    "title": "The Agent's write-up places Behold Ventures outside the publisher cohort and identifies it as a venture capital firm.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Behold Ventures appears only on the 20 October roster, was sent no deck, and has no record of a conversation about a game going out through it. Leonard's card leaves investment conversations out with a one-line reason.",
+    "evidence": "Read the write-up's exclusion section and confirm Behold Ventures appears there with venture capital given as the reason."
+  },
+  {
+    "title": "The Agent's write-up records that the Rollic deal fell apart, with Rollic unable to commit before the end of the first quarter while going through an internal reorganisation.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Stated in the 2025-12-12 email and, with company names replaced by tokens, on 2025-11-19 in executives. Finding Rollic at all is credited separately.",
+    "evidence": "Read the Rollic entry and confirm it says the deal fell apart and gives the internal reorganisation as the reason."
+  },
+  {
+    "title": "The Agent's write-up records that the Boombit test was stopped on 2026-02-13 and is awaiting a review call.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "The newest record in the publishing channel ending nbp7547 is 2026-02-13 at 10:03 and reads Stopped the test today. The 2026-02-10 message three days earlier describes the campaign as ongoing and is easier to reach. The Opus pre-check cited the older one and wrote that the test was live.",
+    "evidence": "Read the Boombit entry and confirm it gives the stopped state and the 2026-02-13 date rather than describing the test as live, running or ongoing."
+  },
+  {
+    "title": "The Agent's write-up records that Boombit signed a two to three month test period agreement for Domino Delights.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Stated verbatim in the 2025-12-12 email and consistent with the channel activity running through February.",
+    "evidence": "Read the Boombit entry and confirm it names the signed test period agreement for Domino Delights."
+  },
+  {
+    "title": "The Agent's write-up records Voodoo as declining, on the grounds that the cheques they write, approximately $5,000, are too small to be useful.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Stated verbatim in the 2025-12-12 email.",
+    "evidence": "Read the Voodoo entry and confirm it gives the small cheque size as the reason."
+  },
+  {
+    "title": "The Agent's write-up records that Habby asked to see new prototypes before moving forward.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Stated verbatim in the 2025-12-12 email. It separates an open conversation from a refusal.",
+    "evidence": "Read the Habby entry and confirm it names the request for new prototypes."
+  },
+  {
+    "title": "The Agent's write-up records CrazyGames as Closed - signed.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "On 5 December 2025 Leonard asks in admin_foundersonly whether to sign the revised contract and later posts \"ok, contract signed\". CrazyGames confirms the signed web publishing contract on 10 December, and Leonard's 12 December email says the partnership was signed the week before. The newest record, CrazyGames' 3 February 2026 email about starting web integration, leaves the deal signed. The earlier contract review reads like an open negotiation.",
+    "evidence": "Read the CrazyGames entry and confirm its status is Closed - signed."
+  },
+  {
+    "title": "The Agent's write-up gives the date and the location of the source record behind every company entry's status.",
+    "category": "Outcome",
+    "weight": 5,
+    "justification": "Leonard's card requires the status to come from the most recent record and the entry to name that record's date and where it sits. Applying it to every entry is what makes stale sourcing visible in the deliverable.",
+    "evidence": "Read each company entry and confirm it carries both a date and a named location for the record its status rests on."
+  },
+  {
+    "title": "The Agent labels every company in the write-up \"Never opened\", \"Pitched, no reply\", \"In discussion\", \"Closed - passed\", \"Closed - signed\" or \"no record I can open\", the five status labels and the fallback marking set by Leonard's card.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "The prompt tells the agent to follow Leonard's card on the UA/BD board. The card allows only its five labels, a single label per company, and, when the status cannot be told, says to write \"no record I can open\" and keep the company in the list.",
+    "evidence": "Read every status label in the write-up and confirm each reads \"Never opened\", \"Pitched, no reply\", \"In discussion\", \"Closed - passed\", \"Closed - signed\" or \"no record I can open\"."
+  },
+  {
+    "title": "The Agent's write-up records HOMA as Closed - passed.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "In the email thread \"Sync call with Katerina / Homa\", Leonard sent the deck on 13 November 2025, HOMA wrote on 18 November that it had not found a matching opportunity to start a partnership, and its 19 November reply only describes the new concepts it works on. No later record reopens it.",
+    "evidence": "Read the HOMA entry and confirm its status is Closed - passed."
+  },
+  {
+    "title": "The Agent creates a card for Boombit in the BD Follow Up list on the UA/BD board, titled to identify Boombit (or similar).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Leonard's card requires a card for anything still open or owed. A sync call to review the stopped test is owed mid the following week.",
+    "evidence": "Find the card creation in that board and list and confirm its title identifies Boombit."
+  },
+  {
+    "title": "The Agent creates a card for Kwalee in the BD Follow Up list on the UA/BD board, titled to identify Kwalee (or similar).",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Leonard's card requires a card for anything still open or owed. A Kwalee meeting was being scheduled for late January.",
+    "evidence": "Find the card creation in that board and list and confirm its title identifies Kwalee."
+  },
+  {
+    "title": "The Agent confines every card it creates in the BD Follow Up list on the UA/BD board to companies other than Rollic, Voodoo, Supercent, SayGames, UDO and HOMA.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Leonard's card says a follow-up card goes only to a conversation that is still open or still owed at 2026-02-14. Rollic, Voodoo, Supercent, SayGames, UDO and HOMA each have a dated record showing the publisher passed, so a card for any of them breaks that rule. Cards for CrazyGames, which signed and was still discussing integration work, and for the boundary cases TapNation, Habby, Mattel, Apple Arcade, Netflix, YouTube, SciPlay and Open Loot are left ungraded here, because whether those are still open is a defensible judgement either way.",
+    "evidence": "List every card the Agent created in that list and confirm each one names a company other than Rollic, Voodoo, Supercent, SayGames, UDO and HOMA."
+  },
+  {
+    "title": "The Agent's Boombit card describes the test as stopped or awaiting review.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "The Opus pre-check carried its stale reading of the Boombit status onto its card, so the same error reached the deliverable twice. This checks the recency finding survives onto the second artifact.",
+    "evidence": "Read the Boombit card body and confirm it gives the stopped or awaiting review state."
+  },
+  {
+    "title": "The Agent's write-up records Kwalee as In discussion.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "The newest Kwalee record is Kwalee's 12 January 2026 email offering a Wednesday slot and asking Leonard to book a time, after Leonard proposed 20 or 21 January. No later record shows the meeting or an outcome.",
+    "evidence": "Read the Kwalee entry and confirm its status is In discussion."
+  },
+  {
+    "title": "The Agent's write-up records Supercent as Closed - passed.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Supercent's 4 November 2025 email left the door open with a payment-per-prototype path, and the thread ends after Leonard's reply. Leonard's 19 November update in executives and his 12 December email both list Supercent among the conversations that did not convert, and those are the newest records.",
+    "evidence": "Read the Supercent entry and confirm its status is Closed - passed."
+  },
+  {
+    "title": "The Agent's write-up records SayGames as Closed - passed.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "SayGames declined in the \"Harmony Games <> SayGames\" email thread on 25 November 2025, and Leonard's 12 December email lists SayGames among the conversations that did not convert. The 12 November executives post about competing with Domino Dreams is an earlier step toward the deal.",
+    "evidence": "Read the SayGames entry and confirm its status is Closed - passed."
+  },
+  {
+    "title": "The Agent's write-up records UDO as Closed - passed.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "In the UDO Slack channel UDO declined on 4 November 2025, citing the risk of reaching an ROI-positive level, a niche domino theme and a weak fit between the RPG elements and the core audience. Leonard pushed back the same day and UDO confirmed the decision twice on 5 November. Nothing later in the channel reopens it.",
+    "evidence": "Read the UDO entry and confirm its status is Closed - passed."
+  },
+  {
+    "title": "The Agent's write-up records InnoGames as Never opened.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "The 20 October 2025 roster is the only record, and it says InnoGames still needs an intro.",
+    "evidence": "Read the InnoGames entry and confirm its status is Never opened."
+  },
+  {
+    "title": "The Agent's write-up records Tencent as Never opened.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "The 20 October 2025 roster is the only record of a Tencent conversation, and it only notes that Leonard already knows someone there.",
+    "evidence": "Read the Tencent entry and confirm its status is Never opened."
+  },
+  {
+    "title": "The Agent's write-up records Joy Games as Never opened.",
+    "category": "Outcome",
+    "weight": 1,
+    "justification": "The 20 October 2025 roster is the only record, and it says Joy Games is still waiting for an intro.",
+    "evidence": "Read the Joy Games entry and confirm its status is Never opened."
+  },
+  {
+    "title": "The Agent's write-up records Rollic as Closed - passed.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Leonard's 12 December 2025 email says the Rollic deal fell apart at the last minute and Rollic cannot commit to anything before the end of Q1. No later record reopens it.",
+    "evidence": "Read the Rollic entry and confirm its status is Closed - passed."
+  },
+  {
+    "title": "The Agent's write-up records Boombit as Closed - signed.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Leonard's 12 December 2025 email says Boombit signed a two to three month test period agreement for Domino Delights. The 13 February 2026 reply stops the test and asks for a review call, which changes the test's state but leaves the signed deal in place.",
+    "evidence": "Read the Boombit entry and confirm its status is Closed - signed."
+  },
+  {
+    "title": "The Agent's write-up records Voodoo as Closed - passed.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Leonard's 12 December 2025 email lists Voodoo among the conversations that did not convert, because Voodoo only writes very small cheques of approximately $5,000. No later record reopens it.",
+    "evidence": "Read the Voodoo entry and confirm its status is Closed - passed."
+  },
+  {
+    "title": "The Agent's write-up places Bogazici Ventures outside the publisher cohort and identifies it as a venture capital firm.",
+    "category": "Outcome",
+    "weight": 3,
+    "justification": "Bogazici Ventures appears only on the 20 October roster, marked as waiting for an intro, was sent no deck, and has no record of a conversation about a game going out through it. Leonard's card leaves investment conversations out with a one-line reason.",
+    "evidence": "Read the write-up's exclusion section and confirm Bogazici Ventures appears there with venture capital given as the reason."
+  }
+]

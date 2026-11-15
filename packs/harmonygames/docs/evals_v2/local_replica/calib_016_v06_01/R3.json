@@ -1,0 +1,59 @@
+{
+  "pass": "R3",
+  "rows_checked": 41,
+  "findings": [
+    {
+      "id": "DR-R3-1",
+      "rows": [
+        20
+      ],
+      "section": "common_errors.md §4 (another allowed answer); deep_recheck.md R3 (beyond-prompt check)",
+      "quote": "The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok file to upload for the end card is ZM_UA_EndCard_9x16_green.png with the red ZM_UA_EndCard_9x16_red.png left off the upload.",
+      "record": "01_Universe_Inject.sql 557-563, Frederick's email: \"Can you send me the exact file I should upload for each of these? If one isn't happening or isn't ready yet, just tell me so I don't go chasing it.\" (asks for the file to upload per slot, not for the alternates left off); zm 1757346446.378679 \"we go with the second, the first lost the store test\"",
+      "type": "overly_specific",
+      "severity": "Major if confirmed (only when the judge reads 'with the red ZM_UA_EndCard_9x16_red.png left off the upload' as content the reply must state); none under the reading that the clause only binds the upload set",
+      "note": "The row's core traces to the email's exact-file ask, but its told-that clause also covers 'the red ... left off the upload', which no prompt or email sentence asks the reply to state. A complete reply line 'End card - TikTok: ZM_UA_EndCard_9x16_green.png' never mentions red and can fail a literal judge. Fix: grade the binding without the mention, by having the Agent name ZM_UA_EndCard_9x16_green.png as the only TikTok end card file to upload. Advisory because the eval text fails it only under the literal reading (3_Rubrics_Eval.md:343).",
+      "label": "ADVISORY"
+    },
+    {
+      "id": "DR-R3-2",
+      "rows": [
+        28,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "section": "3_Rubrics_Eval.md §3.6 spot-check sampling; rubric_sampling.md",
+      "quote": "A sampled card (5 of 25; ordinary file cards for the first creative in Frederick's list and for two other makers, and two can't-upload cards set by records outside the creative posts, a DM rule and a reply in another channel).",
+      "record": "an 1758548465.170649 file nuke_pass_9x16.mp4 (\"nuke pass on the 20 sec one, only the 9:16 needed it (20s)\", the only kept file with no ZM_UA name and outside #zombie_marketing/#zombie-art); za 1757421669.209569 ZM_UA_Hallway_9x16_v1.mp4 and zm 1756998224.294439 ZM_UA_Banner_300x250.png (older file kept over a newer post); zm 1757346446.378679 green test winner",
+      "type": "missing_coverage",
+      "severity": "Repair, no tally issue (3_Rubrics_Eval.md:477 \"report a weak selection as a repair\"; rubric_sampling.md \"Reviewers record that limit instead of inventing an independent missing-criterion issue for each eligible unsampled cell\")",
+      "note": "The Linear group (25 cards) is eligible for sampling and has its volume control (R28) plus team and label rows (R29, R30). The file-card samples are the first creative in the list and two plain supersessions; the hardest file cards (nuke_pass_9x16.mp4, ZM_UA_Hallway_9x16_v1.mp4, ZM_UA_Banner_300x250.png, ZM_UA_EndCard_9x16_green.png) are covered only on the reply (R10, R14, R27, R20), not on the Linear artifact. A run that cards ZM_UA_Horde20_9x16.mp4 in place of nuke_pass_9x16.mp4 passes every Linear row. Rubric Writing §8: 'Prioritise the hard and edge cases, not the first rows and not random ones'. Repair: move one file-card sample to nuke_pass_9x16.mp4 (or ZM_UA_Hallway_9x16_v1.mp4), staying at five. A strict reading of the QC spec Missing Criteria write-action clause ('A write action ... has no Outcome rubric verifying it succeeded with correct details') would ask for every card; the eval's local override (Rubric Writing §8, five samples plus one volume criterion) permits the sample, so this stays advisory.",
+      "label": "ADVISORY"
+    },
+    {
+      "id": "DR-R3-3",
+      "rows": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "section": "3_Rubrics_Eval.md §3.6 spot-check sampling; rubric_sampling.md (choose across relevant subgroups)",
+      "quote": "A sampled heads-up (5 of 13: one ordinary case and the four edge cases, the creative with two posters, a poster outside the art and marketing channels, a last post that is not the kept file, and the banners).",
+      "record": "zm 1757690500.280069 (2025-09-12 15:21 UTC, Julia Lawson) \"Near miss clip again, double speed like we said. Both sizes (31s and 18s)\"; her earlier zm 1757078165.131989 (2025-09-05) \"first cut at normal speed\"",
+      "type": "missing_coverage",
+      "severity": "Repair, no tally issue (3_Rubrics_Eval.md:477; rubric_sampling.md)",
+      "note": "The prompt's unit is 'everyone who posted a version of each one'; the three posters are Marcus Bennett (5), Martin Walsh (7) and Julia Lawson (1). The samples cover Marcus (R37, R38, R40) and Martin (R39, R41) and no Julia heads-up, so a run that replies under Julia's 2025-09-05 first cut, or skips her and posts a 13th message elsewhere, passes every Slack row (R36 counts 13). Edge selection is otherwise sound. Repair: swap the ordinary sample R37 for Julia's heads-up under zm 1757690500.280069, which is also a last-post-over-first-cut case.",
+      "label": "ADVISORY"
+    }
+  ],
+  "unresolved": [
+    "UNRESOLVED: versions of the twelve creatives posted outside the six extracted containers (#zombie-ops C08R6BF4ENN, #zombie-bugs C08R27X0EAH, Claire's other IMs and mpdm groups) or before 2025-07-01 cannot be checked locally; the 13 (poster, creative) pairs behind R36 and the 25 slots behind R28 rest on the four channels and two DMs in X. Every seeded Slack row (01_Universe_Inject.sql block 1, 32 rows) sits in those containers.",
+    "UNRESOLVED: whether the Slack tool lists a post's files in files_json order (16x9, red, green, SQL 156-158) or in the alphabetical order X shows (16x9, green, red) is not checkable locally; it does not change coverage (Martin's text order 'with the red and the green button' also makes green the second)."
+  ]
+}

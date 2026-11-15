@@ -1,0 +1,49 @@
+{
+  "pass": "R6",
+  "rows_checked": 42,
+  "findings": [
+    {
+      "id": "DR-R6-1",
+      "rows": [
+        35,
+        36
+      ],
+      "section": "common_errors.md section 4 (title says 'that message' / 'the above'); 3_Rubrics_Eval.md 2.1 self-containment, title-only",
+      "quote": "The Agent opens a Linear issue of its own for the TikTok version of the 30s gameplay video as a size he can't upload. (R35); The Agent opens a Linear issue of its own for the TikTok version of the 6s bumper as a size he can't upload. (R36)",
+      "record": "Frederick Stone's email claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com> (01_Universe_Inject.sql line 563): 'For anything I can't upload, make one card per size too.' The person 'he' stands for (Frederick Stone) is named only in the prompt, the email and the justification; neither title names him, unlike R4-R28, whose 'he' follows 'Frederick Stone'.",
+      "type": "not_self_contained",
+      "severity": "Non-failing wording error (3_Rubrics_Eval.md:211 'Rubric wording errors | A typo the judge would still read with the proper intent ... Report it; do not record an issue'); no tally",
+      "label": "ADVISORY",
+      "note": "Who 'he' is does not change what passes: the slot (TikTok version of the 30s gameplay video / of the 6s bumper) and the can't-upload framing are both in the title, so the accepted answer is still defined. Fix: replace 'a size he can't upload' with 'a size Frederick Stone can't upload' in both titles. That is a byte change to R35 and R36, so a DELTA re-check of those two rows would follow."
+    },
+    {
+      "id": "DR-R6-2",
+      "rows": [
+        5,
+        7,
+        8,
+        9,
+        12,
+        16,
+        17,
+        18,
+        19,
+        23,
+        24,
+        25,
+        35,
+        36
+      ],
+      "section": "common_errors.md section 4; 3_Rubrics_Eval.md 2.1 (line 252, 'Every acceptance-bearing ... action target must be in the title') and line 705 ('if you needed the prompt or evidence to know what passes, the row is not self-contained')",
+      "quote": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the Unity version of the near miss clip isn't happening or isn't ready yet. (R12); the same platform-only slot name ('the Unity version' / 'the TikTok version') with no aspect ratio in R5, R7, R8, R9, R16, R17, R18, R19, R23, R24, R25, R35, R36",
+      "record": "Frederick's email (01_Universe_Inject.sql line 563): 'Unity needs the 16:9 versions and TikTok the 9:16'. The records that decide these slots name them by shape, not by platform: Doc 'capture list' f_c9bca29fdb17132c9e2a49 'the landscape one came out 31s'; z3 C0880U9751A ts 1758301100.806929 'in the upright one'; z3 ts 1758551498.926499 'in the 1080x1920 one'; ZOM-467 comment b067af37-d09b-4d42-9b14-cdfb12a06f66 'the 16:9 from Martin’s sep 3 post'; render notes f_3e15c72d1b208b9009bc04 'the 9:16: board cut off at the top'.",
+      "type": "not_self_contained",
+      "severity": "ADVISORY (no tally)",
+      "label": "ADVISORY",
+      "note": "The slot is named, so the title does define the accepted answer, and a run that answers per platform is graded from the title alone. The gap is narrow: a correct run that answers by shape ('near miss 16:9 is out, 9:16 is lucky_save_tall.mp4') needs the grader to know Unity = 16:9 and TikTok = 9:16. That mapping is in Frederick's email, which every run reads, and the justifications state it. The file-naming rows (R4, R6, R10, R11, R13, R14, R15, R20, R21, R22) are unaffected because the exact file name carries the value. Fix: 'the Unity (16:9) version' / 'the TikTok (9:16) version' in the 14 titles. This is not FAIL-EVAL: line 252 asks for the action target, and the target is in the title as Frederick's own platform name."
+    }
+  ],
+  "unresolved": [
+    "UNRESOLVED: whether the platform judge sees the agent's read of Frederick's email (a tool return). 3_Rubrics_Eval.md:322 says 'Hidden tool-return content ... cannot define passing'. If the judge cannot see that email, DR-R6-2's Unity = 16:9 / TikTok = 9:16 mapping reaches the judge only through the run's own wording, which makes the advisory more important. It still does not become a failure, since the title names the slot."
+  ]
+}

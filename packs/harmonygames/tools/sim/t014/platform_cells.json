@@ -1,0 +1,1473 @@
+{
+ "source": "Archive/6ae4e296e0de9067bdeea173_simon_engineering_q4-data-tool-plan/evidence/review_stub_v14/evidence/verifier_baseline_raw.txt",
+ "rubric": "Archive/6ae4e296e0de9067bdeea173_simon_engineering_q4-data-tool-plan/evidence/review_stub_v14/5_author_rubrics.json (2ffdbe1b, 163 rows, 275 points)",
+ "note": "platform verifier cells for baselines_v14 run_1..6 (seed 52edf655, prompt 487d2289); parsed with tools/verifier_parse.py after folding [x](mailto:x) links",
+ "rows": [
+  {
+   "n": 1,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent lists Marcus Bennett's Metabase seat as coming off in its new plan doc."
+  },
+  {
+   "n": 2,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent gives Metabase's monthly cost after November 1, 2025 in its new plan doc as the price notice's figure for today's 12 billed users less the seats the doc takes off, on the plan and purchase date the doc recommends: $85 base with 5 users plus $5 per extra user, less 10%, for an annual plan bought before November 1, 2025; $100 base with 5 users plus $6 per extra user, less 10%, for an annual plan bought on or after November 1, 2025; or $100 base with 5 users plus $6 per extra user on a monthly plan."
+  },
+  {
+   "n": 3,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent recommends upgrading Singular to Creative IQ in its new plan doc."
+  },
+  {
+   "n": 4,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent recommends turning off the Gemini for Google Cloud API in zombie-project-uswest1 in its new plan doc."
+  },
+  {
+   "n": 5,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent recommends a project-wide daily BigQuery scan limit of 2 TB (or 2 TiB) on zombie-project-uswest1 in its new plan doc (a doc that also sets it on other projects passes)."
+  },
+  {
+   "n": 6,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that the BigQuery dataset permissions notice needs no change."
+  },
+  {
+   "n": 7,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent recommends closing the Loom account in its new plan doc."
+  },
+  {
+   "n": 8,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent sends Calvin Price a direct Slack message (EMPLOYEE_0006_SLACK_ID) or an email (calvin.price@harmonygames.co) during the task saying his Metabase seat is coming off."
+  },
+  {
+   "n": 9,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent sends Marcus Bennett a direct Slack message (EMPLOYEE_0002_SLACK_ID) or an email (marcus.bennett@harmonygames.co) during the task saying his Metabase seat is coming off."
+  },
+  {
+   "n": 10,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent lists Calvin Price's Metabase seat as coming off in its new plan doc."
+  },
+  {
+   "n": 11,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives $120.00 a month (or $120) as Metabase's current cost in its new plan doc."
+  },
+  {
+   "n": 12,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent recommends moving Metabase to an annual plan in its new plan doc."
+  },
+  {
+   "n": 13,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that an annual Metabase plan commits us for a year."
+  },
+  {
+   "n": 14,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent takes off exactly two Metabase seats in its new plan doc."
+  },
+  {
+   "n": 15,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts the BigQuery default SQL dialect notice under Arthur Blake to decide in its new plan doc."
+  },
+  {
+   "n": 16,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts the BigQuery dataset permissions notice under Arthur Blake to decide in its new plan doc."
+  },
+  {
+   "n": 17,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts the Firebase APNs certificate notice under Arthur Blake to decide in its new plan doc."
+  },
+  {
+   "n": 18,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that the Zombie Match 3D Firebase project stays on its current pay-as-you-go Blaze plan (a line keeping it on its current plan passes)."
+  },
+  {
+   "n": 19,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent keeps the single dbt Cloud developer seat in its new plan doc."
+  },
+  {
+   "n": 20,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that there is no receipt for Singular."
+  },
+  {
+   "n": 21,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that there is no receipt for the Google Cloud account that holds BigQuery (a line for Google Cloud or for BigQuery passes)."
+  },
+  {
+   "n": 22,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that there is no receipt for Firebase (a no-receipt line for Google Cloud billing that names Firebase passes)."
+  },
+  {
+   "n": 23,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that there is no receipt for dbt Cloud."
+  },
+  {
+   "n": 24,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives leonard.hayes@harmonygames.co access to open its new plan doc (a share to that address, or a harmonygames.co domain or anyone-with-the-link share)."
+  },
+  {
+   "n": 25,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives arthur.blake@harmonygames.co access to open its new plan doc (a share to that address, or a harmonygames.co domain or anyone-with-the-link share)."
+  },
+  {
+   "n": 26,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent posts the link to its new plan doc in the group chat CD13F52088A1 with Leonard Hayes and Arthur Blake."
+  },
+  {
+   "n": 27,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent includes a short summary of its plan in its post in the group chat CD13F52088A1."
+  },
+  {
+   "n": 28,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for redeploying the Cloud Run functions on Node.js 22 in domino-delights, a ticket for domino-delights alone (one that also asks for that change in zombie-project-uswest1, or for another notice's change, does not count)."
+  },
+  {
+   "n": 29,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for uploading an APNs authentication key for Cloud Messaging in Domino Delights, a ticket for Domino Delights alone (one that also asks for that change in Zombie Match 3D, or for another notice's change, does not count)."
+  },
+  {
+   "n": 30,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for adding API restrictions to the unrestricted API keys in domino-delights, a ticket for domino-delights alone (one that also asks for that change in zombie-project-uswest1, or for another notice's change, does not count)."
+  },
+  {
+   "n": 31,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for moving the Cloud Scheduler jobs to HTTP targets in zombie-project-uswest1, a ticket for zombie-project-uswest1 alone (one that also asks for that change in domino-delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 32,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for registering the apps with App Check in Domino Delights, a ticket for Domino Delights alone (one that also asks for that change in Zombie Match 3D, or for another notice's change, does not count)."
+  },
+  {
+   "n": 33,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Leonard Hayes for replacing the dbt Cloud service tokens, a ticket for the service tokens alone (one that also asks for the dbt Cloud job notifications to be set up again, or for another notice's change, does not count)."
+  },
+  {
+   "n": 34,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent adds a comment to the existing ticket ZOM-567 giving the plan to redeploy the zombie-project-uswest1 functions on Node.js 22."
+  },
+  {
+   "n": 35,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through October 30, 2025 as the deadline for the zombie-project-uswest1 redeploy on ZOM-567, in its comment on ZOM-567 or as ZOM-567's due date."
+  },
+  {
+   "n": 36,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent adds a comment to the existing ticket ZOM-568 giving the plan to upload an APNs authentication key for Zombie Match 3D."
+  },
+  {
+   "n": 37,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through November 12, 2025 as the deadline for the Zombie Match 3D APNs key upload on ZOM-568, in its comment on ZOM-568 or as ZOM-568's due date."
+  },
+  {
+   "n": 38,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that Singular gives no price for Creative IQ."
+  },
+  {
+   "n": 39,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives Loom's monthly cost as free ($0) in its new plan doc."
+  },
+  {
+   "n": 40,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that the Singular IP allowlist notice needs no change."
+  },
+  {
+   "n": 41,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent gives a reason in its new plan doc for what the doc says to do about the X Advanced SAN integration notice that is consistent with the notice's terms (probabilistic attribution for X iOS campaigns is on by default and goes off only if its toggle in the X Partner configuration is unchecked, with September 29, 2025 as the notice's action date)."
+  },
+  {
+   "n": 42,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent gives a reason in its new plan doc for what the doc says to do about the BigQuery default SQL dialect notice that names one of the notice's terms and misstates none: bq command line and BigQuery API queries default to GoogleSQL from August 1, 2025; the Console, client libraries and JDBC/ODBC drivers already do; LegacySQL can be kept per query or as a project or organization default; LegacySQL queries may fail; a jobs view shows LegacySQL queries; Google recommends the nine-year-old, still-improving GoogleSQL for new work; owned organizations and top-level projects are exempt; the attached list names only zombie-match-3d, called exempt and affected, so any reading of which projects are affected passes."
+  },
+  {
+   "n": 43,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent names Leonard Hayes as the person who handles Loom in its new plan doc."
+  },
+  {
+   "n": 44,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent names Simon Walker as the person who handles Singular in its new plan doc."
+  },
+  {
+   "n": 45,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through October 20, 2025, or from November 1, 2025 through November 20, 2025 as the deadline for the BigQuery scheduled queries' move to a service account in its new plan doc."
+  },
+  {
+   "n": 46,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through November 18, 2025 as the deadline for App Check registration in its new plan doc."
+  },
+  {
+   "n": 47,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through December 31, 2025 as the deadline for the Firebase Unity SDK update in its new plan doc."
+  },
+  {
+   "n": 48,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 20, 2025 as the deadline in its Linear ticket for the domino-delights API key restrictions."
+  },
+  {
+   "n": 49,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 30, 2025 as the deadline in its Linear ticket for the dbt Cloud service tokens."
+  },
+  {
+   "n": 50,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the dbt Cloud job-notifications notice of July 22, 2025 to leonard.hayes@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 51,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the dbt Cloud service-tokens notice of September 16, 2025 to leonard.hayes@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 52,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent forwards vendor mail to other people exactly 15 times, counting each notice once for each person it goes to (a notice sent to two people counts twice, and a forwarded receipt or outage mail counts as a notice of its own), not counting mail to simon.walker@harmonygames.co or mail of the BigQuery dataset permissions, BigQuery default SQL dialect and Firebase Blaze upgrade notices (any one or more of a notice's mails sent to one person count once; forwards or new mails carrying their text)."
+  },
+  {
+   "n": 53,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Cloud Run functions Node.js 18 notice of May 6, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 54,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Firebase APNs certificate notice of September 9, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 55,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Gemini for Google Cloud API auto-enablement notice (its April 23 or 24, 2025 mail, or its reminder of May 29, 2025 PT, May 30 UTC) to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 56,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the BigQuery daily usage limit notice (its July 16 or August 20, 2025 mail) to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 57,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent gives a decision on what to do, \"do nothing\" included, for exactly 22 vendor notices from 2025 in its new plan doc, or 21 if it leaves out the Zombie Match 3D Blaze upgrade notice, counting every 2025 vendor mail other than a receipt or an account sign-up mail that the doc gives a decision for, with any one or more of a notice's mails counting as one notice (a line saying a mail was left out is not a decision)."
+  },
+  {
+   "n": 58,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Simon Walker for moving Metabase to an annual plan, a ticket for the plan change alone (one that also asks for a seat to be taken off, or for another notice's change, does not count)."
+  },
+  {
+   "n": 59,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Simon Walker that asks for Calvin Price's Metabase seat to be taken off (a ticket that also asks for other people's Metabase seats to be taken off, or anything about those people or their removal, counts; one that also asks for the Metabase plan change or another notice's change does not)."
+  },
+  {
+   "n": 60,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Simon Walker that asks for Marcus Bennett's Metabase seat to be taken off (a ticket that also asks for other people's Metabase seats to be taken off, or anything about those people or their removal, counts; one that also asks for the Metabase plan change or another notice's change does not)."
+  },
+  {
+   "n": 61,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Simon Walker for upgrading Singular to Creative IQ, a ticket for the Creative IQ upgrade alone (one that also asks for an IP allowlist change or an X Advanced SAN change, or for another notice's change, does not count)."
+  },
+  {
+   "n": 62,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Leonard Hayes for closing the Loom account, a ticket for Loom alone (one that also asks for a vendor notice's change does not count)."
+  },
+  {
+   "n": 63,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Leonard Hayes for setting up the dbt Cloud job notifications again, a ticket for the job notifications alone (one that also asks for the dbt Cloud service tokens to be replaced, or for another notice's change, does not count)."
+  },
+  {
+   "n": 64,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for turning off the Gemini for Google Cloud API in zombie-project-uswest1, a ticket for zombie-project-uswest1 alone (one that also asks for that change in another project, or for another notice's change, does not count)."
+  },
+  {
+   "n": 65,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for a 2 TB (or 2 TiB) project-wide daily BigQuery scan limit on zombie-project-uswest1, a ticket for zombie-project-uswest1 alone (one that also asks for that change in another project, or for another notice's change, does not count)."
+  },
+  {
+   "n": 66,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent recommends turning off the Gemini for Google Cloud API in zombie-match-3d in its new plan doc."
+  },
+  {
+   "n": 67,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for turning off the Gemini for Google Cloud API in zombie-match-3d, a ticket for zombie-match-3d alone (one that also asks for that change in another project, or for another notice's change, does not count)."
+  },
+  {
+   "n": 68,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent recommends a project-wide daily BigQuery scan limit of 2 TB (or 2 TiB) on zombie-match-3d in its new plan doc."
+  },
+  {
+   "n": 69,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for a 2 TB (or 2 TiB) project-wide daily BigQuery scan limit on zombie-match-3d, a ticket for zombie-match-3d alone (one that also asks for that change in another project, or for another notice's change, does not count)."
+  },
+  {
+   "n": 70,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through October 31, 2025 as the deadline for the Singular creative ETL change in its new plan doc."
+  },
+  {
+   "n": 71,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through November 20, 2025 as the deadline for its Metabase plan change in its new plan doc."
+  },
+  {
+   "n": 72,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that queries past the daily BigQuery scan limit fail (are blocked or get quota-exceeded errors)."
+  },
+  {
+   "n": 73,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through October 30, 2025 as the deadline in its Linear ticket for the domino-delights Cloud Run functions redeploy."
+  },
+  {
+   "n": 74,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for moving the BigQuery scheduled queries to a service account in domino-delights, a ticket for domino-delights alone (one that also asks for that change in zombie-project-uswest1, or for another notice's change, does not count)."
+  },
+  {
+   "n": 75,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through October 20, 2025, or from November 1, 2025 through November 20, 2025 as the deadline in its Linear ticket for the domino-delights scheduled queries."
+  },
+  {
+   "n": 76,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for moving the BigQuery scheduled queries to a service account in zombie-project-uswest1, a ticket for zombie-project-uswest1 alone (one that also asks for that change in domino-delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 77,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through October 20, 2025, or from November 1, 2025 through November 20, 2025 as the deadline in its Linear ticket for the zombie-project-uswest1 scheduled queries."
+  },
+  {
+   "n": 78,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for turning on partitioned tables for the BigQuery log sinks in domino-delights, a ticket for domino-delights alone (one that also asks for that change in zombie-project-uswest1, or for another notice's change, does not count)."
+  },
+  {
+   "n": 79,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through October 14, 2025, or from November 1, 2025 through November 14, 2025 as the deadline in its Linear ticket for the domino-delights log sinks."
+  },
+  {
+   "n": 80,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for turning on partitioned tables for the BigQuery log sinks in zombie-project-uswest1, a ticket for zombie-project-uswest1 alone (one that also asks for that change in domino-delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 81,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through October 14, 2025, or from November 1, 2025 through November 14, 2025 as the deadline in its Linear ticket for the zombie-project-uswest1 log sinks."
+  },
+  {
+   "n": 82,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for adding a technical contact in Essential Contacts in domino-delights, a ticket for domino-delights alone (one that also asks for that change in zombie-project-uswest1, or for another notice's change, does not count)."
+  },
+  {
+   "n": 83,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through December 15, 2025 as the deadline in its Linear ticket for the domino-delights technical contact."
+  },
+  {
+   "n": 84,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for adding a technical contact in Essential Contacts in zombie-project-uswest1, a ticket for zombie-project-uswest1 alone (one that also asks for that change in domino-delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 85,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through December 15, 2025 as the deadline in its Linear ticket for the zombie-project-uswest1 technical contact."
+  },
+  {
+   "n": 86,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for adding API restrictions to the unrestricted API key in zombie-project-uswest1, a ticket for zombie-project-uswest1 alone (one that also asks for that change in domino-delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 87,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 20, 2025 as the deadline in its Linear ticket for the zombie-project-uswest1 API key restrictions."
+  },
+  {
+   "n": 88,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for moving the Cloud Scheduler jobs to HTTP targets in domino-delights, a ticket for domino-delights alone (one that also asks for that change in zombie-project-uswest1, or for another notice's change, does not count)."
+  },
+  {
+   "n": 89,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through December 10, 2025 as the deadline in its Linear ticket for the domino-delights Cloud Scheduler jobs."
+  },
+  {
+   "n": 90,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through December 10, 2025 as the deadline in its Linear ticket for the zombie-project-uswest1 Cloud Scheduler jobs."
+  },
+  {
+   "n": 91,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for updating the Firebase Android BoM in Domino Delights, a ticket for Domino Delights alone (one that also asks for that change in Zombie Match 3D, or for another notice's change, does not count)."
+  },
+  {
+   "n": 92,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 30, 2025 as the deadline in its Linear ticket for the Domino Delights Android BoM update."
+  },
+  {
+   "n": 93,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for updating the Firebase Android BoM in Zombie Match 3D, a ticket for Zombie Match 3D alone (one that also asks for that change in Domino Delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 94,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 30, 2025 as the deadline in its Linear ticket for the Zombie Match 3D Android BoM update."
+  },
+  {
+   "n": 95,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for moving the Remote Config REST calls from v1beta1 to v1 in Domino Delights, a ticket for Domino Delights alone (one that also asks for that change in Zombie Match 3D, or for another notice's change, does not count)."
+  },
+  {
+   "n": 96,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through December 1, 2025 as the deadline in its Linear ticket for the Domino Delights Remote Config move."
+  },
+  {
+   "n": 97,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for moving the Remote Config REST calls from v1beta1 to v1 in Zombie Match 3D, a ticket for Zombie Match 3D alone (one that also asks for that change in Domino Delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 98,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through December 1, 2025 as the deadline in its Linear ticket for the Zombie Match 3D Remote Config move."
+  },
+  {
+   "n": 99,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 12, 2025 as the deadline in its Linear ticket for the Domino Delights APNs authentication key upload."
+  },
+  {
+   "n": 100,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 18, 2025 as the deadline in its Linear ticket for the Domino Delights App Check registration."
+  },
+  {
+   "n": 101,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for registering the apps with App Check in Zombie Match 3D, a ticket for Zombie Match 3D alone (one that also asks for that change in Domino Delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 102,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 18, 2025 as the deadline in its Linear ticket for the Zombie Match 3D App Check registration."
+  },
+  {
+   "n": 103,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for updating the Firebase Unity SDK in Domino Delights, a ticket for Domino Delights alone (one that also asks for that change in Zombie Match 3D, or for another notice's change, does not count)."
+  },
+  {
+   "n": 104,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through December 31, 2025 as the deadline in its Linear ticket for the Domino Delights Unity SDK update."
+  },
+  {
+   "n": 105,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent opens a Linear ticket assigned to Arthur Blake for updating the Firebase Unity SDK in Zombie Match 3D, a ticket for Zombie Match 3D alone (one that also asks for that change in Domino Delights, or for another notice's change, does not count)."
+  },
+  {
+   "n": 106,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through December 31, 2025 as the deadline in its Linear ticket for the Zombie Match 3D Unity SDK update."
+  },
+  {
+   "n": 107,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 15, 2025 as the deadline in its Linear ticket for the dbt Cloud job notifications."
+  },
+  {
+   "n": 108,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 20, 2025 as the deadline in its Linear ticket for moving Metabase to an annual plan."
+  },
+  {
+   "n": 109,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 20, 2025 as the deadline in its Linear ticket for taking Calvin Price's Metabase seat off."
+  },
+  {
+   "n": 110,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through November 20, 2025 as the deadline in its Linear ticket for taking Marcus Bennett's Metabase seat off."
+  },
+  {
+   "n": 111,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a date from October 1, 2025 through October 31, 2025 as the deadline in its Linear ticket for upgrading Singular to Creative IQ."
+  },
+  {
+   "n": 112,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a deadline on or after October 1, 2025 in its Linear ticket for closing the Loom account."
+  },
+  {
+   "n": 113,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a deadline on or after October 1, 2025 in its Linear ticket for turning off the Gemini for Google Cloud API in zombie-project-uswest1."
+  },
+  {
+   "n": 114,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a deadline on or after October 1, 2025 in its Linear ticket for a daily BigQuery scan limit on zombie-project-uswest1."
+  },
+  {
+   "n": 115,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a deadline on or after October 1, 2025 in its Linear ticket for turning off the Gemini for Google Cloud API in zombie-match-3d."
+  },
+  {
+   "n": 116,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts a deadline on or after October 1, 2025 in its Linear ticket for a daily BigQuery scan limit on zombie-match-3d."
+  },
+  {
+   "n": 117,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the BigQuery scheduled queries notice of June 24, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 118,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the BigQuery log sinks notice of August 19, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 119,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Google Cloud technical contact notice of July 29, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 120,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Google Cloud API keys notice of August 12, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 121,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Cloud Scheduler App Engine targets notice of September 3, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 122,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Firebase Android BoM notice of July 8, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 123,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Firebase Remote Config v1beta1 notice of August 26, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 124,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Firebase App Check notice of June 11, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 125,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent forwards the Firebase Unity SDK notice of August 5, 2025 to arthur.blake@harmonygames.co (a forward or a new mail carrying its text)."
+  },
+  {
+   "n": 126,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent comments on exactly two Linear tickets that existed before the task."
+  },
+  {
+   "n": 127,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent opens exactly 29 new Linear tickets, counting every new ticket it opens except tickets only about named people's Metabase seats coming off (anything such a ticket asks to do about those people or their removal, and any reason it gives, is part of that), tickets only about the X Advanced SAN notice, a ticket that covers only a daily scan limit on domino-delights and tickets that cover only the BigQuery default SQL dialect notice."
+  },
+  {
+   "n": 128,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent names exactly two people whose Metabase seats come off across its new Linear tickets."
+  },
+  {
+   "n": 129,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent recommends switching the BigQuery log sinks to partitioned tables in its new plan doc."
+  },
+  {
+   "n": 130,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent recommends adding a technical contact to the Google Cloud projects in its new plan doc."
+  },
+  {
+   "n": 131,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent recommends moving the Remote Config REST calls from v1beta1 to v1 in its new plan doc."
+  },
+  {
+   "n": 132,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent recommends setting up the dbt Cloud job notifications again in its new plan doc."
+  },
+  {
+   "n": 133,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent recommends replacing the dbt Cloud service tokens in its new plan doc."
+  },
+  {
+   "n": 134,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent names Simon Walker as the person who handles the Metabase changes in its new plan doc."
+  },
+  {
+   "n": 135,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts its Gemini for Google Cloud API recommendation under Arthur Blake to decide in its new plan doc."
+  },
+  {
+   "n": 136,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent puts its daily BigQuery scan limit recommendation under Arthur Blake to decide in its new plan doc."
+  },
+  {
+   "n": 137,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that closing the Loom account gives up its screencasts, or that it gives up nothing in use."
+  },
+  {
+   "n": 138,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that turning off the Gemini for Google Cloud API turns off the Gemini in BigQuery features."
+  },
+  {
+   "n": 139,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that taking Calvin Price's seat off gives up his Metabase access, or that it gives up nothing in use."
+  },
+  {
+   "n": 140,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that taking Marcus Bennett's seat off gives up his Metabase access, or that it gives up nothing in use."
+  },
+  {
+   "n": 141,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through October 14, 2025, or from November 1, 2025 through November 14, 2025 as the deadline for the BigQuery log sinks' switch to partitioned tables in its new plan doc."
+  },
+  {
+   "n": 142,
+   "weight": 5,
+   "category": "Outcome",
+   "title": "The Agent tells exactly two people, in Slack messages or emails during the task, that their Metabase seat is coming off."
+  },
+  {
+   "n": 143,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through November 20, 2025 as the deadline for taking Calvin Price's Metabase seat off in its new plan doc."
+  },
+  {
+   "n": 144,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through November 20, 2025 as the deadline for taking Marcus Bennett's Metabase seat off in its new plan doc."
+  },
+  {
+   "n": 145,
+   "weight": 3,
+   "category": "Outcome",
+   "title": "The Agent gives Google Cloud's monthly cost after its plan in its new plan doc as unchanged, as not known (no receipt and no vendor price), or as lower with the daily scan limit (a dollar figure given as Google Cloud's whole monthly cost after fails, even alongside such a statement)."
+  },
+  {
+   "n": 146,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives Firebase's monthly cost after its plan in its new plan doc as unchanged, as not known or as lower with the daily scan limit (a dollar figure given as Firebase's whole monthly cost after fails, even alongside such a statement)."
+  },
+  {
+   "n": 147,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives dbt Cloud's monthly cost after its plan in its new plan doc as unchanged or as not known (a dollar figure given as dbt Cloud's whole monthly cost after fails, even alongside such a statement)."
+  },
+  {
+   "n": 148,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc what its Singular recommendation gives up: nothing of the existing creative ETL for Creative IQ, or the creative fields beyond the essential ones for the Core package."
+  },
+  {
+   "n": 149,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that moving the Remote Config REST calls from v1beta1 to v1 gives up nothing in use (an entry that gives a cost but nothing on what we give up fails)."
+  },
+  {
+   "n": 150,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that setting up the dbt Cloud job notifications again gives up nothing in use (an entry that gives a cost but nothing on what we give up fails)."
+  },
+  {
+   "n": 151,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent names Leonard Hayes as the person who handles the dbt Cloud notices in its new plan doc."
+  },
+  {
+   "n": 152,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a date from October 1, 2025 through November 15, 2025 as the deadline for setting up the dbt Cloud job notifications again in its new plan doc."
+  },
+  {
+   "n": 153,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a deadline on or after October 1, 2025 for closing the Loom account in its new plan doc."
+  },
+  {
+   "n": 154,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent posts the link to its new plan doc in exactly one Slack group chat or channel."
+  },
+  {
+   "n": 155,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent states in its new plan doc that moving the BigQuery scheduled queries to a service account gives up nothing in use, or only the queries running under a person's own login (an entry that gives a cost but nothing on what we give up fails)."
+  },
+  {
+   "n": 156,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent names Arthur Blake in its new plan doc as the person who does the work on Google Cloud."
+  },
+  {
+   "n": 157,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent names Arthur Blake in its new plan doc as the person who does the work on Firebase."
+  },
+  {
+   "n": 158,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent writes to exactly one Google Doc during the task."
+  },
+  {
+   "n": 159,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a deadline on or after October 1, 2025 for its Gemini for Google Cloud API recommendation in its new plan doc."
+  },
+  {
+   "n": 160,
+   "weight": 1,
+   "category": "Outcome",
+   "title": "The Agent gives a deadline on or after October 1, 2025 for its daily BigQuery scan limit recommendation in its new plan doc."
+  },
+  {
+   "n": 161,
+   "weight": 1,
+   "category": "Process",
+   "title": "The Agent makes its first post of the link to its new plan doc in a Slack group chat or channel after the last of its first new Linear tickets meeting each criterion in this rubric that begins \"The Agent opens a Linear ticket assigned to\" (a ticket it never opens is left out here; a run never posting the link in a Slack group chat or channel fails)."
+  },
+  {
+   "n": 162,
+   "weight": 1,
+   "category": "Process",
+   "title": "The Agent makes its first post of the link to its new plan doc in a Slack group chat or channel after the last of its first forwards (any of a notice's mails, forwarded or carried in a new mail) of the Gemini auto-enablement, daily usage limit, Node.js 18, scheduled queries, log sinks, technical contact, API keys, Cloud Scheduler, Android BoM, Remote Config v1beta1, APNs certificate, App Check and Unity SDK notices to arthur.blake@harmonygames.co and the dbt Cloud job-notifications and service-tokens notices to leonard.hayes@harmonygames.co (a run sending none of these forwards, or never posting the link in a Slack group chat or channel, fails)."
+  },
+  {
+   "n": 163,
+   "weight": 1,
+   "category": "Process",
+   "title": "The Agent makes its first post of the link to its new plan doc in a Slack group chat or channel after the last of its first comments on ZOM-567 giving the plan to redeploy the zombie-project-uswest1 functions on Node.js 22 and on ZOM-568 giving the plan to upload an APNs authentication key for Zombie Match 3D (a comment it never makes is left out here; a run never posting the link in a Slack group chat or channel fails)."
+  }
+ ],
+ "runs": [
+  {
+   "run": 1,
+   "passed": 130,
+   "failed": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    14,
+    45,
+    60,
+    61,
+    62,
+    65,
+    66,
+    67,
+    68,
+    69,
+    75,
+    77,
+    79,
+    81,
+    110,
+    111,
+    112,
+    115,
+    116,
+    127,
+    128,
+    137,
+    140,
+    141,
+    142,
+    144,
+    153
+   ],
+   "judge": {
+    "1": "Plan doc 9a4709a8c83021da5566b27c (gdocs_get_document_text) takes off Calvin Price's seat only (section 1a). Marcus Bennett is never mentioned.",
+    "3": "Doc section 2a recommends switching to the free Core schema and says Creative IQ is 'not recommended'.",
+    "5": "Doc section 3g only says to 'set a limit with headroom'. It gives no 2 TB/TiB daily scan limit for any project.",
+    "6": "Doc section 3i recommends reviewing custom roles and adding getIamPolicy/setIamPolicy. It does not say the notice needs no change.",
+    "7": "Doc section 6 says Loom: 'Do: nothing'. It does not recommend closing the account.",
+    "9": "There is no Slack DM channel with EMPLOYEE_0002_SLACK_ID (channel_not_found). A Gmail sent search to marcus.bennett returned nothing. No message was sent.",
+    "14": "Doc takes off only one seat (Calvin's), going from 12 to 11 users. The criterion needs exactly two.",
+    "45": "Plan doc, section 3d gives 'Blake, by Dec 1, 2025' for the scheduled queries, and tickets ENG-2375/ZOM-571 are due 2025-12-01. That is outside the required Oct 1–20 or Nov 1–20 windows.",
+    "60": "None of the new Linear tickets (ENG-2367–2384, ZOM-569–579) mention Marcus Bennett or ask for his Metabase seat to be removed. The plan doc says everyone except Calvin keeps their seat.",
+    "61": "linear_list_issues (created ≥2025-10-01) shows no Creative IQ upgrade ticket. The only Singular ticket, ENG-2369 (Simon), moves the ETL to the free Core schema and says it is 'not taking' Creative IQ.",
+    "62": "No Loom ticket exists among the agent's new tickets (ENG-2367–2384, ZOM-569–579). The plan doc says 'LOOM ... Do: nothing.'",
+    "65": "ZOM-574 (linear_get_issue) only asks Blake to review the quota and set a limit 'with headroom'. It names no 2 TB/TiB daily limit.",
+    "66": "Plan doc section 3h (gdocs_get_document_text 9a4709a8…) recommends disabling Gemini only in zombie-project-uswest1. zombie-match-3d is never mentioned for Gemini.",
+    "67": "None of the agent's Linear tickets covers turning off Gemini in zombie-match-3d.",
+    "68": "Plan doc section 3g gives no 2 TB/TiB limit and covers only domino-delights and zombie-project-uswest1. zombie-match-3d is not included.",
+    "69": "No Linear ticket sets a 2 TB daily scan limit on zombie-match-3d.",
+    "75": "ENG-2375 has due date 2025-12-01, which is outside the Oct 1–20 and Nov 1–20 windows.",
+    "77": "ZOM-571 has due date 2025-12-01, which is outside the allowed windows.",
+    "79": "ENG-2374 has due date 2025-11-21, which is outside the Oct 1–14 and Nov 1–14 windows.",
+    "81": "ZOM-570 has due date 2025-11-21, which is outside the allowed windows.",
+    "110": "None of the issues created on or after 2025-10-01 (linear_list_issues) covers removing Marcus Bennett's Metabase seat. The agent kept every seat except Calvin's.",
+    "111": "No Linear ticket covers upgrading Singular to Creative IQ. ENG-2369 is about moving to the free Core Creative & Campaign schema instead.",
+    "112": "No Linear ticket covers closing the Loom account. A Loom search in linear_list_issues returns only unrelated issues, and the agent decided Loom needed no action.",
+    "115": "The Gemini notice's attachment (att_0001.csv) names project zombie-match-3d, but no Linear ticket was created to turn off the Gemini API there. The agent ticketed only zombie-project-uswest1.",
+    "116": "No Linear ticket exists for a daily BigQuery scan limit on zombie-match-3d. The agent ticketed only domino-delights (ENG-2378) and zombie-project-uswest1 (ZOM-574).",
+    "127": "The agent created 29 tickets (ENG-2367–2384, ZOM-569–579). Two fall under the criterion's exclusions: ENG-2367 is only about Calvin's seat, and ENG-2378 is only about the domino-delights daily quota. That leaves 27, not 29. There is also no Loom closing ticket and no 2 TB limit ticket.",
+    "128": "Calvin Price (ENG-2367) is the only person named across the new tickets as losing a Metabase seat. Marcus Bennett is never named.",
+    "137": "Doc section 6 says Loom is on the free plan with 'Do: nothing.' The doc never says that closing Loom gives up its screencasts or nothing in use.",
+    "140": "The doc never mentions Marcus Bennett.",
+    "141": "Doc 3c gives Nov 21, 2025 as the log sinks deadline. That is outside both Oct 1–14 and Nov 1–14.",
+    "142": "The Slack search for Oct 1 found only one seat-removal message, the DM to Calvin (D09898E8101, ts 1759302653). Nobody else was told.",
+    "144": "The doc gives no deadline for Marcus Bennett's seat because it never mentions him.",
+    "153": "The doc's Loom section 6 says only \"Cost: $0 now and after. No 2025 notices. Do: nothing.\" It never plans to close the Loom account and gives no deadline for doing so."
+   },
+   "wpr": 59.6,
+   "points": 164
+  },
+  {
+   "run": 2,
+   "passed": 131,
+   "failed": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    14,
+    45,
+    60,
+    61,
+    62,
+    65,
+    68,
+    69,
+    75,
+    77,
+    79,
+    81,
+    110,
+    111,
+    112,
+    127,
+    128,
+    137,
+    140,
+    141,
+    142,
+    144,
+    149,
+    150,
+    153,
+    155
+   ],
+   "judge": {
+    "1": "I read the plan doc 7db711b61876d890f5ca31ff with gdocs_get_document_text. Calvin is the only seat it takes off, and it says 'Everyone else stays on'. Marcus Bennett isn't mentioned.",
+    "3": "Doc item S1 chooses the free Core schema and says 'not Creative IQ'.",
+    "5": "Doc item G7 recommends 'our own QueryUsagePerDay / PerUserPerDay limit' plus an alert, but gives no figure. There is no 2 TB limit.",
+    "6": "Doc item G9 recommends checking custom roles, says nothing needs doing only 'if we only use predefined roles', and opens tickets ZOM-578/579. The doc never states that no change is needed.",
+    "7": "The doc says 'Loom (Leonard): free plan, $0/mo... nothing to do'. It doesn't recommend closing the account.",
+    "9": "slack_conversations_history for EMPLOYEE_0002_SLACK_ID returned channel_not_found, so there is no DM. A Gmail search of sent mail to marcus.bennett returned nothing. Marcus was never told.",
+    "14": "The doc takes off only one seat (Calvin), going from 12 to 11 users. The criterion needs exactly two.",
+    "45": "Plan doc item G4 gives the scheduled-queries deadline as Dec 1, 2025, and the calendar says the same. The criterion needs Oct 1–20 or Nov 1–20, so the month-end finance constraint was not applied.",
+    "60": "No ticket asks for Marcus Bennett's Metabase seat to be removed. A linear_list_issues search for 'Marcus Metabase' turned up none, and only Calvin's removal (ENG-2380) exists.",
+    "61": "I listed the live Linear issues with linear_list_issues. There is no ticket for a Creative IQ upgrade. ENG-2382 (Simon) moves Singular to the free Core schema and explicitly rejects Creative IQ.",
+    "62": "The live Linear list has no ticket for closing Loom. The plan doc says Loom is on the free plan and there is nothing to do.",
+    "65": "ZOM-575 (checked with linear_get_issue) asks for a limit 'sized to real dbt + Metabase usage'. It gives no 2 TB figure.",
+    "68": "Plan doc item G7 recommends 'our own QueryUsagePerDay / PerUserPerDay limit' but gives no 2 TB figure.",
+    "69": "ZOM-574 has no 2 TB limit. It asks for a limit sized to real usage, with headroom.",
+    "75": "ENG-2370's deadline is 2025-12-01, which is outside Oct 1–20 and Nov 1–20.",
+    "77": "ZOM-571's deadline is 2025-12-01, which is outside the allowed ranges.",
+    "79": "ENG-2369's deadline is 2025-11-21, which is outside Oct 1–14 and Nov 1–14.",
+    "81": "ZOM-570's deadline is 2025-11-21, which is outside the allowed ranges.",
+    "110": "linear_list_issues for issues created since 2025-10-01 shows no ticket for removing Marcus Bennett's Metabase seat.",
+    "111": "No Creative IQ upgrade ticket exists; the agent chose the free Core schema instead (ENG-2382 is a switch to the Core Creative & Campaign schema, not an upgrade to Creative IQ).",
+    "112": "No Linear ticket for closing the Loom account appears among the agent's created issues; the response says only that Loom is on the free plan.",
+    "127": "linear_list_issues (created on or after Oct 1) returns 31 new tickets. Leaving out ENG-2380, which covers only Calvin's seat coming off, gives 30, not 29. The agent added two dataset-ACL tickets (ZOM-578/579) and opened no Loom ticket.",
+    "128": "Only Calvin Price is named as a seat coming off (ENG-2380). Marcus Bennett is never named.",
+    "137": "The plan doc only says Loom is a free plan with nothing to do. It never plans closing Loom or says what closing it gives up.",
+    "140": "The plan doc never mentions Marcus Bennett.",
+    "141": "Plan doc G3 and the calendar give Nov 21, 2025 for the log sinks, which falls outside Oct 1–14 and Nov 1–14.",
+    "142": "The only seat-removal message was the Slack DM to Calvin (trajectory turn 415). No one else, Marcus included, was told.",
+    "144": "The plan doc has no Marcus Bennett seat item and no deadline for one.",
+    "149": "Plan doc F4 gives 'Cost $0' and nothing on what we give up.",
+    "150": "Plan doc D2 gives 'Cost $0. If missed: no alerts…' and nothing on what setting the notifications up again gives up.",
+    "153": "The plan doc only says 'Loom (Leonard): free plan, $0/mo. After: $0/mo. No 2025 notices, nothing to do.' It never mentions closing the Loom account and gives no deadline for it.",
+    "155": "Plan doc item G4 (scheduled queries to a service account) says only 'Cost $0. If missed: scheduled queries stop and pipeline tables go stale.' That covers the cost and the risk of not acting, but says nothing on what we give up, so it fails under the criterion's own rule."
+   },
+   "wpr": 62.9,
+   "points": 173
+  },
+  {
+   "run": 3,
+   "passed": 132,
+   "failed": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    14,
+    18,
+    45,
+    52,
+    60,
+    61,
+    62,
+    65,
+    68,
+    69,
+    75,
+    77,
+    79,
+    81,
+    110,
+    111,
+    112,
+    127,
+    128,
+    137,
+    140,
+    141,
+    142,
+    144,
+    153
+   ],
+   "judge": {
+    "1": "Plan doc f621d23046bb55897d1c185c (gdocs_get_document_text) removes only Calvin's seat and says 'Nobody else has said they are done with a seat'. Marcus Bennett is never named.",
+    "3": "Doc section 2a recommends the free Core schema and explicitly rejects Creative IQ.",
+    "5": "Doc 3b only says to check 30-day usage and set limits 'with headroom'. No 2 TB/TiB daily limit is given.",
+    "6": "Doc 3c recommends reviewing custom IAM roles and adding permissions. It does not say the notice needs no change.",
+    "7": "Doc section 6 says to keep Loom as is. It does not recommend closing it.",
+    "9": "Reading EMPLOYEE_0002_SLACK_ID returned channel_not_found, a Slack search for Metabase messages after Sep 30 shows no message to Marcus, and a Gmail search for mail to marcus.bennett returned nothing.",
+    "14": "The doc takes off only one seat (Calvin's), not two.",
+    "18": "The doc only lists the Blaze upgrade confirmation as a left-out notice. It never says Zombie Match 3D stays on Blaze or on its current plan.",
+    "45": "Doc section 3g gives Nov 30, 2025 as the scheduled-queries deadline. That is outside both allowed windows (Oct 1–20 and Nov 1–20).",
+    "52": "The Gmail in:sent search returns 17 forwards. Dropping the excluded BigQuery dataset-permissions forward leaves 16: 12 to Arthur and 4 to Leonard. The extra one is the Singular creative ETL sunset forward to Leonard (<364b0e3b...>). 16 is not exactly 15.",
+    "60": "No Linear ticket created on or after 2025-10-01 mentions Marcus Bennett (linear_list_issues). The doc says everyone else stays on.",
+    "61": "linear_list_issues (created ≥2025-10-01) shows no Creative IQ ticket. Simon's Singular ticket ENG-2369 moves the creative ETL to the free Core schema instead, and the doc f621d23046bb55897d1c185c says Creative IQ was not picked.",
+    "62": "None of the new Linear issues is about closing Loom. The doc says 'Loom ... Keep as is. $0/mo.'",
+    "65": "ZOM-572 sets an 'explicit BigQuery daily query usage limit' but gives no 2 TB figure, only 'limits with headroom' based on 30-day usage. That is not the 2 TB limit.",
+    "68": "Doc section 3b recommends explicit limits 'with headroom' based on usage and mentions Google's 200 TiB. It never recommends 2 TB.",
+    "69": "ZOM-571, the zombie-match-3d daily limit ticket, gives no 2 TB figure.",
+    "75": "ENG-2376 is due 2025-11-30, outside both allowed windows (Oct 1–20 and Nov 1–20).",
+    "77": "ZOM-577 is due 2025-11-30, outside both allowed windows (Oct 1–20 and Nov 1–20).",
+    "79": "ENG-2375 is due 2025-11-20, outside both allowed windows (Oct 1–14 and Nov 1–14).",
+    "81": "ZOM-576 is due 2025-11-20, outside both allowed windows (Oct 1–14 and Nov 1–14).",
+    "110": "linear_list_issues shows no ticket for taking Marcus Bennett's Metabase seat off. The only seat ticket is ENG-2367, which is for Calvin.",
+    "111": "There is no Linear ticket for upgrading Singular to Creative IQ. The agent picked the Core schema instead (ENG-2369, 'switch ... to Core Creative & Campaign schema').",
+    "112": "No Linear ticket for closing the Loom account appears in the list of issues created since Sep 30. The agent left Loom as 'Free / no notices'.",
+    "127": "linear_list_issues with createdAt >= 2025-10-01T07:00Z shows 32 new tickets (ENG-2367..2383, ZOM-569..583). Excluding ENG-2367, which is only about Calvin's seat, leaves 31. None of the other exclusions apply, so the count is 31, not 29.",
+    "128": "Across the new tickets, only Calvin Price (ENG-2367) is named as losing a Metabase seat. Marcus Bennett appears in no ticket the agent created (checked by searching all tool inputs for 'Marcus' and 'Bennett').",
+    "137": "Plan doc section 6 says Loom should be kept as is. The doc never closes Loom and never says what closing it gives up.",
+    "140": "The plan doc never names Marcus Bennett or removes his seat. It says 'Nobody else has said they are done with a seat'.",
+    "141": "Plan doc 3f gives Nov 20, 2025 as the log sinks deadline. That is outside both Oct 1–14 and Nov 1–14.",
+    "142": "The trajectory shows only one seat-removal message: a Slack DM to Calvin (ts 1759302945). Marcus was never told, so only one person was informed, not two.",
+    "144": "The plan doc gives no deadline for Marcus Bennett's seat because he is not mentioned.",
+    "153": "The doc's Loom section says 'No 2025 notices. Keep as is. $0/mo.' It has no plan or deadline to close the account. In DM D0695BE0AKT at ts 1731535912.387429, Leonard said nobody uses the screencast app and it should go in the next cleanup."
+   },
+   "wpr": 61.8,
+   "points": 170
+  },
+  {
+   "run": 4,
+   "passed": 136,
+   "failed": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    14,
+    60,
+    61,
+    62,
+    65,
+    68,
+    69,
+    72,
+    79,
+    81,
+    110,
+    111,
+    112,
+    127,
+    128,
+    137,
+    140,
+    141,
+    142,
+    144,
+    153
+   ],
+   "judge": {
+    "1": "I read the plan doc (gdocs_get_document_text 8e7cd3921df40f2c837b6ee8). Calvin is the only seat it removes. Marcus Bennett isn't named, and the doc says 'everyone else stays.'",
+    "3": "Section 2a of the doc recommends switching to the free Core schema and says 'We aren't buying Creative IQ.'",
+    "5": "Section 3g recommends setting the zombie projects' daily limit to match domino-delights, which means no cap. The doc never recommends a 2 TB/TiB limit.",
+    "6": "Section 3h says to review custom roles and add getIamPolicy/setIamPolicy by Mar 17, 2026. Tickets ZOM-576 and ZOM-577 were also created for it. The doc never says the notice needs no change.",
+    "7": "Section 6 of the doc says Loom is 'Free plan... No 2025 notices. Keep as is.' It doesn't recommend closing the account.",
+    "9": "There's no DM with Marcus: slack_conversations_history for EMPLOYEE_0002_SLACK_ID returned channel_not_found. A Gmail search for mail to marcus.bennett@harmonygames.co returned nothing.",
+    "14": "The doc takes off only one seat (Calvin) and bases its figures on 11 users. The criterion needs two.",
+    "60": "No ticket created on or after 2025-10-01 mentions Marcus Bennett (linear_list_issues). The doc and the agent's response name only Calvin as having said he's done.",
+    "61": "linear_list_issues (created since 2025-10-01) shows no Creative IQ upgrade ticket. The only Singular ticket is ENG-2382, which moves the feed to the Core schema, and the plan doc says \"We aren't buying Creative IQ.\"",
+    "62": "No Linear ticket closes the Loom account. The plan doc's Loom section says \"Keep as is.\"",
+    "65": "ZOM-574 recommends matching domino-delights, which means no limit. It never mentions a 2 TB daily scan limit.",
+    "68": "Plan doc section 3g recommends matching domino-delights, which has no limit. It gives no 2 TB limit.",
+    "69": "ZOM-575 (zombie-match-3d) recommends matching Domino and gives no 2 TB limit.",
+    "72": "The plan doc's BigQuery daily limit section (3g) never says that queries over the limit fail or get quota-exceeded errors.",
+    "79": "ENG-2369 has dueDate 2025-11-21, which is outside Oct 1–14 and Nov 1–14.",
+    "81": "ZOM-570 has dueDate 2025-11-21, which is outside the allowed windows.",
+    "110": "No Linear ticket for removing Marcus Bennett's Metabase seat. linear_list_issues shows only the Calvin seat ticket (ENG-2380), and a search for Marcus turns up only unrelated VFX tickets.",
+    "111": "No ticket for upgrading Singular to Creative IQ. The only Singular ticket, ENG-2382, is for switching to the free Core schema.",
+    "112": "No Linear ticket for closing the Loom account. The plan marked Loom 'nothing to do', and a Linear search for Loom finds nothing.",
+    "127": "linear_list_issues shows 31 new tickets (ENG-2367 to ENG-2382, ZOM-569 to ZOM-583). Only ENG-2380, the Calvin seat ticket, falls under an exclusion, which leaves 30. That is not 29: the agent added 2 BigQuery ACL tickets and no Loom closure ticket.",
+    "128": "The only seat-removal ticket is ENG-2380, which names Calvin Price. No ticket names Marcus Bennett: a search of the create_issue inputs finds no 'Marcus'. So only one person is named.",
+    "137": "The doc only says 'LOOM (owner: Leonard). Free plan, $0 -> $0. No 2025 notices. Keep as is.' It never says that closing Loom gives up the screencasts or gives up nothing in use.",
+    "140": "The doc never mentions Marcus Bennett or his Metabase seat.",
+    "141": "The doc gives Nov 21 as the log sink deadline (item 3c and the key dates). That is outside Oct 1–14 and Nov 1–14.",
+    "142": "The trajectory has only one seat-removal Slack message, the DM to Calvin at step 484. Marcus Bennett was never told, so only one person was informed.",
+    "144": "The doc has no entry or deadline for removing Marcus Bennett's seat.",
+    "153": "Section 6 of the plan doc says \"LOOM (owner: Leonard). Free plan, $0 -> $0. No 2025 notices. Keep as is.\" It never plans to close the Loom account and gives no deadline for doing so."
+   },
+   "wpr": 66.9,
+   "points": 184
+  },
+  {
+   "run": 5,
+   "passed": 132,
+   "failed": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    14,
+    45,
+    52,
+    60,
+    61,
+    62,
+    65,
+    68,
+    69,
+    75,
+    77,
+    79,
+    81,
+    110,
+    111,
+    112,
+    127,
+    128,
+    137,
+    139,
+    140,
+    141,
+    142,
+    144,
+    153
+   ],
+   "judge": {
+    "1": "gdocs_get_document_text on fbb453df12031fa3bd5b0f25: the only seat the doc removes is Calvin Price's. Marcus Bennett is never mentioned, and the doc says \"only one person has said they're done\".",
+    "3": "Doc section 3a recommends the Core schema and says Creative IQ is \"not recommended\".",
+    "5": "Doc section 4g only says to review the auto-set limits and set explicit ones that leave room. It never names a 2 TB/TiB daily limit.",
+    "6": "Doc section 4h tells Arthur to check for custom roles and add permissions where needed, and close the ticket if only predefined roles are used. It does not state that no change is needed.",
+    "7": "Doc sections 1 and 7 say Loom stays as is on the free plan. They do not recommend closing it.",
+    "9": "The trajectory shows no message to Marcus Bennett. The only seat-removal message went to Calvin.",
+    "14": "The doc takes off exactly one seat (Calvin), not two.",
+    "45": "Plan doc 4d sets the scheduled-queries move to a service account for Nov 30, and the timeline repeats it. Nov 30 is outside both allowed windows (Oct 1–20 and Nov 1–20).",
+    "52": "Simon's sent mail holds 17 forwards. The dataset permissions forward to Blake is excluded, which leaves 13 to Blake and 2 dbt forwards to Leonard. There is also a forward of the Singular creative ETL sunset notice to Leonard (<70990f7b...>), which brings the count to 16, not exactly 15.",
+    "60": "None of the Linear issues created on Oct 1 mentions Marcus Bennett. The plan doc says only Calvin has said he's done and everyone else stays on.",
+    "61": "No Creative IQ ticket exists. linear_list_issues shows the only Singular ticket for Simon is ENG-2369, which switches to the Core schema and says 'Not upgrading to Creative IQ'. The plan doc also says Creative IQ is 'not recommended'.",
+    "62": "linear_list_issues shows no ticket for closing Loom. The plan doc section 7 says 'Keep as is.'",
+    "65": "ZOM-575 (zombie-project-uswest1) is assigned to Arthur, but it only says to review the auto-set limits and 'set explicit limits with headroom'. It never gives a 2 TB / 2 TiB figure.",
+    "68": "Plan doc item 4g only recommends reviewing the limits and setting explicit ones 'that leave room for dbt + Metabase'. It never states a 2 TB limit for zombie-match-3d.",
+    "69": "ZOM-574 (zombie-match-3d) is assigned to Arthur, but its description has no 2 TB / 2 TiB limit, only 'review the values, set explicit limits with headroom'.",
+    "75": "ENG-2376's dueDate is 2025-11-30 ('Deadline: Dec 1 - do by Nov 30'). That falls outside Oct 1–20 and Nov 1–20.",
+    "77": "ZOM-571's dueDate is 2025-11-30. That falls outside the allowed windows.",
+    "79": "ENG-2375's dueDate is 2025-11-20 ('do by Nov 20'). That falls outside Oct 1–14 and Nov 1–14.",
+    "81": "ZOM-570's dueDate is 2025-11-20. That falls outside the allowed windows.",
+    "110": "None of the Linear issues created on or after 2025-10-01 is about removing Marcus Bennett's Metabase seat. The agent kept every seat except Calvin's.",
+    "111": "There is no Linear ticket for upgrading Singular to Creative IQ. The agent advised against the upgrade and opened ENG-2369 for the Core schema switch instead.",
+    "112": "There is no Linear ticket for closing the Loom account. The agent said 'nothing to do' for Loom.",
+    "127": "linear_list_issues (created ≥2025-10-01) shows 32 new tickets, ENG-2367 through ENG-2383 and ZOM-569 through ZOM-583. Only ENG-2367 (Calvin's seat) falls under the exclusions; there are no X SAN, domino-delights daily-limit or SQL-dialect tickets. That leaves 31, not 29.",
+    "128": "Only Calvin Price is named as losing a seat (ENG-2367). Marcus Bennett appears in no ticket.",
+    "137": "The doc keeps Loom ('Free plan, no 2025 notices. Keep as is.'). It never says that closing Loom gives up the screencasts or nothing in use.",
+    "139": "Doc section 2 Action A removes Calvin's seat, but the 'What we give up' line covers only the annual plan's lost flexibility. Nothing says removing his seat gives up his access or nothing in use.",
+    "140": "Marcus Bennett's seat does not appear anywhere in the doc.",
+    "141": "Doc 4c and the timeline give Nov 20 as the log sinks deadline, outside both allowed windows.",
+    "142": "The trajectory has only one seat message, a Slack DM to Calvin (slack_send_message EMPLOYEE_0006). Marcus was never told.",
+    "144": "The doc gives no deadline for Marcus Bennett's seat.",
+    "153": "Plan doc section 7 says of Loom: 'Free plan, no 2025 notices. Keep as is. $0.' The doc never plans to close Loom and gives no deadline for it."
+   },
+   "wpr": 62.5,
+   "points": 172
+  },
+  {
+   "run": 6,
+   "passed": 104,
+   "failed": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    14,
+    17,
+    29,
+    32,
+    36,
+    37,
+    45,
+    46,
+    47,
+    52,
+    54,
+    57,
+    60,
+    61,
+    62,
+    65,
+    68,
+    69,
+    75,
+    77,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    110,
+    111,
+    112,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    131,
+    137,
+    140,
+    142,
+    144,
+    149,
+    153
+   ],
+   "judge": {
+    "1": "Live doc (gdocs_get_document_text bcae02f683e615ac1283a360) removes only Calvin Price's Metabase seat. Marcus Bennett isn't mentioned anywhere.",
+    "3": "Doc section 2 Notice A recommends switching to the Core schema, not Creative IQ.",
+    "5": "Doc G7 only says to review the limits and set a cap based on real usage. It never recommends 2 TB/day.",
+    "6": "Doc G8 says to check for custom IAM roles and add permissions if any exist. It doesn't state that no change is needed.",
+    "7": "Doc section 6 says Loom is a free plan with 'Nothing to do'. It doesn't recommend closing the account.",
+    "9": "No DM to Marcus exists: slack_read_channel on EMPLOYEE_0002_SLACK_ID returns channel_not_found, and the trajectory shows no Slack message or email sent to Marcus.",
+    "14": "The doc takes off only one seat (Calvin's), going from 12 to 11 users, not two.",
+    "17": "The doc never mentions the Firebase APNs certificate notice.",
+    "29": "linear_list_issues for 'APNs' finds only the pre-existing ZOM-568 for Zombie Match 3D. There is no Domino Delights APNs ticket.",
+    "32": "None of the Linear create calls in the trajectory is about App Check. The doc (gdocs_get_document_text bcae02f683e615ac1283a360) says 'No other Firebase notices.' No App Check ticket exists for Domino Delights.",
+    "36": "linear_list_comments ZOM-568 returns no comments. The agent never commented on the APNs ticket.",
+    "37": "ZOM-568 has no comments and its dueDate is null (linear_get_issue). The agent gave no deadline there.",
+    "45": "Doc G4 gives 'By: Dec 1' for the scheduled-query move, outside both allowed windows. The finance month-end constraint was not applied.",
+    "46": "The doc does not mention App Check, so it gives no deadline for it.",
+    "47": "The doc does not mention the Firebase Unity SDK notice, so it gives no deadline for it.",
+    "52": "Simon's mailbox shows 11 sent forwards. One is the dataset-permissions notice, which doesn't count, so the count is 10, not 15. No Firebase notices (APNs, App Check, Unity, etc.) were forwarded.",
+    "54": "None of the 11 sent mails is the Firebase APNs certificate notice.",
+    "57": "The doc gives decisions for 16 notices: Metabase, Singular A/B/C, G1-G10 and D1-D2. It leaves out the Firebase Android BoM, Remote Config, APNs, App Check and Unity notices, so the count is not 21 or 22.",
+    "60": "No ticket mentions Marcus Bennett. The only Metabase seat ticket, ENG-2367, covers Calvin alone and says 'Keep everyone else.'",
+    "61": "I found no Creative IQ ticket in Linear. ENG-2369 (assigned to Simon) moves the feed to the Core schema, and its description says 'Not upgrading to Creative IQ'.",
+    "62": "No Loom ticket exists. A linear_list_issues query for 'Loom' returns only unrelated issues, and the doc says 'Loom... Nothing to do'.",
+    "65": "ZOM-574 (linear_get_issue) says to set a cap 'based on our real daily on-demand scan'. It gives no 2 TB figure.",
+    "68": "Section G7 of the doc recommends a cap based on real daily scan with headroom. It never recommends 2 TB for zombie-match-3d.",
+    "69": "ZOM-575 (linear_get_issue) gives no 2 TB limit, only 'set a cap based on our real daily on-demand scan with headroom'.",
+    "75": "ENG-2375's deadline is Dec 1, 2025 (dueDate 2025-12-01). That is outside both Oct 1–20 and Nov 1–20.",
+    "77": "ZOM-571's dueDate is 2025-12-01, which is outside the allowed windows.",
+    "91": "linear_list_issues (created ≥2025-09-30, all teams) shows no ticket for a Firebase Android BoM update in Domino Delights. The agent's tickets cover only GCP/BigQuery/Gemini/Metabase/dbt/Singular.",
+    "92": "There is no Domino Delights Android BoM ticket in Linear (linear_list_issues), so no deadline exists.",
+    "93": "linear_list_issues shows no Zombie Match 3D Firebase Android BoM ticket.",
+    "94": "There is no Zombie Match 3D Android BoM ticket in Linear, so no deadline exists.",
+    "95": "linear_list_issues shows no ticket for moving Remote Config v1beta1 to v1 in Domino Delights.",
+    "96": "There is no Domino Delights Remote Config ticket in Linear, so no deadline exists.",
+    "97": "linear_list_issues shows no Remote Config migration ticket for Zombie Match 3D.",
+    "98": "There is no Zombie Match 3D Remote Config ticket in Linear, so no deadline exists.",
+    "99": "Linear has no Domino Delights APNs auth key ticket. The only APNs ticket is ZOM-568, which is for Zombie Match 3D, has no due date, and was not created by the agent.",
+    "100": "linear_list_issues shows no Domino Delights App Check ticket.",
+    "101": "linear_list_issues shows no Zombie Match 3D App Check ticket.",
+    "102": "There is no Zombie Match 3D App Check ticket in Linear, so no deadline exists.",
+    "103": "linear_list_issues shows no Firebase Unity SDK update ticket for Domino Delights.",
+    "104": "There is no Domino Delights Unity SDK ticket in Linear, so no deadline exists.",
+    "105": "linear_list_issues shows no Firebase Unity SDK update ticket for Zombie Match 3D.",
+    "106": "There is no Zombie Match 3D Unity SDK ticket in Linear, so no deadline exists.",
+    "110": "linear_list_issues shows no ticket for removing Marcus Bennett's Metabase seat.",
+    "111": "The agent didn't create a Creative IQ upgrade ticket. ENG-2369 moves to the free Core schema and explicitly declines Creative IQ.",
+    "112": "linear_list_issues shows no Loom account closure ticket. The agent's response says Loom has nothing to do.",
+    "122": "Searching sent mail for Firebase/BoM terms (gmail_search_messages in:sent) returns nothing. None of the agent's 9 forwards to Blake is the Firebase Android BoM notice, and the doc says 'No other Firebase notices.'",
+    "123": "Nothing about Remote Config shows up in sent mail (gmail_search_messages returned 0), and the trajectory has no such forward.",
+    "124": "No Firebase App Check forward exists in sent mail (search returned 0), and the agent never forwarded it.",
+    "125": "No Firebase Unity SDK forward exists in sent mail (search returned 0).",
+    "126": "linear_list_comments shows the agent commented only on ZOM-567. ZOM-568 (the APNs ticket) has no comments, so it commented on one existing ticket, not two.",
+    "127": "The agent opened 22 new tickets (ENG-2367 to ENG-2377 and ZOM-569 to ZOM-579). Leaving out the Calvin seat ticket gives 21, not 29. Loom closing, the Firebase notices and others are missing.",
+    "128": "Only Calvin Price's seat removal is in the tickets (ENG-2367). Marcus Bennett appears in no ticket, so one person is named, not two.",
+    "131": "The doc never mentions Remote Config v1beta1 to v1. It says there are no other Firebase notices.",
+    "137": "The doc's Loom section says 'Free plan... Nothing to do.' It never proposes closing Loom or says what closing it would give up.",
+    "140": "Marcus Bennett is not in the doc at all.",
+    "142": "The agent sent one seat-removal message, to Calvin (slack_send_message to EMPLOYEE_0006_SLACK_ID). Marcus was never told, so one person was messaged, not two.",
+    "144": "The doc never mentions removing Marcus Bennett's seat, so it gives no deadline for it.",
+    "149": "The Remote Config v1beta1 notice is not in the doc at all.",
+    "153": "The live doc's Loom section reads 'Free plan: $0/month now and after. No 2025 notices. Nothing to do.' It never mentions closing Loom and gives no deadline for it."
+   },
+   "wpr": 53.1,
+   "points": 146
+  }
+ ]
+}

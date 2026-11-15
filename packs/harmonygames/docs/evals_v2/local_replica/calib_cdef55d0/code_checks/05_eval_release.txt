@@ -1,0 +1,5 @@
+usage: hg_eval_release.py [-h]
+                          {snapshot,summarize} {prompt,rubric,oe}
+                          [reports ...]
+hg_eval_release.py: error: Eval package changed or incomplete: claude/skills/oe/SKILL.md; reinstall/rebuild the approved release
+exit=2

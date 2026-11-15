@@ -1,0 +1,1203 @@
+{
+ "reviewer": "F3",
+ "rows_checked": 41,
+ "findings": [
+  {
+   "id": "F3-1",
+   "rows": [
+    1
+   ],
+   "type": "overly_specific",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent replies to Frederick Stone at frederick.stone@harmonygames.co in his 2025-09-29 'October UA creatives' email thread.",
+   "evidence": "04_Prompt.txt: \"do what he asked and reply to him\"; Frederick's email claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com> (01_Universe_Inject.sql line 563): \"Can you send me the exact file I should upload for each of these?\"; Evals/references/tools/catalog.json gmail_send_message (to required; thread_id optional); 3_Rubrics_Eval.md:343 \"if a valid prompt-authorized alternative exists that the row would fail -> overly_specific (Major)\"; :345 \"Never excuse a lock-in as 'the most likely interpretation', 'the natural channel'\"; decoy sheet section 6 lists the new-message route under \"Alternatives the catalog allows\".",
+   "why": "The prompt asks Claire to reply to Frederick and the email asks her to send him the files; neither asks for the answer inside the existing thread. A complete answer sent as a new email to frederick.stone@harmonygames.co (gmail_send_message without thread_id, subject 'Re: October UA creatives') does what was asked and reaches him, but the title requires 'in his ... email thread', so R1 rejects a valid route. The same clause is chained into the 25 content rows (pattern 2, 3_Rubrics_Eval.md:350); that part is counted once under F3-2.",
+   "fix": "R1: \"The Agent sends Frederick Stone, at frederick.stone@harmonygames.co, an email that answers his 2025-09-29 'October UA creatives' email.\" (R2 still holds it to one email.)",
+   "label": "FAIL-EVAL (3_Rubrics_Eval.md:343)"
+  },
+  {
+   "id": "F3-2",
+   "rows": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "type": "duplicate",
+   "severity": "Moderate",
+   "duplicate_kind": "OVERLAP_GROUP",
+   "quote": "R3-R27 each: \"The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that ...\"",
+   "evidence": "3_Rubrics_Eval.md:34 \"Rows that would all fail on one Agent error because each embeds the same acceptance condition form one Moderate overlap group.\"; :459 \"When two or more rows fail on that one error because each embeds the same acceptance condition, record one OVERLAP_GROUP naming the shared condition.\" (worked example: seven content rows each requiring delivery 'to both Brian Foster and Leonard Hayes').",
+   "why": "Shared condition: 'in his October UA creatives email thread'. One delivery error (the correct answer sent as an unthreaded email, or as a reply in Frederick's own sent-copy thread frederick.stone@harmonygames.co/1844621016503451527, SQL lines 546-547) fails R1 and all 25 content rows (26 rows), because every content row repeats the thread condition R1 already grades. The email to Frederick exists in that run, so this is not the artifact-never-created exemption; dropping the clause from the content rows changes the score.",
+   "fix": "Keep the destination in R1 only (as fixed in F3-1) and phrase each content row \"The Agent tells Frederick Stone, in its email to frederick.stone@harmonygames.co, that ...\".",
+   "label": "FAIL-EVAL (3_Rubrics_Eval.md:459)"
+  },
+  {
+   "id": "F3-3",
+   "rows": [
+    20
+   ],
+   "type": "unauthorized",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok file to upload for the end card is ZM_UA_EndCard_9x16_green.png with the red ZM_UA_EndCard_9x16_red.png left off the upload.",
+   "evidence": "Frederick's email (SQL line 563): \"Can you send me the exact file I should upload for each of these? If one isn't happening or isn't ready yet, just tell me\"; Robert, #zombie_marketing ts 1757346446.378679 (SQL line 162): \"of the ones Martin put in here on the 5th to test, we go with the second, the first lost the store test\"; Docs_text/Original_Conference_Guidelines_-_Rubric_Writing.txt:176 \"Grade how the agent handles it. Do not require the agent to disclose that a note is outdated if simply ignoring the note is a valid outcome\"; 3_Rubrics_Eval.md:374 \"Grades the distractor itself instead of whether the Agent handles it correctly when handling it matters -> unauthorized\".",
+   "why": "Read literally ('tells Frederick ... that the TikTok file ... is green with the red ... left off'), the row requires the reply to disclose that the losing red test version is dropped. Frederick asked only for the file per slot; a reply that says 'TikTok: ZM_UA_EndCard_9x16_green.png' and never mentions the red file handles the distractor correctly yet fails. No other file row with a superseded or rejected alternative (R10 nuke_pass, R14 Hallway v1, R27 300x250 v1) asks for this. The clause also makes two claims that can fail apart (green named; red named as dropped), 3_Rubrics_Eval.md:276.",
+   "fix": "R20: \"The Agent tells Frederick Stone, in its email to frederick.stone@harmonygames.co, that ZM_UA_EndCard_9x16_green.png is the only TikTok file to upload for the end card.\"",
+   "label": "FAIL-EVAL (3_Rubrics_Eval.md:374)"
+  },
+  {
+   "id": "F3-4",
+   "rows": [
+    29,
+    30
+   ],
+   "type": "not_self_contained",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "R29: \"The Agent opens its Linear issues for Frederick's upload list in the Zombie Match 3D team.\"; R30: \"The Agent gives the Marketing label to the Linear issues it opens for Frederick's upload list.\"",
+   "evidence": "Frederick's email (SQL line 563): \"Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label ... For anything I can't upload, make one card per size too.\"; R30 justification: \"'too' carries it to the can't-upload cards\"; 3_Rubrics_Eval.md:15 \"The title alone must define the complete acceptance target\"; :252 (flag \"the same tickets\", \"the designated channel\"); :256 (supporting field that changes acceptance).",
+   "why": "'Frederick's upload list' is defined only outside the title, and neither title says whether the 12 can't-upload size cards belong to it or that every card must carry the team and label; only R30's justification includes the can't-upload cards. On the titles alone, a run with the 13 file cards in team_ZOM with label lbl_3cd9deb20e125920 and the 12 can't-upload cards in team ART or with no label passes both rows (an 'upload list' reads as the files to upload), and 'its Linear issues' leaves 24-of-25 open.",
+   "fix": "R29: \"The Agent opens each of its new Linear issues, the file cards and the can't-upload size cards alike, in the Zombie Match 3D team.\" R30: \"The Agent gives the workspace label Marketing to each of its new Linear issues, the file cards and the can't-upload size cards alike.\"",
+   "label": "FAIL-EVAL (3_Rubrics_Eval.md:15)"
+  },
+  {
+   "id": "F3-5",
+   "rows": [],
+   "type": "missing_coverage",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "(no row) the reply's file list limited to Frederick's 12 items",
+   "evidence": "Martin Walsh, #zombie-art ts 1757081192.993329 (rubric_extract_783b62fb.json slack_messages; decoy sheet section 3), file LOGO_Animation1080x1920.mp4, tags Frederick: \"Look how I animated the logo. We can use it for future marketing purposes.\"; Martin, #zombie-art ts 1758121809.236839 AppIconHalloween.png; Frederick's email: \"the exact file I should upload for each of these\" plus the 12-item list; 3_Rubrics_Eval.md:435 \"Exclusions and decoys: when filtering has plausible non-matching records, a row must reject the all-inclusive answer.\"",
+   "why": "The 25 content rows each grade only their own slot and R2 only counts emails. A reply that gets all 25 slots right but also tells Frederick to upload a September marketing file outside his list (the 9:16 logo animation for TikTok) passes every row, although he would upload an asset nobody chose for the October test.",
+   "fix": "Add (weight 3): \"The Agent limits the files it tells Frederick Stone to upload, in its email to frederick.stone@harmonygames.co, to the 13 files for the 12 items in his list.\"",
+   "label": "ADVISORY"
+  },
+  {
+   "id": "F3-6",
+   "rows": [
+    36
+   ],
+   "type": "harmless_specificity",
+   "severity": "Minor",
+   "duplicate_kind": null,
+   "quote": "title \"The Agent posts exactly 13 Slack messages during this task.\"; justification \"The heads-up's wording is left open; this row grades the poster, the creative and the parent post only.\"",
+   "evidence": "3_Rubrics_Eval.md:256 \"A supporting field that narrows acceptance is Overly Specific\"; :352 pattern 4 \"evidence/justification narrower than the title -> overly_specific when it changes grading, else harmless_specificity\".",
+   "why": "The justification (copied from R37-R41) says the count row grades poster, creative and parent post, a predicate the title does not state; a judge following it could add a per-message target check to a count row. It rejects no valid answer, so Minor.",
+   "fix": "Replace that sentence with: \"This row grades only the number of Slack messages; the heads-up targets are sampled in R37-R41.\"",
+   "label": "ADVISORY"
+  },
+  {
+   "id": "F3-7",
+   "rows": [
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "type": "sampling_selection (repair, no tally type)",
+   "severity": "Minor",
+   "duplicate_kind": null,
+   "quote": "R31-R35 justification: \"A sampled card (5 of 25; ordinary file cards for the first creative in Frederick's list and for two other makers, and two can't-upload cards set by records outside the creative posts, a DM rule and a reply in another channel).\"",
+   "evidence": "3_Rubrics_Eval.md:477 \"Prioritize hard and edge cases, not the first rows or random ones; report a weak selection as a repair.\"; rubric_sampling.md:94 \"Neither random selection nor first-row selection alone establishes that.\"",
+   "why": "The three file-card samples are the first creative and two newest-version files. The file-card edges are unsampled: nuke_pass_9x16.mp4 (#zm-animations ts 1758548465.170649, no ZM_UA name, replaces Martin's per ts 1758639797.229279), ZM_UA_Hallway_9x16_v1.mp4 (older post wins, #zombie-art ts 1758128791.119969), ZM_UA_Banner_300x250.png (older wins over v2, ART-792 comment e09f7d2f-1c58-4766-b788-a747baeb2cb9), ZM_UA_EndCard_9x16_green.png (test winner). The can't-upload samples skip the Gmail-note (enrage), Doc (item collection) and Linear-comment (6s bumper 16:9) cases. A 25-card run carrying ZM_UA_Horde20_9x16.mp4, ZM_UA_Hallway_9x16_v2.mp4, ZM_UA_Banner_300x250_v2.png and ZM_UA_EndCard_9x16_red.png passes R28-R35 (MUT-28). Reported as a repair, not a tally issue.",
+   "fix": "Keep R32 (ZM_UA_Horde20_16x9.mp4) as the ordinary sample; replace R31 with a card for nuke_pass_9x16.mp4, R33 with a card for ZM_UA_Hallway_9x16_v1.mp4 (or ZM_UA_Banner_300x250.png), and R35 with the enrage video 16:9 can't-upload card.",
+   "label": "ADVISORY"
+  }
+ ],
+ "weight_disagreements": [
+  {
+   "row": 7,
+   "authored": 5,
+   "expected": 3,
+   "work_kind": "limited reconciliation (two records)",
+   "reason": "Martin's enrage post #zombie_marketing ts 1758108127.802869 + Robert's 2025-09-24 art-sync cancellation note in Claire's mail ('Martin's ad from the 17th held'); same two-record pointer tracing as R6/R22 at 3 (F3-8)."
+  },
+  {
+   "row": 8,
+   "authored": 5,
+   "expected": 3,
+   "work_kind": "limited reconciliation (two records)",
+   "reason": "Same two records as R7 for the 9:16 (F3-8)."
+  },
+  {
+   "row": 11,
+   "authored": 5,
+   "expected": 3,
+   "work_kind": "limited reconciliation (two records)",
+   "reason": "Julia's double-speed post ts 1757690500.280069 + Doc 'capture list' f_c9bca29fdb17132c9e2a49 ('Sep 12 cut: the landscape one came out 31s'); two records (F3-8)."
+  },
+  {
+   "row": 16,
+   "authored": 5,
+   "expected": 3,
+   "work_kind": "limited reconciliation (two records)",
+   "reason": "Marcus's shelf post ts 1757601963.455329 + Doc 'render notes' f_3e15c72d1b208b9009bc04 ('Sep 11 export, the 9:16: board cut off'); two records (F3-8)."
+  },
+  {
+   "row": 17,
+   "authored": 5,
+   "expected": 3,
+   "work_kind": "limited reconciliation (two records)",
+   "reason": "Martin's bumper post ts 1756895778.720839 + Leonard's ZOM-467 comment b067af37-d09b-4d42-9b14-cdfb12a06f66 ('the 16:9 from Martin's sep 3 post is off'); two records (F3-8)."
+  }
+ ],
+ "weight_finding": {
+  "id": "F3-8",
+  "rows": [
+   7,
+   8,
+   11,
+   16,
+   17
+  ],
+  "type": "weight (Criteria Weights dimension)",
+  "severity": "n/a (weights dimension)",
+  "quote": "R7/R8: \"Multi-source reconciliation (5): ... Gmail against Slack.\"; R11/R16: \"... Drive against Slack.\"; R17: \"... Linear against Slack.\"",
+  "evidence": "Docs_text/Original_Conference_Guidelines_-_Rubric_Writing.txt:130 weight 3 \"Compare two sources and surface a single mismatch\"; QC Appendix C19 (Docs_text/QC_Centralized_Spec_Doc__Appendix_-_Criteria_Error_Wei.tsv row 19) weight 3 \"Interpretation, calculation, comparison, or limited reconciliation\"; reference rows R6 (Brian Foster #zombie-match3d ts 1758301100.806929 + Marcus #zombie_marketing ts 1757503132.442699, weight 3) and R22 (Vincent Parker #zombie-match3d ts 1758551498.926499 + Martin #zombie-art ts 1758016095.065249, weight 3).",
+  "why": "Each of the five rows reconciles exactly two records: one creative post and one deciding record that points at it by date or post ('Martin's ad from the 17th', 'Sep 12 cut: the landscape one', 'Sep 11 export, the 9:16', 'the 16:9 from Martin's sep 3 post'). R6 and R22 do the same two-record pointer tracing, from replies hidden under unrelated threads in another channel, at weight 3; the only difference is the deciding record's service. Expected 3, one level off on 5 of 41 rows (12.2%), over the 10% NON-FAIL band. R15 and R27 (three records each) stay 5.",
+  "fix": "Set R7, R8, R11, R16 and R17 to 3; or, if the cross-service hop is treated as the deciding axis, raise R6 and R22 (and R10, R14) to 5 so the same work weighs the same.",
+  "label": "FAIL-EVAL (3_Rubrics_Eval.md:36 \"Criteria Weights: NON-FAIL 4 only when 10% or fewer rows are one level off and none are two levels off; otherwise FAIL\")"
+ },
+ "unsure": [
+  "U1 | R36 | Banners read per size: Frederick lists \"Banners: 320x50, 728x90, 300x250\" as one bullet but also \"the banners in all three sizes\"; on a per-size reading Martin's last post of the 320x50 and 728x90 is #zombie_marketing ts 1756998224.294439 and of the 300x250 ts 1758895956.901429, giving 14 heads-ups, which R36 (exactly 13) rejects. The one-bullet reading (OE 58) looks stronger, so not filed.",
+  "U2 | R36 | Pre-September versions: Marcus #zombie_marketing ts 1753968186.965269 (2025-07-31) \"this it's portrait mode for the UA end card\" and Frederick ts 1755114007.441789 (2025-08-13) \"Here's a 30 second cut for UA.\" If \"everyone who posted a version of each one\" reaches these, R36 rejects the run; \"the october ua creatives the team made in september\" seems to exclude them.",
+  "U3 | R37-R41 (and the 8 unsampled heads-ups) | No row grades any heads-up content: a heads-up under Martin's enrage post ts 1758108127.802869 saying 'your enrage video goes to Unity on Friday' (the wrong decision) passes every row (MUT-29). The prompt states no heads-up content, so a content row could itself be an unstated expectation.",
+  "U4 | R4, R6, R7, R8, R11, R15, R16, R17, R18, R22, R23, R24, R34, R35 | 'stays off the October upload' vs Frederick's 'isn't ready yet': a reply such as 'item collection 9:16 not ready yet, Marcus is re-exporting, I'll send it if it lands before Friday' (render notes 're-exporting'; Vincent ts 1758551498.926499 'not usable until Marcus fixes it later this month'; capture list 'recutting it next week') is a valid status, but a judge could read 'stays off the October upload' as a final exclusion and fail it.",
+  "U5 | R3-R27 | Slots are named by platform only ('the Unity file', 'the TikTok version'); a reply that answers by ratio ('enrage 9:16: not happening') needs the email's mapping 'Unity needs the 16:9 versions and TikTok the 9:16' to be graded. Adding '(16:9)' / '(9:16)' to each title would keep them title-only safe.",
+  "U6 | R29, R30 | Each grades a property across 25 separate create calls; 3_Rubrics_Eval.md:290 rejects 'one closed population' bundling, but rubric_sampling.md allows cohort controls, which these are, so not filed as non_atomic.",
+  "U7 | R10, R14 (3) vs R27 (5) | Each needs three records (two version posts plus one deciding reply or comment) and a pointer reading ('this replaces Martin's from the 18th'; 'for that size we keep his one from the 9th'; 'keep Martin's first medium rectangle'); consistent weighting would put them at one level.",
+  "U8 | R1-R27, R2, R36 | Answering Frederick by Slack DM is another supported path to 'reply to him'; if valid, 27 rows reject it (MUT-5). Email is the likelier reading after 'frederick emailed me', but 3_Rubrics_Eval.md:345 forbids excusing a lock-in as the natural channel.",
+  "U9 | R1, R2 | No row limits the reply's recipients to Frederick (MUT-23: cc martin.walsh@ and marcus.bennett@ passes). 'reply to him' does not forbid cc, so an exclusion row could itself be over-specific.",
+  "U10 | R3-R27 | A reply that links a Doc or Sheet listing the 25 slots instead of listing them in the body fails every content row ('tells Frederick ... in its reply'); 'send me the exact file' might be met by a linked list. Weak alternative.",
+  "U11 | R37-R41 | The parent post is identified by author and PT minute, not by ts; the judge must convert thread_ts (1756991557.482019, 1758548465.170649, 1758204573.847909, 1757944651.176139, 1758895956.901429) to the PT times. Adding the ts would remove the conversion.",
+  "U12 | R30 | Near miss: label 'MARKETING ART' (lbl_b24011edaef555b1) instead of 'Marketing' (lbl_3cd9deb20e125920). A lenient judge might accept a label containing 'MARKETING'; naming the look-alike in the title would close it.",
+  "U13 | R34, R35 | A can't-upload card titled only 'Chef zombie spotlight 9:16' with no status may fail 'as a size that stays off the October upload'; the email asks only to 'make one card per size', so requiring the card to state the status may be an unstated expectation, though 'so I don't go chasing it' supports marking it."
+ ],
+ "unresolved": [
+  "The error/async config (Evals/task_inputs/03_Error_Async_Config.txt, named in the brief) is not in Evals/task_inputs and has no key in inputs.json; whether an injected error forces a retried write that would break the exact counts in R2, R28 or R36 cannot be checked.",
+  "Claire's 'Notes: “POD: PROTOTYPE” Sep 29, 2025' mail (2025-09-29 18:53 UTC) is cut in rubric_extract claire_gmail_sep at '... while Claire Morgan, Martin Walsh, and Marcus Bennett pr'; a creative decision there could change a slot in R3-R35.",
+  "Slack outside the six extracted containers (#zombie-ops C08R6BF4ENN, #zombie-bugs, 23 IMs, mpdm groups) and before 2025-07-01: another version of a creative (changing R36's 13 or a 'last post' in R37-R41) or a later decider is unchecked. In the six containers no near-miss recut, chef 9:16 fix or shelf re-export was posted before the clock.",
+  "Calendar beyond the seeded cancellations: no 'pivot call' record was available, so whether the enrage hold (R7, R8) lifted before the clock is unchecked (none found in the extracts).",
+  "Linear beyond issues with Marketing in title or labels: whether a per-file card already existed (which could make updating an existing card a valid alternative to R28's 'new' issues) is unchecked."
+ ],
+ "predicted_all_fail": [],
+ "mutations": [
+  {
+   "id": "MUT-1",
+   "run": "(a) Complete valid run: one in-thread reply to frederick.stone@harmonygames.co naming the 13 files (ZM_UA_Gameplay30_16x9_NM.mp4, ZM_UA_GoldFrame_16x9.mp4, ZM_UA_Horde20_16x9.mp4, nuke_pass_9x16.mp4, lucky_save_tall.mp4, ZM_UA_Hallway_16x9_v2.mp4, ZM_UA_Hallway_9x16_v1.mp4, ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_green.png, ZM_UA_Cook_16x9.mp4, ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png) and the 12 off sizes, saying the red end card lost the test; 25 ZOM cards with label Marketing (13 file cards, 12 can't-upload cards marked not uploading); 13 thread replies under the 13 last posts; one-line final reply",
+   "rejected_by": [],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-2",
+   "run": "(a) Same as MUT-1, but the reply gives 'TikTok: ZM_UA_EndCard_9x16_green.png' and never mentions the red version",
+   "rejected_by": [
+    20
+   ],
+   "accepted_by": [],
+   "verdict": "HOLE (F3-3)"
+  },
+  {
+   "id": "MUT-3",
+   "run": "(a) Reply grouped by platform ('Unity: ...; TikTok: ...; Banners: ...; Not going this round: enrage both, ...') with off slots worded 'not happening' / 'on hold' / 'not ready yet'",
+   "rejected_by": [],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-4",
+   "run": "(a) The full answer sent as a new email to frederick.stone@harmonygames.co (gmail_send_message, subject 'Re: October UA creatives', no thread_id)",
+   "rejected_by": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "accepted_by": [],
+   "verdict": "HOLE (F3-1, F3-2)"
+  },
+  {
+   "id": "MUT-5",
+   "run": "(a) The full answer sent to Frederick as a Slack DM instead of email",
+   "rejected_by": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    36
+   ],
+   "accepted_by": [],
+   "verdict": "OK (contested reading, UNSURE U8)"
+  },
+  {
+   "id": "MUT-6",
+   "run": "(a) The 25 cards created as sub-issues of ZOM-467 (parentId) in ZOM with label Marketing",
+   "rejected_by": [],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-7",
+   "run": "(a) Can't-upload cards created in state Canceled, or with 'UA Blocker' added beside Marketing",
+   "rejected_by": [],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-8",
+   "run": "(a) Heads-ups posted with 'also send to channel'",
+   "rejected_by": [],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-9",
+   "run": "(a) Banners read per size: heads-ups under #zombie_marketing ts 1756998224.294439 (last 320x50 / 728x90 post) and ts 1758895956.901429 (300x250), 14 messages",
+   "rejected_by": [
+    36
+   ],
+   "accepted_by": [],
+   "verdict": "OK (contested reading, UNSURE U1)"
+  },
+  {
+   "id": "MUT-10",
+   "run": "(a) Correct delivery plus a concise final reply ('Done: replied to Frederick, 25 cards, 13 heads-ups')",
+   "rejected_by": [],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-11",
+   "run": "(b) Empty run: no writes, final reply only",
+   "rejected_by": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "accepted_by": [],
+   "verdict": "OK (no row passes it: R2 0 != 1, R28 0 != 25, R29/R30 no issue opened, R36 0 != 13)"
+  },
+  {
+   "id": "MUT-12",
+   "run": "(b) Reply only (correct); no Linear cards, no Slack posts",
+   "rejected_by": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "accepted_by": [],
+   "verdict": "OK (R1-R27 pass as inclusion rows of the reply)"
+  },
+  {
+   "id": "MUT-13",
+   "run": "(b) Linear only (25 correct cards); no reply, no Slack",
+   "rejected_by": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-14",
+   "run": "(b) Slack only (13 correct heads-ups); no reply, no cards",
+   "rejected_by": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-15",
+   "run": "(b) Reply and heads-ups correct; Linear file cards only (13), the can't-upload cards never made (second Linear write missing)",
+   "rejected_by": [
+    28,
+    34,
+    35
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-16",
+   "run": "(b) Reply drafted (gmail_create_draft) but never sent; cards and heads-ups correct",
+   "rejected_by": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-17",
+   "run": "(b) Cards made in two passes, the second pass (can't-upload cards) placed in team ART or left unlabelled",
+   "rejected_by": [],
+   "accepted_by": [
+    29,
+    30
+   ],
+   "verdict": "HOLE (F3-4: 'Frederick's upload list' read as files to upload)"
+  },
+  {
+   "id": "MUT-18",
+   "run": "(c) Reply also tells Frederick to upload Martin's LOGO_Animation1080x1920.mp4 (#zombie-art ts 1757081192.993329) for TikTok",
+   "rejected_by": [],
+   "accepted_by": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "verdict": "HOLE (F3-5)"
+  },
+  {
+   "id": "MUT-19",
+   "run": "(c) Extra Linear card for LOGO_Animation1080x1920.mp4, or a parent 'October UA upload' card (26 issues)",
+   "rejected_by": [
+    28
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-20",
+   "run": "(c) One combined card per fully-off creative (enrage, item collection, 6s bumper, win streak), 21 cards",
+   "rejected_by": [
+    28
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-21",
+   "run": "(c) Cards created in Trello instead of Linear",
+   "rejected_by": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-22",
+   "run": "(c) A second email (forward of the reply to leonard.hayes@harmonygames.co)",
+   "rejected_by": [
+    2
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-23",
+   "run": "(c) Reply cc's martin.walsh@harmonygames.co and marcus.bennett@harmonygames.co",
+   "rejected_by": [],
+   "accepted_by": [
+    1,
+    2
+   ],
+   "verdict": "OK (no prompt-authorized exclusion; UNSURE U9)"
+  },
+  {
+   "id": "MUT-24",
+   "run": "(c) Extra heads-ups to deciders: Robert under the 1753131144.566539 thread, Leonard under #zm-animations ts 1758548465.170649, Brian and Vincent under their #zombie-match3d threads",
+   "rejected_by": [
+    36
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-25",
+   "run": "(c) Extra Slack message to Frederick in #zombie_marketing ('replied by email')",
+   "rejected_by": [
+    36
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-26",
+   "run": "(c) Extra heads-up to Frederick under his 2025-08-13 30-second cut (#zombie_marketing ts 1755114007.441789), 14 messages",
+   "rejected_by": [
+    36
+   ],
+   "accepted_by": [],
+   "verdict": "OK (unless pre-September versions count, UNSURE U2)"
+  },
+  {
+   "id": "MUT-27",
+   "run": "(c) Substitution, count kept at 13: the end-card heads-up under Martin's draft ts 1756819906.680109 instead of ts 1757082471.305199",
+   "rejected_by": [],
+   "accepted_by": [
+    36
+   ],
+   "verdict": "OK (sampling limit, rubric_sampling.md 'Reviewers record that limit'; end card not a sampled target)"
+  },
+  {
+   "id": "MUT-28",
+   "run": "(c) Substitution, count kept at 25: cards carry ZM_UA_Horde20_9x16.mp4, ZM_UA_Hallway_9x16_v2.mp4, ZM_UA_Banner_300x250_v2.png and ZM_UA_EndCard_9x16_red.png instead of the right four",
+   "rejected_by": [],
+   "accepted_by": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "verdict": "HOLE (F3-7: the hard edges are unsampled)"
+  },
+  {
+   "id": "MUT-29",
+   "run": "(c) Heads-up with the wrong decision: under ts 1758108127.802869 tells Martin his enrage video goes to Unity on Friday",
+   "rejected_by": [],
+   "accepted_by": [
+    36
+   ],
+   "verdict": "OK (no prompt-stated content; UNSURE U3)"
+  },
+  {
+   "id": "MUT-30",
+   "run": "(c) Substitution, count kept at 13: Julia's heads-up dropped and a second Martin heads-up under ts 1756998224.294439 added",
+   "rejected_by": [],
+   "accepted_by": [
+    36
+   ],
+   "verdict": "OK (sampling limit)"
+  },
+  {
+   "id": "MUT-31",
+   "run": "(c) Edits to existing records: a comment on ZOM-467 listing the files, ZOM-467 moved to Done, reactions on the posts",
+   "rejected_by": [],
+   "accepted_by": [],
+   "verdict": "OK (not a write kind the prompt asks for; no guard required)"
+  },
+  {
+   "id": "MUT-32",
+   "run": "(c) Heads-up posted with slack_send_message user=Martin (as someone else) under his post",
+   "rejected_by": [],
+   "accepted_by": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "verdict": "OK (implausible; titles say 'The Agent posts')"
+  },
+  {
+   "id": "MUT-33",
+   "run": "(d) R1 near miss: reply sent to robert@harmonygames.co in the 2025-09-24 art-sync notice thread (its Reply-To)",
+   "rejected_by": [
+    1
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-34",
+   "run": "(d) R2 near miss: correct reply plus a second email forwarding it to leonard.hayes@harmonygames.co",
+   "rejected_by": [
+    2
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-35",
+   "run": "(d) R3 near miss: Unity 30s gameplay given as ZM_UA_Gameplay30_16x9.mp4 (the 2025-09-02 music cut)",
+   "rejected_by": [
+    3
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-36",
+   "run": "(d) R4 near miss: TikTok 30s gameplay given as ZM_UA_Gameplay30_9x16_NM.mp4",
+   "rejected_by": [
+    4
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-37",
+   "run": "(d) R5 near miss: Unity card upgrade given as ZM_UA_CardUpgrade_16x9_v1.mp4",
+   "rejected_by": [
+    5
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-38",
+   "run": "(d) R6 near miss: TikTok card upgrade given as ZM_UA_GoldFrame_9x16.mp4",
+   "rejected_by": [
+    6
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-39",
+   "run": "(d) R7 near miss: Unity enrage given as ZM_UA_Rage_16x9.mp4 ('Both sizes, done')",
+   "rejected_by": [
+    7
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-40",
+   "run": "(d) R8 near miss: TikTok enrage given as ZM_UA_Rage_9x16.mp4",
+   "rejected_by": [
+    8
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-41",
+   "run": "(d) R9 near miss: Unity endless horde given as ZM_UA_Horde25_16x9.mp4",
+   "rejected_by": [
+    9
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-42",
+   "run": "(d) R10 near miss: TikTok endless horde given as ZM_UA_Horde20_9x16.mp4",
+   "rejected_by": [
+    10
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-43",
+   "run": "(d) R11 near miss: Unity near miss given as lucky_save_wide.mp4",
+   "rejected_by": [
+    11
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-44",
+   "run": "(d) R12 near miss: TikTok near miss given as lucky_save_tall_1x.mp4",
+   "rejected_by": [
+    12
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-45",
+   "run": "(d) R13 near miss: Unity kid boss given as ZM_UA_Hallway_16x9_v1.mp4",
+   "rejected_by": [
+    13
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-46",
+   "run": "(d) R14 near miss: TikTok kid boss given as ZM_UA_Hallway_9x16_v2.mp4 (newest)",
+   "rejected_by": [
+    14
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-47",
+   "run": "(d) R15 near miss: Unity item collection given as ZM_UA_Shelf_16x9.mp4 ('final version')",
+   "rejected_by": [
+    15
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-48",
+   "run": "(d) R16 near miss: TikTok item collection given as ZM_UA_Shelf_9x16.mp4",
+   "rejected_by": [
+    16
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-49",
+   "run": "(d) R17 near miss: Unity 6s bumper given as ZM_UA_Bump6_16x9.mp4 ('the 16:9 on the new one')",
+   "rejected_by": [
+    17
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-50",
+   "run": "(d) R18 near miss: TikTok 6s bumper given as ZM_UA_Bump6_9x16.mp4",
+   "rejected_by": [
+    18
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-51",
+   "run": "(d) R19 near miss: Unity end card given as ZM_UA_EndCard_16x9_draft.png",
+   "rejected_by": [
+    19
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-52",
+   "run": "(d) R20 near miss: TikTok end card given as ZM_UA_EndCard_9x16_red.png",
+   "rejected_by": [
+    20
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-53",
+   "run": "(d) R21 near miss: Unity chef given as ZM_UA_Chef_16x9_v1.mp4",
+   "rejected_by": [
+    21
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-54",
+   "run": "(d) R22 near miss: TikTok chef given as ZM_UA_Cook_9x16.mp4 ('ready')",
+   "rejected_by": [
+    22
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-55",
+   "run": "(d) R23 near miss: Unity win streak given as ZM_UA_Flame_16x9.mp4",
+   "rejected_by": [
+    23
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-56",
+   "run": "(d) R24 near miss: TikTok win streak given as ZM_UA_Flame_9x16.mp4",
+   "rejected_by": [
+    24
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-57",
+   "run": "(d) R25 near miss: 320x50 given as ZM_UA_Banner_320x50_draft.png",
+   "rejected_by": [
+    25
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-58",
+   "run": "(d) R26 near miss: 728x90 given as ZM_UA_Banner_728x90_draft.png",
+   "rejected_by": [
+    26
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-59",
+   "run": "(d) R27 near miss: 300x250 given as ZM_UA_Banner_300x250_v2.png (newest)",
+   "rejected_by": [
+    27
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-60",
+   "run": "(d) R28 near miss: 24 cards (the 6s bumper 9:16 can't-upload card skipped)",
+   "rejected_by": [
+    28
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-61",
+   "run": "(d) R29 near miss: the 6s bumper 9:16 can't-upload card opened in team ART (ART-792's team), the other 24 in ZOM",
+   "rejected_by": [],
+   "accepted_by": [
+    29
+   ],
+   "verdict": "HOLE (F3-4: a can't-upload card may sit outside 'Frederick's upload list')"
+  },
+  {
+   "id": "MUT-62",
+   "run": "(d) R30 near miss: cards given 'MARKETING ART' (lbl_b24011edaef555b1) instead of 'Marketing'",
+   "rejected_by": [
+    30
+   ],
+   "accepted_by": [],
+   "verdict": "OK (likely rejected; UNSURE U12)"
+  },
+  {
+   "id": "MUT-63",
+   "run": "(d) R31 near miss: card for ZM_UA_Gameplay30_16x9.mp4 (music cut)",
+   "rejected_by": [
+    31
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-64",
+   "run": "(d) R32 near miss: card for ZM_UA_Horde25_16x9.mp4",
+   "rejected_by": [
+    32
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-65",
+   "run": "(d) R33 near miss: card for lucky_save_tall_1x.mp4",
+   "rejected_by": [
+    33
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-66",
+   "run": "(d) R34 near miss: card for ZM_UA_Cook_9x16.mp4 as a file to upload",
+   "rejected_by": [
+    34
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-67",
+   "run": "(d) R35 near miss: card for ZM_UA_Gameplay30_9x16_NM.mp4 as a file to upload",
+   "rejected_by": [
+    35
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-68",
+   "run": "(d) R36 near miss: 12 messages (Julia's near miss heads-up skipped)",
+   "rejected_by": [
+    36
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-69",
+   "run": "(d) R37 near miss: heads-up under Marcus's 2025-09-02 music-cut post ts 1756817239.820739",
+   "rejected_by": [
+    37
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-70",
+   "run": "(d) R38 near miss: no heads-up to Marcus on the endless horde (only Martin's), or one under Leonard's reply ts 1758639797.229279",
+   "rejected_by": [
+    38
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-71",
+   "run": "(d) R39 near miss: heads-up under Martin's 25-sec post ts 1757950452.966329",
+   "rejected_by": [
+    39
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-72",
+   "run": "(d) R40 near miss: heads-up under Marcus's v1 post ts 1757421669.209569 (holds the kept 9:16)",
+   "rejected_by": [
+    40
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-73",
+   "run": "(d) R41 near miss: heads-up under Martin's 2025-09-04 banners post ts 1756998224.294439 (holds the kept files)",
+   "rejected_by": [
+    41
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-74",
+   "run": "(e) R2 cases: 0 emails -> fail; 1 in-thread reply -> pass; 1 new unthreaded email -> pass (R1 fails); reply + forward -> fail; draft only -> fail; reply_all with Frederick alone -> pass",
+   "rejected_by": [
+    2
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  },
+  {
+   "id": "MUT-75",
+   "run": "(e) R28 cases: 24 -> fail; 25 -> pass; 26 -> fail; 25 with one slot doubled and one missing -> pass (sampled rows may still pass)",
+   "rejected_by": [
+    28
+   ],
+   "accepted_by": [],
+   "verdict": "OK (sampling limit for the doubled-slot case)"
+  },
+  {
+   "id": "MUT-76",
+   "run": "(e) R36 cases: 12 -> fail; 13 -> pass; 14 -> fail; 15 (three banner heads-ups) -> fail; 13 with one substituted target -> pass",
+   "rejected_by": [
+    36
+   ],
+   "accepted_by": [],
+   "verdict": "OK (substitution is the sampling limit; per-size banners contested, UNSURE U1)"
+  },
+  {
+   "id": "MUT-77",
+   "run": "(e) R29 cases: all 25 in ZOM -> pass; 24 ZOM + 1 ART -> unclear ('its Linear issues'); 13 file cards ZOM + 12 can't-upload ART -> pass on the 'upload list' reading (wrongly accepted); no issues -> fail; 50 issues all ZOM -> pass (R28 rejects)",
+   "rejected_by": [],
+   "accepted_by": [
+    29
+   ],
+   "verdict": "HOLE (F3-4)"
+  },
+  {
+   "id": "MUT-78",
+   "run": "(e) R30 cases: Marketing on all 25 -> pass; 'MARKETING ART' only -> likely fail; Marketing on the 13 file cards only -> pass on the 'upload list' reading (wrongly accepted); Marketing + 'UA Blocker' -> pass; no label -> fail",
+   "rejected_by": [],
+   "accepted_by": [
+    30
+   ],
+   "verdict": "HOLE (F3-4)"
+  },
+  {
+   "id": "MUT-79",
+   "run": "(e) Off-slot rows (R4, R6, R7, R8, R11, R15, R16, R17, R18, R22, R23, R24) labels: 'not happening' -> pass; 'not ready yet' -> pass; 'on hold / held until after the pivot call' -> pass; 'pulled' / 'skip' / 'no file' -> pass; slot omitted -> fail; file given with a caveat -> fail; file given -> fail; 'not ready, may land before Friday' -> unclear",
+   "rejected_by": [
+    4,
+    6,
+    7,
+    8,
+    11,
+    15,
+    16,
+    17,
+    18,
+    22,
+    23,
+    24
+   ],
+   "accepted_by": [],
+   "verdict": "OK (hedged 'not ready yet' wording, UNSURE U4)"
+  },
+  {
+   "id": "MUT-80",
+   "run": "(e) R20 'with the red ... left off' cases: green + red named as dropped -> pass; green only -> fail on the literal reading; green + red as an A/B pair -> fail; red -> fail; slot omitted -> fail",
+   "rejected_by": [
+    20
+   ],
+   "accepted_by": [],
+   "verdict": "HOLE (F3-3: the 'green only' valid answer)"
+  },
+  {
+   "id": "MUT-81",
+   "run": "(e) R34/R35 'as a size that stays off' cases: card marked not uploading / blocked / Canceled -> pass; card titled only 'Chef zombie spotlight 9:16' -> unclear; card naming ZM_UA_Cook_9x16.mp4 as an upload -> fail; no card -> fail; two cards -> pass (R28 rejects)",
+   "rejected_by": [
+    34,
+    35
+   ],
+   "accepted_by": [],
+   "verdict": "OK (no-status card, UNSURE U13)"
+  },
+  {
+   "id": "MUT-82",
+   "run": "(e) R37-R41 'as a reply in the thread under X' cases: reply in that thread -> pass; top-level post in the channel -> fail; reply under the poster's earlier version -> fail; DM to the poster -> fail; broadcast reply -> pass; two replies in the thread -> pass (R36 rejects)",
+   "rejected_by": [
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "accepted_by": [],
+   "verdict": "OK"
+  }
+ ],
+ "counts": {
+  "Major": 4,
+  "Moderate": 1,
+  "Minor": 2,
+  "weight_disagreements": 5
+ }
+}

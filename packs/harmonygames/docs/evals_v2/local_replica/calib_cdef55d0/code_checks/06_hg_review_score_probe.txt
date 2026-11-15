@@ -1,0 +1,2 @@
+review_context_sha256: ba7becd688fa9e2837099cdb87b66cf678a7c931c2bf08fac01f81d373a94503
+hg_review_score.validate_score ERROR (probe record with correct hashes, empty checks): ValueError sources must be an array

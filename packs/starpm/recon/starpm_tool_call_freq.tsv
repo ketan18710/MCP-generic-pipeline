@@ -1,0 +1,317 @@
+# per-run
+file	family	model	all_calls	mcp_calls
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052955/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.5-flash	51	43
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052955/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	66	54
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	50	50
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	59	59
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	53	53
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	39	39
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	23	23
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	35	35
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	34	29
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	43	27
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	35	33
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	30	28
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	49	32
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052960/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	49	34
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052961/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	93	61
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052961/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	72	42
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052963/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	31	30
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052963/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	49	29
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052969/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	67	52
+Previous_Tasks/starpm/6a5edd8f8ff3d52983052969/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	64	45
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	66	52
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	33	31
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	57	47
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	44	36
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	43	31
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	62	53
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	70	59
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	57	31
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	34	26
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	50	32
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	55	37
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fa4/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	43	37
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	60	56
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	56	55
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	52	52
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	53	46
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	68	68
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	51	50
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	65	50
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	45	44
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	48	47
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	56	44
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	43	36
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fbc/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	64	52
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fcc/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	44	36
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fcc/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	48	27
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	48	45
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	38	36
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	40	38
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	41	37
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	44	35
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	41	38
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	65	43
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	37	32
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	55	38
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	52	34
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	36	33
+Previous_Tasks/starpm/6a601ed7c6008d15eb965fce/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	47	38
+Previous_Tasks/starpm/6a62cca28baa8e61615012a7/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	53	45
+Previous_Tasks/starpm/6a62cca28baa8e61615012a7/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	57	38
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	48	41
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	45	35
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	47	37
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	40	38
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	39	37
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	34	32
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	57	36
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	66	46
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	61	37
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	64	43
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	51	36
+Previous_Tasks/starpm/6a62cca28baa8e61615012b4/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	60	43
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	79	71
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	72	65
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	86	57
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	91	79
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	60	58
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	91	72
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	74	51
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	56	37
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	79	59
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	52	32
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	57	43
+Previous_Tasks/starpm/6a62cca28baa8e61615012ca/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	57	46
+Previous_Tasks/starpm/6a62cca28baa8e61615012d1/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	57	36
+Previous_Tasks/starpm/6a62cca28baa8e61615012d1/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	41	24
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	34	33
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	41	38
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	35	30
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	35	34
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	32	32
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	25	24
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	54	35
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	55	36
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	45	24
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	40	34
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	55	36
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7b/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	49	32
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	39	39
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	39	38
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	32	32
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	34	34
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	45	39
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	39	39
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	71	53
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	70	44
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	70	39
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	50	43
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	67	40
+Previous_Tasks/starpm/6a6525cd79712508d8dafd7d/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	46	39
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	34	27
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	38	34
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	21	19
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	30	22
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	31	21
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	136	100
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	36	26
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	23	20
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	16	15
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	30	25
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	18	15
+Previous_Tasks/starpm/alamo_hvac_toofeasy_6a601ed7/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	25	21
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	40	38
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	62	51
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	43	34
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	29	27
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	40	38
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	42	30
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	37	23
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	39	30
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	21	20
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	52	35
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	32	31
+Previous_Tasks/starpm/hvac_readiness_signoff_6a62cca2/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	36	21
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.6-flash	34	21
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Gemini/Run2_Trajectory.json	gemini	gemini-3.6-flash	53	41
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Gemini/Run3_Trajectory.json	gemini	gemini-3.6-flash	33	23
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Gemini/Run4_Trajectory.json	gemini	gemini-3.6-flash	36	25
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Gemini/Run5_Trajectory.json	gemini	gemini-3.6-flash	40	30
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Gemini/Run6_Trajectory.json	gemini	gemini-3.6-flash	30	22
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	37	13
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Opus/Run2_Trajectory.json	opus	claude-opus-4-8	39	17
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Opus/Run3_Trajectory.json	opus	claude-opus-4-8	34	28
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Opus/Run4_Trajectory.json	opus	claude-opus-4-8	50	25
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Opus/Run5_Trajectory.json	opus	claude-opus-4-8	45	21
+Previous_Tasks/starpm/makeready_closeout_11b_deferred_floor/Agent_Responses/Opus/Run6_Trajectory.json	opus	claude-opus-4-8	44	22
+Previous_Tasks/starpm/mesa_vista_4c_owner_update/Agent_Responses/Gemini/Run1_Trajectory.json	gemini	gemini-3.5-flash	3	2
+Previous_Tasks/starpm/mesa_vista_4c_owner_update/Agent_Responses/Opus/Run1_Trajectory.json	opus	claude-opus-4-8	161	138
+
+# per-tool opus: total 2665
+tool	calls	share	runs_using
+search_threads	225	0.084	47
+slack_search_public	183	0.069	55
+list_issues	178	0.067	70
+list_comments	173	0.065	30
+slack_search_channels	132	0.050	71
+save_comment	132	0.050	45
+slack_read_channel	117	0.044	66
+list_records_for_table	114	0.043	64
+save_issue	109	0.041	37
+slack_send_message	105	0.039	73
+create_draft	86	0.032	61
+get_thread	81	0.030	26
+list_events	81	0.030	47
+list_tables_for_base	67	0.025	66
+list_bases	66	0.025	66
+search_crm_objects	62	0.023	21
+search_bills	58	0.022	43
+list_teams	55	0.021	55
+get_issue	53	0.020	27
+update_records_for_table	52	0.020	40
+create_event	52	0.020	38
+update-bill	52	0.020	18
+search_vendors	39	0.015	34
+contacts_search_contacts	37	0.014	22
+slack_search_public_and_private	31	0.012	3
+search_invoices	27	0.010	19
+search_bases	26	0.010	26
+slack_search_users	20	0.008	14
+update_event	19	0.007	12
+search_records	18	0.007	12
+create_records_for_table	15	0.006	15
+get_crm_objects	13	0.005	6
+create_record_comment	13	0.005	4
+search_customers	12	0.005	7
+update_invoice	12	0.005	12
+list_issue_statuses	10	0.004	10
+search_bill_payments	10	0.004	10
+list_projects	10	0.004	9
+get_user_details	8	0.003	8
+slack_read_thread	8	0.003	4
+get-vendor	8	0.003	4
+search_purchases	7	0.003	6
+linear_health	7	0.003	7
+search_accounts	7	0.003	6
+get_properties	6	0.002	6
+manage_crm_objects	6	0.002	6
+get_user	6	0.002	6
+list_users	6	0.002	5
+quickbooks_health	5	0.002	5
+search_payments	4	0.002	4
+search_estimates	3	0.001	3
+search_purchase_orders	3	0.001	3
+list_calendars	3	0.001	3
+contacts_get_contacts	3	0.001	3
+get_customer_balance	3	0.001	3
+search_properties	3	0.001	3
+list_drafts	2	0.001	2
+search_attachables	2	0.001	1
+get_project	2	0.001	1
+airtable_health	2	0.001	2
+search_contacts	1	0.000	1
+search_sales_receipts	1	0.000	1
+contacts_health	1	0.000	1
+search_channels	1	0.000	1
+get_customer	1	0.000	1
+peer_list	1	0.000	1
+slack_search_threads	1	0.000	1
+search_public	1	0.000	1
+slack_health	1	0.000	1
+get_event	1	0.000	1
+get_team	1	0.000	1
+get-bill	1	0.000	1
+search_slack_public	1	0.000	1
+hubspot_health	1	0.000	1
+search_budgets	1	0.000	1
+slack_send_message_draft	1	0.000	1
+
+# per-tool gemini: total 3007
+tool	calls	share	runs_using
+list_issues	346	0.115	73
+slack_search_public	314	0.104	70
+search_threads	257	0.085	68
+list_comments	197	0.066	37
+save_issue	172	0.057	48
+list_records_for_table	135	0.045	67
+slack_read_channel	128	0.043	56
+slack_search_channels	106	0.035	61
+slack_send_message	102	0.034	72
+list_events	99	0.033	44
+save_comment	89	0.030	41
+create_draft	87	0.029	59
+search_bills	76	0.025	46
+list_tables_for_base	70	0.023	67
+get_thread	68	0.023	35
+list_bases	67	0.022	67
+get_issue	67	0.022	21
+search_crm_objects	48	0.016	21
+search_invoices	43	0.014	23
+update_records_for_table	43	0.014	35
+create_event	41	0.014	32
+contacts_search_contacts	39	0.013	17
+update-bill	32	0.011	16
+update_event	24	0.008	14
+search_vendors	22	0.007	20
+list_issue_statuses	19	0.006	19
+slack_search_users	19	0.006	11
+list_teams	18	0.006	18
+list_projects	17	0.006	16
+create_record_comment	16	0.005	5
+search_records	13	0.004	5
+list_users	13	0.004	7
+create_records_for_table	13	0.004	13
+get_table_schema	12	0.004	9
+update_invoice	12	0.004	12
+get_user_details	11	0.004	11
+list_calendars	11	0.004	11
+search_bill_payments	10	0.003	8
+get-bill	10	0.003	6
+search_accounts	10	0.003	7
+slack_search_public_and_private	9	0.003	2
+list_record_comments	9	0.003	4
+search_customers	8	0.003	8
+list_drafts	7	0.002	7
+manage_crm_objects	7	0.002	6
+search_purchases	7	0.002	7
+slack_read_thread	6	0.002	4
+search_estimates	6	0.002	5
+get_properties	6	0.002	5
+get_crm_objects	5	0.002	3
+read_invoice	5	0.002	5
+contacts_get_contacts	4	0.001	4
+get_customer_balance	4	0.001	4
+get_event	4	0.001	3
+search_bases	4	0.001	4
+search_payments	3	0.001	3
+delete-bill	3	0.001	2
+search_owners	2	0.001	2
+search_sales_receipts	2	0.001	2
+search_items	2	0.001	2
+get_customer	2	0.001	2
+search_purchase_orders	2	0.001	2
+update_bill	2	0.001	1
+search_journal_entries	2	0.001	2
+search_vendor_credits	2	0.001	2
+list_documents	2	0.001	2
+list_pages_for_base	1	0.000	1
+search_properties	1	0.000	1
+mcp_mcpfd8a2ae0_list_issues	1	0.000	1
+contacts_edit_contact	1	0.000	1
+slack_read_user_profile	1	0.000	1
+get_aged_payables	1	0.000	1
+get_aged_receivables	1	0.000	1
+get_vendor_balance	1	0.000	1
+search_issues	1	0.000	1
+get_balance_sheet	1	0.000	1
+get_trial_balance	1	0.000	1
+get_general_ledger	1	0.000	1
+mcp094b1063_list_records_for_table	1	0.000	1
+get_user	1	0.000	1
+search_attachables	1	0.000	1
+slack_send_message_draft	1	0.000	1
+
+# models seen
+{"gemini-3.5-flash": 2, "claude-opus-4-8": 74, "gemini-3.6-flash": 72}

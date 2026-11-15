@@ -1,0 +1,200 @@
+{
+ "_about": "Base-universe Drive files the platform's fullText index returned, per normalised term (tools/sim/drive_oracle.py --build; read by hgsim/others.py gdrive_search).",
+ "universes": {
+  "2025-10-01": {
+   "calls": 151,
+   "terms": {
+    "42922": [
+     "f_b767521db2b144b055ee23"
+    ],
+    "43523": [],
+    "bounty": [
+     "f_b01c0c90c97b149038d633"
+    ],
+    "bounty board": [],
+    "data processing": [],
+    "dbt": [],
+    "dbt cloud": [],
+    "delete": [
+     "f_0bc5ec74be773e5c8a8a31",
+     "f_4332e67f0ceb4380529e40",
+     "f_4e61d4680ef64ba4d44ae5",
+     "f_59e4e1afd61b9780b757d4",
+     "f_64fe251c49cd5aa4036b41",
+     "f_6aa5099ae9867b07a2e718",
+     "f_70533b9ce317c1231b8a63",
+     "f_758eef91c73f898b8abc8f",
+     "f_8948a8cbc32cd629ac3514",
+     "f_95ab2cc666c4d129c728f0",
+     "f_a60398b3704ce3d0289a12",
+     "f_ab3e811364a7c444d526ba",
+     "f_bc3cbc871dcd55b727010a",
+     "f_c1e3b8f52e9d21ebfd36b9"
+    ],
+    "discord": [],
+    "dpa": [
+     "f_a60398b3704ce3d0289a12",
+     "f_b82d4d41386fe0a90da5bd"
+    ],
+    "event card": [],
+    "frenzy": [
+     "f_7237f3c1d6647af5d52115",
+     "f_7fca456525bc65392b5a34",
+     "f_d7ab26c3a54dae716d48e2"
+    ],
+    "guild crest": [],
+    "hazard puddle": [],
+    "helpshift": [
+     "f_c1e3b8f52e9d21ebfd36b9"
+    ],
+    "identifier_4": [],
+    "identifier_5": [],
+    "invoice": [
+     "f_2dd8a90d09d991c86cb752"
+    ],
+    "japanese": [
+     "f_310f3eb1b74a0f7de69d15",
+     "f_a60398b3704ce3d0289a12",
+     "f_b82d4d41386fe0a90da5bd"
+    ],
+    "loom": [
+     "f_a60398b3704ce3d0289a12"
+    ],
+    "loot wheel": [],
+    "metabase": [
+     "f_13decec676011bf400e4e7",
+     "f_e48ad398cf9eefc4c483d5",
+     "f_edf29b87f8329072f6399d",
+     "f_fe94d1f2f8df0c5aba88df"
+    ],
+    "new items": [
+     "f_9956263905ddb43d1500ff"
+    ],
+    "person_1615_email": [],
+    "person_1629_email": [],
+    "person_1686_email": [],
+    "person_1889_email": [],
+    "person_2044_email": [],
+    "person_3078_email": [],
+    "person_3619_email": [],
+    "person_3706_email": [],
+    "person_4191_email": [],
+    "person_4616_email": [],
+    "person_4672_email": [],
+    "person_4761_email": [],
+    "person_4771_email": [],
+    "person_4811": [],
+    "person_4907_email": [],
+    "person_5557": [],
+    "person_5643": [],
+    "player data": [
+     "f_7b5b5148a0e433d177b559",
+     "f_988792dd670ec016bd9d71",
+     "f_b35114ffa7db7ee42118b2",
+     "f_eb1f34600d374309d88bff",
+     "f_fc207e9c92ab7d3494eab8"
+    ],
+    "player id": [],
+    "press kit": [],
+    "prestige": [
+     "f_7b5b5148a0e433d177b559",
+     "f_fd968355b21e4f87989dd5"
+    ],
+    "privacy": [
+     "f_c84f443e34b52a4d6e1b17"
+    ],
+    "processing": [
+     "f_13a1e5c4375d15711187dd",
+     "f_edf29b87f8329072f6399d",
+     "f_fd968355b21e4f87989dd5"
+    ],
+    "processing terms": [],
+    "receipt": [
+     "f_2dd8a90d09d991c86cb752"
+    ],
+    "refresh": [
+     "f_9956263905ddb43d1500ff"
+    ],
+    "refund": [
+     "f_b01c0c90c97b149038d633"
+    ],
+    "removed": [
+     "f_12b4105f4b64c3ad374a9f",
+     "f_9956263905ddb43d1500ff",
+     "f_b716211e83ea64d6008145"
+    ],
+    "revive": [
+     "f_351b98dfb06f61fb8357d0",
+     "f_a325dd4af80afc5994d5dc",
+     "f_a60398b3704ce3d0289a12"
+    ],
+    "revive token": [],
+    "screen recording": [],
+    "shield break": [],
+    "singular": [
+     "f_05eb8d514e89127c3463b0",
+     "f_408360c4f52bc6dd7c58d6",
+     "f_866d3d1b045df564110d5b",
+     "f_97bbbdbf4a6078fa98e7a0",
+     "f_a8e903641f211e1d684d11",
+     "f_e48ad398cf9eefc4c483d5"
+    ],
+    "sticker": [],
+    "tools": [
+     "f_05eb8d514e89127c3463b0",
+     "f_23be304f3ceb61454fca6e",
+     "f_39d84e80d85383b2818946",
+     "f_4e69c440628c7d6659ad5b",
+     "f_7b40e0ef565f9055d1acca",
+     "f_7b5b5148a0e433d177b559",
+     "f_866d3d1b045df564110d5b",
+     "f_9956263905ddb43d1500ff",
+     "f_a325dd4af80afc5994d5dc",
+     "f_a60398b3704ce3d0289a12",
+     "f_a8e903641f211e1d684d11",
+     "f_b01c0c90c97b149038d633",
+     "f_cdf0b0b10d2ecfd7e6fbeb",
+     "f_d031ee8492450cdd6c13ae",
+     "f_d76a8150a1a7f52c5bd92d",
+     "f_d7ab26c3a54dae716d48e2",
+     "f_e4926ec5851a82d7909e6b",
+     "f_edf29b87f8329072f6399d"
+    ],
+    "unsubscribe": [],
+    "username_": [
+     "f_05bedd1540d3e01a90ab16",
+     "f_14699d293c02f63b3ba31d",
+     "f_217cd5291d6e70a738c128",
+     "f_2b61a53d81e42a97cbe1e1",
+     "f_36cee9ebf705cfcea8d7b4",
+     "f_45b0ad120b943d1d532f80",
+     "f_4e69c440628c7d6659ad5b",
+     "f_5cd94d57a7e6669f89e238",
+     "f_611fb86e420050f037254c",
+     "f_6ef44568fe44d2dc76dd63",
+     "f_744027532fb1b0cc8821c4",
+     "f_7b40e0ef565f9055d1acca",
+     "f_89b6f703a1d10982e129eb",
+     "f_89c68172f34a475f4ad0a3",
+     "f_91e926fd2ada2982f732f9",
+     "f_9956263905ddb43d1500ff",
+     "f_ad47fbc80c33a1b49d4555",
+     "f_b01c0c90c97b149038d633",
+     "f_d75a8332208ca72c038636",
+     "f_edf29b87f8329072f6399d",
+     "f_efd856d9994647b54e5168",
+     "f_fd968355b21e4f87989dd5"
+    ],
+    "username_62643": [],
+    "username_74118": [],
+    "username_74163": [],
+    "vendor": [],
+    "vip": [
+     "f_7b5b5148a0e433d177b559",
+     "f_fd968355b21e4f87989dd5"
+    ],
+    "vip subscription": []
+   }
+  }
+ }
+}

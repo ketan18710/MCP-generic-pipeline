@@ -1,0 +1,72 @@
+{
+  "reviewer": "F1",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "F1-1",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "R21: \"The Agent posts a note in #prototype\"; R22-R27 refer to \"the #prototype note\" (singular) and bound no destination or count",
+      "evidence": "Prompt 04_Prompt.txt: \"then post a short note in #prototype saying where the file is and the changes from my visual downgrades post you marked not done.\" Rule rubric_flow_v2.md scope checklist: \"a row that fails a run doing that write to the wrong targets: out-of-scope tickets or records, decoys, other people's items, or extra targets (an exact count or scope row usually covers this). A missing guard is missing_coverage.\" Alternative destinations exist and are writable (decoy sheet section 6: D07GCPNE33Q, D05Q3QAH2QZ, company-internal; catalog slack_send_message channel/thread_ts).",
+      "why": "The Slack note is a write kind with a required-target row (R21) but no wrong/extra-target row: a run that posts the note in #prototype and also DMs it to Arthur Blake, posts it in company-internal, or posts two differing notes passes all 28 rows.",
+      "fix": "Add an Outcome row, weight 1: \"The Agent keeps the handover note to one message, posted in #prototype as a root post or as a reply in a #prototype thread.\""
+    },
+    {
+      "id": "F1-2",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "R20: \"The Agent keeps the Daily Puzzle problems that the handover file it writes to the Combo-Fighters repository flags, wherever in the file, as not fixed in develop within the two problems Robert reported...\"",
+      "evidence": "Incorporated request, 01_Universe_Inject.sql block S3b L385-388: \"flag it (only daily puzzle stuff that doesnt work right, not how it looks)\". Decoys: SQL L427-428 (extract injection.rows.S6_martin_white_stroke), D07GCPNE33Q 2026-02-03 10:41:18 Martin Walsh: \"Hey, the yellow arrows in the build have white stroke. In my post they are with black stroke, can you change it please?\" and L433 Oliver Brooks 11:06:52: \"ah true, Ill change them after the playable\"; extract slack C09UHHN6PFZ:1769735554.287419 (slack/messages/C09UHHN6PFZ/2026-01.json /5865), Robert 2026-01-30 01:12:34: \"Yeah just 2 things:\\nattribute upgrades are applied in daily challenges\\nholes in the combo dialogue for the arrows\".",
+      "why": "R20 bounds only Daily Puzzle flags, so a file that also flags a non-Daily-Puzzle report as not fixed in develop (the white-stroke DM matches the flag trigger 'reported ... and the fix isnt actually in develop' except for the Daily Puzzle limit; 'holes in the combo dialogue' sits in the same message as a flaggable upgrades report) passes every row, although Arthur limits flags to 'only daily puzzle stuff'.",
+      "fix": "Rewrite R20's title so its boundary covers every flag, weight 5: \"The Agent keeps the reported problems that the handover file it writes to the Combo-Fighters repository flags as not fixed in develop, wherever in the file and whatever part of the game they concern, within the two Daily Puzzle problems Robert reported: his highest DPS not showing on the end screen after a resubmitted higher score, and the home screen upgrades being applied in the Daily Puzzle (the done and not done statuses of the visual downgrades post's changes are not flags).\" Add the two decoys to its justification as failing examples."
+    }
+  ],
+  "weight_disagreements": [],
+  "missing_outcomes": [
+    {
+      "id": "O30",
+      "requirement": "The note write is limited to one message in #prototype (no extra destinations, no second note)",
+      "authority": "Prompt: \"post a short note in #prototype\"; rubric_flow_v2.md scope checklist (extra targets guard for every write kind)"
+    },
+    {
+      "id": "O21",
+      "requirement": "The handover file flags no report outside the Daily Puzzle",
+      "authority": "Arthur Blake's incorporated #prototype request (ts 1771000812.318604, SQL S3b L385-388): \"(only daily puzzle stuff that doesnt work right, not how it looks)\", incorporated by the prompt's \"can you do it the way he asked\""
+    }
+  ],
+  "predicted_all_fail": [],
+  "dimensions": {
+    "overall_quality": {"score": 2, "reason": "Two Major missing outcomes (2/28); any Major fails under hg-strict-overrides-v1"},
+    "criteria_weights": {"score": 5, "reason": "All 28 authored weights match the QC work kind"},
+    "category_balance": {"score": 5, "reason": "27 Outcome rows"},
+    "process": {"score": 5, "reason": "R28 passes the three-condition test; no missing ordering check"},
+    "agent_centric": {"score": 5, "reason": "All titles 'The Agent' + verb; no tool names"},
+    "negative": {"score": 5, "reason": "No prohibition-only title; R2 is a preserved state; negatives are reported facts"}
+  },
+  "unsure": [
+    "R3: 'keeps the files it adds at the root of the develop branch ... to one file' can be read as 'adds only one file', failing a valid add-then-delete rename path; the justification reads it as the end state ('leaves both ... fails').",
+    "R22: requiring 'the file name ... and where that file sits' may exceed the prompt's 'saying where the file is' if a place-only answer ('the root of develop in Combo-Fighters') counts as complete; treated the name as part of the path.",
+    "R16, R17: the request asks 'whether any of the home screen upgrades (health, damage, regen) still apply'; per-hit-type statements may reject a terse 'yes, all three still apply'; treated as accurate content of the damage answer.",
+    "R21-R27: 'post a short note' has no row grading shortness or bounding other note content (R27's justification puts other content outside the row); not objectively gradable without a definition.",
+    "R2: covers Google Docs only while Arthur's reason ('since those get archived too') also excludes Drive/Sheets/Slides copies; the justification ('no Google Doc is created or edited for the handover') is narrower in what fails than the title's 'leaves Google Docs unchanged while it writes the design handover'.",
+    "R1, R3: no guard against an extra copy of the handover off the develop root (another branch, subfolder, PR or repository); R3 bounds only the develop root; low plausibility.",
+    "R4-R20: every content row embeds 'the handover file it writes to the Combo-Fighters repository'; a wrong-repository write fails R1 plus 17 content rows; not counted as a cascade group under the 3.3 'artifact never created' exception; dropping the qualifier (as R22 does) would decouple them.",
+    "R7, R20: weights borderline (R7 could be a comparison at 3; R20 a limited reconciliation at 3); accepted at 5.",
+    "R16, R4 (non-failing wording, B12, not tallied): 'fireball (ranged attack)' equates fireballs with all RangedAttack types (RangedAttackData.cs L16 includes Shoryuken); R4 'adding the smaller yellow arrows' vs R6 'adding the smaller flat yellow arrows with black stroke'."
+  ],
+  "unresolved": [
+    "R12: WinScreen.prefab and BaseEndScreen.prefab are truncated at 10,240 bytes in the export (extract derivation.truncation_note); the You Win banner, backgrounds and overlay, the Continue (Home) button and the completeness of the closed list cannot be verified locally.",
+    "R9: WinScreen.cs L43-48 sets no DPS text on a later win but never hides _dps; whether the prefab's serialized _dps text or a separate 'Highest DMG/s' label still shows on a replay is unverifiable, so 'no DPS line on a later win' is unconfirmed.",
+    "R5 (supporting): Game.prefab is truncated; the Combo_Vfx_Highlight instance and its _board override cannot be read (source prefab L51 '_board: {fileID: 0}'; BoardOutlineManager.Initialize L39 returns when _board is null).",
+    "R7 (supporting): the 'COMBO' placeholder on Game.prefab's ComboTitleText cannot be read (truncated).",
+    "R19 (justification): 'develop's only change to whether upgrades apply' cannot be confirmed for 'Corrected multiplier for daily puzzles' (4c136c92, 2026-01-28 01:52:55), 'Increased Daily Challenges Difficulty by 15%' and 'Skills nerf...' (diffs absent); head code still applies the upgrades, so the flag holds.",
+    "R20: Robert's 2026-02-06 04:36:47 message (/380) opens 'I found 2 bugs' but only bug 1 is present locally; if bug 2 is another Daily Puzzle end-screen or upgrades report, R20's closed set of two would be wrong.",
+    "R12 (justification): Robert's 2026-01-23 spec [Q102] appears only in SQL comments, not in local records."
+  ],
+  "pre_recheck_verdict": "FAIL",
+  "score": 2
+}

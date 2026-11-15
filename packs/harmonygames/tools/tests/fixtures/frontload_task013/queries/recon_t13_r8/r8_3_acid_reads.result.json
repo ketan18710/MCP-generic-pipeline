@@ -1,0 +1,112 @@
+[
+    {
+     "k": "acid_member_msgs",
+     "sec": "a_control",
+     "v": "20"
+    },
+    {
+     "k": "C050WGU41HR 1717622949.413249",
+     "sec": "b_acid",
+     "v": "2024-06-05 21:29 0016 | I think: 1. the potion should target the tile being removed 2. It should be \"dissolve\" the tile, like vanishing tile style, but more acidic feel 3. Therefore the potion should be green acid looking 4. We should speed up the animation as well, so he just pulls "
+    },
+    {
+     "k": "C050WGU41HR 1717623291.182309",
+     "sec": "b_acid",
+     "v": "2024-06-05 21:34 0021 | Also acid sounds hardcore!"
+    },
+    {
+     "k": "C0553V44CE4 1729525042.354829",
+     "sec": "b_acid",
+     "v": "2024-10-21 15:37 0033 | Final art: \u003chttps://www.Figma.com/design/J3h7fOhkDZXxw3WMkSOtmb/Domino-Delight-(Final-art)?m=auto\u0026t=UUOYZaciDThXF1dz-1\u003e"
+    },
+    {
+     "k": "C0553V44CE4 1729525131.579469",
+     "sec": "b_acid",
+     "v": "2024-10-21 15:38 0033 | Tablets: \u003chttps://www.Figma.com/design/xAoHXeohuhi66iUs3Nk5uC/Domino-Delights%3A-Tablets?m=auto\u0026t=UUOYZaciDThXF1dz-1\u003e"
+    },
+    {
+     "k": "C05UQKDLGAU 1718379708.331159",
+     "sec": "b_acid",
+     "v": "2024-06-14 15:41 0002 | \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0021_SLACK_ID\u003e hey guys what's up! so i modified the animation a bit, hey \u003c@EMPLOYEE_0038_SLACK_ID\u003e right now the glass isnt braking, i still can do that if u think its necessary just need to model"
+    },
+    {
+     "k": "C05UQKDLGAU 1718379991.133919",
+     "sec": "b_acid",
+     "v": "2024-06-14 15:46 0002 | perhaps i can start making the disolve of the tile faster, like right after the acid starts to burst"
+    },
+    {
+     "k": "C05UQKDLGAU 1718380529.651499",
+     "sec": "b_acid",
+     "v": "2024-06-14 15:55 0016 | Acid looks too realistic"
+    },
+    {
+     "k": "C05UQKDLGAU 1718380723.885809",
+     "sec": "b_acid",
+     "v": "2024-06-14 15:58 0002 | also about the realism here is what \u003c@EMPLOYEE_0038_SLACK_ID\u003e wrote: \"and There is some missing realism There\" so my missunderstanding. i can draw paint the acid like frames like i did before and make it more cartoonish"
+    },
+    {
+     "k": "C05UQKDLGAU 1719340583.159319",
+     "sec": "b_acid",
+     "v": "2024-06-25 18:36 0002 | another question, is this acid supposed to melt only like 1 tile or several tiles in vecinity?"
+    },
+    {
+     "k": "C05UQKDLGAU 1720457561.317619",
+     "sec": "b_acid",
+     "v": "2024-07-08 16:52 0016 | let me know if this \"acid sizzle\" will work"
+    },
+    {
+     "k": "C05V5FNLB9V 1727025985.232339",
+     "sec": "b_acid",
+     "v": "2024-09-22 17:26 0016 | \u003c@EMPLOYEE_0003_SLACK_ID\u003e 4 keys and chest didn't open. How this happened was [PERSON_NAME_1711]'s acid streak reward removed a tile that revealed the vanishing tile you see here with a key symbol on it. I suspect that one isn't counted towards total keys"
+    },
+    {
+     "k": "C05V5FNLB9V 1727404465.383899",
+     "sec": "b_acid",
+     "v": "2024-09-27 02:34 0038 | Acid animation also doesn’t look good - I can take a video next time "
+    },
+    {
+     "k": "C05V5FNLB9V 1727405921.207799",
+     "sec": "b_acid",
+     "v": "2024-09-27 02:58 0038 | [PERSON_NAME_1711]’s gold tile has visual and sfx issues. The sound get chopped and the scene slows down. Is that known? Acid animation also doesn’t look good - I can take a video next time - these are also on likely you \u003c@EMPLOYEE_0021_SLACK_ID\u003e"
+    },
+    {
+     "k": "C05V5FNLB9V 1734807465.154989",
+     "sec": "b_acid",
+     "v": "2024-12-21 18:57 0038 | like [PERSON_NAME_7904] does acid, acid animation stutters"
+    },
+    {
+     "k": "C05V5FNLB9V 1734897217.352169",
+     "sec": "b_acid",
+     "v": "2024-12-22 19:53 0038 | the first time [PERSON_NAME_1711]’s acid triggers the game stuttered, it’s in one of the videos - I need to find the timing"
+    },
+    {
+     "k": "C05V5FNLB9V 1734897248.650049",
+     "sec": "b_acid",
+     "v": "2024-12-22 19:54 0038 | so pre-caching of the acid animation maybe didn’t work? not sure"
+    },
+    {
+     "k": "C05V5FNLB9V 1734903345.831799",
+     "sec": "b_acid",
+     "v": "2024-12-22 21:35 0038 | I need to find [PERSON_NAME_7904]’s first acide"
+    },
+    {
+     "k": "C05V5FNLB9V 1741748143.892889",
+     "sec": "b_acid",
+     "v": "2025-03-12 02:55 0038 | just to get you started 1- Level 6 or 7, We introduce Sophies’s “add card” abilities in the tutorial. Both abilities looked choppy 2- Train level (I think it’s level 10), bundle tile, the first time the train moves things look choppy 3- Bomb tutorial Level (Ch"
+    },
+    {
+     "k": "C07FCSVCYS2 1724721669.993999",
+     "sec": "b_acid",
+     "v": "2024-08-27 01:21 65_S | I've been working on making sure the skill vfxs work. I had the acid working but I had to make sure all the abilities worked correctly. [PERSON_NAME_7904] was the more complicated one.. but I still need to check the others."
+    },
+    {
+     "k": "C0880U9751A 1741856569.170739",
+     "sec": "b_acid",
+     "v": "2025-03-13 09:02 0002 | But this one looks more like acid rather than glue"
+    },
+    {
+     "k": "ART-607",
+     "sec": "c_li",
+     "v": "Done | Nathan's Remove Random Face Up streak reward ability // [removereward1.mp4]([URL_50382])\n\nWe need to modify this visual effect so it fits the ability:\n\n1. the potion should target the tile being remov"
+    }
+   ]

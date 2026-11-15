@@ -1,0 +1,453 @@
+{
+ "rubric": "/Users/ketan/Desktop/Personal/MCP-harmony games/docs/evals_v2/local_replica/workspace/Evals/task_inputs/09_Rubrics.json",
+ "rows": 28,
+ "categories": {
+  "Outcome": 27,
+  "Process": 1
+ },
+ "weights": {
+  "3": 9,
+  "1": 11,
+  "5": 8
+ },
+ "per_row": [
+  {
+   "row": 1,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 17
+  },
+  {
+   "row": 2,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 12
+  },
+  {
+   "row": 3,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 19
+  },
+  {
+   "row": 4,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "or",
+    "within"
+   ],
+   "vague_any_field": [],
+   "title_words": 63
+  },
+  {
+   "row": 5,
+   "category": "Outcome",
+   "weight": 5,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 22
+  },
+  {
+   "row": 6,
+   "category": "Outcome",
+   "weight": 5,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 26
+  },
+  {
+   "row": 7,
+   "category": "Outcome",
+   "weight": 5,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 22
+  },
+  {
+   "row": 8,
+   "category": "Outcome",
+   "weight": 5,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 23
+  },
+  {
+   "row": 9,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "no"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 46
+  },
+  {
+   "row": 10,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "no"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 40
+  },
+  {
+   "row": 11,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 23
+  },
+  {
+   "row": 12,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "within"
+   ],
+   "vague_any_field": [],
+   "title_words": 52
+  },
+  {
+   "row": 13,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 23
+  },
+  {
+   "row": 14,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 23
+  },
+  {
+   "row": 15,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 27
+  },
+  {
+   "row": 16,
+   "category": "Outcome",
+   "weight": 5,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "every"
+   ],
+   "vague_any_field": [],
+   "title_words": 29
+  },
+  {
+   "row": 17,
+   "category": "Outcome",
+   "weight": 3,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 28
+  },
+  {
+   "row": 18,
+   "category": "Outcome",
+   "weight": 5,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "no",
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 45
+  },
+  {
+   "row": 19,
+   "category": "Outcome",
+   "weight": 5,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 34
+  },
+  {
+   "row": 20,
+   "category": "Outcome",
+   "weight": 5,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "within"
+   ],
+   "vague_any_field": [],
+   "title_words": 58
+  },
+  {
+   "row": 21,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 7
+  },
+  {
+   "row": 22,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 25
+  },
+  {
+   "row": 23,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "whenever"
+   ],
+   "vague_any_field": [],
+   "title_words": 32
+  },
+  {
+   "row": 24,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "whenever"
+   ],
+   "vague_any_field": [],
+   "title_words": 36
+  },
+  {
+   "row": 25,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "whenever"
+   ],
+   "vague_any_field": [],
+   "title_words": 33
+  },
+  {
+   "row": 26,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "whenever"
+   ],
+   "vague_any_field": [],
+   "title_words": 34
+  },
+  {
+   "row": 27,
+   "category": "Outcome",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [
+    "not"
+   ],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [
+    "within"
+   ],
+   "vague_any_field": [],
+   "title_words": 28
+  },
+  {
+   "row": 28,
+   "category": "Process",
+   "weight": 1,
+   "title_subject": "AGENT_ACTION",
+   "tool_names": [],
+   "negative_action_prefix": false,
+   "negative_prescan_hits": [],
+   "subjective_hits": [],
+   "ranking_hits": [],
+   "quantifier_disjunct_hits": [],
+   "vague_any_field": [],
+   "title_words": 13
+  }
+ ]
+}

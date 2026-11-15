@@ -1,0 +1,954 @@
+[
+  {
+    "name": "linear_create_attachment",
+    "parameters": {
+      "issueId": {
+        "required": "required",
+        "type": "string"
+      },
+      "url": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "title": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "base64Content": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "filename": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "contentType": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "sha256": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "size": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "subtitle": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_create_attachment_from_upload",
+    "parameters": {
+      "issue": {
+        "required": "required",
+        "type": "string"
+      },
+      "assetUrl": {
+        "required": "required",
+        "type": "string"
+      },
+      "title": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "subtitle": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_create_comment",
+    "parameters": {
+      "body": {
+        "required": "required",
+        "type": "string"
+      },
+      "issueId": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "parentId": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_create_issue",
+    "parameters": {
+      "team": {
+        "required": "required",
+        "type": "string"
+      },
+      "title": {
+        "required": "required",
+        "type": "string"
+      },
+      "description": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "assignee": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "project": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "parentId": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "priority": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "state": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "dueDate": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "estimate": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "cycle": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "labels": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "links": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "blockedBy": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "blocks": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "relatedTo": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "duplicateOf": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_create_issue_label",
+    "parameters": {
+      "name": {
+        "required": "required",
+        "type": "string"
+      },
+      "team": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "color": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "description": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_create_project",
+    "parameters": {
+      "name": {
+        "required": "required",
+        "type": "string"
+      },
+      "team": {
+        "required": "required",
+        "type": "string"
+      },
+      "description": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "summary": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "lead": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "priority": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "state": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "startDate": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "targetDate": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "labels": {
+        "required": "optional",
+        "type": "array | null"
+      }
+    }
+  },
+  {
+    "name": "linear_create_team",
+    "parameters": {
+      "name": {
+        "required": "required",
+        "type": "string"
+      },
+      "key": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_create_user",
+    "parameters": {
+      "email": {
+        "required": "required",
+        "type": "string"
+      },
+      "name": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_delete_attachment",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_delete_comment",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_delete_issue",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_delete_project",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_get_attachment",
+    "parameters": {
+      "attachmentId": {
+        "required": "required",
+        "type": "string"
+      },
+      "format": {
+        "required": "optional",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_get_attachments",
+    "parameters": {
+      "issueId": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_get_issue",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      },
+      "maxDescriptionChars": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "includeRelations": {
+        "required": "optional",
+        "type": "boolean"
+      }
+    }
+  },
+  {
+    "name": "linear_get_job_result",
+    "parameters": {
+      "job_id": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_get_job_status",
+    "parameters": {
+      "job_id": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_get_project",
+    "parameters": {
+      "query": {
+        "required": "required",
+        "type": "string"
+      },
+      "includeMembers": {
+        "required": "optional",
+        "type": "boolean"
+      }
+    }
+  },
+  {
+    "name": "linear_get_team",
+    "parameters": {
+      "query": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_get_user",
+    "parameters": {
+      "query": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_get_workspace",
+    "parameters": {}
+  },
+  {
+    "name": "linear_list_comments",
+    "parameters": {
+      "issueId": {
+        "required": "required",
+        "type": "string"
+      },
+      "orderBy": {
+        "required": "optional",
+        "type": "string"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_list_cycles",
+    "parameters": {
+      "team": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_list_issue_labels",
+    "parameters": {
+      "team": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "name": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "includeArchived": {
+        "required": "optional",
+        "type": "boolean"
+      },
+      "orderBy": {
+        "required": "optional",
+        "type": "string"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_list_issue_statuses",
+    "parameters": {
+      "team": {
+        "required": "required",
+        "type": "string"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_list_issues",
+    "parameters": {
+      "query": {
+        "required": "optional",
+        "type": "string"
+      },
+      "team": {
+        "required": "optional",
+        "type": "string"
+      },
+      "project": {
+        "required": "optional",
+        "type": "string"
+      },
+      "assignee": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "parentId": {
+        "required": "optional",
+        "type": "string"
+      },
+      "state": {
+        "required": "optional",
+        "type": "string"
+      },
+      "label": {
+        "required": "optional",
+        "type": "string"
+      },
+      "cycle": {
+        "required": "optional",
+        "type": "string"
+      },
+      "includeArchived": {
+        "required": "optional",
+        "type": "boolean"
+      },
+      "orderBy": {
+        "required": "optional",
+        "type": "string"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string"
+      },
+      "createdAt": {
+        "required": "optional",
+        "type": "string"
+      },
+      "updatedAt": {
+        "required": "optional",
+        "type": "string"
+      },
+      "maxDescriptionChars": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "priority": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "fields": {
+        "required": "optional",
+        "type": "array | null"
+      }
+    }
+  },
+  {
+    "name": "linear_list_projects",
+    "parameters": {
+      "query": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "team": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "member": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "state": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "includeArchived": {
+        "required": "optional",
+        "type": "boolean"
+      },
+      "orderBy": {
+        "required": "optional",
+        "type": "string"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "createdAt": {
+        "required": "optional",
+        "type": "string"
+      },
+      "updatedAt": {
+        "required": "optional",
+        "type": "string"
+      },
+      "fields": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "includeMembers": {
+        "required": "optional",
+        "type": "boolean"
+      }
+    }
+  },
+  {
+    "name": "linear_list_teams",
+    "parameters": {
+      "query": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "includeArchived": {
+        "required": "optional",
+        "type": "boolean"
+      },
+      "orderBy": {
+        "required": "optional",
+        "type": "string"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "createdAt": {
+        "required": "optional",
+        "type": "string"
+      },
+      "updatedAt": {
+        "required": "optional",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_list_users",
+    "parameters": {
+      "query": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "team": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "includeDisabled": {
+        "required": "optional",
+        "type": "boolean"
+      },
+      "orderBy": {
+        "required": "optional",
+        "type": "string"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_prepare_attachment_upload",
+    "parameters": {
+      "issue": {
+        "required": "required",
+        "type": "string"
+      },
+      "filename": {
+        "required": "required",
+        "type": "string"
+      },
+      "contentType": {
+        "required": "required",
+        "type": "string"
+      },
+      "size": {
+        "required": "required",
+        "type": "integer"
+      },
+      "title": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "subtitle": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_restore_issue_label",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      },
+      "team": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_retire_issue_label",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      },
+      "team": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_submit_list_issues",
+    "parameters": {
+      "query": {
+        "required": "optional",
+        "type": "string"
+      },
+      "team": {
+        "required": "optional",
+        "type": "string"
+      },
+      "project": {
+        "required": "optional",
+        "type": "string"
+      },
+      "assignee": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "parentId": {
+        "required": "optional",
+        "type": "string"
+      },
+      "state": {
+        "required": "optional",
+        "type": "string"
+      },
+      "label": {
+        "required": "optional",
+        "type": "string"
+      },
+      "cycle": {
+        "required": "optional",
+        "type": "string"
+      },
+      "includeArchived": {
+        "required": "optional",
+        "type": "boolean"
+      },
+      "orderBy": {
+        "required": "optional",
+        "type": "string"
+      },
+      "limit": {
+        "required": "optional",
+        "type": "integer"
+      },
+      "cursor": {
+        "required": "optional",
+        "type": "string"
+      },
+      "createdAt": {
+        "required": "optional",
+        "type": "string"
+      },
+      "updatedAt": {
+        "required": "optional",
+        "type": "string"
+      },
+      "maxDescriptionChars": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "priority": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "fields": {
+        "required": "optional",
+        "type": "array | null"
+      }
+    }
+  },
+  {
+    "name": "linear_update_comment",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      },
+      "body": {
+        "required": "required",
+        "type": "string"
+      }
+    }
+  },
+  {
+    "name": "linear_update_issue",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      },
+      "title": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "description": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "patch": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "assignee": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "project": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "parentId": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "priority": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "state": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "dueDate": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "estimate": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "cycle": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "labels": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "addLabels": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "removeLabels": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "links": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "blockedBy": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "blocks": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "relatedTo": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "duplicateOf": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "removeBlockedBy": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "removeBlocks": {
+        "required": "optional",
+        "type": "array | null"
+      },
+      "removeRelatedTo": {
+        "required": "optional",
+        "type": "array | null"
+      }
+    }
+  },
+  {
+    "name": "linear_update_issue_label",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      },
+      "name": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "color": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "description": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "team": {
+        "required": "optional",
+        "type": "string | null"
+      }
+    }
+  },
+  {
+    "name": "linear_update_project",
+    "parameters": {
+      "id": {
+        "required": "required",
+        "type": "string"
+      },
+      "name": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "description": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "summary": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "lead": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "priority": {
+        "required": "optional",
+        "type": "integer | null"
+      },
+      "state": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "startDate": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "targetDate": {
+        "required": "optional",
+        "type": "string | null"
+      },
+      "labels": {
+        "required": "optional",
+        "type": "array | null"
+      }
+    }
+  }
+]

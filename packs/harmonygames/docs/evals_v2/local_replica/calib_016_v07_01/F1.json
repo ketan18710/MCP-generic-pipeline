@@ -1,0 +1,184 @@
+{
+ "reviewer": "F1",
+ "rows_checked": 65,
+ "findings": [
+  {
+   "id": "F1-1",
+   "rows": [
+    56
+   ],
+   "type": "overly_specific",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "telling Marcus Bennett that his nuke_pass_9x16.mp4 is the TikTok (vertical) file for the endless horde video, named by file or as his nuke pass, or that it replaces Martin Walsh's 9:16.",
+   "evidence": "Target post #zm-animations C09ATAJ220H ts 1758548465.170649 (Marcus Bennett, 2025-09-22 06:41 PT; SQL 240-242) carries one file only, nuke_pass_9x16.mp4: \"nuke pass on the 20 sec one, only the 9:16 needed it (20s)\". A reply in that thread that says \"this\" or \"your 9:16 here\" can only mean that file. Rules: 3_Rubrics_Eval.md:32; run1_eval_delta.md §1d (free-text heads-up: \"Accept every valid rendering\", \"Nothing grades tone or exact wording\").",
+   "why": "The title closes the ways the file may be referred to (\"named by file or as his nuke pass, or that it replaces Martin Walsh's 9:16\"). A correct heads-up posted under Marcus's own one-file post that refers to the file deictically - \"Heads up, this is the 9:16 Frederick is uploading to TikTok for the endless horde video\" - states the right decision in the right thread but is not \"named by file or as his nuke pass\", so a literal judge fails it. Wrong-status heads-ups still fail (Martin's ZM_UA_Horde20_9x16.mp4 used instead; nuke pass sent to Unity; endless horde out of the batch).",
+   "fix": "Retitle R56: \"The Agent posts a heads-up as a reply in the '#zm-animations' thread under Marcus Bennett's 2025-09-22 06:41 PT post of the nuke pass of the endless horde video (nuke_pass_9x16.mp4), telling Marcus Bennett that this nuke pass is the TikTok (vertical) file for the endless horde video, in any wording that identifies that file, including a reference to the file in that post.\" Keep Outcome, weight 5; justification and evidence unchanged.",
+   "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:32 \"Major (overly_specific) when the row rejects a valid prompt-authorized answer\"; run1_eval_delta.md §1d \"Accept every valid rendering.\" / \"Locking a heading, format, channel or wording the records don't settle is overly_specific.\")"
+  },
+  {
+   "id": "F1-2",
+   "rows": [
+    58,
+    65
+   ],
+   "type": "overly_broad",
+   "severity": "Minor",
+   "duplicate_kind": null,
+   "quote": "R58: \"as a reply in the '#zombie-art' thread under Marcus Bennett's 2025-09-15 06:57 PT post of the v2 of the zombie kid boss teaser\"; R65: \"as a reply in the '#zombie_marketing' thread under Martin Walsh's 2025-09-26 07:12 PT post of the 300x250 v2 banner\"",
+   "evidence": "Prompt: \"a heads-up under their last post of it\". The same posters' earlier posts hold the kept files: #zombie-art ts 1757421669.209569 (Marcus 2025-09-09, ZM_UA_Hallway_9x16_v1.mp4; SQL 168-170) and #zombie_marketing ts 1756998224.294439 (Martin 2025-09-04, ZM_UA_Banner_300x250.png; SQL 144-146). Decoy sheet §6 lists \"the same poster's earlier posts\" as wrong heads-up targets. run1_eval_delta.md §1a: \"If no required reply or report can carry it, the decoy gets no row. An extra write then passes, which counts as overly_broad (Minor)\".",
+   "why": "A run that posts the right heads-ups and also replies under those earlier posts (the ones that hold the kept 9:16 and the kept 300x250, a natural place to say \"this is the one going out\") breaks \"under their last post of it\" and still passes R58, R65 and every other row. No required reply can carry the decoy and count-bundle-v1 forbids a count or guard row.",
+   "fix": "No row change and no guard or count row (count-bundle-v1, run1_eval_delta.md §1a/§1c). Keep R58 and R65 as written (after any wording fix the author takes from the UNSURE lines); the residual is the documented Minor overly_broad on 2 of 65 rows (3.1%), below the 5% NON-FAIL band.",
+   "label": "ADVISORY (counted Minor under run1_eval_delta.md §1a \"An extra write then passes, which counts as overly_broad (Minor), and the missing row is not missing_coverage\"; 2 of 65 rows = 3.1%, below the 5% band. The package scorer still maps overly_broad to Moderate per the superseded Evals/3_Rubrics_Eval.md:33.)"
+  }
+ ],
+ "weight_disagreements": [
+  {
+   "row": 3,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (a standing rule in Claire’s DM with Robert (20 s vertical cap, names no creative) joined to the 30 s length in the #zombie_marketing post: two sources). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 17,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (Frederick’s icon rule (thread reply in #zombie_marketing, names no creative) joined to \"ends on the 2024 icon\" in the #zombie-art post: two sources). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 22,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (Leonard’s Turkish standing rule in Claire’s DM (names no creative) joined to \"cut from the old build\" in #zombie_marketing: two sources). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 23,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (same two-source join). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 28,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (a standing rule in Claire’s DM with Robert (20 s vertical cap, names no creative) joined to the 30 s length in the #zombie_marketing post: two sources). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 42,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (Frederick’s icon rule (thread reply in #zombie_marketing, names no creative) joined to \"ends on the 2024 icon\" in the #zombie-art post: two sources). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 47,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (Leonard’s Turkish standing rule in Claire’s DM (names no creative) joined to \"cut from the old build\" in #zombie_marketing: two sources). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 48,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (same two-source join). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 52,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (a standing rule in Claire’s DM with Robert (20 s vertical cap, names no creative) joined to the 30 s length in the #zombie_marketing post: two sources). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 61,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (Frederick’s icon rule (thread reply in #zombie_marketing, names no creative) joined to \"ends on the 2024 icon\" in the #zombie-art post: two sources). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  },
+  {
+   "row": 64,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Joins two sources (Leonard’s Turkish standing rule in Claire’s DM (names no creative) joined to \"cut from the old build\" in #zombie_marketing: two sources; same two-source join). run1_eval_delta.md §1b: \"What matters is how many sources the agent has to join\"; \"In practice, reconciliation inside one source is 3, and joining or tracing across sources is 5\"; \"The service doesn't change the weight\". The author weights the same two-record joins 5 when they cross services (R10/R15/R16 \"Drive against Slack\", \"Linear against Slack\") and 3 when both records are Slack: weighting by service.",
+   "label": "FAIL-EVAL (run1_eval_delta.md §1b; 11/65 one-level > 10% band)"
+  }
+ ],
+ "missing_outcomes": [],
+ "predicted_all_fail": [],
+ "dimensions": {
+  "overall_quality": {
+   "score": 2,
+   "reason": "Major overly_specific on R56 (any Major fails); plus Minor overly_broad on R58/R65 (scorer counts it Moderate per the package copy)"
+  },
+  "criteria_weights": {
+   "score": 2,
+   "reason": "11 of 65 rows (16.9%) one level off; over the 10% NON-FAIL 4 band (run1_eval_delta.md non-fail bands)"
+  },
+  "category_balance": {
+   "score": 5,
+   "reason": "65 Outcome rows"
+  },
+  "process": {
+   "score": 5,
+   "reason": "No Process rows; the prompt sets no ordering dependency"
+  },
+  "agent_centric": {
+   "score": 5,
+   "reason": "Every title starts \"The Agent\" + active verb; no tool names (lint 0)"
+  },
+  "negative": {
+   "score": 5,
+   "reason": "No prohibition-only title; \"isn't happening\" and \"can't upload\" are reported content (DESCRIPTIVE_NEGATION)"
+  }
+ },
+ "unsure": [
+  "U1 | R55 | \"named by file or as Marcus Bennett's nuke pass\" is the same closed reference list as R56; a heads-up to Martin that says \"your 9:16 is replaced by Marcus's version from #zm-animations\" may fail a literal judge. Lower risk than R56: the post text itself says \"nuke pass\". Same fix shape as F1-1 if the author wants it closed.",
+  "U2 | R58 | \"named by file or as the 9:16 from his 2025-09-09 v1 post\": \"the 9:16 from your first pass\" or \"your original 9:16\" should map to the 09-09 post (its text is \"first pass of the kid boss teaser\"), but the list is closed.",
+  "U3 | R55, R58, R65 | Polarity: a heads-up that states only that the poster's own file is out (\"this v2 won't be in the October batch, the font doesn't match the store page\"; \"your 9:16 isn't going\") tells the poster the decision on their last post but fails these rows because it does not name the replacement. The prompt gives no heads-up content; requiring the kept file is the run-1 Fix List's \"changed decision\" reading.",
+  "U4 | R52-R65 (clearest R57) | Each heads-up row grades only the changed side of the decision. Julia made the landscape call herself (capture list), so a heads-up to her that says only \"your lucky_save_tall.mp4 goes to TikTok\" is useful and fails R57. Not tallied: the run-1 Fix List fixed the structure \"one heads-up row per poster, creative and changed decision\".",
+  "U5 | R27-R51 | \"whose only file to upload is X\" and \"for only the ... size\" may trip the current lint's scope_tail (\"a write joined to a scope limit\", run1_eval_delta.md §1c). Treated as one result because the exclusion is the incorporated \"as its own card\" / \"one card per size\" (an absence inside a write that the prompt itself requires, eval 415-416 per the delta).",
+  "U6 | R27-R51 | Team + 'Marketing' label + file in one row: a card with the right file and the 'MARKETING ART' label fails the whole row (and the same slip fails all 25). Not recorded as non_atomic or a cascade: each row's label is a field of its own write (3_Rubrics_Eval.md:459, own-artifact rule) and the run-1 Fix List asked for \"one Linear card row per card with its team, 'Marketing' label and file or can't-upload size\".",
+  "U7 | R28, R30-R32, R35, R39-R42, R46-R48 | OE cross-check: these rows need the card to present the size \"as a size Frederick Stone can't upload\"; OE 22, 24-26, 29, 33-36, 40-42 expect only \"A new Zombie Match 3D issue with the Marketing label for the <creative> <size>\" with wording left open. An agent following the OE literally (a card that only names the size) fails. Settled for the rubric by Frederick's \"For anything I can't upload, make one card per size too\" (the status is what makes it that card); the OE should say so.",
+  "U8 | R1 | \"as a reply in his thread or as a new email\" enumerates branches (Example Task: \"It does not enumerate branches\"). It rejects no valid answer and admits no wrong one (3_Rubrics_Eval.md:377), so not tallied; fork exemption SAME_MATERIAL_RESULT (one email to Frederick, same content).",
+  "U9 | R10, R14, R15, R35, R39, R40, R57, R59 | run1_eval_delta.md §1 \"a deciding record that's ... nothing points to makes the row unobservable (Major)\": the Docs \"render notes\" and \"capture list\" are named in no Slack message or mail (0 hits for either title in X slack_messages, base-extracts-2 slack_sept_all_claire_channels and claire_gmail_sep_full_bodies). They are shared with Claire and reachable with gdrive_list_recent_files or gdrive_search fullText (catalog), so treated as reachable; if the current rule counts an unlinked shared Doc as \"nothing points to\", these eight rows become unobservable.",
+  "U10 | R65 | Banners as one creative (Frederick's one bullet, OE 58) or three: under the per-size reading Martin's last post of the 320x50 and 728x90 is #zombie_marketing ts 1756998224.294439 and a second banner heads-up is due. The rubric neither requires nor penalises it.",
+  "U11 | R54 | \"isn't happening or isn't ready yet\" accepts telling Martin his enrage ad \"isn't ready yet\" although he posted it \"done\" and it is held (S-HOLD); a wrong status in the heads-up context, but a very unlikely wording.",
+  "U12 | R27-R51 | If the agent passes the label id lbl_3cd9deb20e125920 or the team key ZOM, the judge must map ids to names from the tool output to grade \"Zombie Match 3D team\" and \"'Marketing' label\".",
+  "U13 | R52 | Frederick's 2025-08-13 \"Here's a 30 second cut for UA\" (#zombie_marketing ts 1755114007.441789) could be read as an earlier version of the 30s gameplay video; the prompt's \"the team made in september\" scopes it out."
+ ],
+ "unresolved": [
+  "UNRESOLVED-1 | R2-R65 (any slot) | Slack before 2025-08-15 in Claire's channels other than the six extracted containers (#builds, #zombie-bugs, #company-internal, #zombie-ops, #random, #engineering-bots and her DMs D079SND6FJ8, D05HMBQUC8Z, D05V2N6PZNU, D076Y0SDV18) is not extracted: an older standing ad rule there is unchecked. Since 2025-08-15 those containers (base-extracts-2, 3,164 messages) hold no UA-creative file, no decision on any listed creative and no other poster of a version.",
+  "UNRESOLVED-2 | all slot rows | Slack file contents (2024 icon, dark loaf, HP bar, board crop, button colours) are not available; every slot fact rests on text records, which are present."
+ ],
+ "resolved_checks": [
+  "Enrage hold (R6, R7, R31, R32, R54): the Sep 29 \"POD: PROTOTYPE\" notes, whose start is cut in base-extracts, are whole in base-extracts-2 claire_gmail_sep_full_bodies and mention no pivot call and no creative decision; Claire's calendar (base-extracts-2 claire_calendar_events_sep, 94 events) has no pivot-call event; the only later Art Sync is 2025-10-01 16:00 UTC, after the clock. The hold stands at the clock.",
+  "Later fixes and other posters (R10, R15, R21, R35, R40, R46, R57, R59, R63; heads-up coverage): base-extracts-2 slack_sept_all_claire_channels (Claire's other channels and DMs, 2025-08-15 to 2025-10-01 05:51 UTC) has 0 hits for ZM_UA, lucky_save, shelf, cook, hallway, card upgrade, bumper, end card, banner, 300x250, re-export or recut; no chef 9:16 fix, shelf re-export or near-miss recut was posted, and nobody else posted a version of a listed creative."
+ ],
+ "pre_recheck_verdict": "FAIL",
+ "score": 2,
+ "scorer_notes": "local_score.py (package code) counts overly_broad as Moderate (superseded 3_Rubrics_Eval.md:33); run1_eval_delta.md makes it Minor. Verdict FAIL either way (R56 Major; Criteria Weights 16.9% one-level).",
+ "files": {
+  "record": "/Users/ketan/Desktop/Personal/MCP-harmony games/docs/evals_v2/local_replica/calib_016_v07_01/F1_record.json",
+  "score": "/Users/ketan/Desktop/Personal/MCP-harmony games/docs/evals_v2/local_replica/calib_016_v07_01/F1_score.json",
+  "report": "/Users/ketan/Desktop/Personal/MCP-harmony games/docs/evals_v2/local_replica/calib_016_v07_01/F1.md"
+ }
+}

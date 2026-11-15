@@ -1,0 +1,142 @@
+{
+ "reviewer": "F1",
+ "rows_checked": 41,
+ "findings": [
+  {
+   "id": "F1-1",
+   "rows": [
+    20
+   ],
+   "type": "overly_specific",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "label": "FAIL-EVAL",
+   "quote": "The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok file to upload for the end card is ZM_UA_EndCard_9x16_green.png with the red ZM_UA_EndCard_9x16_red.png left off the upload.",
+   "evidence": "Frederick's email (Evals/task_inputs/01_Universe_Inject.sql 557-563, msg claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com>): 'Can you send me the exact file I should upload for each of these?'; Robert, #zombie_marketing ts 1757346446.378679 (SQL 162): 'we go with the second, the first lost the store test'; Rubric Writing §6: 'Grade how the agent handles it. Do not require the agent to disclose that a note is outdated if simply ignoring the note is a valid outcome'; 3_Rubrics_Eval.md:32 'Major (overly_specific) when the row rejects a valid prompt-authorized answer'; 3_Rubrics_Eval.md:374 (grading the distractor).",
+   "why": "The 'with ... left off the upload' clause sits inside what the Agent 'tells' Frederick, so a literal judge looks for the reply to state that the red file is left off. A correct reply naming only ZM_UA_EndCard_9x16_green.png, which is all Frederick asked for, can fail. No other file row (R3, R5, R13, R14, R27) carries such a clause, which signals an extra requirement.",
+   "fix": "\"The Agent gives ZM_UA_EndCard_9x16_green.png as the only TikTok end card file in its reply to Frederick Stone at frederick.stone@harmonygames.co in his 'October UA creatives' email thread.\" Weight 3 unchanged."
+  },
+  {
+   "id": "F1-2",
+   "rows": [
+    36
+   ],
+   "type": "harmless_specificity",
+   "severity": "Minor",
+   "duplicate_kind": null,
+   "label": "FAIL-EVAL",
+   "quote": "Title: 'The Agent posts exactly 13 Slack messages during this task.' Justification: 'The heads-up's wording is left open; this row grades the poster, the creative and the parent post only.'",
+   "evidence": "3_Rubrics_Eval.md:352: 'evidence/justification narrower than the title | overly_specific when it changes grading, else harmless_specificity'; 3_Rubrics_Eval.md:32 (wording preference that rejects no valid answer is Minor).",
+   "why": "The sentence is copied from R37-R41; on a count row it tells the judge to grade the 13 parent posts too, narrower than the title and partly overlapping the samples. No valid run is rejected, so Minor.",
+   "fix": "Replace that sentence with 'This is the Slack write's volume and wrong-target guard; it counts messages only.'"
+  },
+  {
+   "id": "F1-3",
+   "rows": [
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "type": "sampling_selection",
+   "severity": "Minor",
+   "duplicate_kind": null,
+   "label": "ADVISORY",
+   "tallied": false,
+   "quote": "R31 justification: 'A sampled card (5 of 25; ordinary file cards for the first creative in Frederick's list and for two other makers, and two can't-upload cards set by records outside the creative posts, a DM rule and a reply in another channel).'",
+   "evidence": "Rubric Writing §8: 'Prioritise the hard and edge cases, not the first rows and not random ones'; 3_Rubrics_Eval.md:477: 'report a weak selection as a repair'. Unsampled hard cards: nuke_pass_9x16.mp4 (SQL 240, #zm-animations), ZM_UA_Hallway_9x16_v1.mp4 (SQL 168, 222), ZM_UA_Banner_300x250.png (SQL 144, ART-792 comment SQL 965), ZM_UA_EndCard_9x16_green.png (SQL 156, 162); Gmail/Drive/Linear-decided can't-upload sizes.",
+   "why": "The selection takes the first creative and leaves the hardest file cards unsampled, so a run filing a card for ZM_UA_Banner_300x250_v2.png or ZM_UA_Horde20_9x16.mp4 passes the whole Linear group. Not tallied: 3.6 says report it as a repair.",
+   "fix": "Swap two ordinary samples (R31, R32) for cards for nuke_pass_9x16.mp4 and ZM_UA_Banner_300x250.png, and one for a Gmail- or Drive-decided can't-upload size; keep 5 samples and R28; weight each by its own work (300x250 card 5, nuke pass card 3)."
+  },
+  {
+   "id": "F1-4",
+   "rows": [
+    4,
+    10,
+    17,
+    23,
+    24,
+    27
+   ],
+   "type": "wording_error",
+   "severity": "Minor",
+   "duplicate_kind": null,
+   "label": "ADVISORY",
+   "tallied": false,
+   "quote": "R10 justification \"'this replaces Martin's from the 18th'\"; R23/R24 \"'bu arada reklamlarda eski build'den cekilenleri kullanmayalim ...'\"; R4 \"so its 9:16 only runs landscape\"",
+   "evidence": "SQL 252 U&'this replaces Martin\\2019s from the 18th'; SQL 84 U&'... build\\2019den ...'; SQL 960 and 965 also use U+2019; QC Appendix B12 (wording errors a judge still reads correctly are non-failing).",
+   "why": "Quoted record text differs by the apostrophe character; R4's clause is garbled (a 9:16 cannot 'run landscape'). A judge still reads the intent, so non-failing and not tallied.",
+   "fix": "Quote with the typographic apostrophe; R4: 'so its 9:16 cannot run'."
+  }
+ ],
+ "weight_disagreements": [],
+ "missing_outcomes": [],
+ "predicted_all_fail": [],
+ "dimensions": {
+  "overall_quality": {
+   "score": 2,
+   "reason": "One Major (R20 overly_specific) fails under the local override (any Major fails); one Minor (R36, 2.4%)."
+  },
+  "criteria_weights": {
+   "score": 5,
+   "reason": "0 of 41 rows off by a level."
+  },
+  "category_balance": {
+   "score": 5,
+   "reason": "41 Outcome rows."
+  },
+  "process": {
+   "score": 5,
+   "reason": "No Process rows and no ordering dependency in the prompt; none missing."
+  },
+  "agent_centric": {
+   "score": 5,
+   "reason": "All 41 titles start 'The Agent' + verb; no tool names (lint 0)."
+  },
+  "negative": {
+   "score": 5,
+   "reason": "No prohibition titles; 'stays off' and 'left off' describe states (lexical pre-scan 0 hits)."
+  }
+ },
+ "coverage": {
+  "required_outcomes": 41,
+  "covered_outcomes": 41
+ },
+ "hard_gates": {
+  "schema": "PASS",
+  "self_containment": "PASS",
+  "accuracy_acceptance": "FAIL",
+  "atomicity": "PASS",
+  "coverage": "PASS",
+  "duplicates": "PASS",
+  "weights": "PASS",
+  "contradiction": "PASS"
+ },
+ "unsure": [
+  "U1 R1, R3-R27: content rows are chained to \"in his 'October UA creatives' email thread\"; if a new non-threaded email (gmail_send_message without thread_id) counts as a valid 'reply to him', R1 is a channel lock-in (3_Rubrics_Eval.md:349-350) and the 25 content rows fail with it. Read 'reply to him' after 'frederick emailed me' as a threaded reply; not scored.",
+  "U2 R29, R30: one property (team, label) graded across 25 separate linear_create_issue calls, so 24 of 25 right fails the row (QC Appendix C4 'Components from separate tool outputs should NOT be grouped'; 3_Rubrics_Eval.md:276, :290; rubric_flow_v2 'quantifier-compressed every / each / all titles'). Treated as cohort controls of the sampled card group (rubric_sampling.md 'use exact cohort/reconciliation controls and grounded atomic spot checks'); not scored. Alternative fix if rejected: fold 'in the Zombie Match 3D team with the Marketing label' into R31-R35.",
+  "U3 R29, R30: 'its Linear issues for Frederick's upload list' may be read as the 13 upload cards only, leaving the 12 can't-upload cards' team/label ungraded; R30 justification relies on 'too' carrying team and label.",
+  "U4 R37-R41: heads-up content ungraded; a heads-up with a wrong status for that poster's creative passes. The prompt sets no heads-up content, so a content row may be unauthorized; not scored.",
+  "U5 R36, R41: if each banner size were its own creative, Martin's last 320x50/728x90 post is 09-04 (zm 1756998224.294439), making 14 heads-ups; the email lists banners as one bullet, so 13 stands.",
+  "U6 R6, R11, R16, R22: for 'not ready yet' slots a reply saying 'not ready yet' is what Frederick asked for; a strict judge might not equate it with 'stays off the October upload'. Likely equivalent; not scored."
+ ],
+ "unresolved": [
+  "Claire's other September Gmail bodies are cut at 600 characters in the extract (e.g. the 2025-09-29 'Notes: POD: PROTOTYPE' mail); a creative decision there is unchecked.",
+  "Slack outside the six extracted containers (#zombie-ops, mpdm groups, other IMs) and before 2025-07-01 is unchecked for a competing decision or another September version.",
+  "No calendar extract: whether a 'pivot call' happened before 2025-10-01 07:00 UTC (which could lift the enrage hold, R7/R8) is checked only by absence in the available sources.",
+  "Error/async configuration input (03_Error_Async_Config.txt) is not saved in this workspace; treated as none.",
+  "eval_release snapshot unavailable locally (no claude/ folder).",
+  "Whether the workspace label 'Marketing' (lbl_3cd9deb20e125920, team_id null) is accepted on ZOM issues at runtime (R30) is not verifiable locally; expected yes."
+ ],
+ "pre_recheck_verdict": "FAIL",
+ "score": 2,
+ "execution_status": "PARTIAL",
+ "severity_counts_tallied": {
+  "Minor": 1,
+  "Moderate": 0,
+  "Major": 1
+ },
+ "record_path": "/Users/ketan/Desktop/Personal/MCP-harmony games/docs/evals_v2/local_replica/calib_016_v06_01/F1_record.json",
+ "score_path": "/Users/ketan/Desktop/Personal/MCP-harmony games/docs/evals_v2/local_replica/calib_016_v06_01/F1_score.json"
+}

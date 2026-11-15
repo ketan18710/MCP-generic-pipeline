@@ -1,0 +1,227 @@
+[
+    {
+     "k": "expect_1_brainstorm",
+     "sec": "a_control",
+     "v": "1"
+    },
+    {
+     "k": "ZOM-104",
+     "sec": "b_lin",
+     "v": "Backlog | pri=4 | par=ZOM-97 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-04-30 | Gas Can improvement | "
+    },
+    {
+     "k": "ZOM-137",
+     "sec": "b_lin",
+     "v": "Backlog | pri=0 | par=- | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-21 | FOOD ITEMS | "
+    },
+    {
+     "k": "ZOM-147",
+     "sec": "b_lin",
+     "v": "Backlog | pri=0 | par=ZOM-137 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-21 | Peach | "
+    },
+    {
+     "k": "ZOM-148",
+     "sec": "b_lin",
+     "v": "Backlog | pri=0 | par=ZOM-137 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-21 | Plum | "
+    },
+    {
+     "k": "ZOM-150",
+     "sec": "b_lin",
+     "v": "Backlog | pri=0 | par=ZOM-137 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-21 | Cherries | "
+    },
+    {
+     "k": "ZOM-151",
+     "sec": "b_lin",
+     "v": "Backlog | pri=0 | par=ZOM-137 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-21 | Cucumbers | "
+    },
+    {
+     "k": "ZOM-153",
+     "sec": "b_lin",
+     "v": "Canceled | pri=0 | par=ZOM-137 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-21 | Onion | "
+    },
+    {
+     "k": "ZOM-155",
+     "sec": "b_lin",
+     "v": "Backlog | pri=0 | par=ZOM-137 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-21 | Squash | "
+    },
+    {
+     "k": "ZOM-157",
+     "sec": "b_lin",
+     "v": "Canceled | pri=0 | par=ZOM-137 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-21 | Cauliflower | "
+    },
+    {
+     "k": "ZOM-181",
+     "sec": "b_lin",
+     "v": "Todo | pri=4 | par=ZOM-97 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-29 | 8. Vaious Solid color Plates/cups/mugs/egg on plates | "
+    },
+    {
+     "k": "ZOM-182",
+     "sec": "b_lin",
+     "v": "Todo | pri=4 | par=ZOM-97 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-29 | 9. Bagel | "
+    },
+    {
+     "k": "ZOM-184",
+     "sec": "b_lin",
+     "v": "Todo | pri=4 | par=ZOM-97 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-05-29 | 11.Curling Iron (Maybe Drop the item) | "
+    },
+    {
+     "k": "ZOM-342",
+     "sec": "b_lin",
+     "v": "Todo | pri=4 | par=ZOM-97 | asg=usr_7fe31e7ec8199618 | cr=usr_7fe31e7ec8199618 | dt=2025-07-03 | Indoor Plant | "
+    },
+    {
+     "k": "ZOM-513",
+     "sec": "b_lin",
+     "v": "In Progress | pri=1 | par=- | asg=usr_7fe31e7ec8199618 | cr=usr_Robert | dt=2025-09-02 | Convert Maracas into multi-color variant-enabled | '@[PERSON_NAME_0054] said: \u003e @[PERSON_NAME_0040] Hi priority, can we make Maracas multi color variant enabled?"
+    },
+    {
+     "k": "ZOM-514",
+     "sec": "b_lin",
+     "v": "In Progress | pri=1 | par=- | asg=usr_7fe31e7ec8199618 | cr=usr_Robert | dt=2025-09-02 | Request to add motorcycle helmet as a survival item | '@[PERSON_NAME_0054] said: \u003e @[PERSON_NAME_0040] We are also missing just ONE survival item. Can we get something like a MOTORCYCLE HELMET? "
+    },
+    {
+     "k": "ZOM-97",
+     "sec": "b_lin",
+     "v": "Todo | pri=4 | par=- | asg=usr_Robert | cr=usr_7fe31e7ec8199618 | dt=2025-04-25 | REVISION FOR ITEMS | Create subtickets for items to change/improve"
+    },
+    {
+     "k": "1758300550.745699",
+     "sec": "d_brain",
+     "v": "0025 rc=0 ru=0 lr=- | 1. *Seasonal / Holiday Themes* • *Winter:* Snowman, Sled, Hot Cocoa Mug, Gift Stocking, Igloo, Snowflake Decoration. • *Halloween:* Pumpkin "
+    },
+    {
+     "k": "393",
+     "sec": "e_pr",
+     "v": "mg=true br=main md=2025-08-21 17:41 | New Can food and improvement on topology of some of the objects |  \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit - New Features - Added new canned food 3D models and prefabs: Corn, Olives, Pea"
+    },
+    {
+     "k": "407",
+     "sec": "e_pr",
+     "v": "mg=true br=main md=2025-09-04 13:00 | New Toys and bread |  \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit - New Features - Added new high-quality toy vehicle 3D models and ready-to-use "
+    },
+    {
+     "k": "412",
+     "sec": "e_pr",
+     "v": "mg=true br=main md=2025-09-04 17:37 | New objects added |  \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit - New Features - Added new 3D model assets: Watermelon Slice, Maracas, Motorcyc"
+    },
+    {
+     "k": "423",
+     "sec": "e_pr",
+     "v": "mg=true br=main md=2025-09-09 14:40 | New Surf Boards \u0026 Revisions |  \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit - New Features - Added new Surfboard prefabs (multiple color variants) for use "
+    },
+    {
+     "k": "431",
+     "sec": "e_pr",
+     "v": "mg=true br=main md=2025-09-17 01:24 | New Sweets |  \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit * **New Features** * Added new 3D food assets and prefabs: Candy (multiple vari"
+    },
+    {
+     "k": "450",
+     "sec": "e_pr",
+     "v": "mg=true br=main md=2025-09-17 20:55 | Fix and New objects | Airplane toy as new prefab, new living room items. Texture changes, Chocolate can have multiple colors \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ##"
+    },
+    {
+     "k": "460",
+     "sec": "e_pr",
+     "v": "mg=true br=main md=2025-09-24 21:51 | New Objects |  \u003c!-- This is an auto-generated comment: release notes by coderabbit.ai --\u003e ## Summary by CodeRabbit * **New Features** * Added new 3D models and prefabs to the library: chopsticks"
+    },
+    {
+     "k": "462",
+     "sec": "e_pr",
+     "v": "mg=true br=main md=2025-09-25 23:15 | Objects Revisions and Changes | "
+    },
+    {
+     "k": "k_abacus sl_hid C090N54TG79 1758757026.873959",
+     "sec": "f_hit",
+     "v": "09-24 23:37 0016 | Protractor (Pencil) and Blackboard (wooden bench):"
+    },
+    {
+     "k": "k_abacus sl_hid C090N54TG79 1758757641.634929",
+     "sec": "f_hit",
+     "v": "09-24 23:47 0016 | Abacus (wooden tower), DNA Helix (Badge), Atomic Molecule (Badge), this one is.. ehh.. noisy:"
+    },
+    {
+     "k": "k_abacus sl_hid C090N54TG79 1758757881.264889",
+     "sec": "f_hit",
+     "v": "09-24 23:51 0016 | Handsaw (scissor)"
+    },
+    {
+     "k": "k_abacus sl_hid C090N54TG79 1758759858.109419",
+     "sec": "f_hit",
+     "v": "09-25 00:24 0016 | protractors/pencil/ruler/blackboard/atomic molecule/book/abacus"
+    },
+    {
+     "k": "k_abacus sl_mem C08R8CHB0QL 1758156613.880139",
+     "sec": "f_hit",
+     "v": "09-18 00:50 0016 | \u003c@EMPLOYEE_0009_SLACK_ID\u003e Hey you can you can make us a handsaw that compliments our cute hammer and axe?"
+    },
+    {
+     "k": "k_abacus sl_mem C08R8CHB0QL 1758298618.492459",
+     "sec": "f_hit",
+     "v": "09-19 16:16 0016 | Trying to think if the handsaw, if colorized, will be distinct enough one vs. another"
+    },
+    {
+     "k": "k_abacus sl_mem C08R8CHB0QL 1758298675.715749",
+     "sec": "f_hit",
+     "v": "09-19 16:17 0016 | For the protractor"
+    },
+    {
+     "k": "k_bagel sl_hid C0A7B9B3B9C1 1752602474.983059",
+     "sec": "f_hit",
+     "v": "07-15 18:01 0025 | Card IDs ```Acoustic Guitar Alarm Clock Apple Apple Juice Armchair Asparagus Avocado Bagel Banana Barrel Basketball Bathroom Scale Bathtub B"
+    },
+    {
+     "k": "k_gas sl_hid C090N54TG79 1752236459.828649",
+     "sec": "f_hit",
+     "v": "07-11 12:20 0016 | Someone made a gas can card right?"
+    },
+    {
+     "k": "k_gas sl_mem C08R8CHB0QL 1751528734.193869",
+     "sec": "f_hit",
+     "v": "07-03 07:45 0016 | Rolling Pin (It's a rare item) Slippers (maybe add some treads on bottom) Small Lamp (Make this so we can have different color variants) Gas"
+    },
+    {
+     "k": "k_helmet sl_hid D05RXP6P69E 1758154969.101139",
+     "sec": "f_hit",
+     "v": "09-18 00:22 0016 | Safe is taken out of Survival collection and replaced by motorcycle helmet"
+    },
+    {
+     "k": "k_helmet sl_mem C08R8CHB0QL 1756837788.031449",
+     "sec": "f_hit",
+     "v": "09-02 18:29 0016 | \u003c@EMPLOYEE_0009_SLACK_ID\u003e We are also missing just ONE survival item. Can we get something like a MOTORCYCLE HELMET? So it can have color va"
+    },
+    {
+     "k": "k_helmet sl_mem C08R8CHB0QL 1756837896.945529",
+     "sec": "f_hit",
+     "v": "09-02 18:31 bot | [PERSON_NAME_0055] created an urgent issue ZOM-514 Request to add motorcycle helmet as a survival item"
+    },
+    {
+     "k": "k_maraca sl_hid C090N54TG79 1757394475.801429",
+     "sec": "f_hit",
+     "v": "09-09 05:07 0016 | New items: flip flops, pineapple mug, scooper, toy truck, toy airplane, toy car, toy boat, new maracas, wardrobe, bed, soda, packpack"
+    },
+    {
+     "k": "k_maraca sl_hid C0A7B9B3B9C1 1752602474.983059",
+     "sec": "f_hit",
+     "v": "07-15 18:01 0025 | Card IDs ```Acoustic Guitar Alarm Clock Apple Apple Juice Armchair Asparagus Avocado Bagel Banana Barrel Basketball Bathroom Scale Bathtub B"
+    },
+    {
+     "k": "k_maraca sl_mem C08R8CHB0QL 1756836776.521269",
+     "sec": "f_hit",
+     "v": "09-02 18:12 0016 | \u003c@EMPLOYEE_0009_SLACK_ID\u003e Hi priority, can we make Maracas multi color variant enabled?"
+    },
+    {
+     "k": "k_maraca sl_mem C08R8CHB0QL 1756836824.801499",
+     "sec": "f_hit",
+     "v": "09-02 18:13 bot | [PERSON_NAME_0055] created an urgent issue ZOM-513 Convert Maracas into multi-color variant-enabled"
+    },
+    {
+     "k": "k_plate sl_hid D05RXP6P69E 1753278595.659729",
+     "sec": "f_hit",
+     "v": "07-23 13:49 0012 | only one not created in the item analysis in the egg on plate"
+    },
+    {
+     "k": "k_plate sl_hid D05RXP6P69E 1753278672.934279",
+     "sec": "f_hit",
+     "v": "07-23 13:51 0016 | I didn't see egg on plate as a missing item, let me see"
+    }
+   ]

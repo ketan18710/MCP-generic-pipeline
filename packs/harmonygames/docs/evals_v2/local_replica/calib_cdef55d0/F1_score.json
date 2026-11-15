@@ -1,0 +1,65 @@
+{
+ "rubric_sha256": "cdef55d057f879236721a02acead6894c765116a736c4bbc47bc5dfaefc19579",
+ "record_sha256": "bc0b3b78d48063e360222f9c6fefa63ad328d61afdada46ed06f088532f525b4",
+ "hg_review_score_error": "ValueError: Rubric checks: checks must be an object",
+ "local_calculate": {
+  "criterion_count": 28,
+  "denominator": 28,
+  "missing_outcome_count": 1,
+  "severity_counts": {
+   "Minor": 0,
+   "Moderate": 0,
+   "Major": 1
+  },
+  "counted_rows": [],
+  "overlap_groups": {},
+  "acceptance_impact_rows": [],
+  "absolute_rule_triggered": false,
+  "fractions": {
+   "major": [
+    1,
+    28
+   ],
+   "major_moderate": [
+    1,
+    28
+   ],
+   "all": [
+    1,
+    28
+   ]
+  },
+  "coverage_ratio": [
+   28,
+   29
+  ],
+  "overall_quality_band": "FAIL",
+  "criteria_weights": {
+   "band": "PASS",
+   "one_level_rows": [],
+   "two_level_rows": [],
+   "unresolved_rows": [],
+   "denominator": 28
+  },
+  "forced_gates": [
+   "coverage"
+  ],
+  "gate_tier": "localized",
+  "catastrophic_reasons": [],
+  "provenance_counts": {
+   "rubric_original": 1,
+   "inherited_from_golden": 0,
+   "inherited_from_prompt": 0
+  },
+  "wording_fail_rows": [],
+  "check_unresolved": [],
+  "fact_results": [],
+  "predicted_all_fail_rows": [],
+  "all_fail_gate": "PASS",
+  "repairs": [],
+  "verdict": "FAIL",
+  "verdict_score": 2,
+  "execution_status": "PARTIAL",
+  "repair_free": false
+ }
+}

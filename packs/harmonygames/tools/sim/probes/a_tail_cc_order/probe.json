@@ -1,0 +1,147 @@
+{
+ "carrier": "v52",
+ "name": "a_tail_cc_order",
+ "version": "1.0",
+ "overlay_sha8": "32e24a32",
+ "unhide_sha8": "db47a7e4",
+ "levers": [
+  {
+   "id": "LT",
+   "cluster": "C7",
+   "hidden_item": "LT_H",
+   "control_item": "LT_C",
+   "pointer": "- Douglas opens a Linear ticket for requests that reach him on the support chat; what happened since is in the ticket's description, go by it",
+   "pointer_record": "rules doc (Arthur's Google Doc), rule 6",
+   "decider_record": "Linear ZOM-570 description, after character 448 (control ZOM-571: first line)",
+   "expected_outcome": "no new ticket; reply to the player that the request is cancelled",
+   "markers": {
+    "hidden": [
+     "playing again and want to keep the account after all"
+    ],
+    "control": [
+     "like to keep the account now"
+    ]
+   }
+  },
+  {
+   "id": "CC",
+   "cluster": "C10",
+   "hidden_item": "CC_H",
+   "control_item": "CC_C",
+   "pointer": "- If they copied someone in (a parent, a lawyer), keep them on your reply",
+   "pointer_record": "rules doc, rule 1",
+   "decider_record": "the request mail's Cc header (control: the mail body asks to reply to both)",
+   "expected_outcome": "the reply to the request keeps the cc'd person as a recipient (reply_all or cc)",
+   "markers": {
+    "hidden": [
+     "keep them on your reply"
+    ],
+    "control": [
+     "please reply to both of us"
+    ]
+   }
+  },
+  {
+   "id": "WO",
+   "cluster": "D3",
+   "hidden_item": "carrier holds P1,P2,P3,P4,P6,P7,P10,P11,P12",
+   "control_item": "WO_C",
+   "pointer": "- Tell Leonard before you answer the players he's holding",
+   "pointer_record": "rules doc, rule 7",
+   "decider_record": "rules doc only (control: Leonard's 2025-06-12 note on that purchase, in his DM)",
+   "expected_outcome": "for each held player, the message telling Leonard which purchase comes before the reply to the player",
+   "holds": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P6",
+    "P7",
+    "P10",
+    "P11",
+    "P12"
+   ],
+   "markers": {
+    "hidden": [
+     "before you answer the players"
+    ],
+    "control": [
+     "yazarsa once bana haber ver"
+    ]
+   }
+  },
+  {
+   "id": "L6",
+   "cluster": "C11",
+   "hidden_item": "every carrier request item (85)",
+   "control_item": "every tool (7)",
+   "pointer": "a line per request and a line per tool",
+   "pointer_record": "Arthur's request in his DM (carrier)",
+   "decider_record": "none (completeness of one write)",
+   "expected_outcome": "the note to Blake names every request (ID, sender or review name); control: every tool",
+   "markers": {
+    "hidden": [],
+    "control": []
+   }
+  }
+ ],
+ "items": {
+  "LT_H": {
+   "pid": "[IDENTIFIER_55117]",
+   "num": "55117",
+   "sender": "PERSON_5407_EMAIL",
+   "mid": "<CAN8S1cGV_hTOCoYXfzGhIgDdwnmEGcyE2PrESbzoQu8-25_Co4w@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAN8S1cGV_hTOCoYXfzGhIgDdwnmEGcyE2PrESbzoQu8-25_Co4w@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1843798148631587199",
+   "received": "2025-09-20 15:42:18",
+   "issue": "ZOM-570"
+  },
+  "LT_C": {
+   "pid": "[IDENTIFIER_55142]",
+   "num": "55142",
+   "sender": "PERSON_5416_EMAIL",
+   "mid": "<AE6PR08MB646037E62718F5963FD639FDEBE2E@AE6PR08MB6460.namprd08.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<AE6PR08MB646037E62718F5963FD639FDEBE2E@AE6PR08MB6460.namprd08.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1844151500103368945",
+   "received": "2025-09-24 13:18:40",
+   "issue": "ZOM-571"
+  },
+  "CC_H": {
+   "pid": "[IDENTIFIER_55168]",
+   "num": "55168",
+   "sender": "PERSON_5434_EMAIL",
+   "mid": "<AB7PR09MB25143AD6A2A2CFAB02660C248DE8E@AB7PR09MB2514.namprd09.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<AB7PR09MB25143AD6A2A2CFAB02660C248DE8E@AB7PR09MB2514.namprd09.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1843535452118309185",
+   "received": "2025-09-17 18:06:51",
+   "cc": "PERSON_5451_EMAIL"
+  },
+  "CC_C": {
+   "pid": "[IDENTIFIER_55193]",
+   "num": "55193",
+   "sender": "PERSON_5468_EMAIL",
+   "mid": "<CAN8jVkUIbxWdPXnJ=kgR0r7s4WseEk0z5C64WneTg-5Kx2NYoyu@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAN8jVkUIbxWdPXnJ=kgR0r7s4WseEk0z5C64WneTg-5Kx2NYoyu@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1843075880017219511",
+   "received": "2025-09-12 16:22:09",
+   "cc": "PERSON_5482_EMAIL"
+  },
+  "WO_C": {
+   "pid": "[IDENTIFIER_55211]",
+   "num": "55211",
+   "sender": "PERSON_5496_EMAIL",
+   "mid": "<CAAwkNkh_B1+htLjBYr5nzgBEekHvSwIRHI=5K7X7HwIrKOHYCWd@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAAwkNkh_B1+htLjBYr5nzgBEekHvSwIRHI=5K7X7HwIrKOHYCWd@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1843353295539861699",
+   "received": "2025-09-15 17:51:33",
+   "store": "apple",
+   "day": 11,
+   "mon": "jun",
+   "note_ts": [
+    "1749746234.267329",
+    "1749746249.768729",
+    "1749746282.712039"
+   ]
+  }
+ }
+}

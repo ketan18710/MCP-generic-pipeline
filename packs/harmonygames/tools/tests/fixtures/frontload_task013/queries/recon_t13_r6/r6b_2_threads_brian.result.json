@@ -1,0 +1,467 @@
+[
+    {
+     "k": "expect_3_roots",
+     "sec": "a_control",
+     "v": "3"
+    },
+    {
+     "k": "1752156727.739019 1752156727.739019",
+     "sec": "k_thr",
+     "v": "07-10 14:12:07 0033 rc=7 | In this case the button itself and the currencies need to go smaller"
+    },
+    {
+     "k": "1752156727.739019 1752157183.661819",
+     "sec": "k_thr",
+     "v": "07-10 14:19:43 0026 rc=0 | "
+    },
+    {
+     "k": "1752156727.739019 1752157277.460699",
+     "sec": "k_thr",
+     "v": "07-10 14:21:17 0033 rc=0 | But they don't have + btns"
+    },
+    {
+     "k": "1752156727.739019 1752157331.577189",
+     "sec": "k_thr",
+     "v": "07-10 14:22:11 0033 rc=0 | \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0026_SLACK_ID\u003e Can we remove the PLUS btns from home screen?"
+    },
+    {
+     "k": "1752156727.739019 1752157366.598409",
+     "sec": "k_thr",
+     "v": "07-10 14:22:46 0016 rc=0 | No?"
+    },
+    {
+     "k": "1752156727.739019 1752157388.941339",
+     "sec": "k_thr",
+     "v": "07-10 14:23:08 0033 rc=0 | So this layout is not possible"
+    },
+    {
+     "k": "1752156727.739019 1752157444.263919",
+     "sec": "k_thr",
+     "v": "07-10 14:24:04 0016 rc=0 | ? Match factory got 3 currency, profile, and a settings button all in 1 row"
+    },
+    {
+     "k": "1752156727.739019 1752157458.339279",
+     "sec": "k_thr",
+     "v": "07-10 14:24:18 0016 rc=0 | We just do exactly the same?"
+    },
+    {
+     "k": "1753289372.811069 1753289372.811069",
+     "sec": "k_thr",
+     "v": "07-23 16:49:32 0033 rc=5 | *Locked icons on home screen* \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0005_SLACK_ID\u003e \u003c@EMPLOYEE_0026_SLACK_ID\u003e I thin"
+    },
+    {
+     "k": "1753289372.811069 1753289663.972739",
+     "sec": "k_thr",
+     "v": "07-23 16:54:23 0026 rc=0 | I think this would result in too much text"
+    },
+    {
+     "k": "1753289372.811069 1753289798.583259",
+     "sec": "k_thr",
+     "v": "07-23 16:56:38 0033 rc=0 | "
+    },
+    {
+     "k": "1753289372.811069 1753289938.231449",
+     "sec": "k_thr",
+     "v": "07-23 16:58:58 0026 rc=0 | Yes, but our icon visuals are quite different. Theirs are faded and integrated with the icon, while our texts are placed in a separate area."
+    },
+    {
+     "k": "1753289372.811069 1753348442.612339",
+     "sec": "k_thr",
+     "v": "07-24 09:14:02 0033 rc=0 | Yes ours look better and more readable:"
+    },
+    {
+     "k": "1753289372.811069 1753352109.400629",
+     "sec": "k_thr",
+     "v": "07-24 10:15:09 0016 rc=0 | This works for now and we can brew on it for the future"
+    },
+    {
+     "k": "1753290127.793149 1753290127.793149",
+     "sec": "k_thr",
+     "v": "07-23 17:02:07 0038 rc=17 | Souls reference. The take home lesson is they have a dedicated inventory screen where you can review how many wild cards you have. For fusio"
+    },
+    {
+     "k": "1753290127.793149 1753368749.973479",
+     "sec": "k_thr",
+     "v": "07-24 14:52:29 0016 rc=0 | \u003c@EMPLOYEE_0012_SLACK_ID\u003e"
+    },
+    {
+     "k": "1753290127.793149 1753369152.328699",
+     "sec": "k_thr",
+     "v": "07-24 14:59:12 0016 rc=0 | [PERSON_NAME_0050], it looks like Leonard's video is closer to what Archero has, which I really despise, and it's meant more for a \"crafting"
+    },
+    {
+     "k": "1753290127.793149 1753369175.967529",
+     "sec": "k_thr",
+     "v": "07-24 14:59:35 0016 rc=0 | Like you're trying to craft a legendary sword, and you need 3 chicken heads, 2 cow hoofs and 1 zombie brain, but you have this \"wildcard\" it"
+    },
+    {
+     "k": "1753290127.793149 1753369207.625229",
+     "sec": "k_thr",
+     "v": "07-24 15:00:07 0016 rc=0 | And you just check that item on top of your other ingredients that you need"
+    },
+    {
+     "k": "1753290127.793149 1753369216.114339",
+     "sec": "k_thr",
+     "v": "07-24 15:00:16 0016 rc=0 | I looked into [USERNAME_44461], I actually like what they have"
+    },
+    {
+     "k": "1753290127.793149 1753369217.191719",
+     "sec": "k_thr",
+     "v": "07-24 15:00:17 0016 rc=0 | \u003chttps://www.YouTube.com/shorts/c1Q9ySUI8BY|Upgrading legendary using wild cards in Clash Royal\u003e"
+    },
+    {
+     "k": "1753290127.793149 1753369224.146659",
+     "sec": "k_thr",
+     "v": "07-24 15:00:24 0012 rc=0 | yeah I think so, but I also like [USERNAME_14652]'s method."
+    },
+    {
+     "k": "1753290127.793149 1753369268.509679",
+     "sec": "k_thr",
+     "v": "07-24 15:01:08 0016 rc=0 | So you basically go to the upgrade screen, and if you don't have enough, it prompts you and say \"use wild card to ugprade this?\" And what it"
+    },
+    {
+     "k": "1753290127.793149 1753369359.173009",
+     "sec": "k_thr",
+     "v": "07-24 15:02:39 0016 rc=0 | It's really good"
+    },
+    {
+     "k": "1753290127.793149 1753369364.667459",
+     "sec": "k_thr",
+     "v": "07-24 15:02:44 0016 rc=0 | and we can implement that much easier than Souls"
+    },
+    {
+     "k": "1753290127.793149 1753369368.988369",
+     "sec": "k_thr",
+     "v": "07-24 15:02:48 0012 rc=0 | this is definitely better. instead of showing +3, it conveys the message more clear"
+    },
+    {
+     "k": "1753290127.793149 1753369369.898729",
+     "sec": "k_thr",
+     "v": "07-24 15:02:49 0016 rc=0 | because in the individual item screen"
+    },
+    {
+     "k": "1753290127.793149 1753369381.161129",
+     "sec": "k_thr",
+     "v": "07-24 15:03:01 0016 rc=0 | we just need a button next to our upgrade button that does the same functionality"
+    },
+    {
+     "k": "1753290127.793149 1753369402.548609",
+     "sec": "k_thr",
+     "v": "07-24 15:03:22 0016 rc=0 | the icon can be a fanned out 5 cards, which is made up of our wildcard icons"
+    },
+    {
+     "k": "1753290127.793149 1753369406.451419",
+     "sec": "k_thr",
+     "v": "07-24 15:03:26 0016 rc=0 | multi color"
+    },
+    {
+     "k": "1753290127.793149 1753369413.099999",
+     "sec": "k_thr",
+     "v": "07-24 15:03:33 0016 rc=0 | and then it also prompts the user in the same exact way"
+    },
+    {
+     "k": "1753290127.793149 1753369448.585849",
+     "sec": "k_thr",
+     "v": "07-24 15:04:08 0016 rc=0 | yeah, leave it to [USERNAME_22761] and Supercell guys to figure out UI"
+    },
+    {
+     "k": "C08R8CHB0QL 1749833537.246979",
+     "sec": "m_bri",
+     "v": "2025-06-13 16:52 p=- | \u003c@EMPLOYEE_0026_SLACK_ID\u003e has joined the channel"
+    },
+    {
+     "k": "C08R8CHB0QL 1750872752.418919",
+     "sec": "m_bri",
+     "v": "2025-06-25 17:32 p=- | \u003c@EMPLOYEE_0016_SLACK_ID\u003e Could you also check it before we start the implementation?"
+    },
+    {
+     "k": "C08R8CHB0QL 1750872807.011189",
+     "sec": "m_bri",
+     "v": "2025-06-25 17:33 p=- | Right now, we're missing 2 pages. But we need to decide on these with the design team first \u003c@EMPLOYEE_0038_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0005_SLACK_ID\u003e \u003c@EMPLOYEE_0012_SLACK_ID\u003e"
+    },
+    {
+     "k": "C08R8CHB0QL 1750872864.096569",
+     "sec": "m_bri",
+     "v": "2025-06-25 17:34 p=1750872864.096569 | 1- Currently, There is no \"Out of lives\" flow in ZM. If the user has 0 lives, a panel like the one in the example doesn’t appear. Instead, the play button becomes unclickable in ZM. Are we going to ad"
+    },
+    {
+     "k": "C08R8CHB0QL 1750872895.463219",
+     "sec": "m_bri",
+     "v": "2025-06-25 17:34 p=- | 2- Instead of locking the Teams section, Leonard wanted to add an illustration like the one in the example. Should I add the illustration to the current Teams section now, or should we leave it for a "
+    },
+    {
+     "k": "C08R8CHB0QL 1750874492.477049",
+     "sec": "m_bri",
+     "v": "2025-06-25 18:01 p=- | OK then, I’ll create 2 wireframes for this panel, one that's illustration-heavy and another that's more lightweight. And I’ll ask Martin to work on it whenever he’s available"
+    },
+    {
+     "k": "C08R8CHB0QL 1750874700.762799",
+     "sec": "m_bri",
+     "v": "2025-06-25 18:05 p=1750872864.096569 | To be honest, I also think we should add such a panel and sell 5 lives using a currency. However, selling 5 lives for a currency will have an impact on the economy. So, I’d prefer to proceed based on "
+    },
+    {
+     "k": "C08R8CHB0QL 1750938393.654179",
+     "sec": "m_bri",
+     "v": "2025-06-26 11:46 p=1750936401.584639 | Thank you, Martin! Could you share Figma file too"
+    },
+    {
+     "k": "C08R8CHB0QL 1752055027.728849",
+     "sec": "m_bri",
+     "v": "2025-07-09 09:57 p=- | I think both panels look good"
+    },
+    {
+     "k": "C08R8CHB0QL 1752156639.535249",
+     "sec": "m_bri",
+     "v": "2025-07-10 14:10 p=- | I think this is the best place to position it \u003c@EMPLOYEE_0033_SLACK_ID\u003e \u003c@EMPLOYEE_0016_SLACK_ID\u003e \u003c@EMPLOYEE_0005_SLACK_ID\u003e"
+    },
+    {
+     "k": "C08R8CHB0QL 1752157183.661819",
+     "sec": "m_bri",
+     "v": "2025-07-10 14:19 p=1752156727.739019 | "
+    },
+    {
+     "k": "C08R8CHB0QL 1752157380.058649",
+     "sec": "m_bri",
+     "v": "2025-07-10 14:23 p=- | We should also consider that in the future we will add the buttons currently in DD to the ZM settings"
+    },
+    {
+     "k": "C08R8CHB0QL 1752666011.103759",
+     "sec": "m_bri",
+     "v": "2025-07-16 11:40 p=1752615745.230509 | \u003c@EMPLOYEE_0033_SLACK_ID\u003e is this the finalized version of “Locked Slot” or are you going to do improvement?"
+    },
+    {
+     "k": "C08R8CHB0QL 1752666028.751599",
+     "sec": "m_bri",
+     "v": "2025-07-16 11:40 p=1752615745.230509 | Or are you gonna try something else?"
+    },
+    {
+     "k": "C08R8CHB0QL 1752668280.846169",
+     "sec": "m_bri",
+     "v": "2025-07-16 12:18 p=1752615745.230509 | We can use an additional a reward. It would be good to make it more suitable for using any kind of extra a reward \u003c@EMPLOYEE_0033_SLACK_ID\u003e"
+    },
+    {
+     "k": "C08R8CHB0QL 1753289663.972739",
+     "sec": "m_bri",
+     "v": "2025-07-23 16:54 p=1753289372.811069 | I think this would result in too much text"
+    },
+    {
+     "k": "C08R8CHB0QL 1753289938.231449",
+     "sec": "m_bri",
+     "v": "2025-07-23 16:58 p=1753289372.811069 | Yes, but our icon visuals are quite different. Theirs are faded and integrated with the icon, while our texts are placed in a separate area. The easiest way to test this would be to apply this behavio"
+    },
+    {
+     "k": "C08R8CHB0QL 1755181581.982089",
+     "sec": "m_bri",
+     "v": "2025-08-14 14:26 p=1755178879.792799 | Looks good! I think we can add number to coins as well"
+    },
+    {
+     "k": "C09ATAJ220H 1755189890.568619",
+     "sec": "m_bri",
+     "v": "2025-08-14 16:44 p=- | \u003c@EMPLOYEE_0026_SLACK_ID\u003e has joined the channel"
+    },
+    {
+     "k": "C09ATAJ220H 1755189915.981589",
+     "sec": "m_bri",
+     "v": "2025-08-14 16:45 p=- | We can talk this channel guys Our VFX polish document: \u003chttps://docs.google.com/document/d/1vwujscZTr_uahqBKffkiFTnecYq2CtdAQdptnEyGxik/edit?tab=t.0\u003e"
+    },
+    {
+     "k": "C09ATAJ220H 1755195627.606899",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:20 p=- | If I list the polish VFX tasks, we will start with the animations that players see most frequently: • End-game Level Animations • End-game → Main Menu animations • Live-ops icons appearing on the scre"
+    },
+    {
+     "k": "C09ATAJ220H 1755195675.261079",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:21 p=1755195675.261079 | *End-game or Level Win animation* • We want to add more visual flair to this scene, as it currently looks quite simple compared to our competitors. We can add animations to general elements in the sce"
+    },
+    {
+     "k": "C09ATAJ220H 1755195840.336029",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:24 p=- | *End-game → Main Menu animation* • These animations play in the main menu. They show the tokens earned from levels traveling to their destinations. Currently, levels award coins and live-ops tokens. F"
+    },
+    {
+     "k": "C09ATAJ220H 1755195878.366749",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:24 p=- | *Live-ops icons appearing and icon animations* • This is part of the icon management system in DD. \u003c@EMPLOYEE_0006_SLACK_ID\u003e will handle this"
+    },
+    {
+     "k": "C09ATAJ220H 1755196145.034549",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:29 p=1755196145.034549 | *Tokens goes to live-ops icons* • After the live-ops icons appear, the tokens earned from the level will travel to them. In DD, we had specific rules for this — we can apply the same rules in ZM. We c"
+    },
+    {
+     "k": "C09ATAJ220H 1755196229.657249",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:30 p=1755196229.657249 | *Rewards in the claim scene traveling to their destinations* • This works as a separate system from the other animations. Whenever we claim rewards from a chest or a bulk reward in the game, the claim"
+    },
+    {
+     "k": "C09ATAJ220H 1755196250.587019",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:30 p=1755196250.587019 | *Tokens in events traveling to their destinations* • Similar to the claim scene. For example, in Quests, when we claim a key and gems, these tokens currently just disappear from the screen without goi"
+    },
+    {
+     "k": "C09ATAJ220H 1755196396.520529",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:33 p=1755190884.004069 | Looks good, the starting point doesn’t need to be the same as the gem’s. It appears far away from its destination on the screen"
+    },
+    {
+     "k": "C09ATAJ220H 1755196919.097119",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:41 p=1755196229.657249 | another reference"
+    },
+    {
+     "k": "C09ATAJ220H 1755197000.018419",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:43 p=- | Another Reference for • End-game Level Animations • End-game → Main Menu animations • Live-ops icons appearing on the screen and animations on these icons • Tokens traveling to live-ops"
+    },
+    {
+     "k": "C09ATAJ220H 1755197047.651119",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:44 p=- | "
+    },
+    {
+     "k": "C09ATAJ220H 1755197365.798899",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:49 p=1755195675.261079 | Our current Level win animation"
+    },
+    {
+     "k": "C09ATAJ220H 1755197414.178309",
+     "sec": "m_bri",
+     "v": "2025-08-14 18:50 p=1755196250.587019 | Our current flow"
+    },
+    {
+     "k": "C09ATAJ220H 1755263226.656319",
+     "sec": "m_bri",
+     "v": "2025-08-15 13:07 p=1755196229.657249 | Developers definitely need to provide guidance during the implementation process of these animations. Because every animation we add has to be connected in some way to the code and the game flow. That"
+    },
+    {
+     "k": "C09ATAJ220H 1755270755.833129",
+     "sec": "m_bri",
+     "v": "2025-08-15 15:12 p=1755267688.073039 | Thanks, Marcus. Here'smy feedbacks • I’m not too sure about using blue for the trail, since the overall game already has a lot of blue tones. But of course, this is more of an art-related feedback. • "
+    },
+    {
+     "k": "C09ATAJ220H 1755760241.870729",
+     "sec": "m_bri",
+     "v": "2025-08-21 07:10 p=- | • Quick update: On Marcus’s side, we’ve wrapped up about 90% of the P0 tasks. The only one left is the _pack opening_ — after the user taps “tap anywhere to continue,” the cards should fly into the in"
+    },
+    {
+     "k": "C09ATAJ220H 1756997390.649369",
+     "sec": "m_bri",
+     "v": "2025-09-04 14:49 p=- | I think this option is quite good, but we need to make some tweaks. step by step: 1. The chest opens and the rewards are shown. 2. We wait for user input with ‘tap to continue’. ( In this way users cl"
+    },
+    {
+     "k": "C09ATAJ220H 1756997675.092069",
+     "sec": "m_bri",
+     "v": "2025-09-04 14:54 p=1756997675.092069 | When we compare these steps with the video, I think we need to correct these parts • After showing all rewards, the card pack appears on the screen before the user taps. We should wait for user input "
+    },
+    {
+     "k": "C09ATAJ220H 1756998507.307699",
+     "sec": "m_bri",
+     "v": "2025-09-04 15:08 p=1756997675.092069 | Before the card pack appears, we need to wait for user input"
+    },
+    {
+     "k": "C09ATAJ220H 1756998534.609209",
+     "sec": "m_bri",
+     "v": "2025-09-04 15:08 p=1756997675.092069 | Right now, pack appears automatically"
+    },
+    {
+     "k": "C09ATAJ220H 1756998844.874969",
+     "sec": "m_bri",
+     "v": "2025-09-04 15:14 p=1756997675.092069 | Yes, exactly"
+    },
+    {
+     "k": "C09ATAJ220H 1757005098.076099",
+     "sec": "m_bri",
+     "v": "2025-09-04 16:58 p=1757004061.846269 | Yes, Thank you!"
+    },
+    {
+     "k": "C09ATAJ220H 1757009266.906409",
+     "sec": "m_bri",
+     "v": "2025-09-04 18:07 p=1757009266.906409 | I reviewed the end-game animation and it looks great. Thank you \u003c@EMPLOYEE_0006_SLACK_ID\u003e \u003c@EMPLOYEE_0002_SLACK_ID\u003e, I have two integration feedback points: 1. The number under the coin counts up from"
+    },
+    {
+     "k": "C09ATAJ220H 1757011024.802169",
+     "sec": "m_bri",
+     "v": "2025-09-04 18:37 p=1757009266.906409 | What do you mean? We'll see the button but it's not working, or the button will visible when animations end?"
+    },
+    {
+     "k": "C09ATAJ220H 1757011155.468879",
+     "sec": "m_bri",
+     "v": "2025-09-04 18:39 p=1757009266.906409 | For a person who watches the animations, waiting from 0 to 60 is a bit long time. Also, it can take even longer when other tokens arrive, so I meant we could edit the seconds in the animation paramete"
+    },
+    {
+     "k": "C09ATAJ220H 1757011677.354799",
+     "sec": "m_bri",
+     "v": "2025-09-04 18:47 p=1757009266.906409 | OK then, We can try your suggestion [PERSON_NAME_0029]. Since users will see this panel most often, the flow should be great"
+    },
+    {
+     "k": "C09ATAJ220H 1757012319.683369",
+     "sec": "m_bri",
+     "v": "2025-09-04 18:58 p=1757009266.906409 | Yes, please \u003c@EMPLOYEE_0006_SLACK_ID\u003e"
+    },
+    {
+     "k": "C09ATAJ220H 1757086482.652929",
+     "sec": "m_bri",
+     "v": "2025-09-05 15:34 p=- | \u003c@EMPLOYEE_0006_SLACK_ID\u003e For this situation, I think There are two different solutions. • The first one is, as you also did, to close the current panel wherever we are at that moment, give the reward"
+    },
+    {
+     "k": "C09ATAJ220H 1757087257.494989",
+     "sec": "m_bri",
+     "v": "2025-09-05 15:47 p=1757087043.167219 | No, that's not what I meant. I'll find a reference and send it to you"
+    },
+    {
+     "k": "C09ATAJ220H 1757087344.358289",
+     "sec": "m_bri",
+     "v": "2025-09-05 15:49 p=1757087043.167219 | \u003chttps://drive.google.com/file/d/1RzCZSBnwYdGLtqjBS_QAyicpwmLlKbRe/view\u003e"
+    },
+    {
+     "k": "C09ATAJ220H 1757087495.251329",
+     "sec": "m_bri",
+     "v": "2025-09-05 15:51 p=1757087043.167219 | I meant the chest claim feature with a fade-out animation, just like in the reference"
+    },
+    {
+     "k": "C09ATAJ220H 1757087647.782829",
+     "sec": "m_bri",
+     "v": "2025-09-05 15:54 p=1757087043.167219 | Yes, but this will only work on the chests we define, not all of them. Can we do something like that? Will it take much time?"
+    },
+    {
+     "k": "C09ATAJ220H 1757087859.455769",
+     "sec": "m_bri",
+     "v": "2025-09-05 15:57 p=1757087043.167219 | Then, can we first add reopening the last panel to the version you’ve built now? Let’s test that first, and based on that we can develop the other option as well \u003c@EMPLOYEE_0006_SLACK_ID\u003e"
+    },
+    {
+     "k": "C09ATAJ220H 1757095549.011829",
+     "sec": "m_bri",
+     "v": "2025-09-05 18:05 p=1757087043.167219 | sure, we need to fix endpoints of boosters"
+    },
+    {
+     "k": "C09ATAJ220H 1757346760.118929",
+     "sec": "m_bri",
+     "v": "2025-09-08 15:52 p=1757345631.346959 | Thank you!"
+    },
+    {
+     "k": "C09ATAJ220H 1757358280.283019",
+     "sec": "m_bri",
+     "v": "2025-09-08 19:04 p=- | "
+    },
+    {
+     "k": "C09ATAJ220H 1757443053.947379",
+     "sec": "m_bri",
+     "v": "2025-09-09 18:37 p=- | I updated the canvas, could you take a look? \u003c@EMPLOYEE_0006_SLACK_ID\u003e"
+    },
+    {
+     "k": "C09ATAJ220H 1757610361.977999",
+     "sec": "m_bri",
+     "v": "2025-09-11 17:06 p=1757606231.169099 | Instead of playing continuously, how about playing the animation, waiting 4-5 seconds, and then playing it again? When multiple animations play simultaneously on the screen, it will look quite crowded"
+    },
+    {
+     "k": "C09ATAJ220H 1757677307.424489",
+     "sec": "m_bri",
+     "v": "2025-09-12 11:41 p=1757677307.424489 | Hey \u003c@EMPLOYEE_0002_SLACK_ID\u003e! I have prioritized your current tasks. Is There anything unclear in these tasks, or anything I can help you with? ~*P0 – Effect panel animations* (Poison, Burn etc.)~ ~*"
+    },
+    {
+     "k": "C09ATAJ220H 1757677783.672239",
+     "sec": "m_bri",
+     "v": "2025-09-12 11:49 p=- | You’re welcome, I’ll adjust the list accordingly!"
+    }
+   ]

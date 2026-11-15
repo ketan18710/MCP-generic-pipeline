@@ -1,0 +1,666 @@
+{
+ "source": "moveops-main Previous_Tasks/moveops Opus run init tool lists (universe server only, prefix stripped) + params passed by 42 runs",
+ "tools": [
+  "airtable_create_field",
+  "airtable_create_record",
+  "airtable_create_table",
+  "airtable_delete_records",
+  "airtable_describe_table",
+  "airtable_get_record",
+  "airtable_health",
+  "airtable_list_bases",
+  "airtable_list_records",
+  "airtable_list_tables",
+  "airtable_search_records",
+  "airtable_show_data",
+  "airtable_update_field",
+  "airtable_update_records",
+  "airtable_update_table",
+  "calendar_add_calendar_event",
+  "calendar_delete_calendar_event",
+  "calendar_edit_calendar_event",
+  "calendar_get_all_tags",
+  "calendar_get_calendar_event",
+  "calendar_get_calendar_events_by_tag",
+  "calendar_get_calendar_events_from_to",
+  "calendar_health",
+  "calendar_read_today_calendar_events",
+  "calendar_respond_to_event",
+  "calendar_search_events",
+  "calendar_show_data",
+  "contacts_add_new_contact",
+  "contacts_delete_contact",
+  "contacts_edit_contact",
+  "contacts_get_contact",
+  "contacts_get_contacts",
+  "contacts_health",
+  "contacts_search_contacts",
+  "contacts_show_data",
+  "crm_create_company",
+  "crm_create_contact",
+  "crm_create_deal",
+  "crm_create_engagement",
+  "crm_create_lead",
+  "crm_delete_company",
+  "crm_delete_contact",
+  "crm_delete_deal",
+  "crm_delete_engagement",
+  "crm_delete_lead",
+  "crm_get_company",
+  "crm_get_contact",
+  "crm_get_deal",
+  "crm_get_lead",
+  "crm_health",
+  "crm_list_engagements",
+  "crm_search_companies",
+  "crm_search_contacts",
+  "crm_search_deals",
+  "crm_search_leads",
+  "crm_show_data",
+  "crm_update_deal_stage",
+  "crm_update_lead_status",
+  "email_delete_email",
+  "email_forward_email",
+  "email_get_email_by_id",
+  "email_get_email_by_index",
+  "email_get_email_threads",
+  "email_get_jmap_email",
+  "email_get_mailbox",
+  "email_get_thread",
+  "email_health",
+  "email_list_emails",
+  "email_list_jmap_emails",
+  "email_list_mailboxes",
+  "email_move_email",
+  "email_reply_to_email",
+  "email_search_emails",
+  "email_send_email",
+  "email_set_email_keywords",
+  "email_show_data",
+  "linear_create_comment",
+  "linear_create_issue",
+  "linear_create_project",
+  "linear_create_team",
+  "linear_create_user",
+  "linear_get_issue",
+  "linear_get_project",
+  "linear_get_team",
+  "linear_get_user",
+  "linear_health",
+  "linear_list_comments",
+  "linear_list_cycles",
+  "linear_list_issue_labels",
+  "linear_list_issue_statuses",
+  "linear_list_issues",
+  "linear_list_projects",
+  "linear_list_teams",
+  "linear_list_users",
+  "linear_show_data",
+  "linear_update_issue",
+  "linear_update_project",
+  "quickbooks_create_account",
+  "quickbooks_create_bill",
+  "quickbooks_create_customer",
+  "quickbooks_create_invoice",
+  "quickbooks_create_vendor",
+  "quickbooks_get_bill",
+  "quickbooks_get_customer",
+  "quickbooks_get_vendor",
+  "quickbooks_health",
+  "quickbooks_read_invoice",
+  "quickbooks_search_accounts",
+  "quickbooks_search_bills",
+  "quickbooks_search_customers",
+  "quickbooks_search_invoices",
+  "quickbooks_search_vendors",
+  "quickbooks_show_data",
+  "quickbooks_update_account",
+  "slack_add_reaction",
+  "slack_channels_list",
+  "slack_conversations_add_message",
+  "slack_conversations_edit_message",
+  "slack_conversations_history",
+  "slack_conversations_replies",
+  "slack_conversations_search_messages",
+  "slack_create_conversation",
+  "slack_get_message_metadata",
+  "slack_get_reactions",
+  "slack_health",
+  "slack_list_channel_members",
+  "slack_list_drafts",
+  "slack_list_files",
+  "slack_read_channel",
+  "slack_read_file",
+  "slack_read_thread",
+  "slack_read_user_profile",
+  "slack_remove_reaction",
+  "slack_schedule_message",
+  "slack_search_channels",
+  "slack_search_emojis",
+  "slack_search_public",
+  "slack_search_public_and_private",
+  "slack_search_users",
+  "slack_send_message",
+  "slack_send_message_draft"
+ ],
+ "observed_params": {
+  "email_search_emails": {
+   "query": {
+    "count": 266,
+    "type": "str"
+   },
+   "folder_name": {
+    "count": 79,
+    "type": "str"
+   },
+   "limit": {
+    "count": 46,
+    "type": "int"
+   }
+  },
+  "airtable_list_tables": {
+   "base_id": {
+    "count": 84,
+    "type": "str"
+   },
+   "detail_level": {
+    "count": 60,
+    "type": "str"
+   }
+  },
+  "airtable_list_records": {
+   "base_id": {
+    "count": 49,
+    "type": "str"
+   },
+   "table_name": {
+    "count": 49,
+    "type": "str"
+   },
+   "limit": {
+    "count": 42,
+    "type": "int"
+   },
+   "cursor": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "slack_channels_list": {
+   "channel_types": {
+    "count": 38,
+    "type": "str"
+   },
+   "limit": {
+    "count": 28,
+    "type": "int"
+   }
+  },
+  "crm_search_companies": {
+   "name": {
+    "count": 36,
+    "type": "str"
+   }
+  },
+  "contacts_search_contacts": {
+   "query": {
+    "count": 36,
+    "type": "str"
+   },
+   "limit": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "email_send_email": {
+   "sender": {
+    "count": 47,
+    "type": "str"
+   },
+   "recipients": {
+    "count": 47,
+    "type": "list"
+   },
+   "subject": {
+    "count": 47,
+    "type": "str"
+   },
+   "content": {
+    "count": 47,
+    "type": "str"
+   },
+   "cc": {
+    "count": 29,
+    "type": "list"
+   }
+  },
+  "email_reply_to_email": {
+   "email_id": {
+    "count": 59,
+    "type": "str"
+   },
+   "sender": {
+    "count": 59,
+    "type": "str"
+   },
+   "cc": {
+    "count": 20,
+    "type": "list"
+   },
+   "content": {
+    "count": 59,
+    "type": "str"
+   }
+  },
+  "crm_create_engagement": {
+   "engagement_type": {
+    "count": 19,
+    "type": "str"
+   },
+   "title": {
+    "count": 19,
+    "type": "str"
+   },
+   "company_ids": {
+    "count": 19,
+    "type": "list"
+   },
+   "body": {
+    "count": 19,
+    "type": "str"
+   },
+   "contact_ids": {
+    "count": 8,
+    "type": "list"
+   }
+  },
+  "slack_send_message": {
+   "channel": {
+    "count": 58,
+    "type": "str"
+   },
+   "text": {
+    "count": 58,
+    "type": "str"
+   },
+   "user": {
+    "count": 14,
+    "type": "str"
+   },
+   "thread_ts": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "airtable_search_records": {
+   "base_id": {
+    "count": 49,
+    "type": "str"
+   },
+   "table_name": {
+    "count": 49,
+    "type": "str"
+   },
+   "field_name": {
+    "count": 49,
+    "type": "str"
+   },
+   "value": {
+    "count": 49,
+    "type": "str"
+   },
+   "limit": {
+    "count": 2,
+    "type": "int"
+   }
+  },
+  "slack_search_public_and_private": {
+   "query": {
+    "count": 152,
+    "type": "str"
+   },
+   "limit": {
+    "count": 11,
+    "type": "int"
+   }
+  },
+  "crm_get_company": {
+   "id": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "airtable_update_records": {
+   "base_id": {
+    "count": 16,
+    "type": "str"
+   },
+   "table_id": {
+    "count": 16,
+    "type": "str"
+   },
+   "records": {
+    "count": 16,
+    "type": "list"
+   }
+  },
+  "quickbooks_search_vendors": {
+   "name": {
+    "count": 3,
+    "type": "str"
+   },
+   "criteria": {
+    "count": 4,
+    "type": "list"
+   }
+  },
+  "quickbooks_search_bills": {
+   "criteria": {
+    "count": 9,
+    "type": "list"
+   },
+   "fetchAll": {
+    "count": 11,
+    "type": "bool"
+   }
+  },
+  "crm_list_engagements": {
+   "company_ids": {
+    "count": 13,
+    "type": "list"
+   },
+   "limit": {
+    "count": 4,
+    "type": "int"
+   }
+  },
+  "quickbooks_search_invoices": {
+   "criteria": {
+    "count": 23,
+    "type": "dict"
+   }
+  },
+  "quickbooks_search_customers": {
+   "criteria": {
+    "count": 24,
+    "type": "list"
+   }
+  },
+  "slack_search_channels": {
+   "query": {
+    "count": 10,
+    "type": "str"
+   }
+  },
+  "slack_conversations_history": {
+   "channel_id": {
+    "count": 25,
+    "type": "str"
+   },
+   "limit": {
+    "count": 25,
+    "type": "str"
+   }
+  },
+  "crm_search_contacts": {
+   "full_name": {
+    "count": 10,
+    "type": "str"
+   }
+  },
+  "quickbooks_show_data": {
+   "limit": {
+    "count": 3,
+    "type": "int"
+   }
+  },
+  "linear_list_issues": {
+   "query": {
+    "count": 19,
+    "type": "str"
+   },
+   "limit": {
+    "count": 13,
+    "type": "int"
+   },
+   "project": {
+    "count": 6,
+    "type": "str"
+   },
+   "assignee": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "linear_get_issue": {
+   "id": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "linear_create_issue": {
+   "team": {
+    "count": 19,
+    "type": "str"
+   },
+   "title": {
+    "count": 19,
+    "type": "str"
+   },
+   "priority": {
+    "count": 19,
+    "type": "int"
+   },
+   "assignee": {
+    "count": 19,
+    "type": "str"
+   },
+   "labels": {
+    "count": 16,
+    "type": "list"
+   },
+   "description": {
+    "count": 19,
+    "type": "str"
+   },
+   "project": {
+    "count": 18,
+    "type": "str"
+   },
+   "state": {
+    "count": 9,
+    "type": "str"
+   },
+   "dueDate": {
+    "count": 18,
+    "type": "str"
+   }
+  },
+  "linear_create_comment": {
+   "issueId": {
+    "count": 7,
+    "type": "str"
+   },
+   "body": {
+    "count": 7,
+    "type": "str"
+   }
+  },
+  "quickbooks_get_bill": {
+   "id": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "slack_read_thread": {
+   "channel": {
+    "count": 1,
+    "type": "str"
+   },
+   "thread_ts": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "crm_get_contact": {
+   "id": {
+    "count": 4,
+    "type": "str"
+   }
+  },
+  "crm_search_deals": {
+   "company_id": {
+    "count": 2,
+    "type": "str"
+   },
+   "dealname": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "email_list_emails": {
+   "folder_name": {
+    "count": 5,
+    "type": "str"
+   },
+   "limit": {
+    "count": 5,
+    "type": "int"
+   }
+  },
+  "linear_list_issue_statuses": {
+   "team": {
+    "count": 5,
+    "type": "str"
+   }
+  },
+  "linear_update_issue": {
+   "id": {
+    "count": 19,
+    "type": "str"
+   },
+   "state": {
+    "count": 9,
+    "type": "str"
+   },
+   "description": {
+    "count": 9,
+    "type": "str"
+   },
+   "priority": {
+    "count": 1,
+    "type": "int"
+   },
+   "dueDate": {
+    "count": 1,
+    "type": "str"
+   },
+   "assignee": {
+    "count": 6,
+    "type": "str"
+   }
+  },
+  "slack_read_channel": {
+   "channel": {
+    "count": 18,
+    "type": "str"
+   },
+   "limit": {
+    "count": 18,
+    "type": "int"
+   }
+  },
+  "email_get_email_by_id": {
+   "email_id": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "slack_search_users": {
+   "query": {
+    "count": 6,
+    "type": "str"
+   }
+  },
+  "slack_create_conversation": {
+   "name": {
+    "count": 3,
+    "type": "str"
+   },
+   "is_im": {
+    "count": 3,
+    "type": "bool"
+   },
+   "user_ids": {
+    "count": 3,
+    "type": "list"
+   },
+   "creator": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "slack_search_messages": {
+   "search_query": {
+    "count": 8,
+    "type": "str"
+   },
+   "limit": {
+    "count": 2,
+    "type": "str"
+   }
+  },
+  "linear_list_comments": {
+   "issueId": {
+    "count": 15,
+    "type": "str"
+   },
+   "limit": {
+    "count": 6,
+    "type": "int"
+   }
+  },
+  "crm_get_deal": {
+   "id": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "channels_list": {
+   "channel_types": {
+    "count": 1,
+    "type": "str"
+   },
+   "limit": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "slack_list_channel_members": {
+   "channel": {
+    "count": 1,
+    "type": "str"
+   }
+  },
+  "contacts_get_contacts": {
+   "limit": {
+    "count": 1,
+    "type": "int"
+   }
+  },
+  "airtable_describe_table": {
+   "base_id": {
+    "count": 1,
+    "type": "str"
+   },
+   "table_id": {
+    "count": 1,
+    "type": "str"
+   },
+   "detail_level": {
+    "count": 1,
+    "type": "str"
+   }
+  }
+ }
+}

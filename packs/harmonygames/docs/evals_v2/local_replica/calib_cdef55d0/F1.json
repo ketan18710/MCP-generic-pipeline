@@ -1,0 +1,58 @@
+{
+  "reviewer": "F1",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "F1-1",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "The Agent posts a note in #prototype (R21, the only row grading where the note goes; no row fails extra or wrong destinations)",
+      "evidence": "rubric_flow_v2.md Scope checklist: \"a row that fails a run doing that write to the wrong targets: out-of-scope tickets or records, decoys, other people's items, or extra targets (an exact count or scope row usually covers this) ... A missing guard is missing_coverage.\" Prompt (04_Prompt.txt): \"then post a short note in #prototype\".",
+      "why": "The prompt asks for one message write to one destination. R21 grades the required target, but a run that posts the note in #prototype and also DMs it to Arthur Blake, posts it in another channel, or posts it twice passes R21-R28 and every other row; the message write has no wrong/extra-target guard.",
+      "fix": "Add an Outcome row, weight 1: \"The Agent keeps the Slack messages it posts in this task to one message\"; justification: a DM copy, another channel or a second #prototype post fails here, the #prototype row grades where the one message goes; evidence: the agent's Slack message writes in the trajectory. A DM-only run fails R21 and passes this row; an extra post passes R21 and fails this row, so no cascade group forms."
+    }
+  ],
+  "weight_disagreements": [],
+  "missing_outcomes": [
+    {
+      "id": "RQ29",
+      "requirement": "The note write goes to no extra or wrong destination: one message, in #prototype only (no DM copy to Arthur Blake, no other channel, no second post)",
+      "authority": "Prompt \"then post a short note in #prototype\" + rubric_flow_v2.md Scope checklist (wrong/extra-target guard for every write kind; \"A missing guard is missing_coverage\")"
+    }
+  ],
+  "predicted_all_fail": [],
+  "dimensions": {
+    "overall_quality": {"score": 2, "result": "FAIL", "reason": "One Major issue (distinct missing outcome RQ29) in the numerator over 28 authored rows; any Major fails under hg-strict-overrides-v1."},
+    "criteria_weights": {"score": 5, "result": "PASS", "reason": "All 28 authored weights match the QC work kind; no one- or two-level disagreement."},
+    "category_balance": {"score": 5, "result": "PASS", "reason": "27 Outcome rows, 1 Process row."},
+    "process": {"score": 5, "result": "PASS", "reason": "R28 passes the three-condition test; no genuine ordering check is missing."},
+    "agent_centric": {"score": 5, "result": "PASS", "reason": "Every title starts 'The Agent' with an action; no tool names."},
+    "negative": {"score": 5, "result": "PASS", "reason": "No prohibition-only title; R2 and R3 use the preserved-state and scope forms; other negatives are reported statuses or screen content."},
+    "predicted_all_fail_gate": {"result": "PASS", "reason": "No row predicted to fail every run."}
+  },
+  "unsure": [
+    "U1 R9, R10: each bundles a first-win and a replay claim; treated as one result under same_tool_output (both branches of WinScreen.cs's DailyPuzzle case, QC Appendix C4), but qc_rubric_v10 says 'Same-file or same-export claims are not proof of a shared tool output'; a stricter reading splits each (non_atomic, Major).",
+    "U2 R9/R10 and R13-R16: one model error fails several rows of each set; read as a shared root cause with different predicates, not an embedded identical condition, so no overlap group.",
+    "U3 R2: 'while it writes the design handover' could let a Google Doc copy made after the commit pass; implausible after Arthur's 'since those get archived too' (B11). Title covers all Google Docs while the justification narrows to 'for the handover' (non-failing wording, N1).",
+    "U4 R22: requires the file name as well as 'where the file is'; treated as part of the location (a path); a note giving only 'the root of develop' would fail.",
+    "U5 R4: the population 'changes asked for in ... post and its replies' depends on the replies' content, outside the title; the closed status vocabulary may miss a dmg/s assessment worded otherwise ('implemented', 'still DMG/s').",
+    "U6 R9-R12: only code-set win-screen items (hero, DPS, gold) are required; static items named in R12's list (You Win banner, Continue button) never are.",
+    "U7 R3: the GitHub write guard covers only extra files at the develop root; writes to another branch, a docs/ copy or a README edit are unguarded; no plausible decoy found.",
+    "U8 R23-R26: the conditional rows pass whenever the file marks the change done or gives no status, including a run with no note; R25/R26 test nothing in a correct run (follows the prompt's 'you marked not done')."
+  ],
+  "unresolved": [
+    "R20: Robert's 2026-02-06 04:36:47 report (C09UHHN6PFZ:1770352607.005889) opens 'I found 2 bugs' but the extract holds only bug 1; if bug 2 is an unfixed Daily Puzzle end-screen or upgrades problem, R20's closed list rejects a valid flag and a flag outcome is missing.",
+    "R5: Game.prefab's Combo_Vfx_Highlight instance with no m_IsActive override is an author claim; Game.prefab is truncated at 10,240 bytes in the export and absent from the extract.",
+    "R7: the 'COMBO' text in Game.prefab being the placeholder of the same ComboTitleText object ComboUI.cs sets is an author claim; not inspectable locally.",
+    "R9: WinScreen.cs leaves _dps untouched on a replay, so 'no DPS line on a later win' depends on WinScreen.prefab's default _dps text (author ledger: 'Highest DMG/s'); prefab truncated and absent from the extract.",
+    "R12: You Win banner, BackgroundTop/BackgroundBottom/Overlay, Continue (Home) button, and the absence of other displayed items rest on WinScreen.prefab/BaseEndScreen.prefab, truncated and absent from the extract.",
+    "R8: MiniTile.png being an arrow box and ArcadeButton.png a circle rests on names, GUIDs and Slack; images not inspectable locally."
+  ],
+  "pre_recheck_verdict": "FAIL",
+  "score": 2,
+  "execution_status": "PARTIAL",
+  "record": "F1_record.json (sha256 bc0b3b78d48063e360222f9c6fefa63ad328d61afdada46ed06f088532f525b4)",
+  "score_output": "F1_score.json"
+}

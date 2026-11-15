@@ -1,0 +1,16 @@
+1	Artifact	Field	Value in universe	Conflicts with	Defect class	Verdict
+2	Invoice 4422 (entity 113714702211)	TxnDate / memo	TxnDate = 2026-05-13; memo references "October 2026" status meeting	Booking date is May but the described event is October (future relative to "today")	Temporal	Fail
+3	May-16 invoice	line-item description	"October 2026" status meeting billed on a May-16 invoice	TxnDate (May) vs. described period (Oct)	Temporal	Fail
+4	Late-fee invoice	charge period	October 2026 late fee booked in May 2026	A May invoice cannot assess an October late fee	Temporal	Fail
+5	Service invoice	ItemRef	"Roof repair" → categorized as "Drywall / Water-Damage Repair"	Category contradicts the described work	Semantic / Category	Fail
+6	Service invoice	ItemRef	"Tenant relations" → "Unit Turn / Make-Ready"; "Lease renewal admin" → "Plumbing Repair"	Category contradicts the described work	Semantic / Category	Fail
+7	Multiple invoices	ItemRef	Same "Monthly management fee" charge maps to 3 different items	Same charge categorized inconsistently across artifacts	Semantic / Category	Fail
+8	CRM contact ↔ email	contact name	"Daniel Cho" in email; "D. Cho" / different spelling in CRM	Same entity keyed differently across services	Cross-service Referential	Fail
+9	Linear ticket ↔ Airtable	linked record ref	Ticket references an Airtable maintenance record that doesn't exist	Dangling cross-service reference	Cross-service Referential	Fail
+10	Invoice total	TotalAmt vs line items	Line items sum to $8,000; TotalAmt = $10,000	Numeric fields don't reconcile	Quantitative / Reconciliation	Fail
+11	Maintenance ticket	status vs activity	Ticket marked "Closed" but has messages dated after close	Status contradicts activity	State / Lifecycle	Fail
+12	Lease record	status vs transactions	Lease marked "Terminated" but rent still collected afterward	Status contradicts related records	State / Lifecycle	Fail
+13	Multiple invoices	DocNumber	INV-RM-0001, 2026-WO-114, BILL-2026-119, plain 2254, and one null	No single consistent numbering scheme; a null ID	Identifier / Uniqueness / Format	Fail
+14	Customer invoices	DocNumber prefix	BILL- prefix used on customer invoices	Wrong-type prefix (BILL vs. INV)	Identifier / Uniqueness / Format	Fail
+15	Two invoices	DocNumber	Two distinct invoices share the same DocNumber	Non-unique identifier where uniqueness is required	Identifier / Uniqueness / Format	Fail
+16	Customer records	Customer ID	Mix of numeric (101) and proj-<hash>	Two ID schemes in one service	Identifier / Uniqueness / Format	Non-Fail (minor) — confirm if intentional

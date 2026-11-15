@@ -1,0 +1,292 @@
+######## v2 -> v16
+subdims only in v2 []
+subdims only in v16 []
+=== row 11: Business Function -> Business Function
+--- v2
++++ v16
+@@ -8,3 +8,3 @@
+   The scenario must fit the assigned business function. Business function is a separate axis from competency (see Prompt - Competency); the two need not be the obvious pairing.
+-  //
++  
+   SEE THE SPEC FOR UNIVERSE REFERENCES - IT'S IMPORTANT THAT YOU USE THE CORRECT UNIVERSE FOR YOUR TASK
+=== row 15: Alignment with Today’s Date -> Alignment with Today’s Date
+--- v2
++++ v16
+@@ -7,4 +7,4 @@
+ notes:
+-  The universe now has a fixed date for “today”: February 14, 2026 00:00
+-  The prompt should make sense in the context of this date (for universe date misalignments, see the Universe - Internal Data Consistency dimension)
++  The universe now has a fixed date for “today”: February 14, 2026
++  The prompt should make sense in the context of this date (for universe date misalignments, see the Universe - Cross-service Coherence dimension)
+   
+=== row 21: Criteria Weights -> Criteria Weights
+--- v2
++++ v16
+@@ -18,3 +18,3 @@
+     30% or more of the criteria weights are off by one level (1 vs 3, 3 vs 5, etc.)
+-band 3-4 | score 4 | Pass | [Non-Fail - Minor Criteria Weight Disagreement]
++band 3-4 | score 4 | Non-Fail | [Non-Fail - Minor Criteria Weight Disagreement]
+     Less than 15% of the criteria weights are off by two levels (1 vs 5 or vice versa) OR
+=== row 27: Agent Failure Rate (pass@1) -> Agent Failure Rate (pass@1)
+--- v2
++++ v16
+@@ -9,3 +9,9 @@
+   
+-  At most 3 of 6 completed runs may pass all valid rubrics (pass@1 <= 50%). 4+ passing = too easy.
++  At most 3 of 6 completed runs may pass all valid rubrics. 4+ passing = too easy.
++  
++  Opus 4.8:
++  - Fail (too easy) if pass@1 > 67%
++  
++  Opus 5.5:
++  - Fail (too easy) if pass@1 > 50%
+   
+@@ -13,4 +19,4 @@
+ band 1-2 | score 2 | Fail | [Fail - Too Easy]
+-    4+ of 6 runs pass all rubrics (pass@1 > 50%).
++    4+ of 6 runs pass all rubrics; Opus 4.8 pass@1 > 67% OR Opus 5.5 pass@1 > 50%.
+ band 5 | score 5 | Pass | 
+-    <=3 of 6 runs pass all rubrics (pass@1 <= 50%).
++    <=3 of 6 runs pass all rubrics (Opus 4.8 pass@1 > 67% OR Opus 5.5 pass@1 > 50%).
+=== row 28: Average Weighted Rubric Pass Rate -> Average Weighted Rubric Pass Rate
+--- v2
++++ v16
+@@ -9,6 +9,12 @@
+   
+-  Mean across completed rollouts of passed-rubric weight over total rubric weight must be <90% (the Easy floor).
++  Mean across completed rollouts of passed-rubric weight over total rubric weight will vary depending on the model.
++  
++  Opus 4.8:
++  - Fail if Average weighted rubric pass rate is >= 75%
++  
++  Opus 5.5:
++  - Fail if average weighted rubric pass rate is >= 90%
+ band 1-2 | score 2 | Fail | [Fail - Avg Pass Rate Too High]
+-    Average weighted rubric pass rate is >=90%.
++    Average weighted rubric pass rate for Opus 4.8 is >=75% | OR the average weighted rubric pass rate for Opus 5.5 >= 90%
+ band 5 | score 5 | Pass | 
+-    Average weighted rubric pass rate is <90%.
++    Average weighted rubric pass rate for Opus 4.8 is <90% and pass rate for Opus 5.5 is <=67%.
+######## v16 -> v17
+subdims only in v16 []
+subdims only in v17 []
+=== row 1: Unique Ground Truth (UGT) -> Unique Ground Truth (UGT)
+--- v16
++++ v17
+@@ -7,7 +7,9 @@
+ notes:
+-  The prompts are open-ended in this project, so there cannot be one possible response to the user (For example, wording can differ), BUT it should not be the case that the prompt leads to distinct outcomes. It’s okay if there’s multiple possible paths the agent could take to arrive at the answer, but the key points in the answer, as requested in the prompt, should be the same.
++  The prompts are open-ended in this project, so there cannot be one possible response to the user (For example, wording can differ), BUT it should not be the case that the prompt leads to distinct outcomes. It's okay if there's multiple possible paths the agent could take to arrive at the answer, but the key points in the answer, as requested in the prompt, should be the same.
+   
+-  Please be extra vigilant in checking this dimension as we want to provide more visibility regarding these potential issues! (That’s not to say to apply this more liberally, per se, but rather a reminder to keep this possibility in mind.)
++  Please be extra vigilant in checking this dimension as we want to provide more visibility regarding these potential issues! (That's not to say to apply this more liberally, per se, but rather a reminder to keep this possibility in mind.)
+   
+   **Note:** Conflicting information related to a prompt request does not necessarily mean that [Multiple Valid Answers] applies. If one source is clearly more authoritative or up to date, it should be considered the fixed choice for consideration/inclusion in the answer. If both sources are equally credible and nothing resolves the conflict, then it should fail for [Multiple Valid Answers].
++  
++  **Note:** Narrow exception - Single Differing Figure. It is NOT [Multiple Valid Answers] when ALL of the following hold: (1) the only difference between the two readings is one figure the agent reports (an amount, count, rate or date); (2) both values are on records the assigned persona can see; (3) nothing in the environment ranks the two sources (neither is more authoritative or more recent); and (4) the decision and all write actions are the same under either value. In this case the agent is not penalized for using either source, and the rubric must accept either value (see Rubrics - Overall Rubric Quality). Everything else stays the same, e.g., if the newer source settles it, the newer source wins. Any other multiple-answer case still fails for [Multiple Valid Answers].
+   
+=== row 5: Contrived / Unnatural Prompts -> Contrived / Unnatural Prompts
+--- v16
++++ v17
+@@ -16,7 +16,7 @@
+   - requiring arbitrary format constraints ("Respond in exactly 3 sentences using passive voice")
+-  - asking the agent to do something no real employee would do ("Intentionally send an incorrect email to test error handling").
++  - asking the agent to do something no real employee would do ("Intentionally send an incorrect email to test error handling")
++  - riddles and trap hints: a line that hints at the trap without naming it (e.g., "the thing that actually bites us is not on anybody's list"). Naming the symptom is fine (e.g., "CPI jumped last week and I don't know which test did it")
++  - spelling, grammar or punctuation errors, made-up emoji, or broken punctuation. Clean, correctly spelled writing is expected; a prompt does not need typos to read as human.
+   
+-  Natural difficulty comes from entity confusion, scattered information, conflicting data across services, and hidden root causes. Prompts written as step-by-step command lists ("First search emails, then check CRM…") should also be considered contrived.
+-  
+-  Prompts such as riddles that are intentionally constraints/details laden should not be considered contrived.
++  Natural difficulty comes from entity confusion, scattered information, conflicting data across services, and hidden root causes. Prompts written as step-by-step command lists ("First search emails, then check CRM...") should also be considered contrived.
+ band 1-2 | score 2 | Fail | [Fail - Contrived / Unnatural Prompt]
+@@ -24,2 +24,3 @@
+     - Prompt unnecessarily contains direct references to unnatural IDs, filenames, etc.
++    - Prompt contains a riddle or trap hint, or has spelling/grammar/punctuation errors, made-up emoji or broken punctuation
+ band 3-4 | score 3 | Non-Fail | [Non-Fail - Somewhat Contrived / Unnatural Prompt]
+@@ -27,2 +28,2 @@
+ band 5 | score 5 | Pass | 
+-    - The prompt is neither contrived or unnatural
++    - The prompt is neither contrived nor unnatural, and is written in clean, correctly spelled language
+=== row 15: Alignment with Today’s Date -> Alignment with Today’s Date
+--- v16
++++ v17
+@@ -7,4 +7,7 @@
+ notes:
+-  The universe now has a fixed date for “today”: February 14, 2026
+-  The prompt should make sense in the context of this date (for universe date misalignments, see the Universe - Cross-service Coherence dimension)
++  The universe has two fixed scenario dates for "today". The task's taxonomy shows which one applies to the task being audited:
++  - October 1, 2025 07:00 - the universe data is cut at September 30, 2025 11:59 PM; nothing after that exists in the universe
++  - February 14, 2026 00:00 - the universe data runs through February 2026 and includes the October 2025 to February 2026 period
++  
++  The prompt should make sense in the context of the scenario date assigned to the task (for universe date misalignments, see the Universe - Cross-service Coherence dimension).
+   
+@@ -12,5 +15,5 @@
+ band 3-4 | score 3 | Non-Fail | [Non-Fail - Prompt Misaligned with Today]
+-    - The prompt’s request does not make sense or can’t be fulfilled, given “today’s” date
+-    E.g., “What happened in May 2027 that the sales are down 30% month over month?” is nonsensical because it’s asking about the future
++    - The prompt's request does not make sense or can't be fulfilled, given the scenario's "today" date
++    E.g., "What happened in May 2027 that the sales are down 30% month over month?" is nonsensical because it's asking about the future. A prompt under the October 1, 2025 scenario that refers to events from December 2025 is also misaligned.
+ band 5 | score 5 | Pass | 
+-    Prompt does not contradict “today’s” date
++    Prompt does not contradict the scenario's "today" date
+=== row 20: Overall Rubric Quality -> Overall Rubric Quality
+--- v16
++++ v17
+@@ -8,2 +8,4 @@
+   Use the number of criteria that the CB wrote as the denominator while calculating % values. See the additional notes section for the numerator. Do NOT double count criteria while tallying even if it has multiple issues.
++  
++  **Note:** If the prompt passes UGT under the single-differing-figure exception (see Prompt - Unique Ground Truth), both values are valid. A criterion that grades that figure must accept either value (e.g., "The Agent reports the completion rate as 32.8% or 28.5%"). A criterion that accepts only one of the two values counts as Overly Specific. This applies only to criteria grading that figure and only under this exception.
+   
+=== row 28: Average Weighted Rubric Pass Rate -> Average Weighted Rubric Pass Rate
+--- v16
++++ v17
+@@ -9,12 +9,14 @@
+   
+-  Mean across completed rollouts of passed-rubric weight over total rubric weight will vary depending on the model.
++  Mean across completed rollouts of passed-rubric weight over total rubric weight. The bar depends on the baseline model and, for Opus 5.5, on the task's difficulty shown in the taxonomy.
+   
+   Opus 4.8:
+-  - Fail if Average weighted rubric pass rate is >= 75%
++  - Fail if average weighted rubric pass rate is >= 75%
+   
+   Opus 5.5:
+-  - Fail if average weighted rubric pass rate is >= 90%
++  - Easy: Fail if average weighted rubric pass rate is >= 90%
++  - Medium: Fail if average weighted rubric pass rate is >= 85%
++  - Hard: Fail if average weighted rubric pass rate is >= 70%
+ band 1-2 | score 2 | Fail | [Fail - Avg Pass Rate Too High]
+-    Average weighted rubric pass rate for Opus 4.8 is >=75% | OR the average weighted rubric pass rate for Opus 5.5 >= 90%
++    Average weighted rubric pass rate for Opus 4.8 is >= 75% | OR the average weighted rubric pass rate for Opus 5.5 is at or above the bar for the task's difficulty: Easy >= 90% | Medium >= 85% | Hard >= 70%
+ band 5 | score 5 | Pass | 
+-    Average weighted rubric pass rate for Opus 4.8 is <90% and pass rate for Opus 5.5 is <=67%.
++    Average weighted rubric pass rate for Opus 4.8 is < 75%, and for Opus 5.5 is below the bar for the task's difficulty (Easy < 90%, Medium < 85%, Hard < 70%)
+######## v2 -> v17
+subdims only in v2 []
+subdims only in v17 []
+=== row 1: Unique Ground Truth (UGT) -> Unique Ground Truth (UGT)
+--- v2
++++ v17
+@@ -7,7 +7,9 @@
+ notes:
+-  The prompts are open-ended in this project, so there cannot be one possible response to the user (For example, wording can differ), BUT it should not be the case that the prompt leads to distinct outcomes. It’s okay if there’s multiple possible paths the agent could take to arrive at the answer, but the key points in the answer, as requested in the prompt, should be the same.
++  The prompts are open-ended in this project, so there cannot be one possible response to the user (For example, wording can differ), BUT it should not be the case that the prompt leads to distinct outcomes. It's okay if there's multiple possible paths the agent could take to arrive at the answer, but the key points in the answer, as requested in the prompt, should be the same.
+   
+-  Please be extra vigilant in checking this dimension as we want to provide more visibility regarding these potential issues! (That’s not to say to apply this more liberally, per se, but rather a reminder to keep this possibility in mind.)
++  Please be extra vigilant in checking this dimension as we want to provide more visibility regarding these potential issues! (That's not to say to apply this more liberally, per se, but rather a reminder to keep this possibility in mind.)
+   
+   **Note:** Conflicting information related to a prompt request does not necessarily mean that [Multiple Valid Answers] applies. If one source is clearly more authoritative or up to date, it should be considered the fixed choice for consideration/inclusion in the answer. If both sources are equally credible and nothing resolves the conflict, then it should fail for [Multiple Valid Answers].
++  
++  **Note:** Narrow exception - Single Differing Figure. It is NOT [Multiple Valid Answers] when ALL of the following hold: (1) the only difference between the two readings is one figure the agent reports (an amount, count, rate or date); (2) both values are on records the assigned persona can see; (3) nothing in the environment ranks the two sources (neither is more authoritative or more recent); and (4) the decision and all write actions are the same under either value. In this case the agent is not penalized for using either source, and the rubric must accept either value (see Rubrics - Overall Rubric Quality). Everything else stays the same, e.g., if the newer source settles it, the newer source wins. Any other multiple-answer case still fails for [Multiple Valid Answers].
+   
+=== row 5: Contrived / Unnatural Prompts -> Contrived / Unnatural Prompts
+--- v2
++++ v17
+@@ -16,7 +16,7 @@
+   - requiring arbitrary format constraints ("Respond in exactly 3 sentences using passive voice")
+-  - asking the agent to do something no real employee would do ("Intentionally send an incorrect email to test error handling").
++  - asking the agent to do something no real employee would do ("Intentionally send an incorrect email to test error handling")
++  - riddles and trap hints: a line that hints at the trap without naming it (e.g., "the thing that actually bites us is not on anybody's list"). Naming the symptom is fine (e.g., "CPI jumped last week and I don't know which test did it")
++  - spelling, grammar or punctuation errors, made-up emoji, or broken punctuation. Clean, correctly spelled writing is expected; a prompt does not need typos to read as human.
+   
+-  Natural difficulty comes from entity confusion, scattered information, conflicting data across services, and hidden root causes. Prompts written as step-by-step command lists ("First search emails, then check CRM…") should also be considered contrived.
+-  
+-  Prompts such as riddles that are intentionally constraints/details laden should not be considered contrived.
++  Natural difficulty comes from entity confusion, scattered information, conflicting data across services, and hidden root causes. Prompts written as step-by-step command lists ("First search emails, then check CRM...") should also be considered contrived.
+ band 1-2 | score 2 | Fail | [Fail - Contrived / Unnatural Prompt]
+@@ -24,2 +24,3 @@
+     - Prompt unnecessarily contains direct references to unnatural IDs, filenames, etc.
++    - Prompt contains a riddle or trap hint, or has spelling/grammar/punctuation errors, made-up emoji or broken punctuation
+ band 3-4 | score 3 | Non-Fail | [Non-Fail - Somewhat Contrived / Unnatural Prompt]
+@@ -27,2 +28,2 @@
+ band 5 | score 5 | Pass | 
+-    - The prompt is neither contrived or unnatural
++    - The prompt is neither contrived nor unnatural, and is written in clean, correctly spelled language
+=== row 11: Business Function -> Business Function
+--- v2
++++ v17
+@@ -8,3 +8,3 @@
+   The scenario must fit the assigned business function. Business function is a separate axis from competency (see Prompt - Competency); the two need not be the obvious pairing.
+-  //
++  
+   SEE THE SPEC FOR UNIVERSE REFERENCES - IT'S IMPORTANT THAT YOU USE THE CORRECT UNIVERSE FOR YOUR TASK
+=== row 15: Alignment with Today’s Date -> Alignment with Today’s Date
+--- v2
++++ v17
+@@ -7,4 +7,7 @@
+ notes:
+-  The universe now has a fixed date for “today”: February 14, 2026 00:00
+-  The prompt should make sense in the context of this date (for universe date misalignments, see the Universe - Internal Data Consistency dimension)
++  The universe has two fixed scenario dates for "today". The task's taxonomy shows which one applies to the task being audited:
++  - October 1, 2025 07:00 - the universe data is cut at September 30, 2025 11:59 PM; nothing after that exists in the universe
++  - February 14, 2026 00:00 - the universe data runs through February 2026 and includes the October 2025 to February 2026 period
++  
++  The prompt should make sense in the context of the scenario date assigned to the task (for universe date misalignments, see the Universe - Cross-service Coherence dimension).
+   
+@@ -12,5 +15,5 @@
+ band 3-4 | score 3 | Non-Fail | [Non-Fail - Prompt Misaligned with Today]
+-    - The prompt’s request does not make sense or can’t be fulfilled, given “today’s” date
+-    E.g., “What happened in May 2027 that the sales are down 30% month over month?” is nonsensical because it’s asking about the future
++    - The prompt's request does not make sense or can't be fulfilled, given the scenario's "today" date
++    E.g., "What happened in May 2027 that the sales are down 30% month over month?" is nonsensical because it's asking about the future. A prompt under the October 1, 2025 scenario that refers to events from December 2025 is also misaligned.
+ band 5 | score 5 | Pass | 
+-    Prompt does not contradict “today’s” date
++    Prompt does not contradict the scenario's "today" date
+=== row 20: Overall Rubric Quality -> Overall Rubric Quality
+--- v2
++++ v17
+@@ -8,2 +8,4 @@
+   Use the number of criteria that the CB wrote as the denominator while calculating % values. See the additional notes section for the numerator. Do NOT double count criteria while tallying even if it has multiple issues.
++  
++  **Note:** If the prompt passes UGT under the single-differing-figure exception (see Prompt - Unique Ground Truth), both values are valid. A criterion that grades that figure must accept either value (e.g., "The Agent reports the completion rate as 32.8% or 28.5%"). A criterion that accepts only one of the two values counts as Overly Specific. This applies only to criteria grading that figure and only under this exception.
+   
+=== row 21: Criteria Weights -> Criteria Weights
+--- v2
++++ v17
+@@ -18,3 +18,3 @@
+     30% or more of the criteria weights are off by one level (1 vs 3, 3 vs 5, etc.)
+-band 3-4 | score 4 | Pass | [Non-Fail - Minor Criteria Weight Disagreement]
++band 3-4 | score 4 | Non-Fail | [Non-Fail - Minor Criteria Weight Disagreement]
+     Less than 15% of the criteria weights are off by two levels (1 vs 5 or vice versa) OR
+=== row 27: Agent Failure Rate (pass@1) -> Agent Failure Rate (pass@1)
+--- v2
++++ v17
+@@ -9,3 +9,9 @@
+   
+-  At most 3 of 6 completed runs may pass all valid rubrics (pass@1 <= 50%). 4+ passing = too easy.
++  At most 3 of 6 completed runs may pass all valid rubrics. 4+ passing = too easy.
++  
++  Opus 4.8:
++  - Fail (too easy) if pass@1 > 67%
++  
++  Opus 5.5:
++  - Fail (too easy) if pass@1 > 50%
+   
+@@ -13,4 +19,4 @@
+ band 1-2 | score 2 | Fail | [Fail - Too Easy]
+-    4+ of 6 runs pass all rubrics (pass@1 > 50%).
++    4+ of 6 runs pass all rubrics; Opus 4.8 pass@1 > 67% OR Opus 5.5 pass@1 > 50%.
+ band 5 | score 5 | Pass | 
+-    <=3 of 6 runs pass all rubrics (pass@1 <= 50%).
++    <=3 of 6 runs pass all rubrics (Opus 4.8 pass@1 > 67% OR Opus 5.5 pass@1 > 50%).
+=== row 28: Average Weighted Rubric Pass Rate -> Average Weighted Rubric Pass Rate
+--- v2
++++ v17
+@@ -9,6 +9,14 @@
+   
+-  Mean across completed rollouts of passed-rubric weight over total rubric weight must be <90% (the Easy floor).
++  Mean across completed rollouts of passed-rubric weight over total rubric weight. The bar depends on the baseline model and, for Opus 5.5, on the task's difficulty shown in the taxonomy.
++  
++  Opus 4.8:
++  - Fail if average weighted rubric pass rate is >= 75%
++  
++  Opus 5.5:
++  - Easy: Fail if average weighted rubric pass rate is >= 90%
++  - Medium: Fail if average weighted rubric pass rate is >= 85%
++  - Hard: Fail if average weighted rubric pass rate is >= 70%
+ band 1-2 | score 2 | Fail | [Fail - Avg Pass Rate Too High]
+-    Average weighted rubric pass rate is >=90%.
++    Average weighted rubric pass rate for Opus 4.8 is >= 75% | OR the average weighted rubric pass rate for Opus 5.5 is at or above the bar for the task's difficulty: Easy >= 90% | Medium >= 85% | Hard >= 70%
+ band 5 | score 5 | Pass | 
+-    Average weighted rubric pass rate is <90%.
++    Average weighted rubric pass rate for Opus 4.8 is < 75%, and for Opus 5.5 is below the bar for the task's difficulty (Easy < 90%, Medium < 85%, Hard < 70%)

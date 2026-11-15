@@ -1,0 +1,310 @@
+[
+ {
+  "task": "6a44223e9b26707c9994f0d8",
+  "short": "f0d8",
+  "ref": "moveops-main",
+  "db": "moveops_2026_04_26_sb07b72fd",
+  "opus": {
+   "file": "sim/golden_f0d8.json",
+   "runs": 6,
+   "calls": 149,
+   "before_write": 131,
+   "persona": [
+    "zara.kovacevic@moveops.com"
+   ],
+   "by_tool": {
+    "email_search_emails": 34,
+    "slack_search_public_and_private": 27,
+    "airtable_list_bases": 6,
+    "airtable_list_tables": 12,
+    "quickbooks_search_invoices": 8,
+    "quickbooks_search_customers": 6,
+    "airtable_search_records": 8,
+    "slack_channels_list": 6,
+    "slack_conversations_history": 3,
+    "airtable_list_records": 8,
+    "contacts_search_contacts": 6,
+    "crm_search_companies": 2,
+    "slack_search_messages": 1,
+    "slack_read_channel": 3,
+    "slack_search_users": 1
+   }
+  },
+  "gemini": {
+   "file": null,
+   "runs": 0,
+   "calls": 0,
+   "before_write": 0,
+   "persona": [],
+   "by_tool": {}
+  }
+ },
+ {
+  "task": "6a44223e9b26707c9994f0da",
+  "short": "f0da",
+  "ref": "moveops-main",
+  "db": "moveops_2026_04_26_s9150ddd7",
+  "opus": {
+   "file": "sim/golden_f0da.json",
+   "runs": 6,
+   "calls": 247,
+   "before_write": 228,
+   "persona": [
+    "omar.ibrahim@moveops.com"
+   ],
+   "by_tool": {
+    "email_search_emails": 64,
+    "slack_search_public_and_private": 61,
+    "airtable_list_bases": 6,
+    "airtable_list_tables": 12,
+    "airtable_search_records": 14,
+    "quickbooks_search_customers": 6,
+    "quickbooks_search_invoices": 11,
+    "channels_list": 1,
+    "slack_channels_list": 6,
+    "slack_conversations_history": 10,
+    "crm_search_companies": 5,
+    "contacts_search_contacts": 8,
+    "airtable_list_records": 2,
+    "quickbooks_search_bills": 1,
+    "slack_read_channel": 5,
+    "crm_list_engagements": 4,
+    "slack_search_messages": 2,
+    "email_list_emails": 1,
+    "slack_search_users": 1,
+    "slack_list_channel_members": 1,
+    "quickbooks_show_data": 1,
+    "linear_list_issues": 4,
+    "contacts_get_contacts": 1,
+    "airtable_describe_table": 1
+   }
+  },
+  "gemini": {
+   "file": null,
+   "runs": 0,
+   "calls": 0,
+   "before_write": 0,
+   "persona": [],
+   "by_tool": {}
+  }
+ },
+ {
+  "task": "6a45d9e0f1a2b3c4d5e6f708",
+  "short": "f708",
+  "ref": "moveops-main",
+  "db": "moveops_2026_04_26_s6be63387",
+  "opus": {
+   "file": "sim/golden_f708.json",
+   "runs": 6,
+   "calls": 125,
+   "before_write": 99,
+   "persona": [
+    "emeka.diallo@moveops.com"
+   ],
+   "by_tool": {
+    "email_search_emails": 14,
+    "crm_search_companies": 6,
+    "quickbooks_search_customers": 6,
+    "quickbooks_search_invoices": 11,
+    "airtable_list_bases": 6,
+    "airtable_list_tables": 12,
+    "airtable_list_records": 9,
+    "slack_search_messages": 1,
+    "airtable_search_records": 2,
+    "slack_search_public_and_private": 6,
+    "slack_channels_list": 5,
+    "slack_search_channels": 5,
+    "contacts_search_contacts": 8,
+    "slack_read_channel": 4,
+    "quickbooks_show_data": 1,
+    "slack_search_users": 3
+   }
+  },
+  "gemini": {
+   "file": null,
+   "runs": 0,
+   "calls": 0,
+   "before_write": 0,
+   "persona": [],
+   "by_tool": {}
+  }
+ },
+ {
+  "task": "6a42ec5f65aea9f4523d7b95",
+  "short": "7b95",
+  "ref": "moveops-main",
+  "db": "moveops_2026_04_26_sa7fda8f1",
+  "opus": {
+   "file": "sim/golden_7b95.json",
+   "runs": 6,
+   "calls": 88,
+   "before_write": 61,
+   "persona": [
+    "omar.ibrahim@moveops.com"
+   ],
+   "by_tool": {
+    "email_search_emails": 16,
+    "airtable_list_bases": 6,
+    "airtable_list_tables": 12,
+    "airtable_list_records": 6,
+    "slack_channels_list": 6,
+    "crm_search_companies": 6,
+    "contacts_search_contacts": 1,
+    "airtable_search_records": 4,
+    "slack_search_public_and_private": 3,
+    "crm_get_company": 1
+   }
+  },
+  "gemini": {
+   "file": null,
+   "runs": 0,
+   "calls": 0,
+   "before_write": 0,
+   "persona": [],
+   "by_tool": {}
+  }
+ },
+ {
+  "task": "6a44223e9b26707c9994f0b6",
+  "short": "f0b6",
+  "ref": "moveops-main",
+  "db": "moveops_2026_04_26_s94336ec4",
+  "opus": {
+   "file": "sim/golden_f0b6.json",
+   "runs": 6,
+   "calls": 202,
+   "before_write": 185,
+   "persona": [
+    "chloe.vance@moveops.com"
+   ],
+   "by_tool": {
+    "quickbooks_search_vendors": 6,
+    "email_search_emails": 49,
+    "slack_search_public_and_private": 43,
+    "quickbooks_search_bills": 11,
+    "airtable_list_bases": 6,
+    "airtable_list_tables": 12,
+    "airtable_list_records": 9,
+    "crm_search_companies": 5,
+    "crm_list_engagements": 4,
+    "quickbooks_search_invoices": 4,
+    "contacts_search_contacts": 3,
+    "quickbooks_search_customers": 2,
+    "slack_channels_list": 6,
+    "slack_search_channels": 1,
+    "airtable_search_records": 12,
+    "slack_conversations_history": 2,
+    "crm_search_contacts": 1,
+    "quickbooks_show_data": 2,
+    "linear_list_teams": 1,
+    "linear_list_issues": 2,
+    "linear_get_issue": 1,
+    "quickbooks_get_bill": 2,
+    "slack_read_thread": 1
+   }
+  },
+  "gemini": {
+   "file": null,
+   "runs": 0,
+   "calls": 0,
+   "before_write": 0,
+   "persona": [],
+   "by_tool": {}
+  }
+ },
+ {
+  "task": "6a44223e9b26707c9994f0cc",
+  "short": "f0cc",
+  "ref": "moveops-main",
+  "db": "moveops_2026_04_26_scf3eafd1",
+  "opus": {
+   "file": "sim/golden_f0cc.json",
+   "runs": 6,
+   "calls": 201,
+   "before_write": 183,
+   "persona": [
+    "mina.hashimoto@moveops.com"
+   ],
+   "by_tool": {
+    "crm_search_companies": 6,
+    "crm_search_contacts": 9,
+    "crm_search_deals": 6,
+    "contacts_search_contacts": 10,
+    "crm_list_engagements": 6,
+    "airtable_list_bases": 6,
+    "linear_list_issues": 8,
+    "email_search_emails": 52,
+    "airtable_list_tables": 12,
+    "linear_list_comments": 15,
+    "airtable_list_records": 5,
+    "quickbooks_search_invoices": 6,
+    "slack_search_channels": 3,
+    "slack_channels_list": 5,
+    "quickbooks_search_customers": 2,
+    "slack_conversations_history": 8,
+    "slack_search_public_and_private": 6,
+    "crm_get_deal": 1,
+    "airtable_search_records": 5,
+    "slack_search_messages": 3,
+    "quickbooks_search_bills": 1,
+    "email_list_emails": 3,
+    "crm_get_contact": 1,
+    "crm_get_company": 1,
+    "slack_read_channel": 3
+   }
+  },
+  "gemini": {
+   "file": null,
+   "runs": 0,
+   "calls": 0,
+   "before_write": 0,
+   "persona": [],
+   "by_tool": {}
+  }
+ },
+ {
+  "task": "6a44223e9b26707c9994f0bb",
+  "short": "f0bb",
+  "ref": "moveops-main",
+  "db": "moveops_2026_04_26_se1fa17db",
+  "opus": {
+   "file": "sim/golden_f0bb.json",
+   "runs": 6,
+   "calls": 241,
+   "before_write": 119,
+   "persona": [
+    "fatimah.al-rashidi@moveops.com"
+   ],
+   "by_tool": {
+    "airtable_list_bases": 6,
+    "airtable_list_tables": 12,
+    "crm_search_companies": 6,
+    "slack_search_public_and_private": 6,
+    "email_search_emails": 37,
+    "airtable_list_records": 10,
+    "linear_list_issues": 12,
+    "slack_conversations_history": 2,
+    "crm_get_contact": 3,
+    "airtable_search_records": 4,
+    "crm_search_deals": 1,
+    "quickbooks_search_customers": 2,
+    "email_list_emails": 1,
+    "linear_list_issue_statuses": 5,
+    "slack_read_channel": 3,
+    "slack_channels_list": 4,
+    "email_get_email_by_id": 2,
+    "slack_search_users": 1,
+    "slack_search_messages": 1,
+    "slack_search_channels": 1
+   }
+  },
+  "gemini": {
+   "file": null,
+   "runs": 0,
+   "calls": 0,
+   "before_write": 0,
+   "persona": [],
+   "by_tool": {}
+  }
+ }
+]

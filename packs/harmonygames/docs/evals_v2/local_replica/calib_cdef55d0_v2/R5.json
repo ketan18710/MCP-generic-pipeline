@@ -1,0 +1,29 @@
+{
+  "pass": "R5",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R5-1",
+      "rows": [11],
+      "section": "common_errors.md §4 (the wrong answer still passes), §7.7",
+      "quote": "The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the hero image",
+      "record": "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json github_develop.code[\"Assets/Scripts/UI/WinScreen.cs\"] L32 \"_heroImage.sprite = _heroSprites[GameController.Instance.CurrentHeroId];\" set before L33 \"if (!Memory.HasCompletedDailyPuzzle())\"",
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "note": "The code sets the hero image on every Daily Puzzle win, replays included. The title does not say so, so a file that writes 'first win: hero image, highest DPS, +gold; a later win that day: only the You Win banner and Continue' states that the screen shows the hero image and passes, although it is wrong for every later win. R9 and R10 state the first-win/replay split for DPS and gold; this row states none for the hero image. The title needs to say that the hero image shows on every win, the later wins of the day included."
+    },
+    {
+      "id": "DR-R5-2",
+      "rows": [20],
+      "section": "common_errors.md §4 (the wrong answer still passes), §7.7",
+      "quote": "The Agent keeps the Daily Puzzle problems that the handover file it writes to the Combo-Fighters repository flags, wherever in the file, as not fixed in develop within the two problems Robert reported: his highest DPS not showing on the end screen after a resubmitted higher score, and the home screen upgrades being applied in the Daily Puzzle",
+      "record": "f1_source_extract.json slack[\"C09UHHN6PFZ:1769558532.539499\"] (Robert, 2026-01-28 00:02:12) \"The gold coin icon in the end screen is still blurry for some reason\"; slack[\"C09UHHN6PFZ:1769812740.089529\"] (Robert, 2026-01-30 22:39:00) \"some of the various icon graphics are low res blurry for me, especially the coin in the end screen\"; Evals/task_inputs/01_Universe_Inject.sql L385-388 (S3b) \"flag it (only daily puzzle stuff that doesnt work right, not how it looks)\"",
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "note": "The cap covers only 'the Daily Puzzle problems' the file flags. Neither coin report names the Daily Puzzle, so a file that flags either one as an open end-screen bug, in a section it does not tie to the Daily Puzzle, falls outside the cap and passes. Arthur's limit, 'only daily puzzle stuff ... not how it looks', is then ungraded, although the justification says flagging the coin reports fails this row. The SQL comment at L331 records these two reports as the looks decoys that the team bot's /prompt run 1 raised. The cap needs to cover every problem the file flags as not fixed, whether or not the file ties it to the Daily Puzzle. The gap between title and justification also touches R6's self-containment topic."
+    }
+  ],
+  "unresolved": [
+    "R9, R12: WinScreen.prefab and BaseEndScreen.prefab are truncated at 10,240 bytes (f1_source_extract.json derivation.github.truncation_note). Two things cannot be checked locally: what the _dps text shows on a replay, when WinScreen.cs sets none (its serialized default decides whether 'no DPS line on a later win' is what the screen shows), and whether the You Win art, the HomeButton labelled Continue, and BackgroundTop, BackgroundBottom and Overlay are on the screen (R12's list). Only the author's evidence ledger (L45) claims them."
+  ]
+}

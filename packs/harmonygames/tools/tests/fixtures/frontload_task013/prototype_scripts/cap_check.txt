@@ -1,0 +1,18 @@
+== pf_1a_vocab_leonard (272047 bytes, sha 2c9f75eb)
+TEXT  a_control: 1 values at or over its 1-character cap; read those whole before relying on them
+exit=0
+== pf_1b_vocab_robert_vincent (402933 bytes, sha 7fc7aa92)
+TEXT  a_control: 2 values at or over its 1-character cap; read those whole before relying on them
+exit=0
+== pf_1c_vocab_rest (701364 bytes, sha 6f4835b0)
+TEXT  a_control: 5 values at or over its 1-character cap; read those whole before relying on them
+exit=0
+== pf_2_profile (30995 bytes, sha c01b0f6c)
+no section at its cap
+exit=0
+== pf_3a_zart_jun01_jul15 (234484 bytes, sha bfd6d840)
+TEXT  a_control: 1 values at or over its 4-character cap; read those whole before relying on them
+exit=0
+== pf_3b_zart_jul16_clock (273973 bytes, sha 6540837b)
+TEXT  a_control: 1 values at or over its 4-character cap; read those whole before relying on them
+exit=0

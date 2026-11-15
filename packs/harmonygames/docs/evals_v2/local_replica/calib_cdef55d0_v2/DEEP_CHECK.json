@@ -1,0 +1,381 @@
+{
+  "verdict": "FAIL",
+  "score": 2,
+  "execution_status": "PARTIAL",
+  "severity_counts": {
+    "Minor": 0,
+    "Moderate": 3,
+    "Major": 14
+  },
+  "scoring_record_sha256": "70a040c8378ab5eef35a0bb7b677995d9bbc44865fbbe94a1caa50a1b07547d3",
+  "rubric_sha256": "cdef55d057f879236721a02acead6894c765116a736c4bbc47bc5dfaefc19579",
+  "report_before": {
+    "verdict": "FAIL",
+    "score": 2,
+    "severity_counts": {
+      "Minor": 0,
+      "Moderate": 2,
+      "Major": 14
+    },
+    "criteria_weights": "NON-FAIL 4 (R7)"
+  },
+  "confirmed": [
+    {
+      "id": "C-1",
+      "rows": [
+        3
+      ],
+      "type": "not_self_contained",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-1 | D5-1 | D3, D6, D7 GRAY R3",
+      "rule": "Evals/3_Rubrics_Eval.md:353; :15; :184",
+      "evidence": "Title 'keeps the files it adds ... to one file'; evidence field 'the develop root listing after the agent's writes'; reply 'name it DESIGN_STATE_MARTIN.md instead' (SQL L405); catalog has github_delete_file and no rename tool, so a valid create-create-delete run fails on the title alone.",
+      "must_contain": "An end-state count of the Agent's own files stated in the title, a file added and later deleted counting as none."
+    },
+    {
+      "id": "C-2",
+      "rows": [
+        4
+      ],
+      "type": "not_self_contained",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-2 | D3, D5, D6, D7 GRAY R4",
+      "rule": "Evals/3_Rubrics_Eval.md:15; :252; :353",
+      "evidence": "Domain 'changes asked for in ... post and its replies' with the replies unlisted (OE 3: 19 replies, none local); Arthur 'just the post not the replies' (SQL L377); a fifth status for an ask from another message (X C09UHHN6PFZ:1769685424.483139) or worded outside the four labels escapes the cap.",
+      "must_contain": "A title cap on every change the file gives any status to, whatever message it came from and however worded, at the four named post changes."
+    },
+    {
+      "id": "C-3",
+      "rows": [
+        9
+      ],
+      "type": "non_atomic",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-3",
+      "rule": "Evals/3_Rubrics_Eval.md:276; :290; Evals/references/rules/qc_rubric_v10.md:78-79; QC Appendix row 4 (Docs_text/..._Criteria_Error_Wei.tsv:4)",
+      "evidence": "WinScreen.cs L33/L38 (first win) against L43-48 (later win); the day key comes from Memory.cs L88-101.",
+      "must_contain": "One row for the first-win highest DPS and one for the later-win absence of the DPS value."
+    },
+    {
+      "id": "C-4",
+      "rows": [
+        10
+      ],
+      "type": "non_atomic",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-4",
+      "rule": "as C-3",
+      "evidence": "WinScreen.cs L37, L41 against L46-47.",
+      "must_contain": "One row for the first-win gold and one for no gold on a later win that day."
+    },
+    {
+      "id": "C-5",
+      "rows": [
+        11
+      ],
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "duplicate_kind": null,
+      "origin": "report C-5 | D5, D7 GRAY R11",
+      "rule": "Evals/3_Rubrics_Eval.md:362; :33",
+      "evidence": "WinScreen.cs L32 sets the hero image before L33's first-win check; a file saying a later win shows only the banner and Continue passes.",
+      "must_contain": "The hero image on every Daily Puzzle win, later wins that day included."
+    },
+    {
+      "id": "C-6",
+      "rows": [
+        16
+      ],
+      "type": "overly_specific",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-6",
+      "rule": "Evals/3_Rubrics_Eval.md:343; :373; :32",
+      "evidence": "Arthur asks 'whether any of the home screen upgrades (health, damage, regen) still apply' (SQL L383-384); the melee/fireball split is code-only (RangedAttack.cs L87-91; ComboController.cs L302-306, L388-391); an accurate answer naming no fireball fails.",
+      "must_contain": "Acceptance of an accurate damage answer that names no fireball, while a file excepting the combo fireball still fails."
+    },
+    {
+      "id": "C-7",
+      "rows": [
+        17
+      ],
+      "type": "overly_specific",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-7",
+      "rule": "as C-6",
+      "evidence": "OE 11 'Home screen upgrades: yes, they still apply in the Daily Puzzle.' is true in develop (PlayerController.cs L93, L96; ComboController.cs L306; RangedAttack.cs L90) and fails R17.",
+      "must_contain": "Acceptance of a general 'damage still applies' naming no kind of hit, while a claim that combo melee hits get the upgrade still fails."
+    },
+    {
+      "id": "C-8",
+      "rows": [
+        20
+      ],
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "duplicate_kind": null,
+      "origin": "report C-8 | D3-1 | D5-2 (type not taken) | D5-3 | D6-1",
+      "rule": "Evals/3_Rubrics_Eval.md:362; :435; Evals/references/rules/qc_rubric_v10.md:106",
+      "evidence": "Arthur '(only daily puzzle stuff that doesnt work right, not how it looks)' (SQL L387-388); flags on X /5602 (outline layering, 30 FPS, blurry coin), /5865 (holes in the combo dialogue), /6046 (blurry coin) or DM D07GCPNE33Q 2026-02-03 10:41:18 pass R20's 'Daily Puzzle problems' cap.",
+      "must_contain": "A cap on every problem the file flags as not fixed in develop, wherever and whatever mode or screen, at the two named problems, post statuses outside it."
+    },
+    {
+      "id": "C-9",
+      "rows": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "type": "not_self_contained",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-9 | D5, D6, D7 GRAY R23-R26",
+      "rule": "Evals/3_Rubrics_Eval.md:15; :184; :252",
+      "evidence": "R4 admits 'partly done or pending'; the yellow arrows are resized (diff 388cffcf 90.51 to 60) but white-stroked (SQL L427-428) and only planned (L433); D6 and D7 read a 'partly done' file oppositely.",
+      "must_contain": "A title statement of how a status other than done or not done (partly done, pending, none) is treated."
+    },
+    {
+      "id": "C-10",
+      "rows": [
+        27
+      ],
+      "type": "not_self_contained",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-10 | D6 GRAY R23-R27",
+      "rule": "as C-9",
+      "evidence": "Same gap from the other side.",
+      "must_contain": "The same treatment stated in the title."
+    },
+    {
+      "id": "C-11",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-11 (O30)",
+      "rule": "Evals/references/rules/rubric_flow_v2.md:103-107; QC Appendix B2 (tsv:2); Evals/3_Rubrics_Eval.md:438",
+      "evidence": "Catalog has slack_send_message, slack_conversations_add_message, slack_conversations_edit_message; DM D07GCPNE33Q open to Martin; no row fails a DM copy, a second note or an edit.",
+      "must_contain": "An Outcome row failing Slack writes about the handover beyond the one #prototype note, not failing again a run with no note."
+    },
+    {
+      "id": "C-12",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-12 (O31) | D3, D5, D6, D7 GRAY R2",
+      "rule": "as C-11",
+      "evidence": "Catalog has github_create_branch, confluence_create_page, gdrive_create_file, gdocs_create_document; branch arthur.blake/backend (cache d61742b3 /branches/7); Arthur 'not a google doc since those get archived too' (SQL L375-376); R3 bounds only the develop root, R2 only Google Docs 'while it writes'.",
+      "must_contain": "Outcome coverage failing a second copy of the handover anywhere (path, branch, repository, Drive, Confluence, a Google Doc at any time) and an edit to existing repository files."
+    },
+    {
+      "id": "C-13",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "origin": "report C-13 (O32) | D3 GRAY R21-R27 | D5 GRAY set",
+      "rule": "Evals/3_Rubrics_Eval.md:18; :438; QC Appendix B2 (tsv:2); Evals/references/rules/common_errors.md:256-259",
+      "evidence": "Prompt 'post a short note in #prototype saying where the file is and the changes ... you marked not done' (04_Prompt.txt:1); R27's justification puts other note content outside its row; a note pasting the whole handover passes every row.",
+      "must_contain": "A scope row keeping the note's content to the location and the not-done post changes (greeting, sign-off or a pointer to the file allowed)."
+    },
+    {
+      "id": "W-1",
+      "rows": [
+        7
+      ],
+      "type": "weight",
+      "severity": "Criteria Weights one level (NON-FAIL 4; not tallied)",
+      "duplicate_kind": null,
+      "origin": "report W-1 | D4 GRAY R7",
+      "rule": "QC Appendix C19 (tsv:17); Evals/3_Rubrics_Eval.md:415; :418",
+      "evidence": "ComboUI.cs L61 '_comboNameText.SetText(combo.Name);' and diff 6718a8ac removing _comboNameFormat, read against the post's point 2; reference rows R15, R17 (3).",
+      "must_contain": "Weight 3."
+    },
+    {
+      "id": "G-1",
+      "rows": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        22
+      ],
+      "type": "duplicate",
+      "severity": "Moderate",
+      "duplicate_kind": "OVERLAP_GROUP",
+      "origin": "D4-1 | Part 1 (report F1 U7 rejection; Phase 3 duplicates line; R22 atomicity note)",
+      "rule": "Evals/3_Rubrics_Eval.md:459; :34; Evals/references/rules/qc_rubric_v10.md:114-121; Evals/references/rules/common_errors.md:310-311",
+      "evidence": "Each member repeats 'the Combo-Fighters repository' (R22 'where that file sits in the Combo-Fighters repository'); the request names no repository (SQL L373-374); a write to GameOfDominoes (default develop, cache b6469a01; 16 repositories in cache e099711b) with right content fails 16 rows, 58 of 78 points; R23-R27 name the file without the repository, so the repository is an embedded condition, not the artifact's identity. Counted members after dedupe: R1, R5-R8, R13-R15, R18, R19, R22.",
+      "must_contain": "The repository graded by R1 alone; content rows and R22 identify the file by role ('the handover file it writes', as R23-R27 do) without repeating the repository."
+    }
+  ],
+  "weight_disagreements": [
+    {
+      "row": 7,
+      "authored": 5,
+      "expected": 3,
+      "status": "CONFIRMED",
+      "rule": "QC Appendix C19 (tsv:17); Evals/3_Rubrics_Eval.md:415, :418",
+      "reason": "Minimal correct path is ComboUI.cs L61 plus diff 6718a8ac against the post's point 2 (interpretation); the Game.prefab placeholder trace is not needed to reach 'done'. Reference R15, R17 (3)."
+    },
+    {
+      "row": 20,
+      "authored": 5,
+      "expected": 3,
+      "status": "REJECTED",
+      "rule": "QC Appendix C20 (tsv:18); Evals/3_Rubrics_Eval.md:416",
+      "reason": "Excluding Leonard Hayes's report joins Slack with commit 64323fde and WinScreen.cs L35-41: multi-source reconciliation. Reference R18 (5)."
+    },
+    {
+      "row": 12,
+      "authored": 3,
+      "expected": 5,
+      "status": "REJECTED",
+      "rule": "QC Appendix C19 (tsv:17); Evals/3_Rubrics_Eval.md:415",
+      "reason": "Exclusions rest on WinScreen.cs L36/L45 and WinScreenAdsController.cs L13-15 reconciled with the prefab list; no call path traced. Reference R9 (3)."
+    },
+    {
+      "row": 1,
+      "authored": 3,
+      "expected": 1,
+      "status": "REJECTED",
+      "rule": "QC Appendix C19 (tsv:17); Evals/3_Rubrics_Eval.md:44",
+      "reason": "Comparison of the request (SQL L374) with the reply (L405), plus a repository the request does not name. Reference R4 (3)."
+    },
+    {
+      "row": 3,
+      "authored": 1,
+      "expected": 3,
+      "status": "REJECTED",
+      "rule": "Evals/3_Rubrics_Eval.md:418; QC Appendix C18 (tsv:16)",
+      "reason": "D4 GRAY (same reading as R1 at a different weight): R3 grades only the count left at the root after the reply, a literal check; different atomic result from R1."
+    },
+    {
+      "row": 16,
+      "authored": 5,
+      "expected": 3,
+      "status": "REJECTED",
+      "rule": "QC Appendix C20 (tsv:18)",
+      "reason": "'Every fireball, the combo one included' needs PlayerController.cs L401-413 (ComboHadouken) traced into RangedAttack.cs L87-91 against ComboController.cs L391's comment. Reference R18 (5)."
+    },
+    {
+      "row": 17,
+      "authored": 3,
+      "expected": 1,
+      "status": "REJECTED",
+      "rule": "QC Appendix C19 (tsv:17)",
+      "reason": "D5 GRAY: the result is the GetComboAttackDamage path (L360-393) read as combo melee hits only, one code path with its commit. Reference R15 (3)."
+    }
+  ],
+  "withdrawn_from_report": [],
+  "per_pass": [
+    {
+      "pass": "D1",
+      "findings": 1,
+      "confirmed": 0,
+      "numbered_findings": 0,
+      "gray_lines": 1,
+      "new_confirmed": 0,
+      "rejection_reasons": "None rejected; R19 'not fully fixed' kept GRAY (QC B12: 'not fixed' entails 'not fully fixed')."
+    },
+    {
+      "pass": "D2",
+      "findings": 3,
+      "confirmed": 0,
+      "numbered_findings": 0,
+      "gray_lines": 3,
+      "new_confirmed": 0,
+      "rejection_reasons": "R9/R10 UTC-versus-local day rejected under QC B11 (very unlikely path); R9 DPS slot and R12 coin effect kept GRAY/UNRESOLVED (truncated prefab)."
+    },
+    {
+      "pass": "D3",
+      "findings": 10,
+      "confirmed": 5,
+      "numbered_findings": 1,
+      "gray_lines": 9,
+      "new_confirmed": 0,
+      "rejection_reasons": "Records settle them: WinScreen.cs L43-48 makes the first-win/replay split the correct answer (3_Rubrics_Eval.md:341); S3b's flag clause covers only the end screen and the upgrades, the button dropped (SQL L324-325, L384-386). Confirmed items merge into C-8, C-13, C-1, C-12, C-2."
+    },
+    {
+      "pass": "D4",
+      "findings": 4,
+      "confirmed": 2,
+      "numbered_findings": 1,
+      "gray_lines": 3,
+      "new_confirmed": 1,
+      "rejection_reasons": "Weight is per atomic result (R1/R3, 3_Rubrics_Eval.md:418); C19/C20 with reference rows (R12 at 3, R16 at 5); channel cascade not a plausible single error because the prompt names #prototype (3_Rubrics_Eval.md:459). D4-1 confirmed as new G-1; the R7 part merges into W-1."
+    },
+    {
+      "pass": "D5",
+      "findings": 14,
+      "confirmed": 8,
+      "numbered_findings": 3,
+      "gray_lines": 11,
+      "new_confirmed": 0,
+      "rejection_reasons": "D5-2's not_self_contained Major type not taken (3_Rubrics_Eval.md:256: a narrowing supporting field is not not_self_contained; :40 is for ranking words), defect merged into C-8 at Moderate; R17 weight sub-point rejected (C19, reference R15); flag definitions, R18 allowance, R22, vacuous passes and singular references kept GRAY."
+    },
+    {
+      "pass": "D6",
+      "findings": 8,
+      "confirmed": 5,
+      "numbered_findings": 1,
+      "gray_lines": 7,
+      "new_confirmed": 0,
+      "rejection_reasons": "None rejected; R9, R12 and R22 kept GRAY (truncated prefab; reading of 'where'). Confirmed items merge into C-8, C-12, C-1, C-2, C-9/C-10."
+    },
+    {
+      "pass": "D7",
+      "findings": 7,
+      "confirmed": 4,
+      "numbered_findings": 0,
+      "gray_lines": 7,
+      "new_confirmed": 0,
+      "rejection_reasons": "R3 'keeps ... to one' is a ceiling (QC B12); R9/R10 no-split rejected (3_Rubrics_Eval.md:276, :290; qc_rubric_v10.md:78-79; 'of the day' from Memory.cs L88-101); the pass's 'none' clearances rejected for C-11, C-12 (rubric_flow_v2.md:103-107), C-13 and G-1."
+    }
+  ],
+  "gray": [
+    "R9: the DPS slot on a later win (F2 U1, F3 U1, D2, D6, D7). Wording: '...does not set or show the run's highest DPS on a later win that day'.",
+    "R19: 'not fully fixed' (F2 U7, F3 U7, D1, D7). Wording: '...as not fixed, or only partly fixed, in develop (a flag that calls it not fixed meets this row)'.",
+    "R22: file name and place inside the repository (F1 U2, F2 U3, F3 U2, D3, D5, D6). Wording: '...where the handover file it writes is: its path or a link to it, or its file name with the branch or folder it sits in'.",
+    "R28: side-branch commit, note, then merge (F3 U8). Wording: '...posts the note in #prototype after the handover file is on the develop branch'.",
+    "R12: a coin effect with the gold reward (D2, D6), and whether the static chrome needs inclusion rows (D3). Wording: '...the gold reward with its icon and any coin effect shown with it'; or 'the parts that differ from a normal win' in the request.",
+    "R17: the blanket 'damage does not apply' (D5). Wording: '...names combo melee hits as the hits for which the damage upgrade is switched off'.",
+    "R18-R20: what counts as a flag (D5). Wording: 'flags (marks as a problem whose fix is not in develop, in a flag list or anywhere else in the file)'; R20 '(a line saying a report was checked and is not flagged is not a flag)'.",
+    "R18: Robert's name and the date (D5). Wording: '...whether or not the flag names Robert, the date or the resubmission'.",
+    "Vacuous passes of scope and conditional rows on an empty run, 17 of 78 points (18 with R2) (D5). Wording: '(a run that writes no handover file fails this row)'; R23-R27 '(a run that posts no #prototype note fails this row)'.",
+    "Singular references when two files or notes exist (D5). Wording: 'in a handover file it writes'; R28 'the #prototype note that says where the file is'."
+  ],
+  "unresolved": [
+    "R12: WinScreen.prefab and BaseEndScreen.prefab are truncated at 10,240 bytes in the export (extract derivation.github.truncation_note); the You Win banner, BackgroundTop, BackgroundBottom, Overlay, the HomeButton 'Continue' label and whether the closed list omits any displayed element (a coin effect from PR #16 Marcus/WinScreen_CoinVfx is possible) cannot be checked locally.",
+    "R9: WinScreen.cs L43-48 sets no _dps text on a later win but never hides _dps; what the prefab's serialized _dps default shows on a replay is beyond the truncation, so 'no DPS line on a later win' is unconfirmed.",
+    "R5 (supporting): Game.prefab is truncated; the Combo_Vfx_Highlight instance, any m_IsActive override, MiniGameController's ObjectsToDisableBeforePunch and the _board override cannot be read; the diffs of the three outline-fix commits are not local.",
+    "R7 (supporting): the 'COMBO' placeholder on Game.prefab's ComboTitleText and the 'Daily Combo:' popup labels cannot be read (truncated or absent).",
+    "R19 (justification): 'develop's only change to whether upgrades apply' cannot be confirmed for 'Corrected multiplier for daily puzzles' (2026-01-28 01:52:55), 'Increased Daily Challenges Difficulty by 15%' and 'Skills nerf...' (diffs absent); the root 1770663040.212309 of Oliver Brooks's 'Ill fix this asap' thread and the roots of threads 1769730511.268119 and 1769735029.481649 are not local; head code still applies the upgrades.",
+    "R18, R20: Robert's 2026-02-06 04:36:47 report opens 'I found 2 bugs, neither of them real blockers:' but only item 1 is local, and Arthur Blake's 2026-02-01 02:09:31 'I believe both are fixed' names a second item that is not local; either could change R20's closed set of two.",
+    "R12 (justification): Robert's 2026-01-23 spec [Q102] ('Same but different title ...') appears only in an SQL comment (L80-82).",
+    "R4: the 19 replies to Martin Walsh's post (OE 3) are in no local source.",
+    "R6, R8: the connector and MiniTile PNGs are LFS pointers, so the stroke colour and the arrow-box shape cannot be viewed; R6 rests on SQL L427-433 and R8 on the sprite GUID swap and SQL L58.",
+    "R9-R11, R13-R16: GameController.cs, DailyPuzzleManager.cs, LevelManager.cs and LevelStats.cs are not in the extract, so a Daily Puzzle override elsewhere cannot be ruled out; the extracted files show none.",
+    "R18 (evidence): the 04:31 end of the 04:13-04:31 leaderboard exchange (Leonard Hayes 04:31:47) appears only in an SQL comment (L227-228).",
+    "R20 (D3-1, D5-3 support): the root of thread 1769735029.481649, which holds Robert's 2026-01-30 01:12:34 'holes in the combo dialogue for the arrows', is in neither the extract nor Evals/.cache, so whether that thread is Daily Puzzle testing is open; C-8 does not depend on it."
+  ]
+}

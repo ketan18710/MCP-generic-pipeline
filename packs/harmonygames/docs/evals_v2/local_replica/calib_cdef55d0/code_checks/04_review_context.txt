@@ -1,0 +1,115 @@
+{
+ "sha256": "ba7becd688fa9e2837099cdb87b66cf678a7c931c2bf08fac01f81d373a94503",
+ "manifest": {
+  "review_policy": "rubric-revision-v10",
+  "inputs": {
+   "rubric": {
+    "state": "saved",
+    "files": [
+     {
+      "filename": "rubrics.json",
+      "path": "Evals/task_inputs/09_Rubrics.json",
+      "bytes": 23582,
+      "sha256": "cdef55d057f879236721a02acead6894c765116a736c4bbc47bc5dfaefc19579"
+     }
+    ]
+   },
+   "oe": {
+    "state": "saved",
+    "files": [
+     {
+      "filename": "oracle_events.txt",
+      "path": "Evals/task_inputs/08_Oracle_Events.md",
+      "bytes": 12749,
+      "sha256": "5f08e954f3072301bd440682affc550db8024424d07b52fd896bb35239c8ba65"
+     }
+    ]
+   },
+   "injection": {
+    "state": "saved",
+    "files": [
+     {
+      "filename": "injection.sql",
+      "path": "Evals/task_inputs/01_Universe_Inject.sql",
+      "bytes": 27073,
+      "sha256": "719e8b0c2f6022d7ee0e62b021c8ecfe2c4f9a12df4b038549ddb586cea54be0"
+     }
+    ]
+   },
+   "prompt": {
+    "state": "saved",
+    "files": [
+     {
+      "filename": "prompt.txt",
+      "path": "Evals/task_inputs/04_Prompt.txt",
+      "bytes": 304,
+      "sha256": "9487951ec56eaf59b3d8c6ff969cea24ad30289bf4f18c11b09e813344485f18"
+     }
+    ]
+   },
+   "task-details": {
+    "state": "saved",
+    "files": [
+     {
+      "filename": "task_details.md",
+      "path": "Evals/task_inputs/00_Task_Assigned_Inputs.md",
+      "bytes": 187,
+      "sha256": "2a1356bed1267b10b604c11fd8a5204af83f947c0fae96715d058fe4f39a60ec"
+     }
+    ]
+   },
+   "error-async": {
+    "state": "saved",
+    "files": [
+     {
+      "filename": "error_async.txt",
+      "path": "Evals/task_inputs/03_Error_Async_Config.txt",
+      "bytes": 70,
+      "sha256": "7e1fd51f7b1f3623b46d52ebe98a0f694b7f2a98c5c8e8addedf4f8861e558b7"
+     }
+    ]
+   },
+   "extra:f1-develop-slack-extract": {
+    "state": "saved",
+    "files": [
+     {
+      "filename": "f1_source_extract.json",
+      "path": "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json",
+      "bytes": 137833,
+      "sha256": "259127f8f31d529fef59a0cd0e98b7999884944466ba3a282704c48a08ebfd77"
+     }
+    ]
+   },
+   "extra:harness-ledgers": {
+    "state": "saved",
+    "files": [
+     {
+      "filename": "entity_ledger.md",
+      "path": "Evals/task_inputs/attachments/extra/harness-ledgers/entity_ledger.md",
+      "bytes": 4329,
+      "sha256": "1f26eacf46f68865750ea37c2f45bd2baf228f3b24a209cf62a76dc2266e1103"
+     },
+     {
+      "filename": "evidence_ledger.md",
+      "path": "Evals/task_inputs/attachments/extra/harness-ledgers/evidence_ledger.md",
+      "bytes": 10816,
+      "sha256": "3185b0c030d56d7ecf585ccab150bded1f1fcec97fc47286d9c64861735e3562"
+     }
+    ]
+   }
+  },
+  "files": {
+   "Evals/task_inputs/09_Rubrics.json": "cdef55d057f879236721a02acead6894c765116a736c4bbc47bc5dfaefc19579",
+   "Evals/task_inputs/08_Oracle_Events.md": "5f08e954f3072301bd440682affc550db8024424d07b52fd896bb35239c8ba65",
+   "Evals/task_inputs/01_Universe_Inject.sql": "719e8b0c2f6022d7ee0e62b021c8ecfe2c4f9a12df4b038549ddb586cea54be0",
+   "Evals/task_inputs/04_Prompt.txt": "9487951ec56eaf59b3d8c6ff969cea24ad30289bf4f18c11b09e813344485f18",
+   "Evals/task_inputs/00_Task_Assigned_Inputs.md": "2a1356bed1267b10b604c11fd8a5204af83f947c0fae96715d058fe4f39a60ec",
+   "Evals/task_inputs/03_Error_Async_Config.txt": "7e1fd51f7b1f3623b46d52ebe98a0f694b7f2a98c5c8e8addedf4f8861e558b7",
+   "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json": "259127f8f31d529fef59a0cd0e98b7999884944466ba3a282704c48a08ebfd77",
+   "Evals/task_inputs/attachments/extra/harness-ledgers/entity_ledger.md": "1f26eacf46f68865750ea37c2f45bd2baf228f3b24a209cf62a76dc2266e1103",
+   "Evals/task_inputs/attachments/extra/harness-ledgers/evidence_ledger.md": "3185b0c030d56d7ecf585ccab150bded1f1fcec97fc47286d9c64861735e3562"
+  },
+  "references": {
+   "Evals/3_Rubrics_Eval.md": "9acd0fa987c84bf5d7aa96b99113acf6f3faf44688e9593466c86da355f4eae4",
+   "Evals/Auth
+rubric sha256: cdef55d057f879236721a02acead6894c765116a736c4bbc47bc5dfaefc19579

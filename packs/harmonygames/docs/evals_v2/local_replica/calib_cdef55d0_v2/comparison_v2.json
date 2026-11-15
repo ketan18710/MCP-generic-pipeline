@@ -1,0 +1,46 @@
+{
+  "rubric_sha256": "cdef55d057f879236721a02acead6894c765116a736c4bbc47bc5dfaefc19579",
+  "answer_key": "docs/evals_v2/received_2026-10-11/report_3_rubric_cdef55d0_pasted.md (report + Addendum: Deep Check); read by the coordinator only, after DEEP_CHECK.md existed",
+  "local_final": "DEEP_CHECK.json (the merged LOCAL_REPORT.json plus the deep check)",
+  "platform": {"verdict": "FAIL", "score": 1, "execution": "COMPLETE", "major": 12, "moderate": 5, "criteria_weights": 4, "weight_rows": [1, 12], "coverage": "31/34"},
+  "v1": {"verdict": "FAIL", "score": 2, "execution": "PARTIAL", "major": 10, "moderate": 1, "criteria_weights": 5, "weight_rows": [], "coverage": "28/31"},
+  "v2_merged": {"verdict": "FAIL", "score": 2, "execution": "PARTIAL", "major": 14, "moderate": 2, "criteria_weights": 4, "weight_rows": [7], "coverage": "31/34"},
+  "v2_final": {"verdict": "FAIL", "score": 2, "execution": "PARTIAL", "major": 14, "moderate": 3, "criteria_weights": 4, "weight_rows": [7], "coverage": "31/34"},
+  "items": [
+    {"key": "C-1", "rows": [1], "platform": "weight 3->1", "v1": "miss (F3 raised; merger rejected)", "v2": "miss (F3 U11 raised; merger and deep check rejected: C19 comparison)", "v2_match": "miss", "v2_detected": true},
+    {"key": "C-2", "rows": [2], "platform": "not_self_contained Major", "v1": "miss (UNSURE, worth a look)", "v2": "content confirmed (F1 U5, F2 U4, F3 U6: Drive copies, a Google Doc after the commit) but folded into C-12 (M2), not scored on R2", "v2_match": "folded", "v2_detected": true},
+    {"key": "C-3", "rows": [3], "platform": "not_self_contained Major", "v1": "exact", "v2": "C-1 not_self_contained Major", "v2_match": "exact", "v2_detected": true},
+    {"key": "C-4", "rows": [4], "platform": "overly_broad Moderate", "v1": "miss", "v2": "C-2 not_self_contained Major (R6, F2, F3; includes F2-2 'a status for an ask outside the post passes')", "v2_match": "lenient (same row and defect, type and severity differ)", "v2_detected": true},
+    {"key": "C-5 (G1)", "rows": [9, 10], "platform": "duplicate OVERLAP_GROUP Moderate", "v1": "miss (non_atomic rejected, no group)", "v2": "C-3, C-4 non_atomic Major each (the platform's first report had exactly this; its addendum converted it)", "v2_match": "lenient (same rows and bundle, type differs)", "v2_detected": true},
+    {"key": "C-6", "rows": [11], "platform": "overly_broad Moderate", "v1": "exact", "v2": "C-5 overly_broad Moderate", "v2_match": "exact", "v2_detected": true},
+    {"key": "C-7", "rows": [12], "platform": "weight 3->5", "v1": "miss (not raised)", "v2": "miss (F2 U9 raised; merger and deep check rejected: C19 limited reconciliation)", "v2_match": "miss", "v2_detected": true},
+    {"key": "C-8", "rows": [16], "platform": "non_atomic Major", "v1": "miss", "v2": "C-6 overly_specific Major (the platform's first report confirmed this half; its addendum moved it to GRAY G-1); R7 ruled R16 atomic", "v2_match": "lenient (same row and severity, type differs)", "v2_detected": false},
+    {"key": "C-9", "rows": [20], "platform": "overly_broad Moderate", "v1": "miss (not raised)", "v2": "C-8 overly_broad Moderate (F1, F2, F3 MUT-20/21, R5; D3, D5, D6)", "v2_match": "exact", "v2_detected": true},
+    {"key": "C-10", "rows": [22], "platform": "not_self_contained Major", "v1": "partial (overly_specific)", "v2": "GRAY (F3 U2, D6; deep check kept GRAY); overly_specific half rejected (the platform's addendum also grayed it)", "v2_match": "miss", "v2_detected": true},
+    {"key": "C-11", "rows": [23, 24, 25, 26], "platform": "not_self_contained Major x4", "v1": "exact", "v2": "C-9 not_self_contained Major", "v2_match": "exact", "v2_detected": true},
+    {"key": "C-12", "rows": [27], "platform": "not_self_contained Major", "v1": "exact", "v2": "C-10 not_self_contained Major", "v2_match": "exact", "v2_detected": true},
+    {"key": "C-13", "rows": [28], "platform": "overly_broad Moderate (passes with no note)", "v1": "miss (not raised)", "v2": "miss: F3 MUT-8 and MUT-69 tested the no-note run and read R28 as rejecting it", "v2_match": "miss", "v2_detected": false},
+    {"key": "M1", "rows": [], "platform": "missing_coverage Major", "v1": "exact", "v2": "C-11", "v2_match": "exact", "v2_detected": true},
+    {"key": "M2", "rows": [], "platform": "missing_coverage Major", "v1": "exact (repository only)", "v2": "C-12 (repository, branch, subfolder, Confluence, Drive, edits)", "v2_match": "exact", "v2_detected": true},
+    {"key": "M3", "rows": [], "platform": "missing_coverage Major", "v1": "exact", "v2": "C-13", "v2_match": "exact", "v2_detected": true}
+  ],
+  "recall_items": {
+    "v1": {"exact": "7/16 = 44%", "lenient": "8/16 = 50%", "detected": "12/16 = 75%"},
+    "v2": {"exact": "8/16 = 50%", "lenient": "11/16 = 69%", "detected": "14/16 = 88%"}
+  },
+  "recall_scored_units": {
+    "note": "12 Major numerator entries + 5 Moderate + 2 weight rows = 19",
+    "v1": {"strict": "10/19 = 53%", "lenient": "11/19 = 58%"},
+    "v2": {"strict": "11/19 = 58%", "lenient": "14/19 = 74%"}
+  },
+  "precision": {
+    "v1": {"confirmed_items": 7, "on_platform_rows": 7, "type_exact": 6, "not_in_platform_list": 0},
+    "v2_merged": {"confirmed_items": 14, "on_platform_rows": 12, "type_exact": 8, "not_in_platform_list": ["R17 overly_specific", "R7 weight 5->3"]},
+    "v2_final": {"confirmed_items": 15, "on_platform_rows": 12, "type_exact": 8, "not_in_platform_list": ["R17 overly_specific (the platform ruled the R15-R17 breakdown DOES NOT FAIL)", "R7 weight 5->3 (the platform cites R7 as tracing at 5)", "G-1 repository overlap group on 16 rows (not considered by the platform)"]}
+  },
+  "weights": {"platform": ["R1 3->1", "R12 3->5"], "v1": "none confirmed (R1 raised, rejected)", "v2": "R7 5->3 confirmed (not the platform's); R1 and R12 raised and rejected"},
+  "v1_misses_recovered_by_v2": {"exact": ["C-9 R20"], "lenient": ["C-4 R4", "C-5 R9/R10", "C-8 R16"], "folded": ["C-2 R2 into M2"], "not_recovered": ["C-1 R1 weight", "C-7 R12 weight", "C-13 R28"], "regressed": ["C-10 R22: v1 partial (overly_specific), v2 GRAY"]},
+  "deep_check_stage_effect": {"recall_gain": 0, "added_items": ["G-1 (not in the platform list)"], "withdrawn": 0},
+  "timing_ist": {"templates": "15:40-15:45", "decoy": "15:45:09-15:56:09", "reviewers": "15:57:12-16:20:45", "merger_and_D1_D7": "16:20:45-16:41:53", "deep_check": "16:41:53-17:02:44"},
+  "subagents": {"v1": 11, "v2": 20}
+}

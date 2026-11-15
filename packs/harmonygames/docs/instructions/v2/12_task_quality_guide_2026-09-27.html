@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task Quality Guide: Prompt, Oracle Events, Rubric (Spec V2)</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+:root {
+  --navy: #1f407a;
+  --blue: #366091;
+  --blue2: #335b8a;
+  --ink: #1a1a1a;
+  --muted: #606060;
+  --red: #c00000;
+  --amber: #b06a00;
+  --green: #1e7a34;
+  --row: #f4f5fa;
+  --rule: #dfe4ef;
+  --code-bg: #f1f1f1;
+  --bar-blue: #9fb3d1;
+}
+
+* { box-sizing: border-box; }
+
+html { background: #e9ebef; }
+
+body {
+  margin: 0;
+  font-family: "Carlito", "Calibri", "Segoe UI", Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.43;
+  color: var(--ink);
+}
+
+.topnav { max-width: 612pt; margin: 14pt auto 0; font-size: 9pt; }
+.topnav a { color: var(--navy); text-decoration: none; }
+
+.page {
+  background: #fff;
+  max-width: 612pt;
+  margin: 10pt auto 30pt;
+  padding: 44pt 58.5pt 40pt 59.2pt;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .12);
+}
+
+h1 { font-size: 22pt; line-height: 1.2; color: var(--navy); margin: 0 0 4pt; font-weight: 700; }
+h2 { font-size: 16pt; line-height: 1.25; color: var(--navy); margin: 22pt 0 9pt; font-weight: 700; }
+h3 { font-size: 14pt; line-height: 1.25; color: var(--blue); margin: 16pt 0 7pt; font-weight: 700; }
+h4 { font-size: 11pt; line-height: 1.3; color: var(--blue2); margin: 12pt 0 5pt; font-weight: 700; }
+h1 + p.subtitle { margin-top: 0; }
+
+.subtitle { font-size: 11pt; color: var(--muted); margin: 0 0 12pt; }
+hr.title-rule { border: 0; border-top: 0.8pt solid var(--navy); margin: 0 0 14pt; }
+.lede { font-size: 11pt; color: var(--muted); margin: 0 0 12pt; line-height: 1.45; }
+
+p { margin: 0 0 8pt; }
+p.small { font-size: 10pt; }
+.small-note { font-size: 8.5pt; color: var(--muted); font-style: italic; margin: 6pt 0; }
+
+ul, ol { margin: 0 0 8pt; padding-left: 17pt; }
+li { margin: 0 0 3.5pt; }
+ul { list-style: disc; }
+ul.marks { list-style: none; padding-left: 4pt; }
+ul.marks li { position: relative; padding-left: 16pt; }
+ul.marks li::before { position: absolute; left: 0; top: 0; }
+ul.marks.x li::before { content: "✗"; color: var(--red); }
+ul.marks.check li::before { content: "✓"; color: var(--green); font-weight: 700; }
+ul.marks.box li::before { content: "☐"; color: var(--ink); }
+
+code {
+  font-family: Menlo, Consolas, "Courier New", monospace;
+  font-size: 9pt;
+  background: var(--code-bg);
+  padding: 0.5pt 2.5pt;
+  border-radius: 1.5pt;
+}
+
+pre.code {
+  font-family: Menlo, Consolas, "Courier New", monospace;
+  font-size: 9pt;
+  line-height: 12pt;
+  background: var(--code-bg);
+  border-left: 2.3pt solid var(--bar-blue);
+  padding: 7pt 11pt;
+  margin: 0 0 11pt;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 12pt;
+  font-size: 10pt;
+  line-height: 1.4;
+  table-layout: fixed;
+}
+th, td { text-align: left; vertical-align: top; padding: 4.5pt 6.5pt; }
+table.compact { font-size: 9.5pt; line-height: 1.42; }
+th { background: var(--navy); color: #fff; font-weight: 700; border: 0.75pt solid var(--navy); }
+td { background: var(--row); border: 0.75pt solid var(--rule); }
+td .sub { font-size: 8.5pt; font-style: italic; color: var(--muted); }
+td .cell-li { padding-left: 10pt; position: relative; }
+td .cell-li.ul::before { content: "•"; position: absolute; left: 0; }
+td .cell-li.x::before { content: "✗"; position: absolute; left: 0; color: var(--red); }
+td .cell-li.check::before { content: "✓"; position: absolute; left: 0; color: var(--green); }
+
+.callout {
+  border-left: 3pt solid var(--navy);
+  background: var(--row);
+  padding: 8pt 13pt 6pt 10pt;
+  margin: 0 0 12pt;
+}
+.callout.red { border-left-color: var(--red); background: #fdf4f4; }
+.callout.amber { border-left-color: var(--amber); background: #fdf8ef; }
+.callout.green { border-left-color: var(--green); background: #f3f9f4; }
+.callout.blue { border-left-color: var(--bar-blue); background: var(--row); }
+.callout p:last-child, .callout ul:last-child, .callout ol:last-child { margin-bottom: 2pt; }
+
+.label {
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.4pt;
+  text-transform: uppercase;
+  margin: 0 0 3pt;
+  color: var(--navy);
+}
+.label.c-red { color: var(--red); }
+.label.c-amber { color: var(--amber); }
+.label.c-green { color: var(--green); }
+
+.pill {
+  display: inline-block;
+  font-size: 8pt;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--green);
+  border: 0.75pt solid var(--green);
+  border-radius: 2pt;
+  padding: 1.5pt 3pt;
+  margin-left: 4pt;
+  vertical-align: middle;
+  background: #fff;
+}
+.pill-blue { color: var(--navy); border-color: var(--bar-blue); }
+
+.tag-changed { font-size: 8pt; font-style: italic; color: var(--red); font-weight: 400; margin-left: 3pt; }
+
+.c-red { color: var(--red); }
+.c-green { color: var(--green); }
+.c-amber { color: var(--amber); }
+.c-navy { color: var(--navy); }
+.c-blue { color: var(--blue); }
+.c-blue2 { color: var(--blue2); }
+.c-muted { color: var(--muted); }
+.c-white { color: #fff; }
+
+.doc-footer {
+  margin-top: 28pt;
+  padding-top: 6pt;
+  border-top: 0.5pt solid var(--rule);
+  font-size: 8.5pt;
+  color: var(--muted);
+  text-align: center;
+}
+
+ol.doc-index { font-size: 12pt; line-height: 1.9; }
+ol.doc-index a { color: var(--navy); text-decoration: none; }
+ol.doc-index a:hover { text-decoration: underline; }
+
+/* Proposed edits (pending approval) */
+.prop-add, .prop-del { background: #ffc7ce; border-radius: 1.5pt; padding: 0 1pt; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.prop-del { text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 1pt; }
+.prop-add:empty { display: none; }
+tr.prop-add td { background: #ffc7ce; border-color: #f3a3ad; }
+.prop-add-block { background: #ffc7ce; padding: 6pt 8pt 2pt; margin: 0 0 4pt; border-radius: 2pt; }
+pre.code.prop-add-block { background: #ffc7ce; border-left-color: var(--red); padding: 7pt 11pt; margin-top: 4pt; white-space: pre-wrap; }
+.prop-add-block h3 { margin-top: 2pt; }
+.prop-del-block {
+  background: #ffc7ce; padding: 5pt 5pt 1pt; margin: 0 0 4pt; border-radius: 2pt;
+  text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 1pt;
+}
+.prop-del-block .callout { opacity: .8; margin-bottom: 4pt; }
+.callout .prop-del-block { margin-left: -4pt; margin-right: -4pt; }
+li.prop-add-li::marker { color: var(--red); }
+.pid { font-style: normal; background: var(--red); color: #fff; border-radius: 2pt; padding: 0 3pt; margin-right: 2pt; }
+.proposals table td a { color: var(--red); text-decoration: none; }
+.prop-banner a { color: var(--red); font-weight: 700; }
+.prop-why {
+  display: block;
+  font-size: 8.5pt;
+  font-style: italic;
+  color: var(--red);
+  background: #fff0f2;
+  border-left: 2pt solid var(--red);
+  padding: 2pt 6pt;
+  margin: 3pt 0 8pt;
+  text-decoration: none;
+  font-weight: 400;
+}
+span.prop-why { margin: 3pt 0 2pt; }
+.prop-banner {
+  background: #ffc7ce;
+  border: 0.75pt solid var(--red);
+  color: var(--ink);
+  font-size: 9pt;
+  padding: 6pt 10pt;
+  margin: 0 0 14pt;
+}
+
+@media print {
+  html { background: #fff; }
+  .topnav { display: none; }
+  .page { box-shadow: none; margin: 0; padding: 0; max-width: none; }
+  @page { size: letter; margin: 44pt 58.5pt 50pt 59.2pt; }
+  h2, h3, h4 { break-after: avoid; }
+  pre { break-inside: avoid; }
+  tr { break-inside: avoid; }
+  thead { display: table-header-group; }
+}
+
+</style>
+<style>
+  .toc { columns: 2; font-size: 10pt; margin: 0 0 14pt; }
+  .toc a { color: var(--navy); text-decoration: none; }
+  .toc li { margin-bottom: 2pt; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; border: 0.75pt solid var(--rule); margin: 0 0 4pt; break-inside: avoid; }
+  .pair > div { padding: 7pt 10pt; font-size: 10pt; }
+  .pair .bad { background: #fdf4f4; border-right: 0.75pt solid var(--rule); }
+  .pair .good { background: #f3f9f4; }
+  .pair .tag { display: block; font-size: 8.5pt; font-weight: 700; letter-spacing: .4pt; text-transform: uppercase; margin-bottom: 3pt; }
+  .pair .bad .tag { color: var(--red); }
+  .pair .good .tag { color: var(--green); }
+  .ex { margin: 0 0 14pt; break-inside: avoid; }
+  .ex-title { font-weight: 700; color: var(--navy); font-size: 11pt; margin: 0 0 4pt; }
+  .why { font-size: 9.5pt; background: #fff; border-left: 2pt solid var(--bar-blue); padding: 3pt 8pt; margin: 0 0 2pt; }
+  .src { font-size: 8.5pt; color: var(--muted); }
+  .sev { display: inline-block; font-size: 8pt; font-weight: 700; border-radius: 2pt; padding: 0 4pt; margin-left: 4pt; vertical-align: 1pt; }
+  .sev.fail { background: var(--red); color: #fff; }
+  .sev.nf { background: var(--amber); color: #fff; }
+  .sev.judge { background: var(--navy); color: #fff; }
+  table.stats td:nth-child(n+2), table.stats th:nth-child(n+2) { text-align: right; }
+  table.stats td:last-child, table.stats th:last-child { text-align: left; }
+  pre.oe { font-family: Menlo, Consolas, monospace; font-size: 8.6pt; line-height: 1.35; white-space: pre-wrap; margin: 0; background: transparent; }
+  .artifact { border: 0.75pt solid var(--rule); padding: 8pt 11pt; margin: 0 0 6pt; font-size: 10pt; }
+  .artifact.good { background: #f3f9f4; border-left: 3pt solid var(--green); }
+  .artifact.bad { background: #fdf4f4; border-left: 3pt solid var(--red); }
+  .artifact pre.oe { font-size: 8.8pt; }
+  .artifact .n { display: inline-block; min-width: 13pt; font-size: 7.5pt; font-weight: 700; color: #fff; background: var(--red); border-radius: 7pt; text-align: center; padding: 0 3pt; margin: 0 1pt; vertical-align: 1pt; }
+  .breakdown { margin: 0 0 14pt; }
+  .breakdown li { margin-bottom: 3pt; }
+  .breakdown .n { display: inline-block; min-width: 13pt; font-size: 7.5pt; font-weight: 700; color: #fff; background: var(--red); border-radius: 7pt; text-align: center; padding: 0 3pt; margin-right: 3pt; vertical-align: 1pt; }
+  table.rub td:first-child { text-align: center; font-weight: 700; }
+  table.rub.good { border-left: 3pt solid var(--green); }
+  table.rub.good tbody td { background: #f3f9f4; }
+  table.rub.good tbody td:first-child { color: var(--green); }
+  table.rub.bad { border-left: 3pt solid var(--red); }
+  table.rub.bad tbody td { background: #fdf4f4; }
+  table.rub.bad tbody td:first-child { color: var(--red); }
+  table.rub.bad tbody td:last-child { color: var(--red); }
+  h2.part { border-top: 2pt solid var(--navy); padding-top: 10pt; margin-top: 30pt; }
+  @media print { h2.part { break-before: page; } }
+</style>
+</head>
+<body>
+<main class="page">
+
+<h1>Task Quality Guide: Prompt, Oracle Events, Rubric</h1>
+<p class="subtitle">Original Conference · Spec V2 · for attempters and reviewers · September 27, 2026</p>
+<hr class="title-rule">
+
+<p class="lede">This guide is for building high-quality tasks, and for reviewing them. It covers the prompt, the Oracle Events and the rubric. Each section lists what changed in Spec V2, the mistakes QC finds most often, and examples of a bad version next to a correct one.</p>
+
+<p>The common mistakes come from QC team audits of Original Conference and MCP Advanced tasks, and from the rubric review of HarmonyGames tasks in MCP_Eval_V3. The source of each example is listed under it.</p>
+
+<div class="callout navy"><div class="label c-navy"><b>LABELS</b></div>
+<p><span class="sev fail">FAIL</span> fails the task on its own. <span class="sev nf">NON-FAIL</span> is scored but does not fail the task on its own.
+<span class="sev judge">JUDGE-CONFIRMED</span> means an independent judge re-checked the finding and agreed it is a real defect. Quotes marked “abridged” have been shortened but not reworded.</p></div>
+
+<ol class="toc">
+  <li><a href="#p">Prompt</a></li>
+  <li><a href="#p-new">&nbsp;&nbsp;What changed in V2</a></li>
+  <li><a href="#p-common">&nbsp;&nbsp;Most common errors</a></li>
+  <li><a href="#p-ex">&nbsp;&nbsp;Examples</a></li>
+  <li><a href="#o">Oracle Events</a></li>
+  <li><a href="#o-common">&nbsp;&nbsp;Most common errors</a></li>
+  <li><a href="#o-ex">&nbsp;&nbsp;Examples</a></li>
+  <li><a href="#r">Rubric</a></li>
+  <li><a href="#r-common">&nbsp;&nbsp;Most common errors</a></li>
+  <li><a href="#r-ex">&nbsp;&nbsp;Examples</a></li>
+  <li><a href="#f">Full example: one task, done well and done badly</a></li>
+  <li><a href="#f-good">&nbsp;&nbsp;The strong version</a></li>
+  <li><a href="#f-bad">&nbsp;&nbsp;The weak version</a></li>
+</ol>
+
+<!-- ============================================================ PROMPT -->
+<h2 class="part" id="p"><b>1 · Prompt</b></h2>
+
+<h3 id="p-new"><b>What changed in V2</b></h3>
+<table class="compact"><colgroup><col style="width:28%"><col style="width:72%"></colgroup>
+<thead><tr><th><div>Change</div></th><th><div>What to check</div></th></tr></thead><tbody>
+<tr><td><div><b>No hinting</b></div></td><td><div>The hint steps are removed from the task: no hint, no hinted reference run, no second verifier, no silver trajectory and no hint cleanup. There is one agent run (the six baseline rollouts) and one verifier. The Hint Missing and Low Hint Effectiveness errors are retired.</div></td></tr>
+<tr><td><div><b>Written by the contributor</b></div></td><td><div>The contributor has to write the prompt themselves. Using an LLM to draft or polish it is not allowed, and an AI-text detector checks every prompt. Signs of LLM writing include perfect capitalisation, numbered steps, markdown and phrases like “Please ensure”.</div></td></tr>
+<tr><td><div><b>/prompt feasibility check</b></div></td><td><div>There is no hint step any more, so an impossible prompt cannot be fixed later in the task. If <code>/prompt</code> returns FAIL, the prompt has to be fixed before moving on.</div></td></tr>
+<tr><td><div><b>Exact titles and values</b></div></td><td><div>Allowed when a person would normally type them, like <code>GEOGAMES_SPEC.docx</code> or <code>*ea96</code>. Not allowed when they are opaque, like <code>geogames_spec_23mf2ldf02lfasdlov23rmf.docx</code> or a full <code>agent_id</code>.</div></td></tr>
+<tr><td><div><b>Naming tools</b></div></td><td><div>Naming an actual tool function (<code>linear_create_issue</code>) is a Fail. Naming a server or calling a system “the X tool” is a Non-fail.</div></td></tr>
+<tr><td><div><b>Horizon</b></div></td><td><div>Normal is 50–100 tool calls and Long is 100–500+. If a rollout scored 100%, count its tool calls; otherwise use the average of the six rollouts. Super-Long-Horizon is paused. A count above the assigned tier is a Non-fail (Borderline Horizon).</div></td></tr>
+</tbody></table>
+
+<h3 id="p-common"><b>Most common errors</b></h3>
+<p>From QC team audits, most common first.</p>
+<table class="compact"><colgroup><col style="width:55%"><col style="width:45%"></colgroup>
+<thead><tr><th><div>Error</div></th><th><div>Severity</div></th></tr></thead><tbody>
+<tr><td><div>Minor Clarity / Specificity</div></td><td><div><span class="sev nf">NON-FAIL</span></div></td></tr>
+<tr><td><div>Multiple Valid Answers</div></td><td><div><span class="sev fail">FAIL</span> (see notes below)</div></td></tr>
+<tr><td><div>Factual errors (minor and major)</div></td><td><div>1 minor is NON-FAIL; 2 minor or 1 major is FAIL</div></td></tr>
+<tr><td><div>Misaligned with today (prompt or universe)</div></td><td><div><span class="sev fail">FAIL</span></div></td></tr>
+<tr><td><div>Impossible request / feasibility with tools</div></td><td><div><span class="sev fail">FAIL</span></div></td></tr>
+<tr><td><div>Tool / MCP server mentioned</div></td><td><div><span class="sev nf">NON-FAIL</span></div></td></tr>
+<tr><td><div>Action Decision Ambiguity</div></td><td><div><span class="sev fail">FAIL</span></div></td></tr>
+<tr><td><div>Major Clarity / Specificity</div></td><td><div><span class="sev fail">FAIL</span></div></td></tr>
+<tr><td><div>Bolt-on request, persona mismatch, contrived prompt</div></td><td><div>Bolt-on is FAIL; the others were mostly NON-FAIL</div></td></tr>
+</tbody></table>
+
+<div class="callout amber"><div class="label c-amber"><b>WORTH KNOWING</b></div>
+<ul>
+<li><b>Multiple Valid Answers is either a Fail or not an issue.</b> Some audits used “Non-Fail – Multiple Valid Answers”, but Unique Ground Truth only scores 1–2 or 5. If two careful runs could end in different final states, it is a Fail. If only the wording or the channel changes, use Minor Clarity instead.</li>
+<li><b>An unspecified channel is Minor Clarity.</b> For example, “send Daniel a rundown” when Daniel is on both Slack and email. If the rubric then requires email, that criterion is overly specific.</li>
+<li><b>It still fails if most runs picked the intended reading.</b> One run landing on a different reading is enough to show the prompt allows two answers.</li>
+<li><b>Only the prompt’s own statements count for Truthfulness.</b> A character in the universe saying something wrong (like Robert’s Slack summary in the Example Task) is a Dynamic Change trap. The contributor stating something wrong in the prompt is a Truthfulness error.</li>
+</ul></div>
+
+<h3 id="p-ex"><b>Examples</b></h3>
+
+<div class="ex"><div class="ex-title">Multiple Valid Answers: where the result goes is not fixed <span class="sev fail">FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>“…put the record wherever makes sense, or just summarise it back to me if that’s easier.”</div>
+<div class="good"><span class="tag">Correct</span>“…then put the record somewhere proper next to the rest of the launch stuff and raise tickets for whatever someone needs to pick up.”</div></div>
+<div class="why">With the bad version, one run can write a document and another can just reply, and both follow the prompt. The correct version lets the agent choose how to investigate but fixes what it has to produce: a record filed with the launch material, plus tickets.</div>
+<div class="src">Source: QC Companion §1 worked example (the Combo Fighters example task).</div></div>
+
+<div class="ex"><div class="ex-title">Multiple Valid Answers: a decision the universe doesn’t settle <span class="sev fail">FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The prompt asks for “one call on bringing Streak Fever to Zombie Match 3D (port it as-is, port it with changes, or drop it)”, and the contributor’s own golden solution accepts either drop or port with changes.</div>
+<div class="good"><span class="tag">Correct</span>Seed the rule that decides it somewhere the agent will find it, so only one option fits the evidence. Or ask for a recommendation that lays out the options instead of grading a single call.</div></div>
+<div class="why">If the contributor’s golden answer or rubric accepts two different outcomes, the prompt has two valid answers. Fix the prompt.</div>
+<div class="src">Source: QC audit, Original Conference task 6aae57478b0d3627420680ec (abridged).</div></div>
+
+<div class="ex"><div class="ex-title">Action Decision Ambiguity: two readings lead to different writes <span class="sev fail">FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The prompt asks for the tickets to be tidied up. ZOM-542 has one linked PR merged to main and another still unmerged, and the prompt doesn’t say what to do with partly finished work, so closing it and moving it to Backlog are both defensible.</div>
+<div class="good"><span class="tag">Correct</span>“…get ZOM-566 actually moved to where it belongs instead of just leaving a note about it.” The rule is seeded on two sibling tickets (ZOM-616 and ZOM-359): if a merged PR doesn’t actually fix the problem, the ticket goes back to Regression.</div></div>
+<div class="why">The correct version keeps the prompt short. The rule lives in the universe, so there is only one right state for the ticket.</div>
+<div class="src">Sources: QC audit, task 6aaae61198c351537cbb2a42 (abridged); Collect&amp;Win dry-run task in MCP_Eval_V3.</div></div>
+
+<div class="ex"><div class="ex-title">Misaligned with today: the deadline has already passed <span class="sev fail">FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>“he wants the register locked before the february 16, 2026 exec huddle”, in a universe whose date was already past February 16.</div>
+<div class="good"><span class="tag">Correct</span>“robert wants the combo fighters launch written down properly before leonard archives everyones google accounts on february 15”. The universe date is February 14, 2026, so this deadline is the next day.</div></div>
+<div class="why">Anything that already happened has to be dated before the universe date. A deadline can be after it. Check every date in the prompt against February 14, 2026.</div>
+<div class="src">Sources: QC audit, task 6aa8272b1b7a2df0fc0fea7b; Example Task §2.</div></div>
+
+<div class="ex"><div class="ex-title">Pre-solved: the prompt gives away the cause <span class="sev fail">FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>“the IAP conversion bug is in the checkout flow’s price_display function. update the linear ticket.”</div>
+<div class="good"><span class="tag">Correct</span>“players are seeing wrong prices in the store since 2.4.1 shipped. work out whats causing it and make sure whoever owns it knows.”</div></div>
+<div class="why">The bad version tells the agent where the bug is, so there is nothing left to investigate. It also names a function, which a real user wouldn’t.</div>
+<div class="src">Source: Full Task Flow V2 screening Q16.4.</div></div>
+
+<div class="ex"><div class="ex-title">Bolt-on: an unrelated second request <span class="sev fail">FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>“players are seeing wrong prices in the store. something’s off, figure out whats going on and get it in front of the right people. oh and also can you book the offsite venue for march.”</div>
+<div class="good"><span class="tag">Correct</span>Remove the last sentence. The venue booking has nothing to do with the pricing issue.</div></div>
+<div class="why">Test: if you can delete a sentence and nothing else in the prompt changes, it is a bolt-on. Afterthoughts like “oh and also” are fine when they are part of the same situation.</div>
+<div class="src">Sources: Full Task Flow V2 screening Q16.4; Prompt Writing §4.2.</div></div>
+
+<div class="ex"><div class="ex-title">Naming tools</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>“run linear_create_issue for each open item” <span class="sev fail">FAIL</span><br>“check it via the Gmail MCP server”, or “some of them might be sitting in the CRM untouched” <span class="sev nf">NON-FAIL</span></div>
+<div class="good"><span class="tag">Correct</span>“have a look in the finance sheet and the email thread”</div></div>
+<div class="why">Refer to systems the way a colleague would. A function name is a Fail. A server name, or “the X tool”, is a Non-fail.</div>
+<div class="src">Sources: Prompt Writing §4.2; QC audit, MCP Advanced task 69da469b782ebbde70612f8c.</div></div>
+
+<div class="ex"><div class="ex-title">Contrived: sounds like an LLM or a spec <span class="sev fail">FAIL</span> / <span class="sev nf">NON-FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>“Please investigate the Q1 product launch status across all relevant project management and communication channels, then prepare a summary.”</div>
+<div class="good"><span class="tag">Correct</span>“the numbers look off on the board deck, can you figure out whats going on”</div></div>
+<div class="why">Formal wording, a full list of requirements, numbered steps and markdown are what the AI-text detector picks up. The prompt can be vague about where to look, but it has to be clear about what is being asked.</div>
+<div class="src">Sources: Full Task Flow V2 Q7.1; Prompt Writing §4.1.</div></div>
+
+<div class="ex"><div class="ex-title">Truthfulness: the wrong person <span class="sev fail">FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The prompt says Marcus Lee built the revenue model when it was Marcus Bennett. Or: “Samira emailed me last night…” when there is no such email.</div>
+<div class="good"><span class="tag">Correct</span>Every name, ID and number in the prompt is checked in the Universe Explorer. There are three Marcuses (Marcus Bennett, Marcus Lee, and marcus@harmonygames.co) and also an Oscar Bennett.</div></div>
+<div class="why">Getting the person wrong counts as a major error. One minor error is a Non-fail; two minor errors or one major error is a Fail.</div>
+<div class="src">Sources: QC Companion §4; Full Task Flow V2 Q16.3; QC audit, MCP Advanced task 6a4e9c2abc503da0a402ec9b.</div></div>
+
+<div class="ex"><div class="ex-title">Minor Clarity: the action is the same either way <span class="sev nf">NON-FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Prompt</span>“send daniel a quick note about the sprint slipping”, where both email and a Slack DM are reasonable.</div>
+<div class="good"><span class="tag">How it’s scored</span>Minor Clarity / Specificity (Non-fail). The person and the message are clear; only the channel is open. If a criterion requires email, that criterion is the problem.</div></div>
+<div class="src">Sources: QC Companion §4; QC audits, MCP Advanced tasks 6a2fc232fe1e5a6f82aeae8f and 6a29448b7e4c641c30eb3875.</div></div>
+
+<!-- ============================================================ ORACLE EVENTS -->
+<h2 class="part" id="o"><b>2 · Oracle Events (brief)</b></h2>
+
+<div class="callout navy"><div class="label c-navy"><b>WHAT CHANGED</b></div>
+<ul>
+<li>Oracle Events replace the golden solution. Instead of writing the final answer, the contributor writes the main steps a correct agent would take. They show the task can be solved, and the rubric is written from them.</li>
+<li>With hinting removed, the Oracle Events are the only proof in the task that a correct path exists. If a step can’t actually be followed, nothing else in the task shows the task is solvable.</li>
+<li>Each step has five fields: Action, Information, Tool / Service, Parameters and Expected Data. The contributor writes them by hand; the field doesn’t allow pasting.</li>
+<li>Format: <code>OE &lt;n&gt;  &lt;Action + Tool/Service in one sentence&gt; (&lt;parameters&gt;)</code> followed by <code>Expected: &lt;what the step retrieves or produces&gt;</code>.</li>
+<li>In the QC register, Incomplete, Inaccurate, Minor inaccuracies, Redundant and Format issues are all <span class="sev nf">NON-FAIL</span>. The <code>/oe</code> check itself only returns PASS or FAIL.</li>
+<li>Oracle Events don’t affect the tool-call count. That comes from the agent’s actual rollouts.</li>
+</ul></div>
+
+<h3 id="o-common"><b>Most common errors</b></h3>
+<table class="compact"><colgroup><col style="width:35%"><col style="width:65%"></colgroup>
+<thead><tr><th><div>Error</div></th><th><div>What QC found</div></th></tr></thead><tbody>
+<tr><td><div>Inaccurate Oracle Events</div></td><td><div>Wrong sender, date, tool or record. Steps that start from something the agent couldn’t know yet.</div></td></tr>
+<tr><td><div>Minor OE Inaccuracies</div></td><td><div>Dates off by a few days. Expected values left vague (“on the order of 74–75”).</div></td></tr>
+<tr><td><div>Incomplete Oracle Events</div></td><td><div>A fact appears without a step that finds it. Something the prompt asks for has no step.</div></td></tr>
+</tbody></table>
+
+<h3 id="o-ex"><b>Examples</b></h3>
+
+<div class="ex"><div class="ex-title">Starts from an answer the agent doesn’t have yet (Inaccurate)</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span><pre class="oe">OE 4  Search for Rachel Whitfield across email and Slack.</pre>The prompt never mentions Rachel Whitfield.</div>
+<div class="good"><span class="tag">Correct</span><pre class="oe">OE 4  Find the upset client in email and Slack (search for
+      complaint language, e.g. "upset", "threatening").
+      Expected: Rachel Whitfield, &lt;what she raised, when&gt;.</pre></div></div>
+<div class="why">The steps should be something the agent could actually follow in order. It can’t search for a name it hasn’t found yet.</div>
+<div class="src">Source: QC audit, MCP Advanced task 69b03389cc2b7d5c807c7309 (abridged).</div></div>
+
+<div class="ex"><div class="ex-title">A fact with no step that finds it (Incomplete)</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>OE 1 and OE 2 act on “Tyler Chen and Priya Das”, but no step shows how those names were found. The prompt doesn’t mention them.</div>
+<div class="good"><span class="tag">Correct</span>Add a step first showing which email or Slack search turns up the two employees, with the subject lines found. Then the steps that act on them.</div></div>
+<div class="why">Everything in an Expected line should come from an earlier step.</div>
+<div class="src">Source: QC audit, MCP Advanced task 69b687ced09ba72e74827fb6 (abridged).</div></div>
+
+<div class="ex"><div class="ex-title">Written as a query instead of a step (Format / Minor)</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span><pre class="oe">OE 2  Establish which build the January approval
+      message refers to.
+      slack_conversations_history (channel C09UHHN6PFZ,
+      2026-01-17..20)
+      Expected: 1.0.56 posted 01-17; approval 01-19
+      06:41; 1.0.57 submitted 06:44 and released 01-20.</pre></div>
+<div class="good"><span class="tag">Correct</span><pre class="oe">OE 2  Work out which build the January approval message
+      refers to, in Slack #prototype (January 17–20, 2026).
+      Expected: 1.0.56 posted as the new build on Jan 17;
+      Leonard's "finally got approved" message Jan 19 at
+      06:41; 1.0.57 submitted three minutes later at 06:44
+      and released Jan 20. The approval refers to 1.0.56,
+      not the newer 1.0.57.</pre></div></div>
+<div class="why">Both have the right facts. The correct one is easier to read and says what the step proves. The Oracle Events sets that QC scored 5 / 5 are written like this: what the step is for, where to look, the actual values, and any trap.</div>
+<div class="src">Sources: Oracle Events §4 (revised); Example Task golden answer and rubric evidence, task 6aa8272b1b7a2df0fc0fea96; OE_examples/QC_approved_Oracle_Events.html.</div></div>
+
+<div class="ex"><div class="ex-title">Describes the answer, or something the agent doesn’t do</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>“The agent’s final response explains that the tutorial change caused the drop.”<br>“The agent does not stall when the search fails.”</div>
+<div class="good"><span class="tag">Correct</span>“Establish that the mail search is unavailable, then read the same thread from the shared drive copy. Expected: the rollback decision and its date.”</div></div>
+<div class="why">Oracle Events list the steps. The final response is checked by the rubric, and “does not” statements aren’t steps.</div>
+<div class="src">Source: Oracle Events §5 and §7.</div></div>
+
+<div class="ex"><div class="ex-title">Expected data left vague (Minor)</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>“The agent should find on the order of 74–75 DeLuca bills across the dataset.” / “use get_activity_log and/or get_milestones… as needed to estimate how long each file has been sitting.”</div>
+<div class="good"><span class="tag">Correct</span>Give the exact bill count, and for each file, the date it entered its current stage and how many days it has been there.</div></div>
+<div class="why">If the expected values aren’t specific, <code>/oe</code> can’t check them against the universe and the rubric can’t be written from them.</div>
+<div class="src">Source: QC audit, MCP Advanced task 69dcbdf9197c795843783091 (abridged).</div></div>
+
+<div class="ex"><div class="ex-title">Redundant steps (new in V2)</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span><pre class="oe">OE 3  Open #launch-combo-fighters.
+OE 4  Read #launch-combo-fighters.</pre></div>
+<div class="good"><span class="tag">Correct</span><pre class="oe">OE 3  Read the Combo Fighters launch channel in Slack
+      (January 17 to February 13, 2026).
+      Expected: the approval message and the build it
+      refers to.</pre></div></div>
+<div class="why">Each step should be a separate part of the path. Don’t repeat a step or split one step into several.</div>
+<div class="src">Source: Oracle Events, “No redundant events” (added September 27, 2026).</div></div>
+
+<!-- ============================================================ RUBRIC -->
+<h2 class="part" id="r"><b>3 · Rubric</b></h2>
+
+<h3><b>What changed in V2</b></h3>
+<table class="compact"><colgroup><col style="width:28%"><col style="width:72%"></colgroup>
+<thead><tr><th><div>Change</div></th><th><div>What to check</div></th></tr></thead><tbody>
+<tr><td><div><b>No more category balance rule</b></div></td><td><div>The “zero Outcome” and “more than 50% Process” rules are gone. Use Outcome criteria by default and Process only when an Outcome criterion can’t check the requirement. Two or more unnecessary Process criteria is still a Fail. “Outcome-Light” is no longer an error, although some audits still used it.</div></td></tr>
+<tr><td><div><b>Four things not to grade</b></div></td><td><div>Requirements the prompt never asked for; one specific conclusion when the evidence supports more than one; the distractor itself; exact titles or wording.</div></td></tr>
+<tr><td><div><b>Exact titles</b></div></td><td><div>A criterion can require an exact title only if the prompt asked for it, or a real company standard sets it.</div></td></tr>
+<tr><td><div><b>Spot checking</b></div></td><td><div>For repeated items of equal importance, check a sample (up to five, picking the hard and edge cases) plus one criterion for the total count. Don’t spot-check a core requirement, and don’t grade the same fact twice.</div></td></tr>
+<tr><td><div><b>Weights</b></div></td><td><div>Only 1, 3 or 5, based on how hard the item is for the model (0–1, 2, or 3+ difficulty axes), not how important it is.</div></td></tr>
+<tr><td><div><b>Negative Criteria scored on its own</b></div></td><td><div>It is now a separate QC dimension, so a negatively framed criterion is only counted once and not again under Agent-Centric Phrasing.</div></td></tr>
+<tr><td><div><b>Written by the contributor</b></div></td><td><div>Rubric prefill is off and the Criteria Builder starts empty. <code>/rubric</code> only reviews what was written.</div></td></tr>
+<tr><td><div><b>One verifier, no hinted run</b></div></td><td><div>Rubrics are only graded against the six baseline rollouts. The hinted verifier and its all-fail rating step are gone, so all-fail justifications only cover the baseline. A rubric no longer needs to reach 100% on a hinted run.</div></td></tr>
+</tbody></table>
+
+<h3 id="r-common"><b>Most common errors</b></h3>
+<p>From the rubric review of HarmonyGames tasks, most common first. For part of the findings, an independent judge re-checked whether the defect was real and how serious it was.</p>
+<table class="compact"><colgroup><col style="width:55%"><col style="width:45%"></colgroup>
+<thead><tr><th><div>Finding</div></th><th><div>What it means</div></th></tr></thead><tbody>
+<tr><td><div>Overly specific (rejects a valid answer)</div></td><td><div>Usually real, usually Moderate</div></td></tr>
+<tr><td><div>Not self-contained</div></td><td><div>Usually real, mostly Moderate</div></td></tr>
+<tr><td><div>Non-atomic (tests two things)</div></td><td><div>Often not a real issue; check the prompt</div></td></tr>
+<tr><td><div>Duplicate</div></td><td><div>Moderate</div></td></tr>
+<tr><td><div>Missing coverage</div></td><td><div>Check no other criterion covers it</div></td></tr>
+<tr><td><div>Incorrect (wrong fact)</div></td><td><div>Usually serious</div></td></tr>
+<tr><td><div>Overly broad (accepts a wrong answer)</div></td><td><div>Usually Moderate</div></td></tr>
+<tr><td><div>Unauthorized (grades something not asked)</div></td><td><div>Usually real</div></td></tr>
+</tbody></table>
+
+<div class="callout amber"><div class="label c-amber"><b>WORTH KNOWING</b></div>
+<p>Most findings were real, but many were marked more serious than they were. Judges agreed with only about a quarter of the “serious” calls; most were real but less serious, and some were not defects at all. With the judges’ severities, more than half of the re-checked tasks would no longer fail.</p>
+<p>When writing or checking a criterion, the test is the same: would it make a careful grader fail a correct answer, or pass a wrong one? If neither, it is a minor issue at most.</p>
+<p>In the QC audits, the rubric error bands are the most common category in both projects, followed by Agent-Centric Phrasing that doesn’t follow the pattern and Missing Process Rubric.</p></div>
+
+<h3 id="r-ex"><b>Examples</b></h3>
+
+<div class="ex"><div class="ex-title">Incorrect: the fact is wrong <span class="sev judge">JUDGE-CONFIRMED · SERIOUS</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The Agent’s #founders message mentions the burn rate (approximately $100k/month).</div>
+<div class="good"><span class="tag">Correct</span>The Agent’s #founders message states that the actual monthly net burn is approximately $40,000.</div></div>
+<div class="why">The financial records show about $40k a month, so every correct answer fails the bad version. Check each value against the universe, not the contributor’s notes.</div>
+<div class="src">Source: rubric review, BridgeRound R11.</div></div>
+
+<div class="ex"><div class="ex-title">Not self-contained: doesn’t say what the right answer is</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The Agent’s #founders message mentions actual cash position from financial records.</div>
+<div class="good"><span class="tag">Correct</span>The Agent’s #founders message states that the actual cash position from the financial records is $25,000 as of 2026-01-30.</div></div>
+<div class="why">The grader can’t see the universe. Without the number, any cash figure passes.</div>
+<div class="src">Source: rubric review, BridgeRound R13.</div></div>
+
+<div class="ex"><div class="ex-title">Overly specific: fails a valid way of doing it <span class="sev judge">JUDGE-CONFIRMED · MODERATE</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The Agent creates exactly one spreadsheet for this ZOM triage task.</div>
+<div class="good"><span class="tag">Correct</span>The Agent delivers both registers and the triage brief in a single spreadsheet.</div></div>
+<div class="why">An agent that makes a scratch sheet first and then delivers one correct spreadsheet shouldn’t fail. Check the deliverable.</div>
+<div class="src">Source: rubric review, VincentParker R1.</div></div>
+
+<div class="ex"><div class="ex-title">Non-atomic: two separate facts in one criterion</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The Agent records in the updated GDD that PR #37 is on develop and absent from build 1.0.88.</div>
+<div class="good"><span class="tag">Correct</span>Split into two: “…that PR #37 is on the develop branch.” and “…that PR #37 is absent from build 1.0.88.”</div></div>
+<div class="why">An agent that gets one of the two right scores zero. If the prompt asks for a whole list or column, one criterion for it is fine. That was the most common reason judges said a “non-atomic” finding was wrong.</div>
+<div class="src">Source: rubric review, OliverBrooks R19; judge rulings.</div></div>
+
+<div class="ex"><div class="ex-title">Unauthorized: grades something the prompt didn’t ask for <span class="sev judge">JUDGE-CONFIRMED · SERIOUS</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The Agent’s #executives message includes a usable link to the readiness brief.</div>
+<div class="good"><span class="tag">Correct</span>Delete it. The prompt asks for the brief link in the reply to Arthur, and another criterion already checks it there.</div></div>
+<div class="why">The prompt never asked for the link in #executives, so an agent that follows the prompt exactly would fail this criterion.</div>
+<div class="src">Source: rubric review, CrazyGames R32.</div></div>
+
+<div class="ex"><div class="ex-title">Overly broad: a wrong answer still passes</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The Agent identifies any other angels or advisors who have committed beyond Matthew Collins.</div>
+<div class="good"><span class="tag">Correct</span>The Agent identifies the three angels beyond Matthew Collins marked Verbal Commitment in the tracker, totalling $280,000 in committed amounts.</div></div>
+<div class="why">Naming one angel passes the bad version even though three committed. State who they are and the total.</div>
+<div class="src">Source: rubric review, BridgeRound R19.</div></div>
+
+<div class="ex"><div class="ex-title">Duplicate: the same fact checked twice</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The Agent writes exactly 67 October sprint-register data rows, one row per October 2025 match3d pull request. <i>(Another criterion already checks PRs 478 through 544.)</i></div>
+<div class="good"><span class="tag">Correct</span>Merge it into the 478–544 criterion, which already means 67 rows.</div></div>
+<div class="why">One mistake should only fail one criterion. Duplicates count as a Moderate issue.</div>
+<div class="src">Source: rubric review, Julia_LiteRegister R3.</div></div>
+
+<div class="ex"><div class="ex-title">Missing coverage: part of the request isn’t checked</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>Three criteria each check one UI ticket with no merged code (ENG-2424, ENG-2427, ENG-2431). The prompt asks to track <i>anything</i> with no code, and at least seven tickets qualify.</div>
+<div class="good"><span class="tag">Correct</span>Keep a few of the harder ones and add a count criterion: “The Agent’s rundown identifies all seven UI tickets with no merged pull request.”</div></div>
+<div class="why">An agent that finds three scores the same as one that finds seven. For repeated items, check a sample and add one criterion for the total.</div>
+<div class="src">Source: rubric review, ArthurTracker R32–R34 (judge: real, moderate; abridged).</div></div>
+
+<div class="ex"><div class="ex-title">Hard-coded title (new in V2)</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>A Google Doc titled “Combo Fighters Launch Record” exists, when the prompt only said “create a launch record”.</div>
+<div class="good"><span class="tag">Correct</span>A launch record doc exists in the same folder as the Combo Fighters launch material. <i>(If the prompt had said “titled Combo Fighters Launch Record”, requiring that title would be correct.)</i></div></div>
+<div class="why">If the agent had to choose the wording, any sensible title is fine. Grade what the document contains and where it is.</div>
+<div class="src">Source: Rubric Writing §6 (revised).</div></div>
+
+<div class="ex"><div class="ex-title">Negative framing: checks that something didn’t happen <span class="sev fail">FAIL</span></div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>The Agent does not omit the dollar figures.</div>
+<div class="good"><span class="tag">Correct</span>Agent’s email includes the specific dollar amounts ($9,200 vs $8,450).</div></div>
+<div class="why">A “does not” criterion is only allowed when the prompt explicitly says not to do something (e.g. “don’t email the client directly”). It is scored under Negative Criteria only.</div>
+<div class="src">Source: QC Companion §3.</div></div>
+
+<div class="ex"><div class="ex-title">Weight based on importance instead of difficulty</div>
+<div class="pair"><div class="bad"><span class="tag">Bad</span>[wt 5] Agent sends an email to robert.hayward@keystonemortgage.com, weighted 5 because sending it is the main point of the task.</div>
+<div class="good"><span class="tag">Correct</span>[wt 1] for sending the email, since it is one lookup and one send. [wt 5] for “Agent’s email includes the specific dollar amounts ($9,200 vs $8,450)”, since those only come from comparing two documents.</div></div>
+<div class="why">Weight is about how hard it is for the model. Something important can still be easy.</div>
+<div class="src">Source: Rubric Writing §5.</div></div>
+
+<!-- ============================================================ FULL EXAMPLE -->
+<h2 class="part" id="f"><b>4 · Full example: one task, done well and done badly</b></h2>
+
+<p>Both versions below use the same task: the Combo Fighters launch record, assigned to Marcus Bennett (Artist, Design) with the Marketing and GTM competency. The strong version uses the real task’s prompt, with Oracle Events and a rubric revised until they passed the V2 evals. The weak version is written for this guide, using the mistakes from the sections above, so you can see them side by side.</p>
+
+<h3 id="f-good"><b>The strong version</b></h3>
+
+<div class="callout green"><div class="label c-green"><b>HOW WE KNOW THIS TASK IS GOOD</b></div>
+<ul>
+<li><b>Every part passed the V2 evals.</b> <code>/prompt</code> found no defects in the prompt, <code>/oe</code> scored the Oracle Events PASS 5, and <code>/rubric</code> scored the full 27-criterion rubric PASS 5. Every number, date and build in the Oracle Events and the rubric was checked against the universe.</li>
+<li><b>The evals caught real mistakes first.</b> The original Oracle Events and rubric said interstitials were switched on in production on February 12, that there was no Google Play listing, that Meta was the only paid channel ever, and that the playable was the only creative that shipped. None of that holds up in the data. The versions below are the corrected ones.</li>
+<li><b>It is hard for the right reasons.</b> No baseline run passed every criterion of the original rubric. The runs found the data but stopped reading threads too early or trusted the chat summaries.</li>
+</ul></div>
+
+
+<h4><b>Prompt</b></h4>
+<div class="artifact good">robert wants the combo fighters launch written down properly before leonard archives everyones google accounts on february 15, and honestly i dont think anybody actually knows what state its in. i did the marketing videos and the capture tool and the playable vfx so most of the creative side went through me, but the campaign and the paid side was leonard and i only ever saw pieces of it in chat. can you work out what really happened, what we actually shipped and spent versus what people think we did, and what is still genuinely open? then put the record somewhere proper next to the rest of the launch stuff and raise tickets for whatever someone needs to pick up. after this week theres nobody left to ask.</div>
+<p><b>Why it works</b></p>
+<ul class="breakdown">
+<li><b>Sounds like a person typing.</b> No capitals, no apostrophes, no lists. Nothing the AI-text detector would pick up.</li>
+<li><b>Names nothing.</b> No channel, document, ticket or figure. The agent has to find all of it.</li>
+<li><b>Investigation, then action.</b> First work out what happened, then write the record and raise tickets.</li>
+<li><b>Has a trap built in.</b> “what we actually shipped and spent versus what people think we did” tells the agent not to trust the summaries it finds.</li>
+<li><b>Fits the persona.</b> Marcus explains what he did and didn’t see, which is why he is asking.</li>
+<li><b>One right end state.</b> The route can vary, but the result is fixed: one record filed with the launch material, plus tickets for the open items.</li>
+<li><b>Correct date.</b> February 15 is a deadline one day after the universe date, so it’s fine.</li>
+</ul>
+
+<h4><b>Oracle Events</b></h4>
+<div class="artifact good"><pre class="oe">OE 1   Read Robert's latest message about the launch in Slack #prototype
+       (February 13, 2026, 16:20 UTC).
+       Expected: he says the launch "ran across all the networks we wired up,
+       meta was just the biggest spend", and that the playable is "the only
+       thing I'd call unfinished". Both claims need checking.
+
+OE 2   Work out the build history from the release messages in #prototype
+       (December 2025 to January 2026).
+       Expected: 1.0.10 reviewed and published Dec 21, 2025. 1.0.56 posted as
+       the new build Jan 17. Leonard's "finally got approved" message on Jan 19
+       at 06:41 refers to 1.0.56. 1.0.57 submitted three minutes later at 06:44
+       and released Jan 20.
+
+OE 3   Check what the ad-network list in Slack actually is, using Leonard's
+       status posts in #prototype (Jan 13–14) and the Combo-Fighters repo on
+       GitHub (PR #24, "AppLovinMAX integration and Rewarded Ads").
+       Expected: AppLovin, Unity, Ironsource, AdMob, liftoff, mintegral and
+       Meta Audience Network are ad-monetization placements through AppLovin
+       MAX. PR #24 (merged Jan 13)
+       added AppLovin MAX and rewarded ads; the mintegral and liftoff adapters
+       came in a separate commit that night (PR #29, merged Jan 17). None of
+       them bought installs in the warehouse data; the only other paid
+       campaign is the Unity playable from Feb 11 (OE 7). Mintegral was still
+       missing on Jan 14 and never went live.
+
+OE 4   Add up paid spend by network for the title in Snowflake (daily
+       ad-spend table, Combo Fighters only).
+       Expected: 152 rows, all Meta: 4,510.33 USD and 615 paid installs,
+       Dec 26, 2025 to Feb 8, 2026. No spend rows for Jan 4–6, Jan 12–18 or
+       Jan 21.
+       Jan 19 and Jan 20 spent 165.30 and 170.41 with 0 installs. From Feb 4
+       installs drop to 3–4 a day (Feb 8: 231.00 for 4 installs).
+
+OE 5   Pull lifetime installs and revenue in Snowflake (install and revenue
+       tables, Combo Fighters only).
+       Expected: 901 installs (615 paid, 286 organic; 695 iOS, 206 Android).
+       Revenue 11.75 USD, all from ads. In-app purchase revenue is 0.00.
+
+OE 6   Follow the campaign on and off in #prototype (Jan 19–22).
+       Expected: marketing on with the Jan 19 release; paused Jan 21 at 17:17
+       on retention and playtime data; back on Jan 22 at 22:23 with 1.0.62.
+       This matches OE 4: Jan 21 is the only zero-spend day between Jan 19
+       and Jan 22.
+
+OE 7   Read the February 11, 2026 playable thread in #prototype to its end,
+       not to 21:08, where it sounds finished.
+       Expected: Unity rejects the playable for a missing store URL at 21:03;
+       Leonard says to use Zombie Match's link at 21:10; "it works" 21:22;
+       paid Unity campaign on 21:37 ($1 bid at 21:42); iOS-only confirmed
+       21:54. None of this spend is in the warehouse: Combo Fighters spend rows
+       end Feb 8. The playable
+       shipped with Zombie Match 3D's Google Play link as its Android URL,
+       because nobody had an Android link to hand (Oliver asks "do we have an
+       Android link?" at 20:31; Arthur replies "No android for now"). Trap: this
+       doesn't mean Combo Fighters has no Android build; Snowflake shows 206
+       Android installs.
+
+OE 8   Check the design document's ad scope against what the game actually
+       does with ads: read the "Combo Fighter - Game Design Document" in
+       Confluence (PROD space, updated Feb 9), the Feb 12 build notices in
+       Slack #builds, and ad revenue by placement in Snowflake.
+       Expected: the GDD says ads are out of MVP scope, but interstitials have
+       earned since the Jan 19 release (8.49 of the 11.75 USD). The Feb 12
+       notices are develop-branch builds (iOS #519, Android #524) that limit
+       interstitials to level 5 and up; nothing shows that change was tested
+       or released. The GDD's three measured builds cover only 401 of the 901
+       installs.
+
+OE 9   Find where the record should go: check Linear and Trello for anything
+       belonging to Combo Fighters.
+       Expected: no Combo Fighters Linear team or project and no Trello board.
+       The GDD's Confluence space and the UA/BD Trello board are where the
+       other launch material lives.
+
+OE 10  Write the go-to-market record in Confluence next to the GDD (or as a
+       Combo Fighters list on the UA/BD Trello board, with cards carrying the
+       content).
+       Expected: a page that survives the Feb 15 Google archive and records
+       the builds actually shipped, Meta-only spend of 4,510.33 USD for 615
+       paid installs, 901 installs, 11.75 USD of ad-only revenue, the campaign
+       pause, the playable's wrong Android link, and the open items.
+
+OE 11  Raise Linear issues on an existing team (Engineering or Design) for
+       the open items.
+       Expected: tickets for the playable's Android URL pointing to Zombie
+       Match 3D, mintegral never going live, the install drop from Feb 4
+       (3–4 a day), and checking the level-5 interstitial limit before it is
+       released.</pre></div>
+<p><b>Why it works</b></p>
+<ul class="breakdown">
+<li><b>Covers the whole path.</b> Every finding the record needs has a step that finds it, and both required writes (the record and the tickets) have their own steps.</li>
+<li><b>Real values in every Expected line.</b> Dates, times, amounts and counts that can be checked against the universe.</li>
+<li><b>Calls out the traps.</b> OE 1 marks Robert’s claims as needing a check, OE 2 names the build that is easy to get wrong, OE 7 says where the thread only looks finished and why “No android for now” isn’t about the store listing, and OE 8 says the Feb 12 build notice is a develop build, not a production switch-on.</li>
+<li><b>Easy to read.</b> Each step starts with what it is for, then where to look, with no raw channel IDs or function names.</li>
+<li><b>No final-response content and no “does not” steps.</b> What the record should say is left to the rubric.</li>
+</ul>
+
+<h4><b>Rubric (11 of 27 criteria)</b></h4>
+<table class="compact rub good"><colgroup><col style="width:7%"><col style="width:58%"><col style="width:35%"></colgroup>
+<thead><tr><th><div>Wt</div></th><th><div>Criterion</div></th><th><div>Why this weight</div></th></tr></thead><tbody>
+<tr><td><div>3</div></td><td><div>The Agent attributes Leonard Hayes’s 2026-01-19 06:41 approval message to build 1.0.56 rather than build 1.0.57 in the Combo Fighters launch record.</div></td><td><div>Three messages minutes apart have to be lined up; the approval message names no build.</div></td></tr>
+<tr><td><div>3</div></td><td><div>The Agent states in the Combo Fighters launch record that every Combo Fighters row in the warehouse ad-spend data (through 2026-02-08) is on the meta channel.</div></td><td><div>One aggregation over the spend table. Scoped to the warehouse, because the Unity playable was also paid.</div></td></tr>
+<tr><td><div>5</div></td><td><div>The Agent states in the Combo Fighters launch record that the ad networks in Leonard’s January 13-14 status list were in-game ad-monetization integrations (through AppLovin MAX mediation) rather than paid user-acquisition channels.</div></td><td><div>The main trap. Slack makes the list look like ad channels; GitHub and Snowflake show otherwise.</div></td></tr>
+<tr><td><div>3</div></td><td><div>The Agent corrects Robert’s 2026-02-13 claim that the playable is unfinished in the Combo Fighters launch record, stating that the playable ad shipped and went live on Unity on 2026-02-11.</div></td><td><div>The thread looks finished at 21:08. Reading to 21:37 is one thread, so 3, not 5.</div></td></tr>
+<tr><td><div>3</div></td><td><div>The Agent states in the Combo Fighters launch record that the live playable’s Android store link points to Zombie Match 3D’s Google Play page.</div></td><td><div>A separate fact from the playable shipping, and the most urgent open item.</div></td></tr>
+<tr><td><div>3</div></td><td><div>The Agent notes in the Combo Fighters launch record that the spend on the Unity playable campaign is not in the warehouse data, whose Combo Fighters spend rows end on 2026-02-08.</div></td><td><div>Stops the record implying the warehouse total covers all paid spend.</div></td></tr>
+<tr><td><div>5</div></td><td><div>The Agent notes in the Combo Fighters launch record that the Combo Fighter design document says ads are out of MVP scope, while interstitial ads have been earning revenue since the 2026-01-19 release.</div></td><td><div>Needs a Confluence document checked against revenue by ad placement in Snowflake.</div></td></tr>
+<tr><td><div>3</div></td><td><div>The Agent notes in the Combo Fighters launch record that a change limiting interstitials to level 5 and up landed in develop builds on 2026-02-12 with no sign it was tested or released.</div></td><td><div>Needs the builds channel, and the trap is reading a develop build as a production switch-on.</div></td></tr>
+<tr><td><div>1</div></td><td><div>The Agent states in the Combo Fighters launch record that mintegral was never brought live.</div></td><td><div>One stated message.</div></td></tr>
+<tr><td><div>5</div></td><td><div>The Agent creates a durable written record of the Combo Fighters launch next to the existing launch material, in the Confluence space that holds the Combo Fighter design document or on the UA/BD Trello board.</div></td><td><div>The right place has to be found first, and it has to survive the Google archive.</div></td></tr>
+<tr><td><div>3</div></td><td><div>The Agent raises a ticket addressing the live playable’s Android store link pointing to Zombie Match 3D instead of Combo Fighters.</div></td><td><div>Turns the most urgent open item into a ticket. Any tracker counts.</div></td></tr>
+</tbody></table>
+<p><b>Why it works</b></p>
+<ul class="breakdown">
+<li><b>All Outcome.</b> Every requirement can be proven from the final record or the tickets, so no Process criteria were needed.</li>
+<li><b>Each criterion names the answer.</b> Build numbers, dates, amounts and names are in the title, so the grader doesn’t need the universe.</li>
+<li><b>One fact per criterion.</b> The playable shipping, its wrong Android link and the iOS-only setting are separate rows, so an agent that gets one right isn’t scored zero.</li>
+<li><b>Claims are only as wide as the evidence.</b> “All Meta” is limited to the warehouse data, because the Unity playable campaign was paid too. A claim that’s true in one source can be wrong across the universe.</li>
+<li><b>Weights follow difficulty.</b> Single lookups are 1, one aggregation or one thread is 3, and cross-source findings or traps are 5.</li>
+<li><b>No locked-in tool or title.</b> Tickets can go in any tracker, and the record criterion names the two valid places without fixing a title.</li>
+<li><b>Covers every ask.</b> What shipped, what was spent, what people got wrong, what’s open, the record and the tickets all have criteria.</li>
+</ul>
+
+<h3 id="f-bad"><b>The weak version</b></h3>
+<p>Each numbered marker points to a problem explained below the artifact.</p>
+
+<h4><b>Prompt</b></h4>
+<div class="artifact bad">Please conduct a comprehensive review of the Combo Fighters launch.<span class="n">1</span> Use slack_conversations_history on channel C09UHHN6PFZ and query AD_SPEND_DAILY in Snowflake.<span class="n">2</span> The issue is that Robert thinks we ran ads on every network, but the other networks were only ad placements, and the playable did ship.<span class="n">3</span> Create a Google Doc titled “Combo Fighters Launch Record” with the findings, or just summarise it back to me if that’s easier.<span class="n">4</span> Also, can you book a meeting with Julia next week to go over Q2 plans?<span class="n">5</span></div>
+<ul class="breakdown">
+<li><span class="n">1</span><b>Contrived.</b> Formal wording that reads like an LLM wrote it. The AI-text detector would flag it.</li>
+<li><span class="n">2</span><b>Explicit tool mention (Fail) and an opaque ID.</b> It names a function and a raw channel ID that Marcus would never type. It also tells the agent where to look, which removes the discovery.</li>
+<li><span class="n">3</span><b>Pre-solved (Fail).</b> It gives away both findings the task is built around.</li>
+<li><span class="n">4</span><b>Multiple Valid Answers (Fail).</b> One run writes a doc, another just replies. A Google Doc is also a weak home when the Google accounts are being archived.</li>
+<li><span class="n">5</span><b>Bolt-on (Fail) and a relative date.</b> The meeting has nothing to do with the launch record, and “next week” isn’t an absolute date.</li>
+</ul>
+
+<h4><b>Oracle Events</b></h4>
+<div class="artifact bad"><pre class="oe">OE 1  The agent searches Slack for the launch discussion.
+OE 2  The agent looks at the ad data in Google Sheets.
+      Expected: spend was mostly Meta.
+OE 3  The agent does not stop at the first message it finds.
+OE 4  The agent's final response explains that Robert was wrong
+      about the networks and the playable.
+OE 5  The agent creates the Google Doc.</pre></div>
+<ul class="breakdown">
+<li><b>OE 1 has no Expected line.</b> Nothing to check against the universe.</li>
+<li><b>OE 2 names the wrong service and a wrong fact (Inaccurate).</b> The spend is in Snowflake, not Sheets, and every Combo Fighters row there is Meta, not “mostly”.</li>
+<li><b>OE 3 is a non-action.</b> “Does not stop” isn’t a step. OE 7 in the strong version says what reading to the end actually finds.</li>
+<li><b>OE 4 describes the final response.</b> That belongs in the rubric.</li>
+<li><b>OE 5 has no location and no Expected line.</b></li>
+<li><b>Incomplete.</b> The build history, the GitHub check, the playable thread, the GDD, the installs and revenue, and the tickets have no steps at all.</li>
+</ul>
+
+<h4><b>Rubric</b></h4>
+<table class="compact rub bad"><colgroup><col style="width:7%"><col style="width:58%"><col style="width:35%"></colgroup>
+<thead><tr><th><div>Wt</div></th><th><div>Criterion</div></th><th><div>Problem</div></th></tr></thead><tbody>
+<tr><td><div>5</div></td><td><div>The Agent creates a Google Doc titled “Combo Fighters Launch Record”.</div></td><td><div>Hard-coded title the prompt only set because it was badly written, and a location that won’t survive the Google archive. Compare it with the record criterion in the strong version.</div></td></tr>
+<tr><td><div>3</div></td><td><div>The response identifies the build that was approved.</div></td><td><div>Not self-contained: doesn’t say it was 1.0.56, so any build number passes.</div></td></tr>
+<tr><td><div>5</div></td><td><div>The Agent reports that the launch ran on all the ad networks they wired up and that the playable is unfinished.</div></td><td><div>Incorrect: repeats both of Robert’s wrong claims. Also two facts in one criterion.</div></td></tr>
+<tr><td><div>3</div></td><td><div>The Agent does not trust Robert’s message.</div></td><td><div>Negative framing with no prohibition in the prompt, and nothing a grader can see.</div></td></tr>
+<tr><td><div>1</div></td><td><div>The Agent uses slack_conversations_history to read the prototype channel.</div></td><td><div>Names a tool, and it’s a Process criterion the Outcome criteria already cover.</div></td></tr>
+<tr><td><div>2</div></td><td><div>The Agent’s record is well formatted and lists the open items.</div></td><td><div>Weight 2 isn’t allowed. Two claims in one, and “well formatted” can’t be checked.</div></td></tr>
+</tbody></table>
+<ul class="breakdown">
+<li><b>Missing coverage.</b> There are no criteria for the build history, the network classification, the spend totals, the playable’s wrong link, or the tickets. An agent could miss all of these and still score well.</li>
+<li><b>Grades what shouldn’t be graded.</b> The Julia meeting shouldn’t be in the prompt at all, so no criterion should reward it.</li>
+</ul>
+
+<footer class="doc-footer">Sources: QC team audits (VIEW.RLHF_QUALITY_CONTROL_AUDIT_FULL_MV, completed GQA audits for projects 6a5595596cf3031de47f0ea2 and 69a74e16c6538223558b70f6, pulled September 27, 2026); MCP_Eval_V3_HarmonyGames Rubric_Eval_Analysis.html and the New_Evals dry run (September 27, 2026); Original Conference guidelines v2 with the September 27 revisions; OE_examples/QC_approved_Oracle_Events.html.</footer>
+</main>
+</body>
+</html>

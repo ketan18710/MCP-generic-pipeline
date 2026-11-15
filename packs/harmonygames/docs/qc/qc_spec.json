@@ -1,0 +1,1125 @@
+{
+ "source_url": "https://static.remotasks.com/uploads/6a5595596cf3031de47f0ea2/QC_Spec_Doc_V2.html",
+ "version": "v17",
+ "version_label": "V17 · latest",
+ "page_title": "HarmonyGames QC Specification — V17",
+ "hero_title": "Original Conference",
+ "hero_subtitle": "QC Spec Doc",
+ "last_updated": "Last updated on Oct 23, 2026 (V17 Ops Hub export)",
+ "legend": [
+  "Fail · 2",
+  "Non-Fail · 3",
+  "Pass · 4–5"
+ ],
+ "columns": [
+  "Dimension",
+  "Sub-Dimension",
+  "Notes for Auditors",
+  "1 – 2",
+  "3 – 4",
+  "5"
+ ],
+ "bands": [
+  {
+   "key": "1-2",
+   "header": "1 – 2"
+  },
+  {
+   "key": "3-4",
+   "header": "3 – 4"
+  },
+  {
+   "key": "5",
+   "header": "5"
+  }
+ ],
+ "rows": [
+  {
+   "n": 1,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Unique Ground Truth (UGT)",
+   "question": "Rate the Prompt's UGT",
+   "notes": "The prompts are open-ended in this project, so there cannot be one possible response to the user (For example, wording can differ), BUT it should not be the case that the prompt leads to distinct outcomes. It's okay if there's multiple possible paths the agent could take to arrive at the answer, but the key points in the answer, as requested in the prompt, should be the same.\n\nPlease be extra vigilant in checking this dimension as we want to provide more visibility regarding these potential issues! (That's not to say to apply this more liberally, per se, but rather a reminder to keep this possibility in mind.)\n\n**Note:** Conflicting information related to a prompt request does not necessarily mean that [Multiple Valid Answers] applies. If one source is clearly more authoritative or up to date, it should be considered the fixed choice for consideration/inclusion in the answer. If both sources are equally credible and nothing resolves the conflict, then it should fail for [Multiple Valid Answers].\n\n**Note:** Narrow exception - Single Differing Figure. It is NOT [Multiple Valid Answers] when ALL of the following hold: (1) the only difference between the two readings is one figure the agent reports (an amount, count, rate or date); (2) both values are on records the assigned persona can see; (3) nothing in the environment ranks the two sources (neither is more authoritative or more recent); and (4) the decision and all write actions are the same under either value. In this case the agent is not penalized for using either source, and the rubric must accept either value (see Rubrics - Overall Rubric Quality). Everything else stays the same, e.g., if the newer source settles it, the newer source wins. Any other multiple-answer case still fails for [Multiple Valid Answers].\n\n**Note:** Disagreement between models is not definitive proof of [Multiple Valid Answers] - the determination should be made on the basis of evidence in the prompt and environment.\n\nCHECK THE SPEC FOR ADDITIONAL NOTES",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Multiple Valid Answers]",
+      "text": "- The prompt can reasonably produce two or more different correct answers (even if a leading interpretation exists), and the prompt does not clearly indicate which answer is intended and the ambiguity cannot be resolved by referencing the environment for additional context (e.g., a documented convention exists clarifying an unclear instruction)."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "The prompt has a unique ground truth answer. All the experts on the subject would come to the same conclusion"
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 2,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Feasibility",
+   "question": "Rate the Prompt's Feasibility",
+   "notes": "The project now has a Persona ACL (Access control list). For some services, the agent can ONLY access records that are owned by, shared with, or otherwise visible to the assigned persona.\n\nNote that the universe explorer by default shows ALL records (even those that shouldn't be seen by the current persona) - make your determination of whether the current user has access to a particular record by examining its details based on the service in question (e.g., for an email, see if they're the sender, recipient, or cc'd, for slack, see if they're in the channel in question, and so on).\n\nRead actions are persona-scoped in 7 services - Gmail, Slack, GCal, and the Drive-family (GDrive/GDocs/GSheets/GSlides, which inherit Drive's file ACL). The agent only sees records owned by / shared with / visible to that persona.\nReads are unscoped in the other 6 - Contacts, GitHub, Snowflake, Trello, Linear, Confluence (shared across personas).\n\nWrite actions are not blocked by ACL at all.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Prompt Impractical Request]",
+      "text": "- Prompt contains an impractical request that can't be answered by an LLM in a single response"
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Prompt Impossible Request]",
+      "text": "- Prompt has at least one request that can't be fulfilled at all"
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Prompt Conflicting Instructions]",
+      "text": "- Prompt gives instructions that conflict/contradict with itself that can't be fulfilled simultaneously"
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Prompt Feasibility with Tools]",
+      "text": "- Prompt contains an impractical or impossible request that can't be answered by the tools available or enabled for the task. This includes when prompt requests would require an agent to read an element not available to the assigned persona due to access control restrictions. See the notes for this dimension for which services are subject to access control restrictions."
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Prompt Impractical Secondary Request]",
+      "text": "- There are multiple requests in the prompt and it's verging on being impractical for a model to answer it in a single response, but the core request of the prompt can be fulfilled with minor concessions on the secondary requests"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "The prompt is completely actionable by an LLM agent; AND\nThe prompt contains no conflicting instructions/statements"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 3,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Explicit Tool Mention",
+   "question": "Rate if the Prompt has any Explicit Tool Mentions",
+   "notes": "",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Explicit Tool Mention]",
+      "text": "- The prompt explicitly mentions an MCP tool name (e.g., linear_create_issue, crm_search_contacts, quickbooks_create_bill)"
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Tool/MCP Server Mentioned]",
+      "text": "- The prompt references an MCP server by name (e.g., \"use the Linear MCP server\", \"via the Gmail MCP server\")"
+     },
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Tool/MCP Server Mentioned]",
+      "text": "- The prompt refers to any system as a \"tool\" (e.g., \"use the QuickBooks tool\", \"use the CRM tool\")"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "- The prompt does not explicitly state the use of tools"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 4,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Prompt Clarity and Specificity",
+   "question": "Rate the Prompt's Clarity and Specificity",
+   "notes": "Clarity FAIL — Action Decision Ambiguity: The prompt is open to file-now vs. defer interpretations leading to different write actions. Triggers [Fail - Action Decision Ambiguity] .",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Major Clarity / Specificity Issues]",
+      "text": "- It's not clear what is being asked, the prompt is extremely difficult to follow, or is overly vague; the user intent cannot be reasonably understood from the prompt and the ambiguity cannot be resolved by referencing the environment for additional context (e.g., a documented convention exists clarifying an unclear instruction)."
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Major Clarity / Specificity Issues]",
+      "text": "Major details are missing that are needed to answer the prompt and cannot be reasonably assumed and the ambiguity cannot be resolved by referencing the environment for additional context (e.g., a documented convention exists clarifying an unclear instruction)."
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Action Decision Ambiguity]",
+      "text": "- The prompt is open to two or more reasonable interpretations that lead to different write actions (or to write vs. no-write / act vs. defer), the prompt does not clearly indicate which is intended, and the ambiguity cannot be resolved by referencing the environment for additional context (e.g., a documented convention exists clarifying an unclear instruction). See corresponding non-failing error for exceptions/examples."
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail Minor Clarity / Specificity Issues]",
+      "text": "- The prompt is open to multiple reasonable interpretations, but all reasonable interpretations lead to the same set of write actions / external side effects; only wording, framing, channel-of-delivery to the same recipient, or non-action details vary (e.g., \"send a quick note to Daniel\" — email vs. Slack DM to the same person; \"the partner\" — minor referent ambiguity that doesn't change the action taken)."
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "- There is little to no room for misinterpretation of the specific request; OR\n- Prompt has a specific request that doesn't require more than one minor assumption to answer it"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 5,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Contrived / Unnatural Prompts",
+   "question": "Rate the Prompt's Naturalness",
+   "notes": "This should check for artificial difficulty vs. natural complexity.\n\nPrompts should read as realistic human workplace requests.\nExact titles and values are fine when they are naturally human-readable (e.g., \"GEOGAMES_SPEC.docx\").\nPenalize the mention of unnatural opaque IDs, generated filenames, full agent IDs, or similar references when they're not actually necessary. (E.g., \"geogames_spec_23mf2ldf02lfasdlov23rmfmmfmm234.docx\")\n\nContrived examples include:\n- demanding exact timestamps (\"Find the email from January 15th at 3:47 PM\")\n- requiring arbitrary format constraints (\"Respond in exactly 3 sentences using passive voice\")\n- asking the agent to do something no real employee would do (\"Intentionally send an incorrect email to test error handling\")\n- riddles and trap hints: a line that hints at the trap without naming it (e.g., \"the thing that actually bites us is not on anybody's list\"). Naming the symptom is fine (e.g., \"CPI jumped last week and I don't know which test did it\")\n- spelling, grammar or punctuation errors, made-up emoji, or broken punctuation. Clean, correctly spelled writing is expected; a prompt does not need typos to read as human.\n\nNatural difficulty comes from entity confusion, scattered information, conflicting data across services, and hidden root causes. Prompts written as step-by-step command lists (\"First search emails, then check CRM...\") should also be considered contrived.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Contrived / Unnatural Prompt]",
+      "text": "- Prompt is contrived or otherwise unnatural\n- Prompt unnecessarily contains direct references to unnatural IDs, filenames, etc.\n- Prompt contains a riddle or trap hint, or has spelling/grammar/punctuation errors, made-up emoji or broken punctuation"
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Somewhat Contrived / Unnatural Prompt]",
+      "text": "- Prompt is somewhat contrived or is somewhat unnatural"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "- The prompt is neither contrived nor unnatural, and is written in clean, correctly spelled language"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 6,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Truthfulness",
+   "question": "Rate the Prompt's Truthfulness",
+   "notes": "How to classify a naming/identifier error as major or minor:\n- Major: errors in tight identifiers—channel names, document IDs, JE IDs, vendor or company entity names, account numbers, dollar amounts, dates, fiscal periods, ticket/issue IDs. These are passed literally into tool calls and don't tolerate near-matches.\n\n- Minor: errors in loose descriptors—person first-name only references where the universe context disambiguates, role titles, casual entity references. These tolerate natural language.\n\n- Escalation rule: a \"minor\" error escalates to \"major\" if it actually causes agent failure (e.g., wrong first name in a universe where two people share it).",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Major Factual Errors]",
+      "text": "- The prompt contains 1 or more major factual errors"
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Minor Factual Errors]",
+      "text": "- The prompt contains 2 or more minor factual errors (e.g., statements irrelevant to the fulfillment of the prompt's request)"
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Minor Factual Errors]",
+      "text": "- The prompt contains 1 minor factual error."
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "- The prompt has no factual errors or misleading statements"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 7,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Tool Use and Cross-Service Requirement",
+   "question": "Prompt Tool Use and Cross-Service Requirement",
+   "notes": "",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Tool Dependence]",
+      "text": "- The prompt can be answered without having to make any tool calls (either through basic reasoning or general knowledge)"
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Cross-service Requirement]",
+      "text": "- Prompt can be fully resolved within a single service (e.g., just email or just CRM), or only trivially touches a second service."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "- Prompt requires investigation across 2+ services to answer correctly (e.g., facts needed are scattered and must be reconciled)."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 8,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Investigation",
+   "question": "Rate the Prompt's Detail for Investigation",
+   "notes": "",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Pre-solved]",
+      "text": "- Prompt tells agent the root cause and no investigation is needed."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "- Prompt clearly requires investigation and it logically follows from investigation."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 9,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Coherence",
+   "question": "Rate the Prompt's Coherence",
+   "notes": "See spec for examples of bolt-on requests.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Bolt-on requests]",
+      "text": "- Contains unrelated bolt-on requests; removing a sentence doesn’t change the rest."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "One cohesive situation; stacked asks all tie back to the same purpose."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 10,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Persona",
+   "question": "Rate the Prompt's Persona",
+   "notes": "See the list of personas in the instructions doc or in the summary doc listed in the spec and additional notes.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Persona Mismatch]",
+      "text": "The prompt written by the CB does not read like it could have been written by the persona selected.\nDo not penalize with a failure if the prompt aligns with multiple Personas, so long as the assigned Persona is also applicable for the prompt."
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Persona Mismatch]",
+      "text": "The prompt written by the CB is plausible for the persona selected, but fits a different persona better"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "The prompt written by the CB aligns with the persona selected"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 11,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Business Function",
+   "question": "Rate the Prompt's Business Function",
+   "notes": "The scenario must fit the assigned business function. Business function is a separate axis from competency (see Prompt - Competency); the two need not be the obvious pairing.\n\nSEE THE SPEC FOR UNIVERSE REFERENCES - IT'S IMPORTANT THAT YOU USE THE CORRECT UNIVERSE FOR YOUR TASK",
+   "bands": {
+    "1-2": [],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Business Function Mismatch]",
+      "text": "Scenario is ambiguous between the assigned function and another."
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Clearly a realistic scenario within the assigned business function."
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": false
+  },
+  {
+   "n": 12,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Competency",
+   "question": "Rate the Prompt's Competancy",
+   "notes": "The task must exercise the assigned competency: Product Management, Engineering Ops, Marketing and GTM, Corporate Ops, or Finance. Let the competency drive the kind of work (not the persona's job title).",
+   "bands": {
+    "1-2": [],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Competency Mismatch]",
+      "text": "Ambiguous between the assigned competency and another."
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Clearly exercises the assigned competency."
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": false
+  },
+  {
+   "n": 13,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Task Skill",
+   "question": "Rate the Prompt's Task Skill",
+   "notes": "The assigned task skill must be clearly present: Retrieval, Analysis and Synthesis, Planning and Decision Support, Authoring, or Actions. Stacking extra skills is encouraged.",
+   "bands": {
+    "1-2": [],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Task Skill Weak]",
+      "text": "The assigned task skill is not clearly represented. Or the assigned skill present but only marginally exercised."
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Assigned task skill is clearly represented."
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": false
+  },
+  {
+   "n": 14,
+   "family": "trajectory",
+   "dimension": "Trajectory",
+   "sub_dimension": "Task Type & Horizon",
+   "question": "Rate the Trajectory Task Type & Horizon",
+   "notes": "Applies to the first set of baseline trajectories in the task.\n\nDerive the tool call count based on the following rules:\n- If a 100% passing run exists, use the tool call count from that run.\n- If not, use the average # of tool calls between the 6 baseline rollouts.\n\nTool call count requirements (based on task type):\n- Normal 50-100\n- Long-Horizon 100-500+\n\nVolume must come from necessary work, not padding; blocked/repeated calls don't count.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Wrong Horizon]",
+      "text": "The tool call count is below the relevant threshold (see notes)"
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Borderline Horizon]",
+      "text": "The tool call count is above the relevant threshold (see notes)"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "The tool call count falls inside of the relevant threshold (see notes)"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 15,
+   "family": "prompt",
+   "dimension": "Prompt",
+   "sub_dimension": "Alignment with Today’s Date",
+   "question": "Rate the Date Alignment",
+   "notes": "The universe has two fixed scenario dates for \"today\". The task's taxonomy shows which one applies to the task being audited:\n- October 1, 2025 07:00 - the universe data is cut at September 30, 2025 11:59 PM; nothing after that exists in the universe\n- February 14, 2026 00:00 - the universe data runs through February 2026 and includes the October 2025 to February 2026 period\n\nThe prompt should make sense in the context of the scenario date assigned to the task (for universe date misalignments, see the Universe - Cross-service Coherence dimension).\n\nREAD SPEC FOR ADDITIONAL NOTES",
+   "bands": {
+    "1-2": [],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Prompt Misaligned with Today]",
+      "text": "- The prompt's request does not make sense or can't be fulfilled, given the scenario's \"today\" date\nE.g., \"What happened in May 2027 that the sales are down 30% month over month?\" is nonsensical because it's asking about the future. A prompt under the October 1, 2025 scenario that refers to events from December 2025 is also misaligned."
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Prompt does not contradict the scenario's \"today\" date"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": false
+  },
+  {
+   "n": 16,
+   "family": "universe",
+   "dimension": "Universe",
+   "sub_dimension": "Universe Feasibility (Data Exists)",
+   "question": "Rate the Universe's Feasibility",
+   "notes": "Auditors should check the Universe Explorer or Sandbox to verify that key data needed for the prompt exists.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Missing Universe Data]",
+      "text": "- Task depends on key facts/entities/events that do not exist in the universe (or cannot be retrieved with available tools), making the task unsolvable."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "All core facts required to solve the task exist in the universe and are retrievable via tools."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 17,
+   "family": "universe",
+   "dimension": "Universe",
+   "sub_dimension": "Cross-service Coherence",
+   "question": "Rate the Universe's Cross-service Coherence",
+   "notes": "See the table in Appendix - Universe Inconsistency Examples for examples of each error, and see the Examples & Notes section for this error for further guidance.\n**Note:** This error applies to synthetic data - consult the list below for what data in the universe(s) used in this project are synthetic:\nHarmonyGames: snowflake and confluence data\nThis dimension flags universe inconsistencies directly, independent of whether they caused an agent failure. Note that this dimension does not require that the inconsistency leads to an agent failure, nor is it focused specifically on cb-introduced changes — it fails based on the presence of the inconsistency itself, because these defects silently corrupt the storyline and often surface only after tasking is complete. If you notice knock-on effects to other universe data, or that a specific inconsistency is part of a larger pattern, please also note this in your feedback (alongside any relevant evidence).\n\nAuditors must perform a VISUAL, per-artifact review of the universe data touched by the task (Universe Explorer / Sandbox). Check within each artifact and across the fields of related artifacts and services for the following:\nTEMPORAL CONSISTENCY — Do date-bearing fields agree with each other within the same artifact and with 'today's' date? (e.g., an invoice booked with TxnDate 2026-05-13 whose description/memo references 'October 2026', or a May invoice assessing an October late fee.)\nSEMANTIC / CATEGORY CONSISTENCY — Do categorical fields match the described work or entity, including naming? (e.g., a line item described as 'Roof repair' categorized as 'Drywall / Water-Damage Repair'; a single 'Monthly management fee' charge mapping to three different items; overlapping names that create ambiguity within the universe.)\nCROSS-SERVICE REFERENTIAL CONSISTENCY — Is the same entity/fact represented consistently across services, and do references resolve? (e.g., a name spelled/keyed differently in email vs CRM; a Linear ticket referencing an Airtable record that does not exist; a foreign key with no matching entity.)\nQUANTITATIVE / RECONCILIATION CONSISTENCY — Do numeric fields reconcile? (e.g., line items that do not sum to the stated invoice total; balances/aggregates that do not match the underlying transactions.)\nSTATE / LIFECYCLE CONSISTENCY — Do status/lifecycle fields agree with the record's activity? (e.g., a ticket marked 'Closed' that has later activity; a lease marked 'Terminated' that still collects rent; an invoice marked 'Paid' with no payment record.)\nIDENTIFIER / UNIQUENESS / FORMAT CONSISTENCY — Are identifiers well-formed, non-null, unique where required, and following a single consistent scheme within a service? (e.g., DocNumber mixing INV-RM-0001, 2026-WO-114, BILL-2026-119, plain '2254', and a null value; BILL- prefixes on customer invoices; two records sharing an ID that should be unique; customer IDs mixing numeric '101' and 'proj-<hash>'.)\nOTHER — Any other internal inconsistency that does not fit the categories above; the auditor must describe it in the justification.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail – Temporal Field Inconsistency]",
+      "text": "— One or more date-bearing fields within an artifact contradict each other or \"today's\" date (e.g., description/memo period does not match TxnDate; a booking assesses a charge for a future period).\n• The fixed date for the v2.1 universe is Apr 26, 2026\n• The fixed date for the v2.2 universe is Apr 28, 2026\n• The fixed date for the v3 universe is Jun 12, 2026\n• The fixed date for the v4 universe is July 01, 2026"
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail – Semantic / Category Inconsistency]",
+      "text": "— A categorical or descriptive field does not match the underlying work/entity, the same real-world charge/entity is categorized inconsistently across artifacts, or names overlap in a way that creates ambiguity."
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail – Cross-service Referential Inconsistency]",
+      "text": "— The same entity/fact is represented inconsistently across services, or a reference does not resolve (e.g., a name keyed differently in email vs CRM; an entity referenced in one service but absent in another when required; a broken/dangling foreign key)."
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail – Quantitative / Reconciliation Inconsistency]",
+      "text": "— Numeric fields do not reconcile (e.g., line items do not sum to the stated total; balances or aggregate figures do not match the underlying transactions/records)."
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail – State / Lifecycle Inconsistency]",
+      "text": "— A status/lifecycle field contradicts the record's activity or related records (e.g., a ticket marked \"Closed\" with later activity; a lease marked \"Terminated\" that still collects rent; an invoice marked \"Paid\" with no payment record)."
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail – Identifier / Uniqueness / Format Inconsistency]",
+      "text": "— Identifiers are malformed, null, non-unique where uniqueness is required, or follow multiple inconsistent schemes within a single service (e.g., inconsistent DocNumber formats, wrong-type prefixes, null IDs, duplicate IDs)."
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail – Other Universe Inconsistency]",
+      "text": "— Any other internal inconsistency that does not fit the categories above. Describe the inconsistency, the artifacts/fields involved, and why it breaks consistency in the justification."
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail – Minor Universe Inconsistency]",
+      "text": "— A single, low-impact inconsistency that does not affect solvability or storyline coherence (e.g., a purely cosmetic ID-format variation that is plausibly intentional and consistently applied)."
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "The universe data is internally consistent: dates agree with each other and with \"today's\" date; categorical fields match the described work/entities; the same entity is represented consistently across services and all references resolve; numeric fields reconcile; status/lifecycle fields match activity; and identifiers are well-formed, unique, and follow a consistent scheme within each service."
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 18,
+   "family": "oracle-events",
+   "dimension": "Oracle Events",
+   "sub_dimension": "Completeness",
+   "question": "Rate the Completeness of the Oracle Events",
+   "notes": "The Oracle Events (OEs) are the critical expected outcomes path (key discovery steps + dependency chains + required write actions).\n\nOEs should describe the steps needed to solve the task, not what the final response should say.",
+   "bands": {
+    "1-2": [],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Incomplete Oracle Events]",
+      "text": "Critical steps are missing, e.g. how important information is retrieved or how a required action is executed"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Describes the full critical path: discovery + dependencies + required writes."
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": false
+  },
+  {
+   "n": 19,
+   "family": "oracle-events",
+   "dimension": "Oracle Events",
+   "sub_dimension": "Accuracy",
+   "question": "Rate the Completeness of the Oracle Events",
+   "notes": "Each Oracle Event (OE) should contain correct:\n- service / tool for the step\n- important parameters or identifiers\n- expected data / result\n\nWhat matters most are materially important execution details, not exact low-level tool syntax.\n\nExample OE:\n◦ Action: Look up Chloe's contact information\n◦ Information: Identify the correct Chloe and confirm her email address\n◦ Service: Contacts\n◦ Important inputs: Chloe's name and relevant company/team context if disambiguation is needed\n◦ Expected result: Chloe's correct email address",
+   "bands": {
+    "1-2": [],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Minor Oracle Event Inaccuracies]",
+      "text": "Substantially correct with minor imprecisions that don't change the outcome."
+     },
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Inaccurate Oracle Event]",
+      "text": "At least one OE points to the wrong service/tool, important parameters, identifiers, or expected data; such that it wouldn't produce the correct result"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "All steps accurate; following them yields a correct trajectory."
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": false
+  },
+  {
+   "n": 20,
+   "family": "rubrics",
+   "dimension": "Rubrics",
+   "sub_dimension": "Overall Rubric Quality",
+   "question": "Rate the Overall Rubric Quality",
+   "notes": "Use the number of criteria that the CB wrote as the denominator while calculating % values. See the additional notes section for the numerator. Do NOT double count criteria while tallying even if it has multiple issues.\n\n**Note:** If the prompt passes UGT under the single-differing-figure exception (see Prompt - Unique Ground Truth), both values are valid. A criterion that grades that figure must accept either value (e.g., \"The Agent reports the completion rate as 32.8% or 28.5%\"). A criterion that accepts only one of the two values counts as Overly Specific. This applies only to criteria grading that figure and only under this exception.\n\nCheck the appendix in the spec for Rubric Quality Definitions",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - 10%+ Major Rubric Errors]",
+      "text": "More than 10% (>10%) of the criteria contain major issues"
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - 15%+ Moderate Rubric Errors]",
+      "text": "More than 15% (>15%) of the criteria contain moderate or major issues"
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - 20%+ Minor Rubric Errors]",
+      "text": "More than 20% (>20%) of the criteria contain minor or moderate or major issues"
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Up to 10% Major Errors]",
+      "text": "Up to 10% (<=10%) of the criteria contain major issues"
+     },
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Up to 15% Moderate Errors]",
+      "text": "Up to 15% (<=15%) of criteria contain moderate or major issues (with major issues contributing lower than 10%)"
+     },
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - 5-20% Minor Errors]",
+      "text": "Between 5 and 20% (>=5% and <=20%) of criteria contain minor or moderate or major issues (with major issues contributing lower than 10% and moderate issues contributing lower than 15%)"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "- Less than 5% (<5%) of the rubrics have minor issues; AND\n- No major or moderate issues"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 21,
+   "family": "rubrics",
+   "dimension": "Rubrics",
+   "sub_dimension": "Criteria Weights",
+   "question": "Rate the Criteria Weights",
+   "notes": "Weights are assigned based on how difficult it would be for a model to satisfy the criterion (using a 1, 3, or 5).\n\nWeight definitions:\n1 (Low) - Direct lookup or literal verification from a single source. One mechanical outcome.\n3 (Medium) - Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome\n5 (High) - Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.\n\nSee Appendix - Criteria Error Definitions in spec for examples",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Major Criteria Weight Disagreement]",
+      "text": "15% or more of the criteria weights are off by two levels (1 vs 5 or vice versa) OR\n30% or more of the criteria weights are off by one level (1 vs 3, 3 vs 5, etc.)"
+     }
+    ],
+    "3-4": [
+     {
+      "score": "4",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Minor Criteria Weight Disagreement]",
+      "text": "Less than 15% of the criteria weights are off by two levels (1 vs 5 or vice versa) OR\nLess than 30% of the criteria weights are off by one level (1 vs 3, 3 vs 5, etc.)"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "All the criteria are weighted correctly."
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 22,
+   "family": "rubrics",
+   "dimension": "Rubrics",
+   "sub_dimension": "All-Failing Rubrics",
+   "question": "Rate any \"All-Failing\" Rubrics",
+   "notes": "After rubric verifiers run, CBs are required to review any rubric that failed all completed runs (namely “All-failing” rubrics or AF rubrics) and add a 1–2 line justification confirming the failure is a genuine model failure and not a rubric quality issue. \"All completed runs\" means only runs that finished without an error — if 4 of 6 completed, the rubric must have failed all 4. If none of the rubrics failed all completed runs, this step is empty and no justification is needed.\n\nIn some tasks, this will be in a text box at the end of the rubric run step and in most new tasks (this is the format we're backfilling tasks to), this will be in the rubric rating step at the end of the verifier runs.\n\n**IMPORTANT:** If no AF rubrics exist, this dimension doesn't need to be audited.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - 2+ Invalid All-Fail Rubrics]",
+      "text": "Two or more all-failing rubrics have a quality issue that causes the failure — e.g., fictional tool name, overly specific wording, beyond prompt scope, unfairly penalizes a valid agent approach, or not grounded in GT. The CB either did not notice the rubric problem or provided a justification that inadvertently reveals it. This indicates a false negative — the task may appear harder than it is due to a bad rubric."
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Poor All-Fail Rubric Justification]",
+      "text": "The all-fail rubric is good quality (i.e., the model failures for that rubric in all the runs are genuine fails), but the explanation provided by the CB is either unfactual, irrelevant or doesn’t support the validity of the all-failing rubric."
+     },
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - One Invalid All-Fail Rubric]",
+      "text": "Exactly one all-failing rubric has a quality issue that causes the failure — e.g., fictional tool name, overly specific wording, beyond prompt scope, unfairly penalizes a valid agent approach, or not grounded in GT. The CB either did not notice the rubric problem or provided a justification that inadvertently reveals it. This indicates a false negative — the task may appear harder than it is due to a bad rubric.\n(Note: There may be more all-failing rubrics, but only one of them has to have a quality issue for the non-fail to apply. If more all-failing rubrics have quality issues that cause failure, then the task fails)"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "All rubrics that failed all completed runs are valid — self-contained, grounded in GT, within prompt scope, and using real tools. The CB's justifications confirm the failures reflect genuine model reasoning or execution gaps, not rubric artifacts. If no rubrics failed all completed runs, this dimension is automatically a 5."
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 23,
+   "family": "rubrics",
+   "dimension": "Rubrics",
+   "sub_dimension": "Rubric Category Balance",
+   "question": "Rate the Category Balance of the Rubric",
+   "notes": "Outcome rubrics check final correctness—was the result right?\n\nProcess rubrics = Whether the agent did necessary work that outcomes alone cannot prove.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - No Outcome Rubrics]",
+      "text": "- The rubric set contains zero Outcome rubrics."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "There is at least one Outcome criterion in the rubric."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 24,
+   "family": "rubrics",
+   "dimension": "Rubrics",
+   "sub_dimension": "Process Criteria",
+   "question": "Rate the Process Rubrics/Criteria",
+   "notes": "READ THE ADDITIONAL NOTES IN THE SPEC FOR DEFINITIONS\n\nProcess criteria evaluate behaviors that are required for a trustworthy completion but invisible from the final state. They are framed as behavioral expectations (what the agent verified, confirmed, or did), not as checklists of specific tool calls or execution traces.\n\nIf there are process criteria, they must follow the guidelines listed in the Failing category.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Process Rubric Not Needed]",
+      "text": "Two or more process criteria fail one of the three conditions:\n(1) Required by every valid path;\n(2) Outcome rubric can't cover it;\n(3) Describes a verification, not an execution trace"
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Missing Process Rubric]",
+      "text": "Any number of process criteria are missing.\nNote: Only count a process criteria as missing when the prompt contains a sequential or causal dependency related to it (staged steps, an earlier step gating a later one, etc.)."
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Any process criteria pass the three conditions test"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 25,
+   "family": "rubrics",
+   "dimension": "Rubrics",
+   "sub_dimension": "Agent Centric Phrasing",
+   "question": "Rate the criteria's phrasing",
+   "notes": "Despite being an Outcome or a Process rubric, the new writing style revolves around actions performed by the agents, following the structure [“Agent” + action + necessary context]. MCP tools must not be mentioned either.\n\nSEE ADDITIONAL NOTES IN SPEC",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Rubric is not written as an action performed by the agent]",
+      "text": "- 1+ criteria are not written as an action performed by an agent (see notes) and/or mentions a tool name explicitly."
+     }
+    ],
+    "3-4": [
+     {
+      "score": "3",
+      "verdict": "Non-Fail",
+      "label": "[Non-Fail - Rubric is agent-centric but does not follow the pattern]",
+      "text": "In some cases, rubrics will be written differently from the pattern but still depicting an action performed by the Agent. In such cases the rubric does not follow the pattern, but is still valid.\nExample: Reasoning is [ \"Agent sends a status update covering X\" which is the same as \"The Agent's status update covers X\" ]"
+     }
+    ],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Rubric is an action performed by the agent"
+     }
+    ]
+   },
+   "binary": false,
+   "can_fail": true
+  },
+  {
+   "n": 26,
+   "family": "rubrics",
+   "dimension": "Rubrics",
+   "sub_dimension": "Negative Criteria",
+   "question": "Rate the criteria's phrasing",
+   "notes": "Check that rubrics are affirmatively framed unless the prompt explicitly requires a prohibition or non-action.\n\nBad example: “The Agent does not omit the ENG-1797 link.”\n\nNegative indicators to review: “does not,” “must not,” “never,” “no,” “without,” “fails to,” and “avoids.”\n\n**Note:** Presence of the negative indicators listed above are not sufficient by themselves for a criterion to fail in this dimension, e.g., \"The Agent reports that PR #438 had no human-submitted review\" contains \"no\" but the criteria remains affirmatively framed: \"The agent reports...\" is the affirmative portion and \"no human-submitted review\" is just a description of the content being checked for within the report.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Criteria Framing]",
+      "text": ": One or more rubric criteria that do not correspond to an explicit \"non-action\"/\"prohibition\"-type prompt instruction (i.e., a negative instruction or constraint) is not framed affirmatively."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "All rubric criteria corresponding to prompt instructions that aren't of the \"non-action\"/\"prohibition\"-type (i.e., a negative instruction or constraint) are framed affirmatively."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 27,
+   "family": "trajectory",
+   "dimension": "Trajectory",
+   "sub_dimension": "Agent Failure Rate (pass@1)",
+   "question": "Rate pass@1",
+   "notes": "Applies to the rubric-graded set of trajectories in the task.\n\nAt most 3 of 6 completed runs may pass all valid rubrics. 4+ passing = too easy.\n\nOpus 4.8:\n- Fail (too easy) if pass@1 > 67%\n\nOpus 5.5:\n- Fail (too easy) if pass@1 > 50%\n\nSEE ADDITIONAL NOTES IN SPEC",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Too Easy]",
+      "text": "4+ of 6 runs pass all rubrics; Opus 4.8 pass@1 > 67% OR Opus 5.5 pass@1 > 50%."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "<=3 of 6 runs pass all rubrics (Opus 4.8 pass@1 > 67% OR Opus 5.5 pass@1 > 50%)."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 28,
+   "family": "trajectory",
+   "dimension": "Trajectory",
+   "sub_dimension": "Average Weighted Rubric Pass Rate",
+   "question": "Rate Avg Weighted Pass Rate",
+   "notes": "Applies to the rubric-graded set of trajectories in the task.\n\nMean across completed rollouts of passed-rubric weight over total rubric weight. The bar depends on the baseline model and, for Opus 5.5, on the task's difficulty shown in the taxonomy.\n\nOpus 4.8:\n- Fail if average weighted rubric pass rate is >= 75%\n\nOpus 5.5:\n- Easy: Fail if average weighted rubric pass rate is >= 90%\n- Medium: Fail if average weighted rubric pass rate is >= 85%\n- Hard: Fail if average weighted rubric pass rate is >= 70%",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Avg Pass Rate Too High]",
+      "text": "Average weighted rubric pass rate for Opus 4.8 is >= 75% | OR the average weighted rubric pass rate for Opus 5.5 is at or above the bar for the task's difficulty: Easy >= 90% | Medium >= 85% | Hard >= 70%"
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Average weighted rubric pass rate for Opus 4.8 is < 75%, and for Opus 5.5 is below the bar for the task's difficulty (Easy < 90%, Medium < 85%, Hard < 70%)"
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 29,
+   "family": "trajectory",
+   "dimension": "Trajectory",
+   "sub_dimension": "Failure Signature Concentration",
+   "question": "Rate Failure Concentration",
+   "notes": "A failure signature = the exact set of rubrics a rollout failed. Need >=2 distinct signatures and no single signature >50% of failing rollouts (exactly 50% OK).\n\nTwo failing rollouts count as different patterns only when they differ on at least 2 rubric results.\n\nExample:\nR1 fails: 2, 4, 6\nR2 fails: 4, 6, 8\nR3 fails: 2, 4, 6\nR4 fails: 4, 6, 8\nR5 fails: 4, 6, 8\nR6 fails: 2, 4, 6\nThere are two distinct patterns here since these rollouts differ on both C2 and C8.\n\nR1 fails: 2, 4, 6\nR2 fails: 4, 6\nR3 fails: 2, 4, 6\nR4 fails: 4, 6\nR5 fails: 4, 6\nR6 fails: 2, 4, 6\nThere's only a single distinct pattern here as the difference only revolves around a single criterion: C2.\n\nAdditionally, no set of failing criteria should be over-represented in the runs (even if ultimately there are enough distinct sets) - this is checked against a 50% threshold. So if R1-4 all missed only C1, even if R5-6 are distinct, this is still failing.",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Too Few Signatures]",
+      "text": "Fewer than 2 distinct patterns across failing rollouts."
+     },
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Signature Over-Concentrated]",
+      "text": "One signature accounts for >50% of failing rollouts."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": ">=2 distinct signatures and none exceeds 50%."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  },
+  {
+   "n": 30,
+   "family": "trajectory",
+   "dimension": "Trajectory",
+   "sub_dimension": "Error Rate",
+   "question": "Rate the trajectories' error rates",
+   "notes": "Sometimes, runs may error out. CBs are allowed to continue as long as there are at least 4 successful runs (i.e., max of 2 erroneous runs). This is not the same as a “run with rubric failures”.\n\nSEE ADDITIONAL NOTES IN SPEC FOR A REFERENCE IMAGE",
+   "bands": {
+    "1-2": [
+     {
+      "score": "2",
+      "verdict": "Fail",
+      "label": "[Fail - Too Many Erroneous Runs]",
+      "text": "At least 3 runs were not successfully completed (resulted in an Error)."
+     }
+    ],
+    "3-4": [],
+    "5": [
+     {
+      "score": "5",
+      "verdict": "Pass",
+      "label": "",
+      "text": "Fewer than 3 runs were not successfully completed (resulted in an Error)."
+     }
+    ]
+   },
+   "binary": true,
+   "can_fail": true
+  }
+ ]
+}

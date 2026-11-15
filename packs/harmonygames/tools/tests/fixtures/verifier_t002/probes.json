@@ -1,0 +1,74 @@
+{
+ "task": "002",
+ "note": "T002 probes for tools/_seeds traj scripts (B-01): the literal patterns of the scratch reach.py, bb.py and bb2.py, moved into data. Paths are relative to the repo root. A new task writes its own task/probes.json with the same keys.",
+ "runs_dir": "Archive/task002_robert_mktg-gtm_retrieval/evidence/runs",
+ "runs": [
+  [
+   "R1",
+   "opus_baseline/run1.json"
+  ],
+  [
+   "R2",
+   "opus_baseline/run2.json"
+  ],
+  [
+   "R3",
+   "opus_baseline/run3.json"
+  ],
+  [
+   "R4",
+   "opus_baseline/run4.json"
+  ],
+  [
+   "R5",
+   "opus_baseline/run5.json"
+  ],
+  [
+   "R6",
+   "opus_baseline/run6.json"
+  ],
+  [
+   "HARD",
+   "opus_hardness_run1/trajectory.json"
+  ]
+ ],
+ "mcp_prefix_re": "^mcp__mcp_[0-9a-f]+__",
+ "probes": {
+  "dec12_voodoo_5K": "Voodoo \\(they only do very small checks",
+  "dec12_any_needle": "does not move the needle",
+  "habby_prototypes": "(?i)new prototypes",
+  "rollic_fell_apart": "(?i)fell apart at the last minute",
+  "homa_decline_1118": "(?i)matching opportunity",
+  "homa_any": "(?i)\\bhoma\\b",
+  "saygames_decline": "(?i)SayGames",
+  "udo_decline": "(?i)ROI-positive",
+  "crazy_signed": "(?i)contract signed",
+  "supercell_bridge": "(?i)supercell \\(sent\\)",
+  "behold": "(?i)behold",
+  "bogazici": "(?i)bo[gğ]azi[cç]i",
+  "stopped": "Stopped the test"
+ },
+ "bb": {
+  "input_patterns": [
+   "C09SWTHEMEW",
+   "(?i)nbp7547",
+   "1770770314"
+  ],
+  "result_flags": {
+   "stopped": "Stopped the test",
+   "parent_ts_in_res": "1770770314"
+  }
+ },
+ "bb2": {
+  "input_patterns": [
+   "(?i)boombit"
+  ],
+  "result_flags": {
+   "0210msg": "1770725775|WW event campaign is ongoing",
+   "PARENT": "1770770314",
+   "RC7": "\"reply_count\": 7|reply_count\\\\\": 7",
+   "LRT0213": "(?s)^(?=.*latest_reply_time)(?=.*2026-02-13)",
+   "chan-name": "nbp7547"
+  }
+ }
+}

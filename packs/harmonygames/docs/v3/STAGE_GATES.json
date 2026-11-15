@@ -1,0 +1,566 @@
+{
+  "note": "Every check a stage of AGENTS.md section 3 needs, in order, for tools/stage_gate.py. Paths are relative to the repo root; {task} is the task folder. who = who acts when the check fails (AGENT, or USER for platform actions). A check is skipped only by a user line in {task}/WAIVERS.md. Stages 0-4 run to /injection and /prompt; later stages are added as they are automated.",
+  "stages": [
+    {
+      "stage": 0,
+      "name": "Assignment",
+      "checks": [
+        {
+          "id": "0.0",
+          "what": "no frozen or locked artifact has changed since its hand-off (tools/versions.py)",
+          "kind": "cmd",
+          "cmd": "{py} tools/versions.py check --task {task}",
+          "pass": "VERSIONS: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "0.1",
+          "what": "task/1_assignment.md records all eight axes",
+          "kind": "rows",
+          "path": "{task}/1_assignment.md",
+          "rows": [
+            "Business function",
+            "Persona",
+            "Role",
+            "Competency",
+            "Task skill",
+            "Task type",
+            "Universe date",
+            "Difficulty mode"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "0.2",
+          "what": "task/BUDGET.md exists",
+          "kind": "file",
+          "paths": [
+            "{task}/BUDGET.md"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "0.3",
+          "what": "task/0_PERMISSION.md names the Mode B records",
+          "kind": "grep",
+          "path": "{task}/0_PERMISSION.md",
+          "regex": "docs/permissions/",
+          "who": "AGENT"
+        },
+        {
+          "id": "0.4",
+          "what": "the platform id recorded in task/1_assignment.md (taskId, else the attempt id; the archive is named by it, OC-107)",
+          "kind": "grep",
+          "path": "{task}/1_assignment.md",
+          "regex": "(?i)(taskId|attempt id)\\s*:\\s*`?[0-9a-f]{24}\\b",
+          "who": "AGENT"
+        },
+        {
+          "id": "0.5",
+          "what": "no line in task/0_STATUS.md is dated after the clock: every time is read from `date`, never written ahead (task 016 logged 03:20-04:35 at 00:30; OC-108)",
+          "kind": "clock",
+          "path": "{task}/0_STATUS.md",
+          "who": "AGENT"
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "name": "Explore",
+      "checks": [
+        {
+          "id": "1.1",
+          "what": "persona backbone (QL I3) result saved",
+          "kind": "file",
+          "paths": [
+            "{task}/queries/*/I3*.result.json"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "1.2",
+          "what": "persona scope (R1) result saved",
+          "kind": "file",
+          "paths": [
+            "{task}/queries/*/R1*.result.json"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "1.3",
+          "what": "local dump parity for the persona: localdb.py compare saved with PARITY PASS (only when a dump is loaded for the task's date)",
+          "kind": "grep",
+          "path": "{task}/queries/*/*.parity.txt",
+          "regex": "PARITY PASS",
+          "when": "localdb",
+          "who": "AGENT"
+        },
+        {
+          "id": "1.4",
+          "what": "every query round has a README with kill conditions, written before its results",
+          "kind": "readmes",
+          "path": "{task}/queries",
+          "who": "AGENT"
+        },
+        {
+          "id": "1.5",
+          "what": "cap_check on every saved result: no CUT or SHORT unless the round's README rules it",
+          "kind": "caps",
+          "path": "{task}/queries",
+          "who": "AGENT"
+        },
+        {
+          "id": "1.6",
+          "what": "persona supply & mode check saved (supply_check.py: locks COHORT_MODE=BASE|BIG_SQL and TRAP_MODE=HIDDEN_DEPTH|STOP_ANSWER_AND_S_UNIT)",
+          "kind": "cmd",
+          "cmd": "{py} tools/supply_check.py --r1 {task}/queries/recon_r1/R1_persona_scope.result.json --localdb {date} --out {task}/findings/supply.json",
+          "pass": "SUPPLY CHECK: PASS",
+          "who": "AGENT"
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "Design (mechanical checks)",
+      "checks": [
+        {
+          "id": "2.1",
+          "what": "task/3_design.md has its TASK SHAPE line and TRAP PLAN",
+          "kind": "grep_all",
+          "path": "{task}/3_design.md",
+          "regexes": [
+            "TASK SHAPE:",
+            "TRAP PLAN"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "2.2",
+          "what": "trap_plan_check PASS with the task's mode: the BANK §5 lever caps and the 62% trap weight are errors (OC-108); the counted-trap number after grouping is a WARN guide (OC-111)",
+          "kind": "cmd",
+          "cmd": "{py} tools/trap_plan_check.py {task}/3_design.md --difficulty {difficulty}",
+          "pass": "TRAP PLAN CHECK: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "2.3",
+          "what": "supply design check PASS (enforces >=24 items in BIG_SQL mode, calibrated call floor >=115, and Two-Engine D-unit + S-unit counts)",
+          "kind": "cmd",
+          "cmd": "{py} tools/supply_check.py --verify-design {task}/3_design.md --supply {task}/findings/supply.json --seed {task}/5_seed.sql",
+          "pass": "SUPPLY DESIGN CHECK: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "2.4",
+          "what": "recon round 2 (the silence sweep on every proposed trap item) result saved before the seed (AGENTS.md section 3, stage 1; OC-108)",
+          "kind": "file",
+          "paths": [
+            "{task}/queries/recon_r2/*.result.json|{task}/queries/recon_r2/*.out.txt"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "2.5",
+          "what": "trap replay saved before the seed: 'No seed until the replay gate passes' (AGENTS.md section 3, stage 2; tools/trap_replay.py; OC-108)",
+          "kind": "file",
+          "paths": [
+            "{task}/findings/trap_replay_*.txt"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "2.6",
+          "what": "the pre-built harden step is written in the design, switched off (AGENTS.md section 8; OC-108)",
+          "kind": "grep",
+          "path": "{task}/3_design.md",
+          "regex": "(?im)^#{1,4} .*harden",
+          "who": "AGENT"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "Seed and prompt (cheap checks first, then the council)",
+      "checks": [
+        {
+          "id": "3.1",
+          "what": "the seed is generated by build_seed.py",
+          "kind": "file",
+          "paths": [
+            "{task}/5_seed.sql",
+            "{task}/build_seed.py",
+            "{task}/5_seed_manifest.md"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "3.2",
+          "what": "seed_replay lint 0 FAIL",
+          "kind": "cmd",
+          "cmd": "node tools/seed_replay/seed_replay.js lint {task}/5_seed.sql",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.3",
+          "what": "seed_replay fresh on the mock base",
+          "kind": "cmd",
+          "cmd": "node tools/seed_replay/seed_replay.js fresh --base {base} {task}/5_seed.sql",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.4",
+          "what": "seed_replay repaste (every block guarded)",
+          "kind": "cmd",
+          "cmd": "node tools/seed_replay/seed_replay.js repaste --base {base} {task}/5_seed.sql",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.4v",
+          "what": "localdb verify-seed PASS on the real universe dump (FKs, counters, SC-26 inbound base-text collisions, sender camouflage)",
+          "kind": "cmd",
+          "cmd": "{py} tools/localdb.py verify-seed {task}/5_seed.sql --date {date}",
+          "pass": "VERIFY SEED: PASS",
+          "when": "localdb",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.5",
+          "what": "beacon check PASS (docs/BANK.md §4, B4)",
+          "kind": "cmd",
+          "cmd": "{py} tools/beacon_check.py --base {base} --seed {task}/5_seed.sql --manifest {task}/5_seed_manifest.md {localdb_arg}",
+          "pass": "BEACON CHECK: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.5r",
+          "what": "reach checklist answered for every counted and spare trap, on the current seed (docs/v3/REACH_CHECKLIST.md)",
+          "kind": "reach",
+          "design": "{task}/3_design.md",
+          "paths": [
+            "{task}/qc/reach_*.result.json"
+          ],
+          "newer_than": [
+            "{task}/5_seed.sql"
+          ],
+          "when": "localdb",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.5c",
+          "what": "reach answers allow every counted trap (trap_plan_check --reach)",
+          "kind": "cmd",
+          "cmd": "{py} tools/trap_plan_check.py {task}/3_design.md --reach",
+          "pass": "REACH CHECK: PASS",
+          "when": "localdb",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.5d",
+          "what": "design gate PASS on the current seed (docs/v3/council/DESIGN_GATE.md), recorded in the status block",
+          "kind": "grep",
+          "path": "{task}/0_STATUS.md|{task}/README.md",
+          "regex": "design gate: PASS\\b.*\\b{seed8}",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.5w",
+          "what": "no counted or spare decider shares a distinctive word with its ask, stop or the request, counting attached file names; the stop's own name or file stem must not find the decider among the newest hits (ask_overlap_check --strict --with-d --require-files on the dump, OC-102, OC-108)",
+          "kind": "cmd",
+          "cmd": "{py} tools/ask_overlap_check.py {task}/findings/ask_overlap.json --localdb {date} --strict --with-d --require-files --seed-sql {task}/5_seed.sql --quiet",
+          "pass": "ASK OVERLAP: PASS",
+          "when": "localdb",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.5s",
+          "what": "style-leak test PASS on the current seed (docs/v3/council/STYLE_LEAK.md, OC-106), recorded in the status block",
+          "kind": "grep",
+          "path": "{task}/0_STATUS.md|{task}/README.md",
+          "regex": "style-leak: PASS\\b.*\\b{seed8}",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.6",
+          "what": "prompt_check 0 ERROR",
+          "kind": "cmd",
+          "cmd": "{py} tools/prompt_check.py {task}/6_prompt.txt --sentences --facts {task}/findings/entity_ledger.md --universe-date {date}",
+          "fail": "\\bERROR\\b",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.6e",
+          "what": "early sandbox turn saved (docs/v3/recon/EARLY_SANDBOX_BRIEF.md, OC-103), or the design says it is not needed",
+          "kind": "any",
+          "who": "USER",
+          "any": [
+            {
+              "kind": "file",
+              "paths": [
+                "{task}/sandbox/*/EARLY_1TURN.md"
+              ]
+            },
+            {
+              "kind": "grep",
+              "path": "{task}/3_design.md",
+              "regex": "EARLY SANDBOX: not needed \\("
+            }
+          ]
+        },
+        {
+          "id": "3.6p",
+          "what": "design pre-mortem PASS on the current seed, recorded in the status block with the seed sha8 (PM_CHIEF; AGENTS.md section 3, stage 3; OC-108)",
+          "kind": "grep",
+          "path": "{task}/0_STATUS.md|{task}/README.md",
+          "regex": "pre-mortem: PASS\\b.*\\b{seed8}",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.8",
+          "what": "readings test PASS on the frozen seed and prompt",
+          "kind": "cmd",
+          "cmd": "{py} tools/qc_council.py readings {task} --check",
+          "pass": "READINGS GATE: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.8r",
+          "what": "seed readiness PASS on the current seed: the blind skeleton draft of this seed exists and carries no carve-out on a record outside the counted and spare traps; neighbour-scan rows are leads only, and undecided ones print as WARN with their count, never FAIL (coordinator ruling 2026-11-07: the scan caught 6 of 19 causes across six tasks, docs/cleanup/seed_readiness_backtest.md; tools/seed_readiness.py; AGENTS.md section 6)",
+          "kind": "cmd",
+          "cmd": "{py} tools/seed_readiness.py {task} --check",
+          "pass": "READINESS: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.9m",
+          "what": "local measure PASS on the current seed: 8 local Opus 5.5 rollouts in the frozen setting, local mean at most the cap minus 10, at least 2 failure patterns with none over half, all-fail rows at most a third of the mean loss, mean local MCP calls at least 125 (tools/hgmcp/measure_task.py; AGENTS.md section 3 stage 3 and section 8; 2026-11-15)",
+          "kind": "grep",
+          "path": "{task}/evidence/local_measure/REPORT_{seed8}.md",
+          "regex": "LOCAL MEASURE: PASS {seed8}",
+          "who": "AGENT"
+        },
+        {
+          "id": "4.1",
+          "what": "local gate PASS for /injection on the exact bytes",
+          "kind": "cmd",
+          "cmd": "{py} tools/local_gate_check.py {task} --cmd injection",
+          "pass": "LOCAL GATE: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "4.2",
+          "what": "/injection eval logged in task/BUDGET.md before it ran",
+          "kind": "grep",
+          "path": "{task}/BUDGET.md",
+          "regex": "(?i)injection",
+          "who": "AGENT"
+        },
+        {
+          "id": "4.4",
+          "what": "local gate PASS for /prompt on the exact bytes",
+          "kind": "cmd",
+          "cmd": "{py} tools/local_gate_check.py {task} --cmd prompt",
+          "pass": "LOCAL GATE: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "4.5",
+          "what": "/prompt eval logged in task/BUDGET.md before it ran",
+          "kind": "grep",
+          "path": "{task}/BUDGET.md",
+          "regex": "(?i)/?prompt",
+          "who": "AGENT"
+        },
+        {
+          "id": "3.7",
+          "what": "1-turn sandbox verifier saved, newer than the seed and the prompt",
+          "kind": "file",
+          "paths": [
+            "{task}/sandbox/*/sandbox_verify_*.result.md"
+          ],
+          "newer_than": [
+            "{task}/5_seed.sql",
+            "{task}/6_prompt.txt"
+          ],
+          "who": "USER"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "Validate: /injection and /prompt (Portal Runs)",
+      "checks": [
+        {
+          "id": "4.3",
+          "what": "/injection report saved with FINAL VERDICT: PASS",
+          "kind": "grep",
+          "path": "{task}/evidence/evals/injection/run*.md",
+          "newest": true,
+          "exclude": "followup|analysis|notes|diff|summary|plan|draft",
+          "regex": "FINAL VERDICT[^:\\n]*:\\s*\\**(PASS)\\**",
+          "who": "USER"
+        },
+        {
+          "id": "4.6",
+          "what": "/prompt report saved with FINAL VERDICT: PASS or NON-FAIL",
+          "kind": "grep",
+          "path": "{task}/evidence/evals/prompt/run*.md",
+          "newest": true,
+          "exclude": "followup|analysis|notes|diff|summary|plan|draft",
+          "regex": "FINAL VERDICT[^:\\n]*:\\s*\\**(PASS|NON[- ]FAIL)\\**",
+          "who": "USER"
+        },
+        {
+          "id": "4.7",
+          "what": "the newest reports are of the current bytes (artifact_check)",
+          "kind": "cmd",
+          "cmd": "{py} tools/artifact_check.py {task}",
+          "pass": "ARTIFACT CHECK: PASS",
+          "who": "AGENT"
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "Prove It: Pre-check, /hardness, Baselines, Oracle Events & Rubrics",
+      "checks": [
+        {
+          "id": "5.1",
+          "what": "pre-check trajectory saved under evidence/runs/precheck*",
+          "kind": "file",
+          "paths": [
+            "{task}/evidence/runs/precheck*/*/trajectory.json|{task}/evidence/runs/precheck*/trajectory.json"
+          ],
+          "who": "USER"
+        },
+        {
+          "id": "5.1p",
+          "what": "pre-check branch: hand grade on the draft rubric at or over the cap or with no planned trap missed -> harden; within 25 points of the cap -> the pre-built step must be on (harden_step_on); else proceed (AGENTS.md section 8; evidence/runs/precheck*/hand_grade.json; OC-111)",
+          "kind": "precheck",
+          "paths": [
+            "{task}/evidence/runs/precheck*/hand_grade.json"
+          ],
+          "who": "AGENT"
+        },
+        {
+          "id": "5.1h",
+          "what": "/hardness report saved with PASS or NON-FAIL (score 3-5)",
+          "kind": "grep",
+          "path": "{task}/evidence/evals/hardness/run*.md",
+          "newest": true,
+          "exclude": "followup|analysis|notes|diff|summary|plan|draft",
+          "regex": "(FINAL VERDICT[^:\\n]*:\\s*\\**(PASS|NON[- ]FAIL)\\**|\\b[345]\\s*/\\s*5\\b)",
+          "who": "USER"
+        },
+        {
+          "id": "5.2",
+          "what": "six baseline trajectories saved under evidence/runs/baselines*",
+          "kind": "file",
+          "paths": [
+            "{task}/evidence/runs/baselines*/run_1/trajectory.json",
+            "{task}/evidence/runs/baselines*/run_6/trajectory.json"
+          ],
+          "who": "USER"
+        },
+        {
+          "id": "5.2d",
+          "what": "Route-1 pre-rubric divergence scan on the 6 baseline trajectories (baseline_gate.py --diverge)",
+          "kind": "cmd",
+          "cmd": "{py} tools/baseline_gate.py --diverge {baselines_dir}",
+          "pass": "DIVERGENCE SCAN",
+          "who": "AGENT"
+        },
+        {
+          "id": "5.3a",
+          "what": "local gate PASS for /oe on the exact bytes",
+          "kind": "cmd",
+          "cmd": "{py} tools/local_gate_check.py {task} --cmd oe",
+          "pass": "LOCAL GATE: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "5.3",
+          "what": "/oe report saved with FINAL VERDICT: PASS",
+          "kind": "grep",
+          "path": "{task}/evidence/evals/oe/run*.md",
+          "newest": true,
+          "exclude": "followup|analysis|notes|diff|summary|plan|draft",
+          "regex": "FINAL VERDICT[^:\\n]*:\\s*\\**(PASS)\\**",
+          "who": "USER"
+        },
+        {
+          "id": "5.4",
+          "what": "rubric_lint 0 ERROR on 9_rubrics.json",
+          "kind": "cmd",
+          "cmd": "{py} tools/rubric_lint.py {task}/9_rubrics.json --oe {task}/8_oracle_events.txt --prompt {task}/6_prompt.txt",
+          "fail": "\\bERROR\\b",
+          "who": "AGENT"
+        },
+        {
+          "id": "5.4a",
+          "what": "local gate PASS for /rubric on the exact bytes (FULL on Run 1, 5-field hash-locked DELTA on Run 2+)",
+          "kind": "cmd",
+          "cmd": "{py} tools/local_gate_check.py {task} --cmd rubric",
+          "pass": "LOCAL GATE: PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "5.5",
+          "what": "/rubric report saved with FINAL VERDICT: PASS",
+          "kind": "grep",
+          "path": "{task}/evidence/evals/rubric/run*.md",
+          "newest": true,
+          "exclude": "followup|analysis|notes|diff|summary|plan|draft",
+          "regex": "FINAL VERDICT[^:\\n]*:\\s*\\**(PASS)\\**",
+          "who": "USER"
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "name": "Builder Sync, Verifier Hard Gate, All-Fail JSON & Human Time Estimate",
+      "checks": [
+        {
+          "id": "6.0",
+          "what": "Criteria Builder matches 9_rubrics.json (builder_check.py accepts HTML or JSON, outputs 2-column diff table & WORKING_RUBRICS.json)",
+          "kind": "cmd",
+          "cmd": "{py} tools/builder_check.py {builder_latest} {task}/9_rubrics.json --sync --out-dir {task}/paste",
+          "pass": "\\bMATCH\\b",
+          "who": "AGENT"
+        },
+        {
+          "id": "6.1",
+          "what": "verifier baseline raw paste saved in evidence/review_stub*",
+          "kind": "file",
+          "paths": [
+            "{verifier_stub}/evidence/verifier_baseline_raw.txt"
+          ],
+          "who": "USER"
+        },
+        {
+          "id": "6.2",
+          "what": "Hard Gate after 6 runs: Mean < cap, Pass@1 < cap, Row 29 absorb_share <= 50.0%, valid failures, and AF_justifications.json in platform screen order",
+          "kind": "cmd",
+          "cmd": "{py} tools/baseline_gate.py --verifier {verifier_stub} --difficulty {difficulty} --trajectories {baselines_dir}",
+          "pass": "BASELINE GATE \\({difficulty_up}\\): PASS",
+          "who": "AGENT"
+        },
+        {
+          "id": "6.3",
+          "what": "Human Time Estimate (11_time_estimate.md, from docs/templates/TIME_ESTIMATE.md) written with its **Total: N hours.** line and <2000-char field text, shared in chat for immediate update",
+          "kind": "grep",
+          "path": "{task}/11_time_estimate.md",
+          "regex": "\\*\\*(?:Total|Estimate):\\s*\\d+(?:\\.\\d+)?\\s*hours?\\.?\\*\\*",
+          "who": "AGENT"
+        },
+        {
+          "id": "6.4",
+          "what": "final artifact hash parity across all eval reports (artifact_check)",
+          "kind": "cmd",
+          "cmd": "{py} tools/artifact_check.py {task}",
+          "pass": "ARTIFACT CHECK: PASS",
+          "who": "AGENT"
+        }
+      ]
+    }
+  ]
+}

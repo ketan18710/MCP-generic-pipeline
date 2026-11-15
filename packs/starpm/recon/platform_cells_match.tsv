@@ -1,0 +1,21 @@
+task	model	rubric_file	rubric_rows	cells	unmatched_titles
+6a5edd8f8ff3d52983052960	Opus_4.8	10_Rubrics_Platform.json	28	168	runs 6; cells per run [28, 28, 28, 28, 28, 28]; rubric rows 28; unmatched titles 0
+6a5edd8f8ff3d52983052960	Gemini_3.5_Flash	10_Rubrics_Platform.json	28	168	runs 6; cells per run [28, 28, 28, 28, 28, 28]; rubric rows 28; unmatched titles 0
+6a601ed7c6008d15eb965fa4	Opus_4.8	7_Rubrics.json	40	240	runs 6; cells per run [40, 40, 40, 40, 40, 40]; rubric rows 40; unmatched titles 0
+6a601ed7c6008d15eb965fa4	Gemini_3.5_Flash	7_Rubrics.json	40	240	runs 6; cells per run [40, 40, 40, 40, 40, 40]; rubric rows 40; unmatched titles 0
+6a601ed7c6008d15eb965fbc	Opus_4.8	15_Updated_Rubrics.json	42	252	runs 6; cells per run [42, 42, 42, 42, 42, 42]; rubric rows 42; unmatched titles 0
+6a601ed7c6008d15eb965fbc	Gemini_3.5_Flash	15_Updated_Rubrics.json	42	252	runs 6; cells per run [42, 42, 42, 42, 42, 42]; rubric rows 42; unmatched titles 0
+6a601ed7c6008d15eb965fce	Opus_4.8	10_Rubrics_Platform.json	41	246	runs 6; cells per run [41, 41, 41, 41, 41, 41]; rubric rows 41; unmatched titles 0
+6a601ed7c6008d15eb965fce	Gemini_3.5_Flash	10_Rubrics_Platform.json	41	246	runs 6; cells per run [41, 41, 41, 41, 41, 41]; rubric rows 41; unmatched titles 0
+6a62cca28baa8e61615012b4	Opus_4.8	10_Rubrics_Platform.json	23	138	runs 6; cells per run [23, 23, 23, 23, 23, 23]; rubric rows 23; unmatched titles 0
+6a62cca28baa8e61615012b4	Gemini_3.5_Flash	10_Rubrics_Platform.json	23	138	runs 6; cells per run [23, 23, 23, 23, 23, 23]; rubric rows 23; unmatched titles 0
+6a62cca28baa8e61615012ca	Opus_4.8	15_Updated_Rubrics.json	60	360	runs 6; cells per run [60, 60, 60, 60, 60, 60]; rubric rows 60; unmatched titles 0
+6a62cca28baa8e61615012ca	Gemini_3.5_Flash	15_Updated_Rubrics.json	60	360	runs 6; cells per run [60, 60, 60, 60, 60, 60]; rubric rows 60; unmatched titles 0
+6a6525cd79712508d8dafd7b	Opus_4.8	15_Updated_Rubrics.json	27	162	runs 6; cells per run [27, 27, 27, 27, 27, 27]; rubric rows 27; unmatched titles 0
+6a6525cd79712508d8dafd7b	Gemini_3.5_Flash	15_Updated_Rubrics.json	27	162	runs 6; cells per run [27, 27, 27, 27, 27, 27]; rubric rows 27; unmatched titles 0
+6a6525cd79712508d8dafd7d	Opus_4.8	7_Rubrics.json	36	216	runs 6; cells per run [36, 36, 36, 36, 36, 36]; rubric rows 36; unmatched titles 0
+6a6525cd79712508d8dafd7d	Gemini_3.5_Flash	7_Rubrics.json	36	216	runs 6; cells per run [36, 36, 36, 36, 36, 36]; rubric rows 36; unmatched titles 0
+hvac_readiness_signoff_6a62cca2	Opus_4.8	7_Rubrics.json	17	0	Traceback (most recent call last): |   File "~/Desktop/Personal/eval-pipeline/core/sim/platform_cells.py", line 40, in <module> |     cells, un = parse(page, rubric) |   File "~/
+hvac_readiness_signoff_6a62cca2	Gemini_3.5_Flash	7_Rubrics.json	17	0	Traceback (most recent call last): |   File "~/Desktop/Personal/eval-pipeline/core/sim/platform_cells.py", line 40, in <module> |     cells, un = parse(page, rubric) |   File "~/
+makeready_closeout_11b_deferred_floor	Opus_4.8	10_Rubrics_Platform.json	23	138	runs 6; cells per run [23, 23, 23, 23, 23, 23]; rubric rows 23; unmatched titles 0
+makeready_closeout_11b_deferred_floor	Gemini_3.5_Flash	10_Rubrics_Platform.json	23	138	runs 6; cells per run [23, 23, 23, 23, 23, 23]; rubric rows 23; unmatched titles 0

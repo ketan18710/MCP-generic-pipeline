@@ -1,0 +1,81 @@
+{
+  "name": "<project-slug>",
+  "description": "<one sentence: who the agent acts as, in what simulated company, over which services>",
+  "platform": {
+    "name": "<platform>",
+    "evals": [
+      "<the platform's review commands, e.g. /prompt, /rubric>"
+    ],
+    "graded_model": "<exact model id the platform grades, e.g. claude-opus-5-5>"
+  },
+  "artifacts": {
+    "seed": "5_seed.sql",
+    "prompt": "6_prompt.txt",
+    "rubric": "9_rubrics.json"
+  },
+  "universe": {
+    "name": "<universe id>",
+    "date": "<YYYY-MM-DD the universe treats as today>",
+    "clock": "<ISO UTC start time of a run>",
+    "base_db": "<local database name holding the base universe>",
+    "loader": "<how the base is loaded: a dump file, JSON per service, or 'none yet'>",
+    "pg": {
+      "host": "~/.hg_localdb/sock",
+      "port": 54316,
+      "user": "postgres",
+      "bin": "/opt/homebrew/opt/postgresql@16/bin"
+    }
+  },
+  "sim": {
+    "mcp_server_name": "<the MCP server name the platform's agent sees; tools appear as mcp__<name>__<tool>>",
+    "services_dir": "sim",
+    "tool_names_file": "sim/observed_schema.json",
+    "param_schema_files": [
+      "platform/<tool catalog json>"
+    ],
+    "plain_output_tools": [],
+    "golden_corpora": [
+      "sim/golden_<task>.json"
+    ],
+    "platform_tool_prefix_regex": "<optional: extra prefix regex, e.g. ^mcp_mcp[0-9a-f]{8}_>",
+    "descriptions_file": "<optional: tool descriptions json>",
+    "write_tools_file": "<optional: sim/write_tools.json, the explicit write-tool list>",
+    "error_style": "<optional: error_executing or omit for bare JSON>"
+  },
+  "rollout": {
+    "model": "<graded model id>",
+    "effort": "medium",
+    "permission_mode": "default",
+    "builtin_tools": [
+      "Read",
+      "Grep",
+      "Glob",
+      "Write",
+      "Edit",
+      "Task",
+      "TodoWrite"
+    ]
+  },
+  "difficulty": {
+    "caps": {
+      "easy": 90,
+      "medium": 85,
+      "hard": 70
+    },
+    "band_margin": 10,
+    "max_wall_share": 0.3333,
+    "tier_min_local_calls": 125,
+    "metric": "mean_weighted_score",
+    "min_valid_runs": 6
+  },
+  "gates": "gates.json",
+  "vars": {
+    "difficulty": "<mode of the current task>"
+  },
+  "rules": {
+    "agents": "AGENTS.md",
+    "bank": "../../core/bank/bank.json",
+    "lessons": "../../lessons/LESSONS.md"
+  },
+  "template_version": "2026-11-15b"
+}

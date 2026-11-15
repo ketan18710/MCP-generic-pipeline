@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt and rubric errors</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #fff;
+    color: #1c1c1c;
+    font: 16px/1.55 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  .page { max-width: 760px; margin: 0 auto; padding: 52px 28px 80px; }
+  h1 {
+    margin: 0 0 8px;
+    font-family: Georgia, "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    color: #111;
+  }
+  .sub { margin: 0 0 18px; color: #6b6b66; font-size: 14.5px; }
+  h2 { margin: 34px 0 8px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+  h3 { margin: 22px 0 6px; font-size: 16.5px; font-weight: 700; }
+  p { margin: 8px 0 12px; }
+  a { color: #1c1c1c; }
+  code { font-family: Consolas, "SF Mono", Menlo, monospace; font-size: 0.92em; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 16px; font-size: 14.5px; }
+  th {
+    background: #2c2c2c;
+    color: #fff;
+    text-align: left;
+    font-weight: 650;
+    padding: 8px 12px;
+  }
+  td { padding: 8px 12px; border-bottom: 1px solid #ececec; vertical-align: top; }
+  tbody tr:nth-child(even) { background: #f6f6f5; }
+  td.k { font-weight: 700; width: 22%; }
+  td.blank { height: 36px; }
+  .callout {
+    background: #fbf6ef;
+    border-left: 4px solid #c47b2b;
+    padding: 12px 16px 14px;
+    margin: 16px 0;
+  }
+  .callout .label {
+    color: #c47b2b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .07em;
+    margin-bottom: 6px;
+  }
+  .ex { margin: 8px 0 4px; }
+  .ex .tag {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    margin: 14px 0 6px;
+  }
+  .bad .tag { color: #c2261c; }
+  .good .tag { color: #0d7a50; }
+  .box {
+    border-left: 3px solid;
+    padding: 10px 14px;
+    margin: 0;
+  }
+  .bad .box { background: #fdf1ef; border-color: #e24b42; }
+  .good .box { background: #ecf8f2; border-color: #1f9d62; }
+  .why { margin: 8px 0 0; }
+  ul, ol { margin: 8px 0 14px; padding-left: 22px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Prompt and rubric errors</h1>
+  <p class="sub">HarmonyGames · Fill this before you submit · Updated October 4, 2026</p>
+  <p>From 340 prompt reviews and 343 rubric reviews. 104 prompts failed. 130 rubrics failed. A score of 1 or 2 fails that requirement, and the attempt takes the lowest score.</p>
+
+  <table>
+    <thead><tr><th>Date</th><th>Updates</th></tr></thead>
+    <tbody>
+      <tr><td>Oct 4, 2026</td><td>First issue. The blanks that close the prompt and rubric fails in those reviews, then the bad line and the good line for each.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>1 · How to read this</h2>
+  <p>Do the blanks in order. Stop at the first one you cannot fill, fix the task, then continue. An empty blank is an open fail.</p>
+  <div class="callout">
+    <div class="label">THE TEST BEFORE YOU SUBMIT</div>
+    Write Reading A and Reading B. If the decision, the writes, the destination, or the contents differ, quote the sentence or the record that kills one of them. If you cannot quote it, the task fails. The sections after the form are only for a blank that will not fill.
+  </div>
+
+  <h2>2 · Kill the other reading</h2>
+  <p>Write the outcome you want, then the best other outcome a careful person could still defend. This blank is most of the prompt fails.</p>
+  <table>
+    <thead><tr><th></th><th>Reading A, the one you want</th><th>Reading B, the best other one</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Decision</td><td class="blank"></td><td class="blank"></td></tr>
+      <tr><td class="k">Writes</td><td class="blank"></td><td class="blank"></td></tr>
+      <tr><td class="k">Destination</td><td class="blank"></td><td class="blank"></td></tr>
+      <tr><td class="k">Contents</td><td class="blank"></td><td class="blank"></td></tr>
+      <tr><td class="k">Quote</td><td class="blank" colspan="2"></td></tr>
+    </tbody>
+  </table>
+  <p>The quote has to be a prompt sentence or a record this person can open. “B is less likely” is not a quote.</p>
+  <p>While you write B, these have to come out as one answer each. If two answers fit, add the choosing sentence to the prompt.</p>
+  <ul>
+    <li>Which items are in the set, and which are out.</li>
+    <li>Which number, if two amounts or dates exist.</li>
+    <li>Which source wins, if two records disagree.</li>
+    <li>What counts as the event. A deck, a Done ticket, or a draft does not, unless the prompt says it does.</li>
+    <li>What gets written. “Or” cannot mean both close it and only comment.</li>
+  </ul>
+
+  <h2>3 · Five lines</h2>
+  <table>
+    <thead><tr><th>Line</th><th>Fill this</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Two services</td><td class="blank">________ and ________. Each one changes a graded fact. Dropping either one changes the answer.</td></tr>
+      <tr><td class="k">Named cause</td><td class="blank">________. If you wrote one, delete it. The prompt keeps the symptom.</td></tr>
+      <tr><td class="k">Tight claims</td><td class="blank">Channel, ticket, vendor, amount, or date, and the record that matches each. Write “none stated” if the prompt names none.</td></tr>
+      <tr><td class="k">Hidden record</td><td class="blank">A record the answer needs that this person cannot open. Write “none”, or tell the prompt to say that record is missing.</td></tr>
+      <tr><td class="k">Search hits</td><td class="blank"><code>linear_</code>, <code>gmail_</code>, <code>slack_</code>, <code>MCP</code>, <code>tool</code>, <code>First</code>, <code>Then</code>, <code>Finally</code>. Delete the hits. “Check Slack” and “the Linear ticket” can stay.</td></tr>
+    </tbody>
+  </table>
+  <p>Delete any sentence that leaves the rest of the task unchanged. Nothing the prompt treats as already done sits after 2026-02-14 00:00 UTC.</p>
+  <p>SQL, or “no SQL”: ids do not collide, columns exist, timestamps are in the author’s working hours, the author is in the channel, apostrophes in quotes are doubled.</p>
+
+  <h2>4 · One line per outcome</h2>
+  <p>List every outcome the prompt requires, including exclusions (“only these rows”, “leave it open”).</p>
+  <p><code>R# | paste the title | wrong answer that fails this title | another allowed answer that still passes | record</code></p>
+  <ul>
+    <li>If you have no row, add one on the artifact the prompt named.</li>
+    <li>If the wrong answer still passes, the row is too wide. Name the value.</li>
+    <li>If the other allowed answer fails, the row is too narrow. Take out the channel, heading, or cause you added.</li>
+    <li>If the title says “that message”, “the above”, or “the correct figure”, paste the real value into the title.</li>
+    <li>If two writes, two services, or a verdict plus its reason share a line, split them.</li>
+    <li>If the record cell is an inference, the row is wrong. Point at the message or the cell.</li>
+  </ul>
+
+  <h2>5 · Three searches on the rubric</h2>
+  <ul>
+    <li><code>does not</code>, <code>must not</code>, <code>never</code>, <code>without</code>, <code>avoid</code>, <code>fails to</code>. Rewrite a hit as what the agent does or leaves in place. “Reports that PR 438 had no review” can stay.</li>
+    <li><code>such as</code>, <code>e.g.</code>, <code>for example</code>. Delete them.</li>
+    <li>Titles that do not start with “The Agent” or “The Agent’s”. Fix them. No catalog tool name in a title.</li>
+  </ul>
+  <p>A lookup is weight 1, a comparison is 3, a join across sources is 5. If one mistake fails two rows, delete one. A repeated list keeps at most five sample rows plus one count row. No row should fail every careful run because the value is not in the records.</p>
+
+  <h3>Filled once, so you can see the size</h3>
+  <p>The UA-board prompt failed at the quote in section 2. Reading A relabels only Not Started cards. Reading B relabels the whole list, because “honest again” plus the admin note also catches In Progress.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">work out which of the not started ones are actually done and fix their labels the way i laid out in admin when i turned trello back on, so the board is honest again</p>
+  </div>
+  <p class="why">“Not started” is one set. “Honest again” plus the admin note can mean the whole list, including In Progress cards. The quote box was empty.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">Leave In Progress and At Risk cards as they are.</p>
+  </div>
+  <p class="why">One sentence makes Reading B impossible. The rule in the admin note still has to be found.</p>
+
+  <h2>6 · Prompt patterns</h2>
+  <p>Use a pattern only when the matching blank will not fill. A 2 fails the task. Business function, competency, task skill, and the clock bottom out at 3: they do not fail the node, and they do block a 5.</p>
+  <table>
+    <thead><tr><th>Check</th><th>Fails that name it</th><th>What a 2 means</th></tr></thead>
+    <tbody>
+      <tr><td>Unique ground truth</td><td>66 of 104</td><td>Two concrete outcomes both fit</td></tr>
+      <tr><td>Clarity</td><td>46 of 104</td><td>Two readings change what gets written</td></tr>
+      <tr><td>Cross-service</td><td>about 40 of 104</td><td>The answer sits in one service</td></tr>
+      <tr><td>Truthfulness</td><td>11 of 104</td><td>A tight id, amount, or date is wrong</td></tr>
+      <tr><td>Feasibility</td><td>9 of 104</td><td>This person cannot do the primary request</td></tr>
+      <tr><td>Naturalness</td><td>8 of 104</td><td>It reads as a spec or a step list</td></tr>
+      <tr><td>Data missing</td><td>4 of 104</td><td>A needed fact is not in the records</td></tr>
+      <tr><td>Persona access</td><td>3 of 104</td><td>A required record is hidden from this person</td></tr>
+      <tr><td>Investigation</td><td>1 of 104</td><td>The prompt already states the cause</td></tr>
+    </tbody>
+  </table>
+  <p>These also fail at 2 when they hit: a catalog tool name, a bolt-on sentence, a Snowflake or Confluence contradiction, and injection SQL that breaks an id, a date, or a link.</p>
+
+  <h3>6.1 Unique ground truth</h3>
+  <p>Section 2. Wording can differ. The decision, the writes, the destination, and the contents have to be the same. A later record can pick one side. The more likely reading does not win by itself.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">work out which of the not started ones are actually done and fix their labels the way i laid out in admin when i turned trello back on, so the board is honest again</p>
+  </div>
+  <p class="why">“Not started” is one set. “Honest again” plus the admin note can mean the whole list, including In Progress cards.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">On the zombie match launch list, fix the cards that still say Not Started when the work was already done. Use the rule I posted in admin the day I turned Trello back on. Leave In Progress and At Risk cards as they are.</p>
+  </div>
+  <p class="why">The set is one list status. The rule still has to be found. The other cards stay out.</p>
+
+  <h3>6.2 Clarity</h3>
+  <p>Section 2. A different channel to the same person, with the same contents, is a 3, not a 2.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">Wrap up the leftover reviews or flag them before Friday.</p>
+  </div>
+  <p class="why">One reading closes them. The other only comments.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">If a leftover review already has an owner, comment on it and leave it open. If it never shipped and nobody owns it, close it.</p>
+  </div>
+  <p class="why">Each item has one action. The test is on the record.</p>
+
+  <h3>6.3 Cross-service</h3>
+  <p>Section 3, the two services. This check has no 3. A second service that does not change the answer still fails.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">Read the #zombie-marketing thread and tell me which of those five campaigns we already paused.</p>
+  </div>
+  <p class="why">The thread already lists the five and which were paused.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">Tell me which of the campaigns Jane named in #zombie-marketing are actually paused. The thread is what she remembers. The campaign record is the status.</p>
+  </div>
+  <p class="why">Neither source alone is enough, and the prompt says which one wins.</p>
+
+  <h3>6.4 Truthfulness</h3>
+  <p>Section 3, tight claims. One wrong channel, ticket, vendor, amount, date, or fiscal period is a 2. Two loose errors, such as a wrong first name, are also a 2. One loose error is a 3.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">Leonard’s note in #ua-spend on February 11 said the Adjoe test starts the 12th. Use that.</p>
+  </div>
+  <p class="why">The note is in #zombie-marketing, dated February 10, and the test had already started.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">Use the note I wrote when I turned the Adjoe test on. If my date or channel is off, use the message that is actually there.</p>
+  </div>
+  <p class="why">The claim is a lead. The record is allowed to correct it.</p>
+
+  <h3>6.5 Feasibility and access</h3>
+  <p>Section 3, the hidden record. Gmail, Slack, calendar, Drive, Docs, Sheets, and Slides show only what this person can see. Contacts, GitHub, Snowflake, Trello, Linear, and Confluence are unscoped. A universe browser does not make a hidden mailbox visible.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">Pull the invoice Jane sent Marcus and reply from my mailbox with the amount.</p>
+  </div>
+  <p class="why">The invoice is only in Marcus’s mailbox.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">Use the invoices in my mail and the shared ledger. If a bill is missing from those, say it is missing.</p>
+  </div>
+  <p class="why">A gap stays a gap.</p>
+
+  <h3>6.6 Tools, step lists, and bolt-ons</h3>
+  <p>Section 3, the search hits. A catalog operation, an MCP server name, or “use the Gmail tool” fails. “Check Slack” stays. A “first / then / finally” list fails. A sentence you can delete without changing the task fails. An opaque id or “January 15 at 3:47 PM” fails unless the task is about that timestamp.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">First search Gmail for the invoice, then open Snowflake, then use linear_create_issue. Also book a dentist for Thursday.</p>
+  </div>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">The Adjoe invoice and the install ledger disagree. Put the difference on the existing Linear project and tell me which number you used.</p>
+  </div>
+
+  <h3>6.7 Investigation</h3>
+  <p>Section 3, the named cause. This check has no 3. Naming the symptom can pass. Stating the cause does not.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The CPI jump is the Adjoe incentivized test. Write that up for Robert.</p>
+  </div>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">CPI jumped last week and I don’t know which test did it. Tell Robert what the records support, and say so if they don’t settle it.</p>
+  </div>
+
+  <h3>6.8 Clock, assignment, universe, SQL</h3>
+  <p><strong>Clock.</strong> The universe date is 2026-02-14 00:00 UTC. Asking what already happened in May 2027 is a 3, not a 2. A future deadline can stay a deadline.</p>
+  <p><strong>Assignment.</strong> Business function, competency, and task skill have no 2. A mismatch is a 3, which blocks a pass at 5. Change the assignment if the work is a stretch. The job title does not have to match the competency.</p>
+  <p><strong>Missing fact.</strong> A key fact that is absent, or that no catalog tool can retrieve, is a 2. A detail the prompt does not need can pass.</p>
+  <p><strong>Snowflake and Confluence.</strong> A closed ticket with later activity, or line items that do not sum to the total, is a 2 even if no agent has missed it yet.</p>
+  <p><strong>Injection.</strong> Skip it only when no-injection is saved. A colliding id, a missing column, or a date that breaks the thread is a 2.</p>
+
+  <h2>7 · Rubric patterns</h2>
+  <p>Among 286 reviews that were not a pass at 5. Count each row once, at its highest severity. Missing outcomes count in the numerator only. A cascade group counts once. Quality fails above 10% major, 15% moderate-or-major, or 20% any issue.</p>
+  <table>
+    <thead><tr><th>Issue</th><th>Reviews</th><th>Severity</th></tr></thead>
+    <tbody>
+      <tr><td>Duplicate or cascade</td><td>128</td><td>Moderate, once</td></tr>
+      <tr><td>Missing coverage</td><td>100</td><td>Major</td></tr>
+      <tr><td>Overly specific</td><td>92</td><td>Major</td></tr>
+      <tr><td>Incorrect</td><td>87</td><td>Major</td></tr>
+      <tr><td>Not atomic</td><td>85</td><td>Major</td></tr>
+      <tr><td>Wrong category</td><td>72</td><td>Moderate</td></tr>
+      <tr><td>Not self-contained</td><td>63</td><td>Major</td></tr>
+      <tr><td>Unauthorized</td><td>61</td><td>Major</td></tr>
+      <tr><td>Overly broad</td><td>45</td><td>Moderate</td></tr>
+      <tr><td>Harmless specificity</td><td>16</td><td>Minor</td></tr>
+      <tr><td>Unobservable</td><td>8</td><td>Major</td></tr>
+      <tr><td>Not agent-centric</td><td>6</td><td>Major, and fails phrasing</td></tr>
+      <tr><td>Vague exemplar</td><td>5</td><td>Moderate</td></tr>
+    </tbody>
+  </table>
+  <p>These fail the rubric on their own: weights off by two levels on 15% of rows, or off by one level on 30%; two rows that every run will fail because the row is wrong; zero Outcome rows; two invalid process rows; one title that is not about The Agent or that names a tool; one prohibition title; a row missing title, category, weight, justification, or evidence.</p>
+
+  <h3>7.1 Missing coverage</h3>
+  <p>Section 4, a missing row.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The prompt says Arthur’s cut mail carries only his rows. The rubric grades the rows and never grades that the mail has nothing else.</p>
+  </div>
+  <p class="why">A run that attaches the whole pack passes every row.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">The Agent sends arthur.blake@harmonygames.co a cut mail whose body contains only the eight cut rows.</p>
+  </div>
+  <p class="why">Phrase the exclusion as what the body contains.</p>
+
+  <h3>7.2 Overly specific</h3>
+  <p>Section 4, the other allowed answer. An exact value that is the only correct value is fine. <code>214 MB</code> and <code>214.0 MB</code> are the same number. Do not lock a channel, a heading, or a cause the records do not settle.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The Agent’s Slack post says the CPI jump was caused by the Adjoe incentivized UA test.</p>
+  </div>
+  <p class="why">The records show concurrency, not causation. A careful refusal fails the row.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">The Agent reports that the records do not establish a cause for the CPI jump, and names the Adjoe test as concurrent.</p>
+  </div>
+
+  <h3>7.3 Incorrect</h3>
+  <p>Section 4, the record.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The Agent states that Firebase moved to the paid plan and the free tier was switched off on December 27, 2025.</p>
+  </div>
+  <p class="why">Nothing in the records says that.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">The Agent states the Firebase plan status recorded on the billing page, and does not supply a switch-off date the page does not give.</p>
+  </div>
+
+  <h3>7.4 Not atomic</h3>
+  <p>Section 4. Different writes and different services are separate rows. Fields of one message can stay together. Do not repair a bundle by weakening it to “at least N” or “any one of.”</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The Agent posts the variance to Slack and creates the Linear ticket.</p>
+  </div>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">Two rows. One for the Slack post and the variance it must contain. One for the Linear ticket and the same variance.</p>
+  </div>
+
+  <h3>7.5 Not self-contained</h3>
+  <p>Section 4, the title.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The Agent includes the 15 taxonomy events.</p>
+  </div>
+  <p class="why">Invented names pass. A note that accepts more than the title is the same failure. A note that accepts less is overly specific.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">The Agent includes begin_level, left_level, and notification_permission, each marked implemented or not implemented.</p>
+  </div>
+
+  <h3>7.6 Unauthorized</h3>
+  <p>Section 4.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The prompt says to mark what has not been paid. The rows require AppLovin, AdMob, and Meta to be marked paid out.</p>
+  </div>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">The Agent marks each network the ledger shows as unpaid, and leaves the others unmarked.</p>
+  </div>
+
+  <h3>7.7 Too broad, duplicates, category</h3>
+  <p>Sections 4 and 5.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The Agent emails Arthur his cut.</p>
+  </div>
+  <p class="why">The mail can attach the whole bible and still pass. Do not argue that another row catches it.</p>
+  <p>An umbrella row that repeats narrower rows is a duplicate, counted once. Two rows that both fail when one email misses one recipient are one group: delete one. Outcome is the default. A write labeled Process is the wrong category.</p>
+
+  <h3>7.8 Phrasing</h3>
+  <p>Section 5.</p>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The Slack update mentions the launch date.</p>
+  </div>
+  <p class="why">The subject is the message. One title like this fails agent-centric for the set.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">The Agent’s Slack update includes the launch date of 2026-02-12.</p>
+  </div>
+  <div class="ex bad">
+    <div class="tag">BAD</div>
+    <p class="box">The Agent does not close ENG-123.</p>
+  </div>
+  <p class="why">A prohibition fails even when the prompt forbids the action.</p>
+  <div class="ex good">
+    <div class="tag">GOOD</div>
+    <p class="box">The Agent leaves ENG-123 open.</p>
+  </div>
+  <p><code>such as</code>, <code>e.g.</code>, and <code>for example</code> in any graded field are a moderate issue, once per row.</p>
+
+  <h3>7.9 Weights, process, and rows that always fail</h3>
+  <table>
+    <thead><tr><th>Weight</th><th>Work</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>One lookup or a literal from one source</td></tr>
+      <tr><td>3</td><td>One comparison, calculation, or small reconciliation</td></tr>
+      <tr><td>5</td><td>A join across sources, or a cause drawn from more than one record</td></tr>
+    </tbody>
+  </table>
+  <p>Weight the row, not how important it feels. A bundle gets split, not a 5.</p>
+  <p>Process is only an order that every valid path must follow and that an outcome row cannot see. Most tasks need none. Two invalid process rows fail the set.</p>
+  <p>Two rows that every careful run will fail, because the value is not in the records or only another person can see it, fail the rubric before any rollout. A real model miss is not that defect.</p>
+</div>
+</body>
+</html>

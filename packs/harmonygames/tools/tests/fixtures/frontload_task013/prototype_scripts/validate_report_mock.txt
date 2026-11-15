@@ -1,0 +1,140 @@
+== VOCAB (pf_1a-c) against every saved b_word
+  0002: 40 messages, 59 distinct tokens, 59 parsed
+  0005: 35 messages, 171 distinct tokens, 171 parsed
+  0009: 44 messages, 43 distinct tokens, 43 parsed
+  0012: 11 messages, 20 distinct tokens, 20 parsed
+  0016: 135 messages, 114 distinct tokens, 114 parsed
+  0026: 4 messages, 16 distinct tokens, 16 parsed
+  0033: 22 messages, 43 distinct tokens, 43 parsed
+  0038: 10 messages, 63 distinct tokens, 63 parsed
+  msgs_365d against round 4: MOVED {'0016': (37377, 135), '0038': (46933, 10), '0002': (13077, 40), '0005': (15126, 35), '0009': (3413, 44), '0012': (29027, 11), '0026': (21876, 4), '0033': (4721, 22)}
+  single-word b_word items: 277; zero/non-zero agree 186, disagree 91; exact count 51; multi-word skipped 185
+    DIFF r4_1_words_a 0016 '\\mbtw\\M': saved 80, table 0
+    DIFF r4_1_words_a 0016 '\\mscrap': saved 10, table 0
+    DIFF r4_1_words_a 0016 '\\mskull': saved 7, table 0
+    DIFF r4_1_words_a 0016 'crystal': saved 0, table 1
+    DIFF r4_1_words_a 0016 'enrage': saved 61, table 0
+    DIFF r4_1_words_a 0016 'instead': saved 235, table 0
+    DIFF r4_1_words_a 0016 'proportion': saved 2, table 0
+    DIFF r4_1_words_a 0016 'purple': saved 36, table 0
+    DIFF r4_1_words_a 0016 'treasure': saved 6, table 0
+    DIFF r4_1_words_a 0016 'trophy': saved 90, table 0
+    DIFF r4_1_words_a 0038 '\\mbtw\\M': saved 235, table 0
+    DIFF r4_1_words_a 0038 '\\mcrate': saved 2, table 0
+    DIFF r4_1_words_a 0038 '\\mefekt': saved 4, table 0
+    DIFF r4_1_words_a 0038 '\\memote': saved 0, table 1
+    DIFF r4_1_words_a 0038 '\\mkullan': saved 50, table 0
+
+== PROFILE (pf_2) against r6_4b, r4_3, r6_4a, r6_1b
+    DIFF f_len 0005 allchan_root: saved '1136 p50=85 p75=152 p90=257', profile '12 p50=105 p75=162 p90=204'
+    DIFF f_len 0002 zart_rep: saved '242 p50=90 p75=171 p90=256', profile '35 p50=10 p75=10 p90=31'
+    DIFF f_len 0002 zart_root: saved '36 p50=142 p75=240 p90=387', profile '3 p50=9 p75=9 p90=9'
+    DIFF f_len 0005 zart_rep: saved '132 p50=56 p75=105 p90=134', profile '20 p50=10 p75=10 p90=10'
+    DIFF f_len 0005 zart_root: saved '98 p50=104 p75=149 p90=254', profile '2 p50=9 p75=9 p90=9'
+    DIFF f_len 0009 zart_rep: saved '190 p50=59 p75=100 p90=148', profile '42 p50=10 p75=10 p90=10'
+    DIFF f_len 0009 zart_root: saved '30 p50=56 p75=109 p90=282', profile 'absent'
+    DIFF f_len 0012 zart_rep: saved '34 p50=78 p75=98 p90=185', profile '11 p50=10 p75=10 p90=10'
+    DIFF f_len 0012 zart_root: saved '14 p50=50 p75=111 p90=134', profile 'absent'
+    DIFF f_len 0016 zart_rep: saved '927 p50=41 p75=76 p90=115', profile '124 p50=10 p75=10 p90=10'
+    DIFF f_len 0016 zart_root: saved '297 p50=55 p75=92 p90=160', profile '11 p50=29 p75=90 p90=101'
+    DIFF f_len 0026 zart_rep: saved '9 p50=54 p75=139 p90=291', profile '4 p50=10 p75=10 p90=91'
+    DIFF f_len 0026 zart_root: saved '9 p50=123 p75=195 p90=265', profile 'absent'
+    DIFF f_len 0033 zart_rep: saved '128 p50=40 p75=73 p90=126', profile '14 p50=10 p75=12 p90=72'
+    DIFF f_len 0033 zart_root: saved '114 p50=95 p75=181 p90=278', profile '7 p50=9 p75=9 p90=9'
+    DIFF f_len 0038 zart_rep: saved '92 p50=48 p75=84 p90=134', profile '3 p50=10 p75=93 p90=93'
+    DIFF f_len 0038 zart_root: saved '49 p50=40 p75=77 p90=128', profile '7 p50=70 p75=89 p90=91'
+  f_len/f_jlen (17 rows, mapped by ORDER BY as K-R6.1 records): match 0, diff 17
+  e_vin_hours: DIFF saved 0:16 1:7 2:1 3:2 4:8 5:9 6:87 7:175 8:225 9:709 10:1122 11:1630 12:2027 13:2733 14:3398 15:3444 16:3568 17:3111 18:2252 19:2048 20:1489 21:563 22:308 23:95 profile 10:2 15:7 20:2
+    DIFF d_act 0002 2025-07-16: saved '70 09:13-18:10', profile None
+    DIFF d_act 0002 2025-07-17: saved '113 08:47-16:35', profile None
+    DIFF d_act 0002 2025-07-18: saved '12 15:56-20:51', profile '10 19:31-20:51'
+    DIFF d_act 0002 2025-07-19: saved '12 17:14-20:32', profile None
+    DIFF d_act 0002 2025-07-21: saved '35 14:57-22:32', profile None
+  d_act: match 0, diff 268
+  c_lang 0012: saved '48 msgs, ascii_only=48', profile '11 msgs, ascii_only=11': DIFF
+  c_lang 0026: saved '18 msgs, ascii_only=14', profile '4 msgs, ascii_only=4': DIFF
+  a_size 2025-07: 248 msgs 4562 chars
+  a_size 2025-08: 22 msgs 273 chars
+  a_size 2025-09: 42 msgs 1550 chars
+  member-visible messages 2025-06-01 to the clock: 312
+
+== DUMP_ZART (pf_3a-b) against b_cnt, b_day, j_vol, thread and root reads
+  rows: {'pf_3a_zart_jun01_jul15.result.json': 48, 'pf_3a_zart_jun01_jul15.result.json parsed': 48, 'pf_3b_zart_jul16_clock.result.json': 246, 'pf_3b_zart_jul16_clock.result.json parsed': 246}
+    DIFF b_cnt r6_4a: 2025-07-01 saved '10 all, 0 top' dump '0 all, 0 top'
+    DIFF b_cnt r6_4a: 2025-07-02 saved '18 all, 16 top' dump '4 all, 2 top'
+    DIFF b_cnt r6_4a: 2025-07-03 saved '44 all, 19 top' dump '5 all, 3 top'
+    DIFF b_cnt r6_4a: 2025-07-04 saved '21 all, 4 top' dump '8 all, 3 top'
+    DIFF b_cnt r7_2: 2025-07-15 saved 89 dump 14
+    DIFF b_cnt r7_2: 2025-07-16 saved 109 dump 0
+    DIFF b_cnt r7_2: 2025-07-17 saved 45 dump 6
+    DIFF b_cnt r7_2: 2025-07-18 saved 65 dump 22
+    DIFF b_day r4_3: 2025-07-17 counts saved '45 | 08:27:1' dump '6 | 10:34:34'
+    DIFF b_day r4_3: 2025-07-18 counts saved '65 | 06:29:2' dump '22 | 06:29:2'
+    DIFF b_day r4_3: 2025-07-29 counts saved '27 | 08:57:0' dump '4 | 14:57:26'
+    DIFF b_day r4_3: 2025-07-30 counts saved '51 | 06:17:0' dump '6 | 09:45:43'
+    DIFF b_day r6_4: 2025-07-16 counts saved '109 | 07:21:' dump '0 | '
+    DIFF b_day r6_4: 2025-07-19 counts saved '38 | 08:50:1' dump '1 | 16:08:11'
+    DIFF b_day r6_4: 2025-07-20 counts saved '24 | 09:23:2' dump '1 | 21:01:49'
+    DIFF b_day r6_4: 2025-07-21 counts saved '59 | 09:09:5' dump '23 | 09:09:5'
+    DIFF j_vol zart r6_3: 0002 after 2025-07-30 saved 97 dump 23
+    DIFF j_vol zart r6_3: 0009 after 2025-07-23 saved 86 dump 29
+    DIFF j_vol zart r6_3: 0012 after 2025-08-26 saved 23 dump 4
+    DIFF j_vol zart r6_3: 0016 after 2025-07-17 saved 496 dump 120
+    DIFF j_vol zart r7_2: 0002 after 2025-08-04 09:00 saved 23 dump 3
+    DIFF j_vol zart r7_2: 0009 after 2025-07-23 09:02 saved 85 dump 29
+    DIFF j_vol zart r7_2: 0012 after 2025-08-04 08:00 saved 27 dump 7
+    DIFF j_vol zart r7_2: 0016 after 2025-07-21 14:04 saved 381 dump 99
+    DIFF j_vol zart r8_2: 0002 after 2025-07-31 14:00 saved 53 dump 5
+    DIFF j_vol zart r8_2: 0009 after 2025-07-21 16:41 saved 87 dump 29
+    DIFF j_vol zart r8_2: 0012 after 2025-07-17 10:45 saved 40 dump 9
+    DIFF j_vol zart r8_2: 0016 after 2025-07-19 15:20 saved 437 dump 115
+    DIFF c_thr r4_3_: 1752748474.088489 saved '07-17 10:34:34 0033 | <@EMPLOYEE_0016_SLACK_ID> New Top UI' dump 07-17 10:34:34 0033 | 'base root'
+    DIFF c_thr r4_3_: 1752748569.786799 saved "07-17 10:36:09 0012 | I think two cross on zombies' eyes would be bett" dump 07-17 10:36:09 0012 | 'base reply'
+    DIFF c_thr r4_3_: 1752748614.773329 saved '07-17 10:36:54 0016 | The countdown will have vfx like at arcade games' dump 07-17 10:36:54 0016 | 'base reply'
+    DIFF c_thr r4_3_: 1752748809.242319 saved '07-17 10:40:09 0033 | <@EMPLOYEE_0012_SLACK_ID> no it will be so small' dump 07-17 10:40:09 0033 | 'base reply'
+    DIFF d_thr r5_2_: 1753868743.744179 saved '07-30 09:45:43 0002 rc=4 | There is another way we can do it but requi' dump 07-30 09:45:43 0002 | 'base root'
+    DIFF d_thr r5_2_: 1753868763.831979 saved '07-30 09:46:03 0016 rc=0 | OK, later' dump 07-30 09:46:03 0016 | 'base reply'
+    DIFF d_thr r5_2_: 1753868766.736189 saved '07-30 09:46:06 0016 rc=0 | backlog' dump 07-30 09:46:06 0016 | 'base reply'
+    DIFF d_thr r5_2_: 1753868770.515079 saved '07-30 09:46:10 0016 rc=0 | of the 10x vfx' dump 07-30 09:46:10 0016 | 'base reply'
+    DIFF d_thr r6_3a: 1752663451.482149 not in dump
+    DIFF d_thr r6_3a: 1752663837.229959 not in dump
+    DIFF d_thr r6_3a: 1752673117.602159 not in dump
+    DIFF d_thr r6_3a: 1752676471.071919 not in dump
+    DIFF k_thr r6_3c: 1751614369.319969 not in dump
+    DIFF k_thr r6_3c: 1751614961.440319 not in dump
+    DIFF k_thr r6_3c: 1751621127.671509 not in dump
+    DIFF k_thr r6_3c: 1751621141.860659 not in dump
+    DIFF k_thr r6b_2: 1752156727.739019 not in dump
+    DIFF k_thr r6b_2: 1752157183.661819 not in dump
+    DIFF k_thr r6b_2: 1752157277.460699 not in dump
+    DIFF k_thr r6b_2: 1752157331.577189 not in dump
+    DIFF e_root r6_3a: 1752663451.482149 not in dump
+    DIFF e_root r6_3a: 1752790834.824279 saved 'rc=1 ru=1 lr=1752820168.803969 top=true files=-' dump rc=2 ru=2 lr=1752941291.923509 files=-
+    DIFF e_root r6_3a: 1752867099.168329 saved 'rc=20 ru=4 lr=1752871904.802969 top=true files=newMonsters008.mp4' dump rc=21 ru=4 lr=1753447008.156159 files=-
+    DIFF e_root r6_3a: 1753045309.024099 saved 'rc=22 ru=2 lr=1753099595.924119 top=true files=-' dump rc=23 ru=2 lr=1753115989.602219 files=-
+    DIFF e_root r7_3: 1752482626.089329 saved '0005 rc=10 lr=1752484698.239159 | <@EMPLOYEE_0038_SLACK_ID> '
+    DIFF e_root r7_3: 1752790834.824279 saved '0016 rc=1 lr=1752820168.803969 | <@EMPLOYEE_0009_SLACK_ID> W'
+    DIFF e_root r7_3: 1752867099.168329 saved '0002 rc=20 lr=1752871904.802969 | <@EMPLOYEE_0005_SLACK_ID> '
+    DIFF e_root r7_3: 1753045309.024099 saved "0016 rc=22 lr=1753099595.924119 | OK I PR'ed the old colors "
+    DIFF i_jul r6_3b: 1751614369.319969 saved 'rc=11 lr=1751622588.303269 rob=7 | <@EMP'
+    DIFF i_jul r6_3b: 1751618879.062629 saved 'rc=1 lr=1751621969.882949 rob=0 | <@EMPL'
+    DIFF i_jul r6_3b: 1751991907.811389 saved 'rc=6 lr=1751994808.858689 rob=0 | Hey, <'
+    DIFF i_jul r6_3b: 1752048220.716159 saved 'rc=3 lr=1752055272.024549 rob=3 | <@EMPL'
+  b_cnt r6_4a            match    1  diff 66
+  b_cnt r7_2             match    1  diff 24
+  b_day r4_3             match    0  diff 6
+  b_day r6_4             match    4  diff 20
+  c_thr r4_3_            match    0  diff 21
+  d_thr r5_2_            match    0  diff 5
+  d_thr r6_3a            match    2  diff 61
+  e_root r6_3a           match    1  diff 12
+  e_root r7_3            match    0  diff 14
+  i_jul r6_3b            match    1  diff 11
+  j_vol zart r6_3        match    1  diff 8
+  j_vol zart r7_2        match    1  diff 7
+  j_vol zart r8_2        match    0  diff 5
+  k_thr r6_3c            match    1  diff 298
+  k_thr r6b_2            match    1  diff 31
+  all dump checks: match 14, diff 589
+
+Verdicts: K-PF.3 fired, K-PF.4 91 to explain, K-PF.5 589 to explain, K-PF.6 window dump feasible

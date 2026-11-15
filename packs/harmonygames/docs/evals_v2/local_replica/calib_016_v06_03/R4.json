@@ -1,0 +1,8 @@
+{
+  "pass": "R4",
+  "rows_checked": 42,
+  "findings": [],
+  "unresolved": [
+    "UNRESOLVED: Slack outside the six extracted containers (#zombie-ops, #zombie-bugs, 23 IMs, the mpdm groups) is not in rubric_extract_783b62fb.json; another September poster or version there would change R37's 13 and the R29/R37 controls the pair checks compared against. It does not create or remove a duplicate, cascade, contradiction or weight finding on the rows as written."
+  ]
+}

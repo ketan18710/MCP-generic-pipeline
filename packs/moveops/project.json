@@ -1,0 +1,133 @@
+{
+ "name": "moveops",
+ "description": "Scale agent-env MCP (MoveOps Inc.): the agent acts as a MoveOps employee (relocation services) over 8 services (Airtable, Calendar, Contacts, CRM, Email, Linear, QuickBooks, Slack), 141 MCP tools, no filesystem MCP.",
+ "platform": {
+  "name": "Scale agent-env",
+  "evals": [
+   "agent_runs_x6",
+   "rubric_verifier",
+   "human_qc"
+  ],
+  "graded_model": "claude-opus-4-8",
+  "source": {
+   "repo": "~/Desktop/Personal/MCP_Eval_V3",
+   "ref": "moveops-main",
+   "commit": "ca7cae4",
+   "read_only": true
+  }
+ },
+ "artifacts": {
+  "seed": "9_Universe_inject.sql",
+  "prompt": "5_Prompt.txt",
+  "rubric": "10_Rubrics_Platform.json",
+  "changelog": "4_Changelog.json",
+  "verifier_page": "8_Verifier_Fails.txt",
+  "trajectories": "Agent_Responses/Run{n}_Trajectory.json"
+ },
+ "universe": {
+  "name": "moveops_2026_04_26",
+  "date": "2026-04-26",
+  "timezone": "America/Los_Angeles",
+  "clock": "2026-04-26T16:00:00Z",
+  "clock_note": "the platform's write outputs carry wall-clock times (Slack ts 1782981167 = 2026-07-02), not the universe date; the local clock is the universe date",
+  "base_db": "moveops_2026_04_26",
+  "loader": "packs/moveops/tools/load_universe.py (git export -> PostgreSQL 16 base; --task <task> -> moveops_2026_04_26_s<sha8>)",
+  "data_dir": "universe/data",
+  "pg": {
+   "host": "~/.hg_localdb/sock",
+   "port": 54316,
+   "user": "postgres",
+   "bin": "/opt/homebrew/opt/postgresql@16/bin"
+  },
+  "seeded_dbs": {
+   "6a44223e9b26707c9994f0d8": "moveops_2026_04_26_sb07b72fd",
+   "6a44223e9b26707c9994f0da": "moveops_2026_04_26_s9150ddd7",
+   "6a45d9e0f1a2b3c4d5e6f708": "moveops_2026_04_26_s6be63387",
+   "6a42ec5f65aea9f4523d7b95": "moveops_2026_04_26_sa7fda8f1",
+   "6a44223e9b26707c9994f0b6": "moveops_2026_04_26_s94336ec4",
+   "6a44223e9b26707c9994f0bb": "moveops_2026_04_26_se1fa17db",
+   "6a44223e9b26707c9994f0cc": "moveops_2026_04_26_scf3eafd1"
+  },
+  "seeded_dbs_note": "rebuilt on demand by tools/load_universe.py --task <id>; dropped after each session (only the base is permanent)"
+ },
+ "services": [
+  "airtable",
+  "calendar",
+  "contacts",
+  "crm",
+  "email",
+  "linear",
+  "quickbooks",
+  "slack"
+ ],
+ "sim": {
+  "mcp_server_name": "moveops",
+  "platform_tool_prefix_regex": "^mcp__mcp_[0-9a-f]{8}__",
+  "services_dir": "sim",
+  "tool_names_file": "sim/observed_schema.json",
+  "param_schema_files": [
+   "sim/tool_catalog_flat.json"
+  ],
+  "descriptions_file": "sim/tool_catalog_flat.json",
+  "write_tools_file": "sim/write_tools.json",
+  "plain_output_tools": [],
+  "golden_corpora": [
+   "sim/golden_f0d8.json",
+   "sim/golden_f0da.json",
+   "sim/golden_f708.json"
+  ],
+  "golden_index": "sim/golden_index.json",
+  "exclude_servers": [
+   "peeragentsmcp"
+  ],
+  "golden_corpora_holdout": [
+   "sim/golden_7b95.json",
+   "sim/golden_f0b6.json",
+   "sim/golden_f0bb.json",
+   "sim/golden_f0cc.json"
+  ]
+ },
+ "rollout": {
+  "model": "claude-opus-4-8",
+  "effort": "medium",
+  "permission_mode": "default",
+  "builtin_tools": [
+   "Read",
+   "Grep",
+   "Glob",
+   "Write",
+   "Edit",
+   "Task",
+   "TodoWrite"
+  ],
+  "platform_harness": {
+   "claude_code_version": "2.1.177",
+   "permission_mode": "bypassPermissions",
+   "cwd": "/app",
+   "note": "read from the init line of the saved Opus runs; local runs use the default mode"
+  }
+ },
+ "difficulty": {
+  "caps": {
+   "hard": 70
+  },
+  "note": "UNVERIFIED for MoveOps: the cap and metric are not yet read from the MoveOps platform docs (Docs/, Evals/ on moveops-main); placeholder until BOOTSTRAP step 2",
+  "band_margin": 10,
+  "max_wall_share": 0.3333,
+  "tier_min_local_calls": 40,
+  "metric": "mean_weighted_score",
+  "min_valid_runs": 6
+ },
+ "gates": "gates.json",
+ "vars": {
+  "difficulty": "hard"
+ },
+ "rules": {
+  "agents": "AGENTS.md",
+  "bank": "../../core/bank/bank.json",
+  "lessons": "../../lessons/LESSONS.md",
+  "drift": {
+   "deny_tokens": "universe/data/MoveOps_Base_Universe/universe.json#deny_tokens"
+  }
+ }
+}

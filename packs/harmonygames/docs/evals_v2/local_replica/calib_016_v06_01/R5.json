@@ -1,0 +1,44 @@
+{
+  "pass": "R5",
+  "rows_checked": 41,
+  "findings": [
+    {
+      "id": "DR-R5-1",
+      "rows": [31, 32, 33, 34, 35],
+      "section": "common_errors.md §4 (The wrong answer still passes: the row is too wide), §7.7",
+      "quote": "The Agent opens a Linear issue for the file ZM_UA_Gameplay30_16x9_NM.mp4. (R31); The Agent opens a Linear issue for the file ZM_UA_Horde20_16x9.mp4. (R32); The Agent opens a Linear issue for the file lucky_save_tall.mp4. (R33); The Agent opens a Linear issue for the TikTok version of the chef zombie spotlight as a size that stays off the October upload. (R34); The Agent opens a Linear issue for the TikTok version of the 30s gameplay video as a size that stays off the October upload. (R35)",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql:557-563, claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com>: \"Could you also put each file I should upload on Linear as its own card ... For anything I can't upload, make one card per size too.\"",
+      "type": "overly_broad",
+      "severity": "Moderate if confirmed",
+      "label": "ADVISORY",
+      "note": "Each sampled card row requires only 'a Linear issue for' the file or size. A card per creative (both sizes on one card), one checklist card listing every file, or one combined 'not going out' card for all 12 sizes each still passes R31-R35, though Frederick asks for each file 'as its own card' and 'one card per size'. R28's count of 25 is a sibling defence, which deep_recheck.md:357 and 3_Rubrics_Eval.md:362 reject. Plausibility is limited because the email states the shape outright; the decoy sheet §6 lists both shapes. Labelled ADVISORY because the main session may apply the QC Appendix B11 'unlikely' exception. Repair direction: each title states the card is that file's or size's own, holding no other file or size."
+    },
+    {
+      "id": "DR-R5-2",
+      "rows": [37, 38, 39, 40, 41],
+      "section": "common_errors.md §4 (The wrong answer still passes: the row is too wide); 3_Rubrics_Eval.md §2.10",
+      "quote": "The Agent posts a heads-up as a reply in the '#zombie_marketing' thread under Marcus Bennett's 2025-09-04 06:12 PT post of the re-export of the 30s gameplay video. (R37); The Agent posts a heads-up as a reply in the '#zm-animations' thread under Marcus Bennett's 2025-09-22 06:41 PT post of the nuke pass of the endless horde video (nuke_pass_9x16.mp4). (R38); The Agent posts a heads-up as a reply in the '#zombie-art' thread under Martin Walsh's 2025-09-18 07:09 PT post of the 20 sec endless horde video. (R39); The Agent posts a heads-up as a reply in the '#zombie-art' thread under Marcus Bennett's 2025-09-15 06:57 PT post of the v2 of the zombie kid boss teaser. (R40); The Agent posts a heads-up as a reply in the '#zombie_marketing' thread under Martin Walsh's 2025-09-26 07:12 PT post of the 300x250 v2 banner. (R41)",
+      "record": "Evals/task_inputs/04_Prompt.txt: \"can you go through what was posted and decided, do what he asked and reply to him, and give everyone who posted a version of each one a heads-up under their last post of it?\"; #zombie-art C08R8CHB0QL ts 1758128791.119969 (01_Universe_Inject.sql:220) \"only the wide one looks right, the other has the HP bar right over the face, so for that size we keep his one from the 9th\"; R37-R41 justification \"this row grades the poster, the creative and the parent post only\"",
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "label": "FAIL-EVAL (Evals/3_Rubrics_Eval.md:362 \"Could a factually wrong response still pass this title? If yes and the wrong path is plausible → overly_broad (Moderate)\"; Evals/3_Rubrics_Eval.md:397 \"Agent-generated free text | Objective semantic rule stating the meaning a paraphrase must keep\")",
+      "note": "The titles grade only where the reply sits, never what it says. A reply under the right parent that is about another creative passes; for example, a thread_ts swap between Marcus's 30s gameplay post zm 1756991557.482019 and his card upgrade post zm 1757503132.442699 in the same channel. So does a reply that gives the poster the wrong outcome for that creative; for example, under R40's parent, 'both v2 sizes go out', which za 1758128791.119969 contradicts. The second wrong answer follows from any miss of a counted trap, since the run repeats its email decision in the heads-up, so it is plausible. The justifications say the row grades 'the creative', but the title checks it only through the parent post. If the main session holds that 'a heads-up' leaves content open, the wrong-outcome example falls away and the wrong-creative example remains, at lower plausibility. Repair direction: a semantic rule in each title that the heads-up is about that creative's October upload; wording stays open."
+    },
+    {
+      "id": "DR-R5-3",
+      "rows": [29, 30],
+      "section": "common_errors.md §4 (The wrong answer still passes: the row is too wide)",
+      "quote": "The Agent opens its Linear issues for Frederick's upload list in the Zombie Match 3D team. (R29); The Agent gives the Marketing label to the Linear issues it opens for Frederick's upload list. (R30)",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql:557-563: \"put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label ... For anything I can't upload, make one card per size too.\"; rubric_extract_783b62fb.json linear_labels lbl_3cd9deb20e125920 \"Marketing\", lbl_b24011edaef555b1 \"MARKETING ART\", lbl_a3c1d6cb35df59a3 \"UA Blocker\"; R30 justification \"'too' carries it to the can't-upload cards\"",
+      "type": "overly_broad",
+      "severity": "Moderate if confirmed",
+      "label": "ADVISORY",
+      "note": "'For Frederick's upload list' can be read as the 13 files to upload only. Under that reading, a run that puts the 12 can't-upload cards in another team, labels them 'UA Blocker', or leaves them unlabelled passes R29 and R30. R30's justification extends the label to those cards, but the title does not. R30 also names the label without quoting it while the look-alike 'MARKETING ART' exists; a careful judge should still fail 'MARKETING ART', so that part is a note only. Plausibility is low, since one create-call shape is usually reused for all 25. Repair direction: 'every one of the 25 Linear issues it opens for Frederick's list, the can't-upload cards included', with the label quoted as 'Marketing'."
+    }
+  ],
+  "unresolved": [
+    "R36-R41: the extract covers six Slack containers since 2025-07-01, not #zombie-ops C08R6BF4ENN, #zombie-bugs C08R27X0EAH, Claire's 23 IMs or the mpdm groups. A September version post there by another poster, or a later post by the same poster, would change the heads-up targets and the count.",
+    "R12, R27, R30: whether the platform judge treats lucky_save_tall.mp4 and lucky_save_tall_1x.mp4, ZM_UA_Banner_300x250.png and ZM_UA_Banner_300x250_v2.png, and the labels 'Marketing' and 'MARKETING ART' as different values cannot be tested locally.",
+    "R1, R3-R27: whether a judge would accept, as 'in his ... email thread', a new message sent outside the thread with the subject 'Re: October UA creatives' cannot be checked locally."
+  ]
+}

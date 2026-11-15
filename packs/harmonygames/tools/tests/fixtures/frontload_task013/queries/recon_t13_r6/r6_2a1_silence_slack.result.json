@@ -1,0 +1,137 @@
+[
+    {
+     "k": "slack_rows_matched",
+     "sec": "a_control",
+     "v": "80"
+    },
+    {
+     "k": "g04 sl_hid",
+     "sec": "b_n",
+     "v": "1"
+    },
+    {
+     "k": "g09 sl_hid",
+     "sec": "b_n",
+     "v": "2"
+    },
+    {
+     "k": "g09 sl_mem",
+     "sec": "b_n",
+     "v": "1"
+    },
+    {
+     "k": "g20 sl_hid",
+     "sec": "b_n",
+     "v": "1"
+    },
+    {
+     "k": "g20 sl_mem",
+     "sec": "b_n",
+     "v": "6"
+    },
+    {
+     "k": "g22 sl_hid",
+     "sec": "b_n",
+     "v": "2"
+    },
+    {
+     "k": "g23 sl_hid",
+     "sec": "b_n",
+     "v": "1"
+    },
+    {
+     "k": "g24 sl_hid",
+     "sec": "b_n",
+     "v": "2"
+    },
+    {
+     "k": "k02 sl_hid",
+     "sec": "b_n",
+     "v": "35"
+    },
+    {
+     "k": "k02 sl_mem",
+     "sec": "b_n",
+     "v": "29"
+    },
+    {
+     "k": "g04 sl_hid C05H8KVNU67 1728643646.528239",
+     "sec": "c_hit",
+     "v": "2024-10-11 10:47 | 0016_slack_id\u003e so here is if the bars fly one after another. no highlight, just spark trail [{\"created\": 1728643604, \"display_as_bot\": false, \"duration_ms\": 9075, \"editabl"
+    },
+    {
+     "k": "g09 sl_hid C05H8KVNU67 1691182481.258529",
+     "sec": "c_hit",
+     "v": "2023-08-04 20:54 | and at end of the game at the score card, there are literally 50 badges to choose from [] []"
+    },
+    {
+     "k": "g09 sl_hid C05H8KVNU67 1691182696.186399",
+     "sec": "c_hit",
+     "v": "2023-08-04 20:58 | this is how you make a juiced up score card and just make people feel accomplished [] []"
+    },
+    {
+     "k": "g09 sl_mem C05M9QYMZUN 1735838069.110589",
+     "sec": "c_hit",
+     "v": "2025-01-02 17:14 |  made two bold predictions for the gaming industry in 2024. \\n\\nhere\\u2019s the scorecard - and what i\\u2019m betting on for 2025.\\n\\nprediction :one: - someone\\u2026\", "
+    },
+    {
+     "k": "g20 sl_hid C07C2866011 1751044346.272119",
+     "sec": "c_hit",
+     "v": "2025-06-27 17:12 | it's literally just endless wave"
+    },
+    {
+     "k": "g20 sl_mem C0880U9751A 1736974311.797189",
+     "sec": "c_hit",
+     "v": "2025-01-15 20:51 | \u003c@employee_0025_slack_id\u003e yeah an endless wave"
+    },
+    {
+     "k": "g20 sl_mem C0880U9751A 1751609663.539349",
+     "sec": "c_hit",
+     "v": "2025-07-04 06:14 | \u003c@employee_0032_slack_id\u003e here is more detailed information on how the endless wave"
+    },
+    {
+     "k": "g20 sl_mem C0880U9751A 1755142680.272679",
+     "sec": "c_hit",
+     "v": "2025-08-14 03:38 | \u003c@employee_0032_slack_id\u003e i redid the endless wave"
+    },
+    {
+     "k": "g20 sl_mem C0880U9751A 1755216256.843019",
+     "sec": "c_hit",
+     "v": "2025-08-15 00:04 | [person_name_0055] created a high priority issue zom-485 update endless wave"
+    },
+    {
+     "k": "g20 sl_mem C0880U9751A 1756819791.110709",
+     "sec": "c_hit",
+     "v": "2025-09-02 13:29 | tatus to *done* for \u003chttps://linear.app/harmonygames-games/issue/zom-485/update-endless-wave"
+    },
+    {
+     "k": "g20 sl_mem C08R8CHB0QL 1754325780.934859",
+     "sec": "c_hit",
+     "v": "2025-08-04 16:43 | ull* • a *skull* overlaid with a *looping arrow* or *infinity symbol* • signals endless wave"
+    },
+    {
+     "k": "g22 sl_hid C04UTBZL6AX 1680587840.304109",
+     "sec": "c_hit",
+     "v": "2023-04-04 05:57 | but the whole advisory share thing"
+    },
+    {
+     "k": "g22 sl_hid C050C9EPYKW 1699073126.316909",
+     "sec": "c_hit",
+     "v": "2023-11-04 04:45 | yeah, me neither. the world is more fun when you share thing"
+    },
+    {
+     "k": "g23 sl_hid D04UP2L3E3S 1758172097.167109",
+     "sec": "c_hit",
+     "v": "2025-09-18 05:08 | extra effect"
+    },
+    {
+     "k": "g24 sl_hid C04UEQVDVB7 1697559044.079719",
+     "sec": "c_hit",
+     "v": "2023-10-17 16:10 | sent it over"
+    },
+    {
+     "k": "g24 sl_hid D05SD5QLG94 1758221424.223519",
+     "sec": "c_hit",
+     "v": "2025-09-18 18:50 | sent it over"
+    }
+   ]

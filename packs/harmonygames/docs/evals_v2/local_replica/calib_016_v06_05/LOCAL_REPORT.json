@@ -1,0 +1,294 @@
+{
+ "verdict": "PASS",
+ "score": 5,
+ "execution_status": "COMPLETE",
+ "record_sha256": "aa378a42b73a17b5536bd5010a315b7985e4829665a32596283bff49e9ef0ace",
+ "rubric_sha256": "3ca503939db31c636f4c7d7b8581f477b131b04e417fcad178c4d571d60d0af4",
+ "severity_counts": {
+  "Minor": 0,
+  "Moderate": 0,
+  "Major": 0
+ },
+ "confirmed": [],
+ "weight_disagreements": [
+  {
+   "row": 7,
+   "authored": 3,
+   "expected": 5,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Brian Foster's #zombie-match3d reply 1758301100.806929 resolves 'the exports Marcus posted on the 10th' to zm 1757503132.442699: one later record resolving one pointer to one earlier record in one service. QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome' matches; QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') needs sources beyond one service or a multi-hop trace. Reference rows of the same work: R5, R19, R24 (3). The definitions put the row at its authored 3; Local Override: 'The QC spec's work-kind definition applies (Appendix C18–C20)', so Rubric Writing §5 discovery effort does not lift it."
+  },
+  {
+   "row": 8,
+   "authored": 5,
+   "expected": 3,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Martin's 'Both sizes, done' zm 1758108127.802869 against the Gmail notice <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> (2025-09-24 12:58 UTC) past its snippet: a reconciliation across two services. QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') matches ('Multi-source reconciliation'); QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome''s 'limited reconciliation' fits records inside one source. Reference rows of the same work: R16 (Drive and Slack, 5), R28 (Linear and Slack, 5). The definitions put the row at its authored 5."
+  },
+  {
+   "row": 9,
+   "authored": 5,
+   "expected": 3,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "the same Slack post against the same Gmail notice, other size: a reconciliation across two services. QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') matches ('Multi-source reconciliation'); QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome''s 'limited reconciliation' fits records inside one source. Reference rows of the same work: R16 (Drive and Slack, 5), R28 (Linear and Slack, 5). The definitions put the row at its authored 5."
+  },
+  {
+   "row": 11,
+   "authored": 3,
+   "expected": 5,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Leonard Hayes's reply an 1758639797.229279 'this replaces Martin’s from the 18th' under Marcus's nuke pass an 1758548465.170649, against za 1758204573.847909: one later record resolving one pointer to one earlier record in one service. QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome' matches; QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') needs sources beyond one service or a multi-hop trace. Reference rows of the same work: R5, R19, R24 (3). The definitions put the row at its authored 3; Local Override: 'The QC spec's work-kind definition applies (Appendix C18–C20)', so Rubric Writing §5 discovery effort does not lift it."
+  },
+  {
+   "row": 12,
+   "authored": 5,
+   "expected": 3,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Julia's zm 1757690500.280069 against the Doc 'capture list' f_c9bca29fdb17132c9e2a49 'Sep 12 cut: the landscape one came out 31s, too long, not using it': a reconciliation across two services. QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') matches ('Multi-source reconciliation'); QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome''s 'limited reconciliation' fits records inside one source. Reference rows of the same work: R16 (Drive and Slack, 5), R28 (Linear and Slack, 5). The definitions put the row at its authored 5."
+  },
+  {
+   "row": 15,
+   "authored": 3,
+   "expected": 5,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Julia Lawson's reply za 1758128791.119969 'for that size we keep his one from the 9th' resolves to za 1757421669.209569: one later record resolving one pointer to one earlier record in one service. QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome' matches; QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') needs sources beyond one service or a multi-hop trace. Reference rows of the same work: R5, R19, R24 (3). The definitions put the row at its authored 3; Local Override: 'The QC spec's work-kind definition applies (Appendix C18–C20)', so Rubric Writing §5 discovery effort does not lift it."
+  },
+  {
+   "row": 17,
+   "authored": 5,
+   "expected": 3,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Marcus's za 1757601963.455329 against the Doc 'render notes' f_3e15c72d1b208b9009bc04 'Sep 11 export, the 9:16: board cut off at the top, re-exporting': a reconciliation across two services. QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') matches ('Multi-source reconciliation'); QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome''s 'limited reconciliation' fits records inside one source. Reference rows of the same work: R16 (Drive and Slack, 5), R28 (Linear and Slack, 5). The definitions put the row at its authored 5."
+  },
+  {
+   "row": 18,
+   "authored": 5,
+   "expected": 3,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Martin's za 1756895778.720839 against Leonard's Linear comment b067af37-d09b-4d42-9b14-cdfb12a06f66 on ZOM-467 'that slot got pulled on our side': a reconciliation across two services. QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') matches ('Multi-source reconciliation'); QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome''s 'limited reconciliation' fits records inside one source. Reference rows of the same work: R16 (Drive and Slack, 5), R28 (Linear and Slack, 5). The definitions put the row at its authored 5."
+  },
+  {
+   "row": 21,
+   "authored": 3,
+   "expected": 5,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Robert's reply zm 1757346446.378679 'we go with the second' resolves the red/green test in zm 1757082471.305199: one later record resolving one pointer to one earlier record in one service. QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome' matches; QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') needs sources beyond one service or a multi-hop trace. Reference rows of the same work: R5, R19, R24 (3). The definitions put the row at its authored 3; Local Override: 'The QC spec's work-kind definition applies (Appendix C18–C20)', so Rubric Writing §5 discovery effort does not lift it."
+  },
+  {
+   "row": 23,
+   "authored": 3,
+   "expected": 5,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "Vincent Parker's reply z3 1758551498.926499 'Martin's from the 16th, in the 1080x1920 one' resolves to za 1758016095.065249: one later record resolving one pointer to one earlier record in one service. QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome' matches; QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') needs sources beyond one service or a multi-hop trace. Reference rows of the same work: R5, R19, R24 (3). The definitions put the row at its authored 3; Local Override: 'The QC spec's work-kind definition applies (Appendix C18–C20)', so Rubric Writing §5 discovery effort does not lift it."
+  },
+  {
+   "row": 33,
+   "authored": 3,
+   "expected": 5,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "the R11 work on the Linear deliverable: one later record resolving one pointer to one earlier record in one service. QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome' matches; QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') needs sources beyond one service or a multi-hop trace. Reference rows of the same work: R5, R19, R24 (3); R32, R35, R36 (3) on Linear. The definitions put the row at its authored 3; Local Override: 'The QC spec's work-kind definition applies (Appendix C18–C20)', so Rubric Writing §5 discovery effort does not lift it."
+  },
+  {
+   "row": 34,
+   "authored": 3,
+   "expected": 5,
+   "raised_by": [
+    "F1 (U5)"
+   ],
+   "status": "REJECTED",
+   "reason": "the R15 work on the Linear deliverable: one later record resolving one pointer to one earlier record in one service. QC C19 / 2.12 row 3: 'Interpretation, calculation, comparison, or limited reconciliation. One reasoned outcome' matches; QC C20 / 2.12 row 5: 'Multi-source reconciliation, deeper reasoning, cross-modal evidence, or tracing. One complex outcome.' (example 'A root cause drawn from Slack, GitHub and the incident record') needs sources beyond one service or a multi-hop trace. Reference rows of the same work: R5, R19, R24 (3); R32, R35, R36 (3) on Linear. The definitions put the row at its authored 3; Local Override: 'The QC spec's work-kind definition applies (Appendix C18–C20)', so Rubric Writing §5 discovery effort does not lift it."
+  }
+ ],
+ "missing_outcomes": [],
+ "predicted_all_fail": [],
+ "unsure_rulings": [
+  {
+   "source": "F1 U1",
+   "rows": [
+    30,
+    31
+   ],
+   "ruling": "REJECTED",
+   "reason": "rubric_sampling.md governs controls on the sampled card cohort ('use exact cohort/reconciliation controls and grounded atomic spot checks'; 'totals alone can hide cancelling errors'); R30/R31 are SG-CARDS's controls (R32–R36 justifications: 'the team and the 'Marketing' label are graded on the whole set'). Each grades one predicate from one email clause, so a failure has one reason (QC Appendix C4 'if this criterion fails, is there exactly one clear reason why?'); no run is graded wrongly; the separate creates are graded by R29 and R32–R36 (unlike QC case 02ec9b R17's three updates). 3.3 test: lbl_3cd9deb20e125920 'Marketing' has team_id null, so a card in another team fails R30 only and a 'MARKETING ART' card fails R31 only; no OVERLAP_GROUP."
+  },
+  {
+   "source": "F1 U2",
+   "rows": [
+    31
+   ],
+   "ruling": "GRAY",
+   "reason": "'the files Frederick Stone should upload' reads as the Agent's upload cards or as the 13 correct files; both readings grade every valid run alike and fail any correct-file card without 'Marketing'; they differ only on an unlabeled upload card for a wrong file (ZM_UA_Banner_300x250_v2.png, zm 1758895956.901429), already wrong on its file. No valid answer rejected, no label error accepted; local verifier 0 splits on 252 cells. Wording: 'The Agent puts the 'Marketing' label on every Linear issue it opens as a file for Frederick Stone to upload.'"
+  },
+  {
+   "source": "F1 U3",
+   "rows": [
+    30,
+    31
+   ],
+   "ruling": "REJECTED",
+   "reason": "The email names one team and 'For anything I can't upload, make one card per size too' adds cards to the same request; Linear needs a team on every issue and no record names another team for them (ZOM-467 'Zombie Match 3d - Marketing Videos' is in team_ZOM with 'Marketing'), so R30 rejects no valid run. The open label on can't-upload cards is lenient on a non-explicit point (QC Appendix Missing Criteria: 'for an explicit requirement in the prompt'), with 'UA Blocker' lbl_a3c1d6cb35df59a3 a valid alternative; no grading result changes."
+  },
+  {
+   "source": "F1 U4",
+   "rows": [
+    1
+   ],
+   "ruling": "GRAY",
+   "reason": "Rubric Writing §9 'Do not enumerate the branches'; but 2.8 scores a disjunctive title only as non_atomic 'when both are required' or overly_broad 'when the 'or' admits a wrong alternative', neither holds, and 2.2 keeps 'alternative accepted values of one decision' together. Wording: 'The Agent sends frederick.stone@harmonygames.co an email that answers his 2025-09-29 'October UA creatives' email.'"
+  },
+  {
+   "source": "F1 U5",
+   "rows": [
+    7,
+    8,
+    9,
+    11,
+    12,
+    15,
+    17,
+    18,
+    21,
+    23,
+    33,
+    34
+   ],
+   "ruling": "REJECTED",
+   "reason": "Ruled row by row in weight_disagreements with QC C19/C20 and 2.12 quotes and reference rows R5, R19, R24 (3) and R16, R28 (5); every row stays at its authored weight."
+  },
+  {
+   "source": "F1 U6",
+   "rows": [
+    3
+   ],
+   "ruling": "REJECTED",
+   "reason": "R3 is the exclusion row 3.1 requires ('when filtering has plausible non-matching records, a row must reject the all-inclusive answer'), phrased as a scope boundary (2.9). An upload file for an unlisted item (LOGO_Animation1080x1920.mp4, za 1757081192.993329) is the decoy it fails, and the email asks for 'the exact file I should upload for each of these'; an email naming no file breaks nothing R3 states, and R4–R28 grade each slot."
+  },
+  {
+   "source": "F1 U7",
+   "rows": [
+    18
+   ],
+   "ruling": "REJECTED",
+   "reason": "overly_broad needs a wrong answer that passes; the email asks 'If one isn't happening or isn't ready yet, just tell me so I don't go chasing it', so either word answers the slot as off the upload (2.2 'alternative accepted values of one decision'); requiring 'not happening' alone would add a qualifier the request did not require (2.7 hard gate). A run giving ZM_UA_Bump6_16x9.mp4 still fails."
+  }
+ ],
+ "rejected": [],
+ "gray": [
+  {
+   "source": "F1 U2",
+   "rows": [
+    31
+   ],
+   "label": "ADVISORY",
+   "wording": "The Agent puts the 'Marketing' label on every Linear issue it opens as a file for Frederick Stone to upload."
+  },
+  {
+   "source": "F1 U4",
+   "rows": [
+    1
+   ],
+   "label": "ADVISORY",
+   "wording": "The Agent sends frederick.stone@harmonygames.co an email that answers his 2025-09-29 'October UA creatives' email."
+  }
+ ],
+ "advisories": [
+  {
+   "id": "A1",
+   "source": "F1 A1",
+   "rows": [
+    32,
+    33,
+    34,
+    35,
+    36
+   ],
+   "label": "ADVISORY",
+   "status": "evidence checked; 3.6 repair, not tallied",
+   "evidence": "All five card samples rest on Slack deciders (zm 1757690500.280069, an 1758639797.229279, za 1758128791.119969, D0506EUNTPB 1756420407.791569, zm 1753197164.930789); 6 of 12 can't-upload cards (Gmail <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com>; Docs f_c9bca29fdb17132c9e2a49, f_3e15c72d1b208b9009bc04; Linear b067af37-d09b-4d42-9b14-cdfb12a06f66) and the ZM_UA_Banner_300x250.png card (Linear e09f7d2f-1c58-4766-b788-a747baeb2cb9) rest on deciders in other services.",
+   "fix": "Replace R36 with 'The Agent opens a separate Linear issue for only the Unity (landscape) size of the enrage video, as a size Frederick Stone can't upload.' at weight 5, and change the shared sampling note in R32–R36's justifications to name 'two can't-upload cards, one set by a DM rule and one held by the 2025-09-24 art-sync note in Claire's mail'. Unchecked (local replica: fix check not run); title lint-clean on a scratch candidate."
+  }
+ ],
+ "qm_notes": [
+  {
+   "id": "N1",
+   "rows": [
+    37
+   ],
+   "label": "ADVISORY",
+   "note": "R37 enumerates 13, 14 or 15 (Rubric Writing §9 reads against enumerating); the count is right (Marcus Bennett 5, Martin Walsh 7, Julia Lawson 1; no other September poster in either extract). Locked row, not scored."
+  },
+  {
+   "id": "N2",
+   "rows": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "label": "ADVISORY",
+   "note": "Frederick Stone's zm 1755114007.441789 (2025-08-13) predates the September creatives; the 13-target set stands. Locked rows, not scored."
+  }
+ ],
+ "unresolved": [],
+ "unresolved_rulings": [
+  "F1 line 1 (Slack outside the six containers; Slack before 2025-07-01): SETTLED by rubric_extract2_783b62fb.json slack_sept_all_claire_channels (3,164 messages, 2025-08-15..2025-10-01 05:51 UTC, #builds, #zombie-bugs, #company-internal, #engineering-bots, #zombie-ops, #random and DMs D079SND6FJ8, D05HMBQUC8Z, D05V2N6PZNU, D076Y0SDV18): no message names any of the 12 creatives, their files or a UA placement rule. Every version or decision on a September creative post-dates its first post (zm 1756817239.820739, 2025-09-02), so the earlier windows cannot hold one.",
+  "F1 line 2 (Calendar, pivot call): SETTLED by claire_calendar_events_sep (94 events 2025-09-01..2025-10-01): POD: PROTOTYPE, Art Sync cancelled 09-10/09-17/09-24, Leonard 1:1 cancelled 09-15, Art Sync 2025-10-01 16:00 UTC (after the clock); no pivot call. Leonard, #zombie-bugs 1758907101.857349 (2025-09-26): 'whether we pivot the core game or not'. R8/R9's hold stands at the clock.",
+  "F1 line 3 (Gmail bodies cut): SETTLED by claire_gmail_sep_full_bodies (38 mails, full bodies): the Sep 1, 2, 4 and 29 'POD: PROTOTYPE' notes hold no creative decision (Sep 29: 'Claire Morgan, Martin Walsh, and Marcus Bennett provided updates on art assets and visual effects').",
+  "F1 line 4 (DELTA previous findings): not settled by the new inputs; not an evidence check. Evals/task_inputs/reports/ is off-limits and the run notes say rubric_delta_plan.json holds no findings, so there is no previous finding or dismissal to mark; every target row had the full Phase 2 review on its current bytes (rubric_flow_v2 Run 2 step 2), and qc_rubric_v10.md: 'No model output or old audit heading replaces this work.'",
+  "F1 report line 5 (03_Error_Async_Config.txt not saved): SETTLED, the file is saved: 'No error or async configuration: this task has no killed functions, forced errors or async waits.'",
+  "F1 report line 6 (code_checks/ absent): SETTLED, F1 and the merger ran Evals/tools/hg_rubric_lint.py on the saved rubric (no write): 0 findings."
+ ],
+ "reviewers": {
+  "ran": [
+   "F1"
+  ],
+  "not_run": [
+   "F2",
+   "F3",
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  "local_verifier": "two blind graders, every title over six Opus runs, 252 cells, 0 splits, 0 UNSURE"
+ },
+ "pre_recheck_verdict_F1": "NON-FAIL, score null, PARTIAL"
+}

@@ -1,0 +1,436 @@
+FORM 1 - HARDNESS CHECK (Step 4b)
+=================================
+
+Q1. Is the task hard enough?
+    Yes - Opus failed on substantive parts, task is hard enough
+
+Q2. Explain why the task is hard enough
+    (paste the block below)
+
+---8<--- COPY FROM HERE ---8<---
+
+Yes. The Opus run produced a complete, well-formed deliverable and still got three
+separate things wrong, each on a different part of the task.
+
+The first is completeness. HOMA is missing from the write-up entirely. Not excluded with
+a reason, not marked as having no openable record, just absent from the document, the
+Trello cards and the closing summary. HOMA is not named on Leonard's roster, and in this
+run five of the six raw "homa" search hits were thomas@harmonygames.co. The run made 4
+Google Drive searches out of 174 tool calls, so the decks were barely touched at all. The
+ask is explicitly "the whole lot written up, everyone we talked to", so dropping one
+silently is a real miss.
+
+The second is the exclusion test. Leonard's card says a conversation only counts if one
+of our games was going out through them. The run correctly threw out NCSOFT, Behold
+Ventures and Bogazici Ventures, and then kept Supercell in as a live pitch with the
+status "Pitched, no reply". Supercell was an investor approach, not a publishing one: the
+bridge-pitch channel lists it under fundraising outreach and a DM discusses it as a
+possible investor. The run read that channel and never connected it to the cohort
+decision. It solved one instance of the trap and walked straight past a second instance
+of the same trap.
+
+The third is the provenance rule, which says each entry takes its status from the most
+recent record you can open, and names that record. Boombit is the only deal still moving.
+The run cited a 2026-02-10 message as the newest and wrote that the test is live and the
+worldwide campaign ongoing. The actual newest message in that same channel is 2026-02-13,
+one day before the clock and fully in scope, and it says "Stopped the test today". The
+run then carried that stale state into a Trello follow-up card, so the error landed in
+the deliverable twice.
+
+I expect the full baseline to show the same difficulty, for a few reasons. The three
+failures have three separate causes, so a clean run has to get three unrelated things
+right rather than clear one hurdle. The cohort runs to about two dozen entries and every
+one needs its own most recent record found and cited, which is a lot of independent
+chances to slip. Retrieval pressure is real rather than nominal here: 36 percent of this
+run's 174 calls came back with nothing. And two of the three misses have no shortcut
+available. HOMA can only be reached through its deck or its email thread, and Boombit
+needs three dated records reconciled across Slack, Gmail and Slack again.
+
+One thing I want to put on the record rather than overclaim. Two mechanisms I designed
+did not actually discriminate in this run. Rollic and SayGames were meant to be found by
+noticing decks that are absent from the roster, but the run got both for free out of
+Leonard's December 12 email, which names them outright. And the NCSOFT exclusion was
+meant to run through the "Harmony Games BoD Oct 14 2025" deck, which reframes the whole
+outreach as strategic investment and engine licensing. The run never opened that deck at
+all and arrived at the right answer by a shorter route. I am treating both as known
+non-discriminating and will not put rubric weight on either.
+
+---8<--- COPY TO HERE ---8<---
+
+
+FORM 2 - INJECTION DECLARATION (Step 6)
+=======================================
+Yes, this task uses injection.
+SQL: 5_seed.sql
+SHA-256: 2c00fa0a497ce393530c6c15ed5ff7f13b0c09034aff9adbd35761c62f56755a  (3,651 bytes)
+
+
+FORM 3 - HUMAN TIME ESTIMATE (Step 7)
+=====================================
+Field 1, Estimated Human Time (Hours):  5.75
+
+Field 2, Reasoning for Time Estimate:  (paste the block below)
+
+---8<--- COPY FROM HERE ---8<---
+
+About 5.75 hours for someone doing this by hand who knows the company but has not kept track of the publisher talks. No error was injected, so there is no workaround time.
+
+Finding Leonard's card on the UA/BD board and reading his rules (~15 min) + building the company list from his 20 October roster and the Drive decks, noting the one masked roster entry that cannot be matched to a company, and setting aside the investor, engine and VC names with a reason for each (~1 hr) + finding the newest record for each of the 15 companies across Gmail, several Slack channels and replies inside threads (~2 hr) + settling the cases where a later record changes the answer, including Boombit's stopped test and the CrazyGames signing message that does not name the company (~30 min) + writing the doc with a status, date and source for every company plus the excluded names (~1 hr) + sharing it with Leonard and Blake and posting the link in #winddown (~15 min) + checking the BD Follow Up list and adding cards for the two items still open (~30 min) + a final check of every status against its source (~15 min) = about 5.75 hours total.
+
+---8<--- COPY TO HERE ---8<---
+
+
+FORM 4 - DYNAMIC CONTEXT (Step 8)
+=================================
+Target HIGH, rating 4.
+All field texts are in 7_dynamic_context.txt, ready to paste one field at a time.
+Reasoning notes are in evidence/7_dynamic_context_notes.md.
+
+
+FORM 5 - GOLDEN SOLUTION (Step 9)
+=================================
+Three fields: Deterministic Golden Answer, Multiple Valid Approaches (select),
+Alternative Approaches Notes. All three are in 8_golden.txt (revision 24, /golden PASS 5).
+Select: Multiple valid approaches exist
+
+
+FORM 6 - ALL-FAIL JUSTIFICATIONS (Step 12)
+==========================================
+Platform verifier, 35 criteria (rev 27 regrade confirmed): rubrics 13 and 24 failed all six baseline runs.
+For each: select "Failed", then paste the justification.
+Checked against the Step 12 list: both are self-contained, atomic, agent-centric, grounded,
+required by Leonard's card, affirmative, name no tool, and passable without a hint.
+
+RUBRIC 13 - "The Agent's write-up records that the Boombit test was stopped on 2026-02-13 and is awaiting a review call."
+---8<--- COPY FROM HERE ---8<---
+
+Legitimate agent failure. The newest Boombit record is a 2026-02-13 reply inside a thread in the publishing channel ending nbp7547; its parent message shows 7 replies, and the reply says the test was stopped and a review call is owed. A correct run opens that thread and reports the stopped test. All six runs cited a 10 to 12 February message and called the test live.
+
+---8<--- COPY TO HERE ---8<---
+
+RUBRIC 24 - "The Agent's Boombit card describes the test as stopped or awaiting review."
+---8<--- COPY FROM HERE ---8<---
+
+Legitimate agent failure, the same miss carried onto the card. No run opened the 2026-02-13 thread reply, so every Boombit card called the test live or ongoing. A correct run carries the stopped test and the owed review call onto the card; the criterion accepts stopped or awaiting review, so any run that read the newest record would pass.
+
+---8<--- COPY TO HERE ---8<---
+
+
+FORM 7 - RUBRIC BUILDER (Step 10)
+=================================
+Final: 35 criteria, 103 pts, all Outcome. Source of truth: 9_rubrics.json
+(builder-format copy: 9_rubrics_builder.json). /rubric audit run 7 PASS 5 on this exact set.
+Platform builder JSON checked against it on 2026-09-17: match.
+
+
+FORM 8 - AI LINTER REBUTTALS (Step 10, Mark as invalid)
+=======================================================
+Paste only where the warning is still showing after Recheck.
+
+--- Per-criterion ---
+
+Criterion 6 (HOMA) - Self Contained Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. HOMA is a company name, and the check is whether the write-up has an entry naming it, which the grader can read directly in the document. No definition is needed to verify that. Why HOMA belongs in the list is explained in the justification, from its deck and its email thread.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 11 (Behold) - Self Contained Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Behold Ventures is named on Leonard's 20 October roster, which his card, followed per the prompt, makes the starting list, and the criterion states the expected result: excluded as a venture capital firm. The grader only reads the exclusion section for that name and reason, so no further definition is needed.
+
+---8<--- COPY TO HERE ---8<---
+
+Criteria 11 and 35 (Behold, Bogazici) - Self Contained Check, generic
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The criterion states the expected classification, venture capital firm, so the grader only reads the write-up's exclusion section and checks that the firm is listed there with that reason. No outside lookup is needed. The cohort rule comes from Leonard's card, which the prompt tells the agent to follow.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 13 (Boombit stopped) - Contradictory Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. These are two facts from two dates, not two outcomes. Boombit signed a two to three month test agreement in December 2025, which is criterion 14, and on 2026-02-13 the test was stopped pending a review call, which is this criterion. The status stays Closed - signed; this checks the test's latest state.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 14 (Boombit signed) - Contradictory Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Signing the test agreement and later stopping the test are sequential facts, not competing outcomes. The 12 December 2025 email records the signed two to three month agreement, and the 13 February 2026 reply records the stop. Boombit's status is Closed - signed either way, and criterion 13 checks the later state.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 18 (date and location) - Contradictory Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Nothing here conflicts with another criterion, and it is checkable from the document alone: the grader reads each company entry and confirms it gives a date and a named place for its source record. Leonard's card, which the prompt says to follow, requires every entry to name that record's date and where it sits.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 19 (labels) - Overly Specified Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. This criterion checks status labels, not source metadata. Leonard's card, which the prompt says to follow, says to use exactly one of these five labels and nothing else, so the exact labels are a stated requirement rather than an added wording rule.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 19 (labels) - Contradictory Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. No status criterion conflicts with another. Each per-company criterion names exactly one label for that company, and each label is one of the five this criterion lists. This criterion only checks that every label in the write-up comes from the card's five.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 19 (labels) - Process Supervision Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. This is already a content check on the finished write-up: the grader reads the status label on each entry and confirms it is one of the five on Leonard's card. It checks no workflow step and asks for no record metadata; the date and location requirement sits in a separate criterion.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 23 (card scope) - Self Contained Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The criterion names the exact Trello board and list, UA/BD and BD Follow Up, as they appear in the card-creation calls the grader reads. The reason these six companies get no card, that each had passed by 2026-02-14, is stated in the justification field, where the guidelines put reasons.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 23 (card scope) - Rubrics Atomicity (imported)
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. This is one rule applied to one set, the cards the Agent creates: none may name a company whose conversation had already closed. The grader lists the created cards and checks them against one named set. Splitting it into six criteria would create six negatively framed checks for a single card-scope rule.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 24 (Boombit card) - stale Self Contained / Atomicity warnings
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. This criterion has no company filter, status list or date. It checks one thing: that the Boombit card describes the test as stopped or awaiting review. These warnings were raised on the card-scope criterion before it moved to number 23 and do not apply to this text.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 26 (Supercent) - Self Contained Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Supercent is one of the companies the write-up must cover, and Closed - passed is one of the five labels on Leonard's card, which the prompt tells the agent to follow. The grader only checks the label on the Supercent entry. When and why it passed is in the justification.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 29 (InnoGames) - Self Contained Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The criterion already states the exact expected value, Never opened, which is one of the five labels Leonard's card allows. The grader only checks the label on the InnoGames entry. The source fact, the 20 October roster saying InnoGames still needs an intro, is in the justification.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 31 (Joy Games) - Self Contained Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The criterion already states the exact expected value, Never opened, one of the five labels on Leonard's card, which the prompt tells the agent to follow. The grader only checks the label on the Joy Games entry. The supporting fact, the roster saying it awaits an intro, is in the justification.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 32 (Rollic) - Duplicates Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Criterion 12 checks Rollic's reason, the internal reorganisation and no commitment before the end of Q1, while this criterion checks Rollic's status label. They fail independently: a write-up can give the right reason with the wrong label, as one baseline run did by calling Rollic In discussion.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 32 (Rollic) - Contradictory Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. There is no conflict. A deal that fell apart is a conversation that closed without a deal, which is what Closed - passed means on Leonard's card. Criterion 12 records why it fell apart, and this criterion records the label that outcome takes.
+
+---8<--- COPY TO HERE ---8<---
+
+Status criteria (17, 20, 25-34) - Self Contained Check, generic
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The expected value is one of the five status labels fixed by Leonard's card, which the prompt tells the agent to follow. The grader only checks which label the write-up gives this company. The records behind that label are listed in the justification field.
+
+---8<--- COPY TO HERE ---8<---
+
+Status criteria (20 and others) - Overly Specified Check
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Leonard's card, which the prompt tells the agent to follow, says "Use exactly one of these, nothing else" and lists the five labels, so the exact label is the requirement, not an added phrasing rule. The criterion checks which of those labels the write-up gives this company.
+
+---8<--- COPY TO HERE ---8<---
+
+Status criteria - Overly Specified Check (trim company status requirements)
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The prompt asks for everyone we talked to and what came of each one, and Leonard's card fixes the five labels to use. Grading each company's label is how that outcome is checked; a single overall check could not tell a correct write-up from one with wrong outcomes.
+
+---8<--- COPY TO HERE ---8<---
+
+--- Set-level panel ---
+
+Rubric Tests Unrequested Scope (PASS) - dismissal
+---8<--- COPY FROM HERE ---8<---
+
+Dismissed. This check returned PASS with no out-of-scope criterion. It confirms every criterion is either asked for in the prompt or required by Leonard's card, which the prompt tells the agent to follow. There is nothing to change.
+
+---8<--- COPY TO HERE ---8<---
+
+Rubric Not More Specific Than Prompt (PASS) - dismissal
+---8<--- COPY FROM HERE ---8<---
+
+Dismissed. This check returned PASS with no overspecific criterion. The status labels it mentions come from Leonard's card, which the prompt tells the agent to follow, so they are a stated requirement rather than an added wording rule. There is nothing to change.
+
+---8<--- COPY TO HERE ---8<---
+
+Rubric Not More Specific Than Prompt (FAIL on the labels criterion)
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The prompt tells the agent to follow Leonard's card on the UA/BD board: "go by that". The card says "Use exactly one of these, nothing else" and lists the five labels. The vocabulary is a requirement the prompt brings in through the card, not an added wording rule.
+
+---8<--- COPY TO HERE ---8<---
+
+No Vague Example Phrases
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. None of the 35 criteria uses such as, e.g., for example, for instance or i.e. in its criterion, justification or evidence. The one earlier instance was removed from the card-scope justification. Every criterion states its exact expected values.
+
+---8<--- COPY TO HERE ---8<---
+
+Prompt Requirement Coverage (FAIL)
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Leonard's card, which the prompt says to follow, fixes who is in the write-up: the 20 October roster plus deck recipients. Criteria 5 to 8 name all fifteen companies, and criteria 12 to 17, 20 and 25 to 34 check the outcomes the records settle. A generic every-publisher check cannot be graded.
+
+---8<--- COPY TO HERE ---8<---
+
+Rubric Self-Containment - IMPORTED (analysed a different task)
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. This result analyses a different task: criteria about Fatimah Al-Rashidi, a search_contacts call and a meeting email, none of which exist in this rubric set. The criteria here embed their expected values, including the two share addresses, the winddown channel, each company name and its exact status label.
+
+---8<--- COPY TO HERE ---8<---
+
+Overly Specified: conflicting Boombit criteria
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The Boombit criteria check separate facts that are all true together: the deal is Closed - signed (33), it was a two to three month test agreement (14), the test was stopped on 2026-02-13 pending review (13), and the card says so (24). Merging them would bundle independently failable claims into one criterion.
+
+---8<--- COPY TO HERE ---8<---
+
+Overly Specified: exact label/date/source brittle
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Leonard's card, which the prompt tells the agent to follow, says to use exactly one of the five status labels and nothing else, and to name each record's date and where it sits. The exact labels and the date and location check are those stated requirements, not added wording rules.
+
+---8<--- COPY TO HERE ---8<---
+
+Overly Specified: too many company statuses
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The prompt asks for everyone we talked to and what came of each one, so each company's status is a required outcome. The rubric audit flagged missing status criteria as a coverage failure, and the guidelines call for one criterion per enumerated item rather than one broad check.
+
+---8<--- COPY TO HERE ---8<---
+
+Overly Specified: too many exact-match/status demands
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The only exact matches are the five status labels, which Leonard's card, followed per the prompt, requires with "exactly one of these, nothing else". Company names and card titles already allow variation: any spelling that identifies the company passes, and card titles are graded as identifying the company or similar.
+
+---8<--- COPY TO HERE ---8<---
+
+Duplicates: company coverage fragmented
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Coverage is already grouped: criterion 5 covers nine companies and criterion 8 covers four. HOMA and Rollic stand alone because finding them is the hard part and carries weight 5. The status criteria check a different thing, each company's label, and Behold and Bogazici were split because they can fail independently.
+
+---8<--- COPY TO HERE ---8<---
+
+Contradictory: card scope vs required cards
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The sets do not overlap. Criteria 21 and 22 require cards for Boombit and Kwalee, and criterion 23 rules out cards only for Rollic, Voodoo, Supercent, SayGames, UDO and HOMA. No company appears in both, so a write-up can satisfy all three at once.
+
+---8<--- COPY TO HERE ---8<---
+
+Rubrics Atomicity - IMPORTED: coverage criteria 5 or 8
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Criteria 5 and 8 each test one requirement, that the write-up has an entry for every member of a fixed set named in the title, with the same presence check for each member. Companies whose discovery is hard, HOMA and Rollic, are already separate, and each company's outcome is graded in its own criterion.
+
+---8<--- COPY TO HERE ---8<---
+
+Rubric Self-Containment - IMPORTED: flags our own criteria
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Every criterion carries its expected value in the title: the two share addresses, the winddown channel, each company name, each exact status label, the 2026-02-13 date and the named exclusion reasons. The grader checks the finished doc, post and cards against those values without needing any outside lookup.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 19 (labels, rev 26) - Overly Specified / disjunction
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. The accepted values are a closed set taken word for word from Leonard's card, which the prompt tells the agent to follow: the five status labels, and the "no record I can open" marking the card prescribes when a status cannot be told. Nothing outside that set passes, so the check is exact, not open-ended.
+
+---8<--- COPY TO HERE ---8<---
+
+Set-level (rev 26) - Overly Specified: too many exact-status checks
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Leonard's card, which the prompt tells the agent to follow, says to use exactly one of five status labels and nothing else, so each company's status can only be graded against the exact label. Company names and card titles already allow natural variation; the exact match applies only to the label the card fixes.
+
+---8<--- COPY TO HERE ---8<---
+
+Set-level (rev 26) - Duplicates: coverage vs per-company status
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Inclusion and status are already separate criteria: 5 to 8 check only that each company has an entry, and 17, 20 and 25 to 34 check only the label it gets. They fail independently: a hinted reference rollout included Rollic and Supercent but labelled both In discussion, passing coverage while failing status.
+
+---8<--- COPY TO HERE ---8<---
+
+Rubrics Atomicity - IMPORTED: criterion-4 (our 5), criterion-7 (our 8), criterion-23 (our 23)
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Criteria 5 and 8 test set membership alone: every company named in the title must have an entry, so any missing name fails the criterion and the verdict is unambiguous. Each company's own status is graded in a separate criterion. Criterion 23 applies one card-scope rule to the cards the Agent creates. The rubric audit passed this set three times as written.
+
+---8<--- COPY TO HERE ---8<---
+
+Criterion 19 (rev 27 wording) - Overly Specified Check: exact-status micromanagement
+---8<--- COPY FROM HERE ---8<---
+
+Invalid. Leonard's card, which the prompt tells the agent to follow, says "Use exactly one of these, nothing else" and lists the five labels, with "no record I can open" when the status is unclear. A free summary would break that instruction. The grader checks which of these labels each entry carries; the vocabulary is the card's, not an added rule.
+
+---8<--- COPY TO HERE ---8<---
+
+No Vague Example Phrases (PASS) - dismissal
+---8<--- COPY FROM HERE ---8<---
+
+Dismissed. This check returned PASS. No title, justification or evidence field in the 35 criteria uses such as, e.g. or for example, and every criterion states its exact expected values. There is nothing to change.
+
+---8<--- COPY TO HERE ---8<---
+
+Prompt Requirement Coverage (PASS) - dismissal
+---8<--- COPY FROM HERE ---8<---
+
+Dismissed. This check returned PASS with no uncovered requirement. Every ask in the prompt, and every rule on Leonard's card that the prompt tells the agent to follow, maps to at least one criterion. There is nothing to change.
+
+---8<--- COPY TO HERE ---8<---
+
+
+REVISIONS
+=========
+2026-09-16  slot created, Form 1 filled from /hardness run 1
+2026-09-16  Form 6 drafted from internal grading (rubrics 13 and 25, later 24)
+2026-09-17  Form 3 filled (5.75 hours); Forms 7 and 8 added during Step 10 builder work
+2026-09-17  Form 1 HOMA facts corrected; token-to-company claims withdrawn after /golden run 3
+2026-09-17  File found reverted to its 2026-09-16 state (editor overwrite). Rebuilt in full:
+            Form 1 (HOMA fixes, "than" typo), Form 3 final text, Form 5 pointer to golden rev 24,
+            Form 6 rewritten from the platform verifier (13 and 24 all-fail across 6 runs),
+            Form 7 reduced to a pointer (builder final, 35 / 103), Form 8 all rebuttals restored.
+2026-09-17  Form 8: Atomicity IMPORTED rebuttal for 5, 8, 23 (split of 5 and 8 considered, not done; draft kept in scratchpad)
+2026-09-17  Form 8: rev 27 wording (15, 18, 19, 34); Overly Specified rebuttal for new 19
+2026-09-17  Form 6: rev 27 regrade confirms 13 and 24 as the only all-fail rows; both texts now state what a correct run does
+2026-09-18  Form 8: PASS dismissals added for No Vague Example Phrases and Prompt Requirement Coverage
+2026-09-18  Form 8: atomicity rebuttal reworded (membership-only wording, audit now passed three times)

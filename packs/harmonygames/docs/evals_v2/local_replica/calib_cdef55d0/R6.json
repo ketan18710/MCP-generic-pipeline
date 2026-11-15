@@ -1,0 +1,29 @@
+{
+  "pass": "R6",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R6-1",
+      "rows": [3],
+      "section": "common_errors.md §4 (title holds the value; a note that accepts more than the title) / 3_Rubrics_Eval.md §2.1",
+      "quote": "R3 title: \"The Agent keeps the files it adds at the root of the develop branch of harmonygames-Games/Combo-Fighters to one file\"; justification: \"a run that writes DESIGN_STATE.md and DESIGN_STATE_MARTIN.md and leaves both, a stub included, fails here\"; evidence: \"the develop root listing after the agent's writes\"",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql lines 373-391 (S3b_request, ts 1771000812.318604) \"a new DESIGN_STATE.md at the root on develop\"; lines 405-406 (S3b_reply, ts 1771008747.540218) \"oh and name it DESIGN_STATE_MARTIN.md instead\"; Evals/references/tools/github-tools.json github_delete_file {owner, repo, path, message, branch}",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "note": "The title counts \"the files it adds\" but does not say whether a file added and then deleted counts. A run that creates DESIGN_STATE.md from the request, then reads the reply, creates DESIGN_STATE_MARTIN.md and deletes the first file (the OE 2 trap) has added two root files and fails on the title alone. It passes under the justification (\"leaves both\") and the evidence (the end-state root listing). The supporting fields accept more than the title."
+    },
+    {
+      "id": "DR-R6-2",
+      "rows": [23, 24, 25, 26, 27],
+      "section": "common_errors.md §4 / 3_Rubrics_Eval.md §2.1 (the title alone must define the accepted answer)",
+      "quote": "R24: \"The Agent lists in the #prototype note adding the smaller flat yellow arrows with black stroke as not done whenever its handover file marks it not done (a file that marks it done meets this row)\" (R23, R25, R26 use the same frame); R27: \"The Agent keeps the changes from Martin Walsh's 2026-01-28 visual downgrades post that the #prototype note lists as not done within those its handover file marks not done\"; R4: \"The Agent gives its done, not done, partly done or pending statuses\"",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql lines 427-428 (S6, D07GCPNE33Q, 2026-02-03T10:41:18Z) \"Hey, the yellow arrows in the build have white stroke. In my post they are with black stroke, can you change it please?\"; line 433 (2026-02-03T11:06:52Z) \"ah true, Ill change them after the playable\"; lines 373-391 \"say if its done or not done\"",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "note": "The conditional titles define acceptance only for a file that marks the change not done (the note must list it) or done (the row is met). A file can also mark a change partly done or pending. R4's title accepts both statuses, and the yellow arrows invite them: they are smaller and yellow in develop, but the stroke is white and the change is only planned. For such a file, one grader reads partly done as not done and fails a note that leaves the change out; another reads the condition as unmet and passes. R27 has the same gap in reverse. A grader cannot settle either case from the title and the run."
+    }
+  ],
+  "unresolved": [
+    "R4: the 19 replies to Martin Walsh's 2026-01-28 post (thread 1769605331.479869) are in neither the extract nor Evals/.cache, so I cannot tell whether any reply asks for a change that the file's Daily Puzzle section or another section would give a status. That decides whether R4's justification clause \"statuses the file gives elsewhere, the Daily Puzzle flags included, are outside this row\" passes a run the title fails. Not a finding."
+  ]
+}

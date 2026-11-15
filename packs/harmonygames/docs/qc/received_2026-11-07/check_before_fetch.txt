@@ -1,0 +1,9 @@
+DRIFT  the live page differs from docs/qc/QC_Spec_Doc.html
+v2: 30 sub-dimensions, 94 scoring options, Last updated on Oct 2, 2026
+  Prompt 14 · Trajectory 5 · Universe 2 · Oracle Events 2 · Rubrics 7
+  no 3 – 4 option: 11 · cannot fail: 6
+v1: 35 sub-dimensions, 106 scoring options, Last updated on Sep 21, 2026, 10:38 AM PDT
+  Prompt 14 · Trajectory 6 · Universe 2 · Golden Solution 2 · Rubrics 7 · Hint 4
+  no 3 – 4 option: 16 · cannot fail: 6
+re-run with --fetch
+exit 1

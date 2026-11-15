@@ -1,0 +1,20 @@
+Deep check, before I change anything. Your report stands as it is; do not re-save it. Write everything below into ONE new markdown file (not the report path) and give me that file.
+
+Part 1. Your own report, re-read cold.
+- Every item you marked as a note, optional, advisory, minor, "not scored", "sampling limit", PARTIAL or UNRESOLVED: rule now whether it fails a QC row or the Eval if a stricter reviewer read it. Say FAILS / DOES NOT FAIL, with the rule (file:line) and the record.
+- Any point in your report that contradicts itself, a number you did not recompute, a check you skipped, or a hash or file you did not actually verify: list it and redo the check now.
+
+Part 2. Seven blind passes over the rubric (use fresh subagents if you can; if not, re-read the rubric from the top for each pass and ignore the other passes' results):
+- R1 Form, every field: the exact "The Agent " prefix and a verb; category; five fields; tool names; "such as / e.g. / for example" (quoted names included); ranking and objectivity words; prohibition or absence-only acceptance ("does not", "never", "free of"); any row a run that does nothing would pass ("leaves … open", "keeps … unchanged").
+- R2 Values: recompute every value in every title from the base data plus the SQL (statuses, counts, dates, sizes, slots, names); flag any mismatch, and any graded fact another record the persona can see contradicts. Dates a person reads must be Pacific time with the UTC date beside it when the day differs; flag UTC-only dates and rows that accept only one time zone.
+- R3 Coverage: rebuild the requirement ledger from the prompt and every rule in a seeded record it points at; every ask, recipient, destination, exclusion, and every application of a seeded rule needs its own row. Also flag rows that grade something the prompt never asked, and rows that grade rejecting or naming the distractor.
+- R4 Weights and overlap: the kind of work for each row from the data (WORK_WEIGHTS) and the weight it implies; rows doing the same work at different weights; cascades (one agent error failing several rows), the same fact in three or more rows, and duplicates.
+- R5 Self-containment and scope: read each title alone; sets the title does not name; allowances that live only in the justification or evidence; presence controls that accept a wrong value; destinations and recipients.
+- R6 Specific against broad: for each row, one valid answer the prompt allows that the row rejects, and one plausible wrong answer it accepts.
+- R7 Cold pass over common_errors.md sections 4, 5 and 7.
+
+Part 3. Adjudicate every pass finding. CONFIRM only with a record or rule you quote that shows it fails. REJECT with the reason (the rule does not apply; a record settles it; a named row covers it without a shared condition). A point that only "a reviewer could read this way" goes to a GRAY list with the wording that would remove the doubt.
+
+Part 4. Output: the verdict this rubric would get now; confirmed findings (row, type, severity, rule file:line, evidence, what a passing row must contain); the per-pass table (findings, confirmed, main reasons for rejection); the GRAY list; the values you recomputed. Do not write replacement titles or justifications; I write the rows. If a finding needs a universe change, you may draft guarded, append-only SQL for it in a separate block. End with the verdict as its own last line, exactly `FINAL VERDICT: PASS`, `FINAL VERDICT: NON-FAIL` or `FINAL VERDICT: FAIL`.
+
+Labels: start every issue you list with FAIL-EVAL (it fails this eval's text: quote the line, with file:line), FAIL-QC-ROW-n (it fails QC row n: give n) or ADVISORY (anything else, including what only a stricter reviewer might raise). Advisories never block a PASS.

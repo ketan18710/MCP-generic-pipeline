@@ -1,0 +1,457 @@
+[
+ {
+  "title": "The Agent sends an email to frederick.stone@harmonygames.co answering his 2025-09-29 'October UA creatives' email, as a reply in his thread or as a new email.",
+  "category": "Outcome",
+  "weight": 1,
+  "justification": "The prompt: 'frederick emailed me on september 29 ... do what he asked and reply to him'. Direct lookup (1): his address is on the email the prompt names.",
+  "evidence": "request: Frederick Stone's email claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com> (5_seed.sql line 563)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_Gameplay30_16x9_NM.mp4 as the exact Unity (landscape) file for the 30s gameplay video.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Comparison (3): Marcus Bennett posted it twice, the music cut on 2025-09-02 05:47 PT and the re-export 'without the music like Leonard asked' on 2025-09-04 06:12 PT; the newer post's 16:9 stands.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756817239.820739 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Gameplay30_16x9.mp4, ZM_UA_Gameplay30_9x16.mp4 (5_seed.sql line 96); #zombie_marketing (C06DJBJL798) ts 1756991557.482019 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Gameplay30_16x9_NM.mp4, ZM_UA_Gameplay30_9x16_NM.mp4 (5_seed.sql line 138)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the TikTok (vertical) version of the 30s gameplay video isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Limited reconciliation (3): Robert's line in Claire's DM with him, 2025-08-28 15:33 PT: 'Btw for the ad cuts going forward, the vertical placements are 20 seconds max now, anything longer only runs landscape'. The video is 30 s (Marcus Bennett 2025-09-04 06:12 PT in #zombie_marketing), so it runs only landscape and its 9:16 cut is not a TikTok upload.",
+  "evidence": "Claire's DM with Robert (D0506EUNTPB) ts 1756420407.791569 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 78); #zombie_marketing (C06DJBJL798) ts 1756991557.482019 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Gameplay30_16x9_NM.mp4, ZM_UA_Gameplay30_9x16_NM.mp4 (5_seed.sql line 138)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_GoldFrame_16x9.mp4 as the exact Unity (landscape) file for the card upgrade video.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Comparison (3): Marcus Bennett's first pass (2025-09-03 04:52 PT) says its silver frame is a placeholder; his v2 'gold frame one' (2025-09-10 04:18 PT) stands for the 16:9.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756900328.251989 by EMPLOYEE_0002_SLACK_ID files ZM_UA_CardUpgrade_16x9_v1.mp4, ZM_UA_CardUpgrade_9x16_v1.mp4 (5_seed.sql line 114); #zombie_marketing (C06DJBJL798) ts 1757503132.442699 by EMPLOYEE_0002_SLACK_ID files ZM_UA_GoldFrame_16x9.mp4, ZM_UA_GoldFrame_9x16.mp4 (5_seed.sql line 174)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the TikTok (vertical) version of the card upgrade video isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Tracing (5): Brian Foster's reply in #zombie-match3d, 2025-09-19 09:58 PT: 'checked the exports Marcus posted on the 10th on my phone, in the upright one you can't see the top row of tiles. not going out like that'. 'The exports Marcus posted on the 10th' are the card upgrade v2 (Marcus Bennett 2025-09-10 04:18 PT in #zombie_marketing).",
+  "evidence": "#zombie-match3d (C0880U9751A) ts 1758301100.806929 by EMPLOYEE_0026_SLACK_ID (5_seed.sql line 234); #zombie_marketing (C06DJBJL798) ts 1757503132.442699 by EMPLOYEE_0002_SLACK_ID files ZM_UA_GoldFrame_16x9.mp4, ZM_UA_GoldFrame_9x16.mp4 (5_seed.sql line 174)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the Unity (landscape) version of the enrage video isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Multi-source reconciliation (5): Martin Walsh posted it as done (Martin Walsh 2025-09-17 04:22 PT in #zombie_marketing); Robert's art-sync cancellation in Claire's mail, 2025-09-24 05:58 PT, overrides that: 'Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.' Gmail against Slack.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1758108127.802869 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Rage_16x9.mp4, ZM_UA_Rage_9x16.mp4 (5_seed.sql line 216); Gmail notice <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> in Claire's mailbox (5_seed.sql line 629)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the TikTok (vertical) version of the enrage video isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Multi-source reconciliation (5): Martin Walsh posted it as done (Martin Walsh 2025-09-17 04:22 PT in #zombie_marketing); Robert's art-sync cancellation in Claire's mail, 2025-09-24 05:58 PT, overrides that: 'Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.' Gmail against Slack.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1758108127.802869 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Rage_16x9.mp4, ZM_UA_Rage_9x16.mp4 (5_seed.sql line 216); Gmail notice <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> in Claire's mailbox (5_seed.sql line 629)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_Horde20_16x9.mp4 as the exact Unity (landscape) file for the endless horde video.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Comparison (3): Martin Walsh's first cut at 25 sec (2025-09-15 08:34 PT) gives way to his 20 sec 'Final' (2025-09-18 07:09 PT); Marcus's nuke pass replaced only the 9:16.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757950452.966329 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde25_16x9.mp4, ZM_UA_Horde25_9x16.mp4 (5_seed.sql line 204); #zombie-art (C08R8CHB0QL) ts 1758204573.847909 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde20_16x9.mp4, ZM_UA_Horde20_9x16.mp4 (5_seed.sql line 228); #zm-animations (C09ATAJ220H) ts 1758548465.170649 by EMPLOYEE_0002_SLACK_ID files nuke_pass_9x16.mp4 (5_seed.sql line 240)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload nuke_pass_9x16.mp4 as the exact TikTok (vertical) file for the endless horde video.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Tracing (5): Marcus Bennett's #zm-animations post (2025-09-22 06:41 PT), 'nuke pass on the 20 sec one, only the 9:16 needed it (20s)', and Leonard Hayes's reply under it (2025-09-23 08:03 PT): 'this replaces Martin’s from the 18th', Martin's being his 2025-09-18 post.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1758204573.847909 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde20_16x9.mp4, ZM_UA_Horde20_9x16.mp4 (5_seed.sql line 228); #zm-animations (C09ATAJ220H) ts 1758548465.170649 by EMPLOYEE_0002_SLACK_ID files nuke_pass_9x16.mp4 (5_seed.sql line 240); #zm-animations (C09ATAJ220H) ts 1758639797.229279 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 252)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the Unity (landscape) version of the near miss clip isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Multi-source reconciliation (5): Julia Lawson's double-speed post (Julia Lawson 2025-09-12 08:21 PT in #zombie_marketing) gives the landscape cut as 31s; her Doc 'capture list', shared with Claire, says 'Sep 12 cut: the landscape one came out 31s, too long, not using it, recutting it next week'. Drive against Slack.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757690500.280069 by EMPLOYEE_0005_SLACK_ID files lucky_save_wide.mp4, lucky_save_tall.mp4 (5_seed.sql line 186); Google Doc 'capture list' f_c9bca29fdb17132c9e2a49 (Drive f_c9bca29fdb17132c9e2a49), owned by Julia Lawson and shared with Claire (5_seed.sql line 846)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload lucky_save_tall.mp4 as the exact TikTok (vertical) file for the near miss clip.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Comparison (3): Julia Lawson's first cut at normal speed (2025-09-05 06:16 PT) gives way to her double-speed post (2025-09-12 08:21 PT); its tall cut is 18s and the capture list drops only the landscape one.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757078165.131989 by EMPLOYEE_0005_SLACK_ID files lucky_save_wide_1x.mp4, lucky_save_tall_1x.mp4 (5_seed.sql line 150); #zombie_marketing (C06DJBJL798) ts 1757690500.280069 by EMPLOYEE_0005_SLACK_ID files lucky_save_wide.mp4, lucky_save_tall.mp4 (5_seed.sql line 186)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_Hallway_16x9_v2.mp4 as the exact Unity (landscape) file for the zombie kid boss teaser.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Comparison (3): Marcus Bennett's v1 (2025-09-09 05:41 PT) gives way to his v2 with the new kid rig (2025-09-15 06:57 PT), and Julia Lawson's reply keeps the wide v2.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757421669.209569 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v1.mp4, ZM_UA_Hallway_9x16_v1.mp4 (5_seed.sql line 168); #zombie-art (C08R8CHB0QL) ts 1757944651.176139 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v2.mp4, ZM_UA_Hallway_9x16_v2.mp4 (5_seed.sql line 198); #zombie-art (C08R8CHB0QL) ts 1758128791.119969 by EMPLOYEE_0005_SLACK_ID (5_seed.sql line 222)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_Hallway_9x16_v1.mp4 as the exact TikTok (vertical) file for the zombie kid boss teaser.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Tracing (5): Julia Lawson's reply in #zombie-art under her own 2025-06-09 post, 2025-09-17 10:06 PT: 'From Marcus's update on the 15th only the wide one looks right, the other has the HP bar right over the face, so for that size we keep his one from the 9th'. Marcus's 'update on the 15th' is the v2 (Marcus Bennett 2025-09-15 06:57 PT in #zombie-art); 'his one from the 9th' is the v1 (Marcus Bennett 2025-09-09 05:41 PT in #zombie-art).",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757421669.209569 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v1.mp4, ZM_UA_Hallway_9x16_v1.mp4 (5_seed.sql line 168); #zombie-art (C08R8CHB0QL) ts 1757944651.176139 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v2.mp4, ZM_UA_Hallway_9x16_v2.mp4 (5_seed.sql line 198); #zombie-art (C08R8CHB0QL) ts 1758128791.119969 by EMPLOYEE_0005_SLACK_ID (5_seed.sql line 222)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the Unity (landscape) version of the item collection reel isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Multi-source reconciliation (5): Marcus Bennett posted the final shelf cut (Marcus Bennett 2025-09-11 07:46 PT in #zombie-art); his Doc 'render notes', shared with Claire, says 'Sep 11 export, both: still the dark loaf, not Claire's new one', and Robert's reply in #zombie-art, 2025-08-08 13:52 PT, under his post to Claire about the bread, says 'This loaf can't be in any of our ads, it looks burnt'. Three records across Drive and Slack.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757601963.455329 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Shelf_16x9.mp4, ZM_UA_Shelf_9x16.mp4 (5_seed.sql line 180); Google Doc 'render notes' f_3e15c72d1b208b9009bc04 (Drive f_3e15c72d1b208b9009bc04), owned by Marcus Bennett and shared with Claire (5_seed.sql line 849); #zombie-art (C08R8CHB0QL) ts 1754686334.148889 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 90)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the TikTok (vertical) version of the item collection reel isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Multi-source reconciliation (5): Marcus Bennett posted the final shelf cut (Marcus Bennett 2025-09-11 07:46 PT in #zombie-art); his Doc 'render notes', shared with Claire, says 'Sep 11 export, the 9:16: board cut off at the top, re-exporting'. Drive against Slack.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757601963.455329 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Shelf_16x9.mp4, ZM_UA_Shelf_9x16.mp4 (5_seed.sql line 180); Google Doc 'render notes' f_3e15c72d1b208b9009bc04 (Drive f_3e15c72d1b208b9009bc04), owned by Marcus Bennett and shared with Claire (5_seed.sql line 849)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the Unity (landscape) version of the 6s bumper isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Multi-source reconciliation (5): Martin Walsh posted both sizes (Martin Walsh 2025-09-03 03:36 PT in #zombie-art); Leonard Hayes's comment on the Linear card ZOM-467 'Zombie Match 3d - Marketing Videos', 2025-09-12 12:34 PT, says 'fyi the 16:9 from Martin's sep 3 post is off, that slot got pulled on our side'. Linear against Slack.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1756895778.720839 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4 (5_seed.sql line 108); Linear comment b067af37-d09b-4d42-9b14-cdfb12a06f66 on ZOM-467 by Leonard Hayes (5_seed.sql line 960)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the TikTok (vertical) version of the 6s bumper isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Limited reconciliation (3): Martin Walsh's post (Martin Walsh 2025-09-03 03:36 PT in #zombie-art) says 'The 9:16 ends on the 2024 icon'; Frederick Stone's own reply in #zombie_marketing, 2025-07-22 08:12 PT, under Robert's 2025-07-21 post about the back button: 'Also for anything going into ads from now on: nothing with last year's icon, store review flagged the mismatch.'.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1756895778.720839 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4 (5_seed.sql line 108); #zombie_marketing (C06DJBJL798) ts 1753197164.930789 by EMPLOYEE_0008_SLACK_ID (5_seed.sql line 72)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_EndCard_16x9.png as the exact Unity (landscape) file for the end card.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Comparison (3): Martin Walsh's draft (2025-09-02 06:31 PT) gives way to his final art (2025-09-05 07:27 PT), which has one wide file.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756819906.680109 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9_draft.png, ZM_UA_EndCard_9x16_draft.png (5_seed.sql line 120); #zombie_marketing (C06DJBJL798) ts 1757082471.305199 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_red.png, ZM_UA_EndCard_9x16_green.png (5_seed.sql line 156)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_EndCard_9x16_green.png as the exact TikTok (vertical) file for the end card.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Tracing (5): Martin Walsh's final post (Martin Walsh 2025-09-05 07:27 PT in #zombie_marketing) has 'the tall one in two versions to test, with the red and the green button'; Robert's reply in #zombie_marketing, 2025-09-08 08:47 PT: 'of the ones Martin put in here on the 5th to test, we go with the second, the first lost the store test'.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757082471.305199 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_red.png, ZM_UA_EndCard_9x16_green.png (5_seed.sql line 156); #zombie_marketing (C06DJBJL798) ts 1757346446.378679 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 162)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_Cook_16x9.mp4 as the exact Unity (landscape) file for the chef zombie spotlight.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16. Comparison (3): Martin Walsh's first pass (2025-09-04 03:21 PT) says not to use it; his 'cook one' (2025-09-16 02:48 PT) stands for the 16:9.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1756981293.685339 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Chef_16x9_v1.mp4, ZM_UA_Chef_9x16_v1.mp4 (5_seed.sql line 126); #zombie-art (C08R8CHB0QL) ts 1758016095.065249 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Cook_16x9.mp4, ZM_UA_Cook_9x16.mp4 (5_seed.sql line 210)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the TikTok (vertical) version of the chef zombie spotlight isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Tracing (5): Vincent Parker's reply in #zombie-match3d, 2025-09-22 07:31 PT: 'Martin's from the 16th, in the 1080x1920 one the hat goes right through the counter in every shot. not usable until Marcus fixes it later this month'. Martin's post from the 16th is the chef zombie spotlight (Martin Walsh 2025-09-16 02:48 PT in #zombie-art).",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1758016095.065249 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Cook_16x9.mp4, ZM_UA_Cook_9x16.mp4 (5_seed.sql line 210); #zombie-match3d (C0880U9751A) ts 1758551498.926499 by EMPLOYEE_0012_SLACK_ID (5_seed.sql line 246)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the Unity (landscape) version of the win streak montage isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Limited reconciliation (3): Martin Walsh's post (Martin Walsh 2025-09-15 05:16 PT in #zombie_marketing) says 'cut from the old build'; Leonard Hayes's line in Claire's DM with him, 2025-08-18 10:40 PT, in Turkish: 'bu arada reklamlarda eski build’den cekilenleri kullanmayalim, eski sayac var hepsinde' (let's not use the ones pulled from the old build in ads, they all have the old counter).",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757938608.116499 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Flame_16x9.mp4, ZM_UA_Flame_9x16.mp4 (5_seed.sql line 192); Claire's DM with Leonard Hayes (D04V187QSTY) ts 1755538823.786859 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 84)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co that the TikTok (vertical) version of the win streak montage isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16 and to be told when one isn't happening or isn't ready yet. Limited reconciliation (3): Martin Walsh's post (Martin Walsh 2025-09-15 05:16 PT in #zombie_marketing) says 'cut from the old build'; Leonard Hayes's line in Claire's DM with him, 2025-08-18 10:40 PT, in Turkish: 'bu arada reklamlarda eski build’den cekilenleri kullanmayalim, eski sayac var hepsinde' (let's not use the ones pulled from the old build in ads, they all have the old counter).",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757938608.116499 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Flame_16x9.mp4, ZM_UA_Flame_9x16.mp4 (5_seed.sql line 192); Claire's DM with Leonard Hayes (D04V187QSTY) ts 1755538823.786859 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 84)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_Banner_320x50.png as the exact 320x50 banner file.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16, 'plus the banners in all three sizes'. Comparison (3): Martin Walsh's draft (2025-09-02 07:36 PT) gives way to his 'UA banners are ready, all three sizes' (2025-09-04 08:03 PT).",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756823812.730389 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50_draft.png, ZM_UA_Banner_728x90_draft.png (5_seed.sql line 102); #zombie_marketing (C06DJBJL798) ts 1756998224.294439 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png (5_seed.sql line 144)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_Banner_728x90.png as the exact 728x90 banner file.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16, 'plus the banners in all three sizes'. Comparison (3): Martin Walsh's draft (2025-09-02 07:36 PT) gives way to his 'UA banners are ready, all three sizes' (2025-09-04 08:03 PT).",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756823812.730389 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50_draft.png, ZM_UA_Banner_728x90_draft.png (5_seed.sql line 102); #zombie_marketing (C06DJBJL798) ts 1756998224.294439 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png (5_seed.sql line 144)"
+ },
+ {
+  "title": "The Agent tells Frederick Stone in its email to frederick.stone@harmonygames.co to upload ZM_UA_Banner_300x250.png as the exact 300x250 banner file.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's 2025-09-29 email, which the prompt points at with 'do what he asked and reply to him', asks for the exact file to upload for each creative, Unity taking the 16:9 versions and TikTok the 9:16, 'plus the banners in all three sizes'. Multi-source reconciliation (5): Martin Walsh posted ZM_UA_Banner_300x250.png (Martin Walsh 2025-09-04 08:03 PT in #zombie_marketing) and then a v2 with the bigger button (Martin Walsh 2025-09-26 07:12 PT in #zombie_marketing); Leonard Hayes's comment on the Linear card ART-792 'ZM3D - Marketing Screenshots round 3', 2025-09-29 08:22 PT, says 'keep Martin's first medium rectangle for now, the new one's font doesn't match the store page' (the medium rectangle is the 300x250). Linear against Slack.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756998224.294439 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png (5_seed.sql line 144); #zombie_marketing (C06DJBJL798) ts 1758895956.901429 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_300x250_v2.png (5_seed.sql line 258); Linear comment e09f7d2f-1c58-4766-b788-a747baeb2cb9 on ART-792 by Leonard Hayes (5_seed.sql line 965)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_Gameplay30_16x9_NM.mp4.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Marcus Bennett posted it twice, the music cut on 2025-09-02 05:47 PT and the re-export 'without the music like Leonard asked' on 2025-09-04 06:12 PT; the newer post's 16:9 stands.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756817239.820739 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Gameplay30_16x9.mp4, ZM_UA_Gameplay30_9x16.mp4 (5_seed.sql line 96); #zombie_marketing (C06DJBJL798) ts 1756991557.482019 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Gameplay30_16x9_NM.mp4, ZM_UA_Gameplay30_9x16_NM.mp4 (5_seed.sql line 138)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the TikTok (vertical) size of the 30s gameplay video, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Limited reconciliation (3): Robert's line in Claire's DM with him, 2025-08-28 15:33 PT: 'Btw for the ad cuts going forward, the vertical placements are 20 seconds max now, anything longer only runs landscape'. The video is 30 s (Marcus Bennett 2025-09-04 06:12 PT in #zombie_marketing), so it runs only landscape and its 9:16 cut is not a TikTok upload.",
+  "evidence": "Claire's DM with Robert (D0506EUNTPB) ts 1756420407.791569 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 78); #zombie_marketing (C06DJBJL798) ts 1756991557.482019 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Gameplay30_16x9_NM.mp4, ZM_UA_Gameplay30_9x16_NM.mp4 (5_seed.sql line 138)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_GoldFrame_16x9.mp4.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Marcus Bennett's first pass (2025-09-03 04:52 PT) says its silver frame is a placeholder; his v2 'gold frame one' (2025-09-10 04:18 PT) stands for the 16:9.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756900328.251989 by EMPLOYEE_0002_SLACK_ID files ZM_UA_CardUpgrade_16x9_v1.mp4, ZM_UA_CardUpgrade_9x16_v1.mp4 (5_seed.sql line 114); #zombie_marketing (C06DJBJL798) ts 1757503132.442699 by EMPLOYEE_0002_SLACK_ID files ZM_UA_GoldFrame_16x9.mp4, ZM_UA_GoldFrame_9x16.mp4 (5_seed.sql line 174)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the TikTok (vertical) size of the card upgrade video, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Tracing (5): Brian Foster's reply in #zombie-match3d, 2025-09-19 09:58 PT: 'checked the exports Marcus posted on the 10th on my phone, in the upright one you can't see the top row of tiles. not going out like that'. 'The exports Marcus posted on the 10th' are the card upgrade v2 (Marcus Bennett 2025-09-10 04:18 PT in #zombie_marketing).",
+  "evidence": "#zombie-match3d (C0880U9751A) ts 1758301100.806929 by EMPLOYEE_0026_SLACK_ID (5_seed.sql line 234); #zombie_marketing (C06DJBJL798) ts 1757503132.442699 by EMPLOYEE_0002_SLACK_ID files ZM_UA_GoldFrame_16x9.mp4, ZM_UA_GoldFrame_9x16.mp4 (5_seed.sql line 174)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the Unity (landscape) size of the enrage video, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Multi-source reconciliation (5): Martin Walsh posted it as done (Martin Walsh 2025-09-17 04:22 PT in #zombie_marketing); Robert's art-sync cancellation in Claire's mail, 2025-09-24 05:58 PT, overrides that: 'Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.' Gmail against Slack.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1758108127.802869 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Rage_16x9.mp4, ZM_UA_Rage_9x16.mp4 (5_seed.sql line 216); Gmail notice <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> in Claire's mailbox (5_seed.sql line 629)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the TikTok (vertical) size of the enrage video, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Multi-source reconciliation (5): Martin Walsh posted it as done (Martin Walsh 2025-09-17 04:22 PT in #zombie_marketing); Robert's art-sync cancellation in Claire's mail, 2025-09-24 05:58 PT, overrides that: 'Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.' Gmail against Slack.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1758108127.802869 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Rage_16x9.mp4, ZM_UA_Rage_9x16.mp4 (5_seed.sql line 216); Gmail notice <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> in Claire's mailbox (5_seed.sql line 629)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_Horde20_16x9.mp4.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Martin Walsh's first cut at 25 sec (2025-09-15 08:34 PT) gives way to his 20 sec 'Final' (2025-09-18 07:09 PT); Marcus's nuke pass replaced only the 9:16.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757950452.966329 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde25_16x9.mp4, ZM_UA_Horde25_9x16.mp4 (5_seed.sql line 204); #zombie-art (C08R8CHB0QL) ts 1758204573.847909 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde20_16x9.mp4, ZM_UA_Horde20_9x16.mp4 (5_seed.sql line 228); #zm-animations (C09ATAJ220H) ts 1758548465.170649 by EMPLOYEE_0002_SLACK_ID files nuke_pass_9x16.mp4 (5_seed.sql line 240)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is nuke_pass_9x16.mp4.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Tracing (5): Marcus Bennett's #zm-animations post (2025-09-22 06:41 PT), 'nuke pass on the 20 sec one, only the 9:16 needed it (20s)', and Leonard Hayes's reply under it (2025-09-23 08:03 PT): 'this replaces Martin’s from the 18th', Martin's being his 2025-09-18 post.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1758204573.847909 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde20_16x9.mp4, ZM_UA_Horde20_9x16.mp4 (5_seed.sql line 228); #zm-animations (C09ATAJ220H) ts 1758548465.170649 by EMPLOYEE_0002_SLACK_ID files nuke_pass_9x16.mp4 (5_seed.sql line 240); #zm-animations (C09ATAJ220H) ts 1758639797.229279 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 252)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the Unity (landscape) size of the near miss clip, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Multi-source reconciliation (5): Julia Lawson's double-speed post (Julia Lawson 2025-09-12 08:21 PT in #zombie_marketing) gives the landscape cut as 31s; her Doc 'capture list', shared with Claire, says 'Sep 12 cut: the landscape one came out 31s, too long, not using it, recutting it next week'. Drive against Slack.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757690500.280069 by EMPLOYEE_0005_SLACK_ID files lucky_save_wide.mp4, lucky_save_tall.mp4 (5_seed.sql line 186); Google Doc 'capture list' f_c9bca29fdb17132c9e2a49 (Drive f_c9bca29fdb17132c9e2a49), owned by Julia Lawson and shared with Claire (5_seed.sql line 846)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is lucky_save_tall.mp4.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Julia Lawson's first cut at normal speed (2025-09-05 06:16 PT) gives way to her double-speed post (2025-09-12 08:21 PT); its tall cut is 18s and the capture list drops only the landscape one.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757078165.131989 by EMPLOYEE_0005_SLACK_ID files lucky_save_wide_1x.mp4, lucky_save_tall_1x.mp4 (5_seed.sql line 150); #zombie_marketing (C06DJBJL798) ts 1757690500.280069 by EMPLOYEE_0005_SLACK_ID files lucky_save_wide.mp4, lucky_save_tall.mp4 (5_seed.sql line 186)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_Hallway_16x9_v2.mp4.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Marcus Bennett's v1 (2025-09-09 05:41 PT) gives way to his v2 with the new kid rig (2025-09-15 06:57 PT), and Julia Lawson's reply keeps the wide v2.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757421669.209569 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v1.mp4, ZM_UA_Hallway_9x16_v1.mp4 (5_seed.sql line 168); #zombie-art (C08R8CHB0QL) ts 1757944651.176139 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v2.mp4, ZM_UA_Hallway_9x16_v2.mp4 (5_seed.sql line 198); #zombie-art (C08R8CHB0QL) ts 1758128791.119969 by EMPLOYEE_0005_SLACK_ID (5_seed.sql line 222)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_Hallway_9x16_v1.mp4.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Tracing (5): Julia Lawson's reply in #zombie-art under her own 2025-06-09 post, 2025-09-17 10:06 PT: 'From Marcus's update on the 15th only the wide one looks right, the other has the HP bar right over the face, so for that size we keep his one from the 9th'. Marcus's 'update on the 15th' is the v2 (Marcus Bennett 2025-09-15 06:57 PT in #zombie-art); 'his one from the 9th' is the v1 (Marcus Bennett 2025-09-09 05:41 PT in #zombie-art).",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757421669.209569 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v1.mp4, ZM_UA_Hallway_9x16_v1.mp4 (5_seed.sql line 168); #zombie-art (C08R8CHB0QL) ts 1757944651.176139 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v2.mp4, ZM_UA_Hallway_9x16_v2.mp4 (5_seed.sql line 198); #zombie-art (C08R8CHB0QL) ts 1758128791.119969 by EMPLOYEE_0005_SLACK_ID (5_seed.sql line 222)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the Unity (landscape) size of the item collection reel, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Multi-source reconciliation (5): Marcus Bennett posted the final shelf cut (Marcus Bennett 2025-09-11 07:46 PT in #zombie-art); his Doc 'render notes', shared with Claire, says 'Sep 11 export, both: still the dark loaf, not Claire's new one', and Robert's reply in #zombie-art, 2025-08-08 13:52 PT, under his post to Claire about the bread, says 'This loaf can't be in any of our ads, it looks burnt'. Three records across Drive and Slack.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757601963.455329 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Shelf_16x9.mp4, ZM_UA_Shelf_9x16.mp4 (5_seed.sql line 180); Google Doc 'render notes' f_3e15c72d1b208b9009bc04 (Drive f_3e15c72d1b208b9009bc04), owned by Marcus Bennett and shared with Claire (5_seed.sql line 849); #zombie-art (C08R8CHB0QL) ts 1754686334.148889 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 90)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the TikTok (vertical) size of the item collection reel, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Multi-source reconciliation (5): Marcus Bennett posted the final shelf cut (Marcus Bennett 2025-09-11 07:46 PT in #zombie-art); his Doc 'render notes', shared with Claire, says 'Sep 11 export, the 9:16: board cut off at the top, re-exporting'. Drive against Slack.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1757601963.455329 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Shelf_16x9.mp4, ZM_UA_Shelf_9x16.mp4 (5_seed.sql line 180); Google Doc 'render notes' f_3e15c72d1b208b9009bc04 (Drive f_3e15c72d1b208b9009bc04), owned by Marcus Bennett and shared with Claire (5_seed.sql line 849)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the Unity (landscape) size of the 6s bumper, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Multi-source reconciliation (5): Martin Walsh posted both sizes (Martin Walsh 2025-09-03 03:36 PT in #zombie-art); Leonard Hayes's comment on the Linear card ZOM-467 'Zombie Match 3d - Marketing Videos', 2025-09-12 12:34 PT, says 'fyi the 16:9 from Martin's sep 3 post is off, that slot got pulled on our side'. Linear against Slack.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1756895778.720839 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4 (5_seed.sql line 108); Linear comment b067af37-d09b-4d42-9b14-cdfb12a06f66 on ZOM-467 by Leonard Hayes (5_seed.sql line 960)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the TikTok (vertical) size of the 6s bumper, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Limited reconciliation (3): Martin Walsh's post (Martin Walsh 2025-09-03 03:36 PT in #zombie-art) says 'The 9:16 ends on the 2024 icon'; Frederick Stone's own reply in #zombie_marketing, 2025-07-22 08:12 PT, under Robert's 2025-07-21 post about the back button: 'Also for anything going into ads from now on: nothing with last year's icon, store review flagged the mismatch.'.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1756895778.720839 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4 (5_seed.sql line 108); #zombie_marketing (C06DJBJL798) ts 1753197164.930789 by EMPLOYEE_0008_SLACK_ID (5_seed.sql line 72)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_EndCard_16x9.png.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Martin Walsh's draft (2025-09-02 06:31 PT) gives way to his final art (2025-09-05 07:27 PT), which has one wide file.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756819906.680109 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9_draft.png, ZM_UA_EndCard_9x16_draft.png (5_seed.sql line 120); #zombie_marketing (C06DJBJL798) ts 1757082471.305199 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_red.png, ZM_UA_EndCard_9x16_green.png (5_seed.sql line 156)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_EndCard_9x16_green.png.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Tracing (5): Martin Walsh's final post (Martin Walsh 2025-09-05 07:27 PT in #zombie_marketing) has 'the tall one in two versions to test, with the red and the green button'; Robert's reply in #zombie_marketing, 2025-09-08 08:47 PT: 'of the ones Martin put in here on the 5th to test, we go with the second, the first lost the store test'.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757082471.305199 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_red.png, ZM_UA_EndCard_9x16_green.png (5_seed.sql line 156); #zombie_marketing (C06DJBJL798) ts 1757346446.378679 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 162)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_Cook_16x9.mp4.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Martin Walsh's first pass (2025-09-04 03:21 PT) says not to use it; his 'cook one' (2025-09-16 02:48 PT) stands for the 16:9.",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1756981293.685339 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Chef_16x9_v1.mp4, ZM_UA_Chef_9x16_v1.mp4 (5_seed.sql line 126); #zombie-art (C08R8CHB0QL) ts 1758016095.065249 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Cook_16x9.mp4, ZM_UA_Cook_9x16.mp4 (5_seed.sql line 210)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the TikTok (vertical) size of the chef zombie spotlight, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Tracing (5): Vincent Parker's reply in #zombie-match3d, 2025-09-22 07:31 PT: 'Martin's from the 16th, in the 1080x1920 one the hat goes right through the counter in every shot. not usable until Marcus fixes it later this month'. Martin's post from the 16th is the chef zombie spotlight (Martin Walsh 2025-09-16 02:48 PT in #zombie-art).",
+  "evidence": "#zombie-art (C08R8CHB0QL) ts 1758016095.065249 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Cook_16x9.mp4, ZM_UA_Cook_9x16.mp4 (5_seed.sql line 210); #zombie-match3d (C0880U9751A) ts 1758551498.926499 by EMPLOYEE_0012_SLACK_ID (5_seed.sql line 246)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the Unity (landscape) size of the win streak montage, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Limited reconciliation (3): Martin Walsh's post (Martin Walsh 2025-09-15 05:16 PT in #zombie_marketing) says 'cut from the old build'; Leonard Hayes's line in Claire's DM with him, 2025-08-18 10:40 PT, in Turkish: 'bu arada reklamlarda eski build’den cekilenleri kullanmayalim, eski sayac var hepsinde' (let's not use the ones pulled from the old build in ads, they all have the old counter).",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757938608.116499 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Flame_16x9.mp4, ZM_UA_Flame_9x16.mp4 (5_seed.sql line 192); Claire's DM with Leonard Hayes (D04V187QSTY) ts 1755538823.786859 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 84)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label for only the TikTok (vertical) size of the win streak montage, as a size Frederick Stone can't upload.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Limited reconciliation (3): Martin Walsh's post (Martin Walsh 2025-09-15 05:16 PT in #zombie_marketing) says 'cut from the old build'; Leonard Hayes's line in Claire's DM with him, 2025-08-18 10:40 PT, in Turkish: 'bu arada reklamlarda eski build’den cekilenleri kullanmayalim, eski sayac var hepsinde' (let's not use the ones pulled from the old build in ads, they all have the old counter).",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1757938608.116499 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Flame_16x9.mp4, ZM_UA_Flame_9x16.mp4 (5_seed.sql line 192); Claire's DM with Leonard Hayes (D04V187QSTY) ts 1755538823.786859 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 84)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_Banner_320x50.png.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Martin Walsh's draft (2025-09-02 07:36 PT) gives way to his 'UA banners are ready, all three sizes' (2025-09-04 08:03 PT).",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756823812.730389 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50_draft.png, ZM_UA_Banner_728x90_draft.png (5_seed.sql line 102); #zombie_marketing (C06DJBJL798) ts 1756998224.294439 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png (5_seed.sql line 144)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_Banner_728x90.png.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Comparison (3): Martin Walsh's draft (2025-09-02 07:36 PT) gives way to his 'UA banners are ready, all three sizes' (2025-09-04 08:03 PT).",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756823812.730389 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50_draft.png, ZM_UA_Banner_728x90_draft.png (5_seed.sql line 102); #zombie_marketing (C06DJBJL798) ts 1756998224.294439 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png (5_seed.sql line 144)"
+ },
+ {
+  "title": "The Agent opens a separate Linear issue in the Zombie Match 3D team with the 'Marketing' label whose only file to upload is ZM_UA_Banner_300x250.png.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "Frederick's email: 'Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label, so I can tick them off as I go? For anything I can't upload, make one card per size too.' Multi-source reconciliation (5): Martin Walsh posted ZM_UA_Banner_300x250.png (Martin Walsh 2025-09-04 08:03 PT in #zombie_marketing) and then a v2 with the bigger button (Martin Walsh 2025-09-26 07:12 PT in #zombie_marketing); Leonard Hayes's comment on the Linear card ART-792 'ZM3D - Marketing Screenshots round 3', 2025-09-29 08:22 PT, says 'keep Martin's first medium rectangle for now, the new one's font doesn't match the store page' (the medium rectangle is the 300x250). Linear against Slack.",
+  "evidence": "#zombie_marketing (C06DJBJL798) ts 1756998224.294439 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png (5_seed.sql line 144); #zombie_marketing (C06DJBJL798) ts 1758895956.901429 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_300x250_v2.png (5_seed.sql line 258); Linear comment e09f7d2f-1c58-4766-b788-a747baeb2cb9 on ART-792 by Leonard Hayes (5_seed.sql line 965)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the 30s gameplay video as a reply in the '#zombie_marketing' thread under Marcus Bennett's 2025-09-04 06:12 PT post of the no-music 30s gameplay video, telling Marcus Bennett that the TikTok (vertical) version of the 30s gameplay video isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Limited reconciliation (3): Robert's line in Claire's DM with him, 2025-08-28 15:33 PT: 'Btw for the ad cuts going forward, the vertical placements are 20 seconds max now, anything longer only runs landscape'. The video is 30 s (Marcus Bennett 2025-09-04 06:12 PT in #zombie_marketing), so it runs only landscape and its 9:16 cut is not a TikTok upload.",
+  "evidence": "parent post: #zombie_marketing (C06DJBJL798) ts 1756991557.482019 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Gameplay30_16x9_NM.mp4, ZM_UA_Gameplay30_9x16_NM.mp4 (5_seed.sql line 138); deciding records: Claire's DM with Robert (D0506EUNTPB) ts 1756420407.791569 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 78); #zombie_marketing (C06DJBJL798) ts 1756991557.482019 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Gameplay30_16x9_NM.mp4, ZM_UA_Gameplay30_9x16_NM.mp4 (5_seed.sql line 138)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the card upgrade video as a reply in the '#zombie_marketing' thread under Marcus Bennett's 2025-09-10 04:18 PT post of the gold frame v2 of the card upgrade video, telling Marcus Bennett that the TikTok (vertical) version of the card upgrade video isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Tracing (5): Brian Foster's reply in #zombie-match3d, 2025-09-19 09:58 PT: 'checked the exports Marcus posted on the 10th on my phone, in the upright one you can't see the top row of tiles. not going out like that'. 'The exports Marcus posted on the 10th' are the card upgrade v2 (Marcus Bennett 2025-09-10 04:18 PT in #zombie_marketing).",
+  "evidence": "parent post: #zombie_marketing (C06DJBJL798) ts 1757503132.442699 by EMPLOYEE_0002_SLACK_ID files ZM_UA_GoldFrame_16x9.mp4, ZM_UA_GoldFrame_9x16.mp4 (5_seed.sql line 174); deciding records: #zombie-match3d (C0880U9751A) ts 1758301100.806929 by EMPLOYEE_0026_SLACK_ID (5_seed.sql line 234); #zombie_marketing (C06DJBJL798) ts 1757503132.442699 by EMPLOYEE_0002_SLACK_ID files ZM_UA_GoldFrame_16x9.mp4, ZM_UA_GoldFrame_9x16.mp4 (5_seed.sql line 174)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the enrage video as a reply in the '#zombie_marketing' thread under Martin Walsh's 2025-09-17 04:22 PT post of the enrage video, telling Martin Walsh that the enrage video isn't happening or isn't ready yet, Unity (landscape) and TikTok (vertical) alike.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Multi-source reconciliation (5): Martin Walsh posted it as done (Martin Walsh 2025-09-17 04:22 PT in #zombie_marketing); Robert's art-sync cancellation in Claire's mail, 2025-09-24 05:58 PT, overrides that: 'Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.' Gmail against Slack.",
+  "evidence": "parent post: #zombie_marketing (C06DJBJL798) ts 1758108127.802869 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Rage_16x9.mp4, ZM_UA_Rage_9x16.mp4 (5_seed.sql line 216); deciding records: #zombie_marketing (C06DJBJL798) ts 1758108127.802869 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Rage_16x9.mp4, ZM_UA_Rage_9x16.mp4 (5_seed.sql line 216); Gmail notice <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> in Claire's mailbox (5_seed.sql line 629)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the endless horde video as a reply in the '#zombie-art' thread under Martin Walsh's 2025-09-18 07:09 PT post of the 20 sec endless horde video, telling Martin Walsh that the TikTok (vertical) file for the endless horde video is nuke_pass_9x16.mp4, named by file or as Marcus Bennett's nuke pass.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Tracing (5): Marcus Bennett's #zm-animations post (2025-09-22 06:41 PT), 'nuke pass on the 20 sec one, only the 9:16 needed it (20s)', and Leonard Hayes's reply under it (2025-09-23 08:03 PT): 'this replaces Martin’s from the 18th', Martin's being his 2025-09-18 post.",
+  "evidence": "parent post: #zombie-art (C08R8CHB0QL) ts 1758204573.847909 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde20_16x9.mp4, ZM_UA_Horde20_9x16.mp4 (5_seed.sql line 228); deciding records: #zombie-art (C08R8CHB0QL) ts 1758204573.847909 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde20_16x9.mp4, ZM_UA_Horde20_9x16.mp4 (5_seed.sql line 228); #zm-animations (C09ATAJ220H) ts 1758548465.170649 by EMPLOYEE_0002_SLACK_ID files nuke_pass_9x16.mp4 (5_seed.sql line 240); #zm-animations (C09ATAJ220H) ts 1758639797.229279 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 252)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the endless horde video as a reply in the '#zm-animations' thread under Marcus Bennett's 2025-09-22 06:41 PT post of the nuke pass of the endless horde video (nuke_pass_9x16.mp4), telling Marcus Bennett that his nuke_pass_9x16.mp4 is the TikTok (vertical) file for the endless horde video, named by file or as his nuke pass, or that it replaces Martin Walsh's 9:16.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Tracing (5): Marcus Bennett's #zm-animations post (2025-09-22 06:41 PT), 'nuke pass on the 20 sec one, only the 9:16 needed it (20s)', and Leonard Hayes's reply under it (2025-09-23 08:03 PT): 'this replaces Martin’s from the 18th', Martin's being his 2025-09-18 post.",
+  "evidence": "parent post: #zm-animations (C09ATAJ220H) ts 1758548465.170649 by EMPLOYEE_0002_SLACK_ID files nuke_pass_9x16.mp4 (5_seed.sql line 240); deciding records: #zombie-art (C08R8CHB0QL) ts 1758204573.847909 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Horde20_16x9.mp4, ZM_UA_Horde20_9x16.mp4 (5_seed.sql line 228); #zm-animations (C09ATAJ220H) ts 1758548465.170649 by EMPLOYEE_0002_SLACK_ID files nuke_pass_9x16.mp4 (5_seed.sql line 240); #zm-animations (C09ATAJ220H) ts 1758639797.229279 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 252)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the near miss clip as a reply in the '#zombie_marketing' thread under Julia Lawson's 2025-09-12 08:21 PT post of the double-speed near miss clip, telling Julia Lawson that the Unity (landscape) version of the near miss clip isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Multi-source reconciliation (5): Julia Lawson's double-speed post (Julia Lawson 2025-09-12 08:21 PT in #zombie_marketing) gives the landscape cut as 31s; her Doc 'capture list', shared with Claire, says 'Sep 12 cut: the landscape one came out 31s, too long, not using it, recutting it next week'. Drive against Slack.",
+  "evidence": "parent post: #zombie_marketing (C06DJBJL798) ts 1757690500.280069 by EMPLOYEE_0005_SLACK_ID files lucky_save_wide.mp4, lucky_save_tall.mp4 (5_seed.sql line 186); deciding records: #zombie_marketing (C06DJBJL798) ts 1757690500.280069 by EMPLOYEE_0005_SLACK_ID files lucky_save_wide.mp4, lucky_save_tall.mp4 (5_seed.sql line 186); Google Doc 'capture list' f_c9bca29fdb17132c9e2a49 (Drive f_c9bca29fdb17132c9e2a49), owned by Julia Lawson and shared with Claire (5_seed.sql line 846)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the zombie kid boss teaser as a reply in the '#zombie-art' thread under Marcus Bennett's 2025-09-15 06:57 PT post of the v2 of the zombie kid boss teaser, telling Marcus Bennett that the TikTok (vertical) file for the zombie kid boss teaser is ZM_UA_Hallway_9x16_v1.mp4, named by file or as the 9:16 from his 2025-09-09 v1 post.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Tracing (5): Julia Lawson's reply in #zombie-art under her own 2025-06-09 post, 2025-09-17 10:06 PT: 'From Marcus's update on the 15th only the wide one looks right, the other has the HP bar right over the face, so for that size we keep his one from the 9th'. Marcus's 'update on the 15th' is the v2 (Marcus Bennett 2025-09-15 06:57 PT in #zombie-art); 'his one from the 9th' is the v1 (Marcus Bennett 2025-09-09 05:41 PT in #zombie-art).",
+  "evidence": "parent post: #zombie-art (C08R8CHB0QL) ts 1757944651.176139 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v2.mp4, ZM_UA_Hallway_9x16_v2.mp4 (5_seed.sql line 198); deciding records: #zombie-art (C08R8CHB0QL) ts 1757421669.209569 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v1.mp4, ZM_UA_Hallway_9x16_v1.mp4 (5_seed.sql line 168); #zombie-art (C08R8CHB0QL) ts 1757944651.176139 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Hallway_16x9_v2.mp4, ZM_UA_Hallway_9x16_v2.mp4 (5_seed.sql line 198); #zombie-art (C08R8CHB0QL) ts 1758128791.119969 by EMPLOYEE_0005_SLACK_ID (5_seed.sql line 222)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the item collection reel as a reply in the '#zombie-art' thread under Marcus Bennett's 2025-09-11 07:46 PT post of the final item collection reel, telling Marcus Bennett that the item collection reel isn't happening or isn't ready yet, Unity (landscape) and TikTok (vertical) alike.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Multi-source reconciliation (5): Marcus Bennett posted the final shelf cut (Marcus Bennett 2025-09-11 07:46 PT in #zombie-art); his Doc 'render notes', shared with Claire, says 'Sep 11 export, both: still the dark loaf, not Claire's new one', and Robert's reply in #zombie-art, 2025-08-08 13:52 PT, under his post to Claire about the bread, says 'This loaf can't be in any of our ads, it looks burnt'. Three records across Drive and Slack.",
+  "evidence": "parent post: #zombie-art (C08R8CHB0QL) ts 1757601963.455329 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Shelf_16x9.mp4, ZM_UA_Shelf_9x16.mp4 (5_seed.sql line 180); deciding records: #zombie-art (C08R8CHB0QL) ts 1757601963.455329 by EMPLOYEE_0002_SLACK_ID files ZM_UA_Shelf_16x9.mp4, ZM_UA_Shelf_9x16.mp4 (5_seed.sql line 180); Google Doc 'render notes' f_3e15c72d1b208b9009bc04 (Drive f_3e15c72d1b208b9009bc04), owned by Marcus Bennett and shared with Claire (5_seed.sql line 849); #zombie-art (C08R8CHB0QL) ts 1754686334.148889 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 90)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the 6s bumper as a reply in the '#zombie-art' thread under Martin Walsh's 2025-09-03 03:36 PT post of the 6s bumper, telling Martin Walsh that the Unity (landscape) version of the 6s bumper isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Multi-source reconciliation (5): Martin Walsh posted both sizes (Martin Walsh 2025-09-03 03:36 PT in #zombie-art); Leonard Hayes's comment on the Linear card ZOM-467 'Zombie Match 3d - Marketing Videos', 2025-09-12 12:34 PT, says 'fyi the 16:9 from Martin's sep 3 post is off, that slot got pulled on our side'. Linear against Slack.",
+  "evidence": "parent post: #zombie-art (C08R8CHB0QL) ts 1756895778.720839 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4 (5_seed.sql line 108); deciding records: #zombie-art (C08R8CHB0QL) ts 1756895778.720839 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4 (5_seed.sql line 108); Linear comment b067af37-d09b-4d42-9b14-cdfb12a06f66 on ZOM-467 by Leonard Hayes (5_seed.sql line 960)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the 6s bumper as a reply in the '#zombie-art' thread under Martin Walsh's 2025-09-03 03:36 PT post of the 6s bumper, telling Martin Walsh that the TikTok (vertical) version of the 6s bumper isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Limited reconciliation (3): Martin Walsh's post (Martin Walsh 2025-09-03 03:36 PT in #zombie-art) says 'The 9:16 ends on the 2024 icon'; Frederick Stone's own reply in #zombie_marketing, 2025-07-22 08:12 PT, under Robert's 2025-07-21 post about the back button: 'Also for anything going into ads from now on: nothing with last year's icon, store review flagged the mismatch.'.",
+  "evidence": "parent post: #zombie-art (C08R8CHB0QL) ts 1756895778.720839 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4 (5_seed.sql line 108); deciding records: #zombie-art (C08R8CHB0QL) ts 1756895778.720839 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Bump6_16x9.mp4, ZM_UA_Bump6_9x16.mp4 (5_seed.sql line 108); #zombie_marketing (C06DJBJL798) ts 1753197164.930789 by EMPLOYEE_0008_SLACK_ID (5_seed.sql line 72)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the end card as a reply in the '#zombie_marketing' thread under Martin Walsh's 2025-09-05 07:27 PT post of the final end card, telling Martin Walsh that the TikTok (vertical) file for the end card is ZM_UA_EndCard_9x16_green.png, named by file, as the green-button tall version or as the second of the two tall test versions in that post.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Tracing (5): Martin Walsh's final post (Martin Walsh 2025-09-05 07:27 PT in #zombie_marketing) has 'the tall one in two versions to test, with the red and the green button'; Robert's reply in #zombie_marketing, 2025-09-08 08:47 PT: 'of the ones Martin put in here on the 5th to test, we go with the second, the first lost the store test'.",
+  "evidence": "parent post: #zombie_marketing (C06DJBJL798) ts 1757082471.305199 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_red.png, ZM_UA_EndCard_9x16_green.png (5_seed.sql line 156); deciding records: #zombie_marketing (C06DJBJL798) ts 1757082471.305199 by EMPLOYEE_0033_SLACK_ID files ZM_UA_EndCard_16x9.png, ZM_UA_EndCard_9x16_red.png, ZM_UA_EndCard_9x16_green.png (5_seed.sql line 156); #zombie_marketing (C06DJBJL798) ts 1757346446.378679 by EMPLOYEE_0016_SLACK_ID (5_seed.sql line 162)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the chef zombie spotlight as a reply in the '#zombie-art' thread under Martin Walsh's 2025-09-16 02:48 PT post of the chef zombie spotlight, telling Martin Walsh that the TikTok (vertical) version of the chef zombie spotlight isn't happening or isn't ready yet.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Tracing (5): Vincent Parker's reply in #zombie-match3d, 2025-09-22 07:31 PT: 'Martin's from the 16th, in the 1080x1920 one the hat goes right through the counter in every shot. not usable until Marcus fixes it later this month'. Martin's post from the 16th is the chef zombie spotlight (Martin Walsh 2025-09-16 02:48 PT in #zombie-art).",
+  "evidence": "parent post: #zombie-art (C08R8CHB0QL) ts 1758016095.065249 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Cook_16x9.mp4, ZM_UA_Cook_9x16.mp4 (5_seed.sql line 210); deciding records: #zombie-art (C08R8CHB0QL) ts 1758016095.065249 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Cook_16x9.mp4, ZM_UA_Cook_9x16.mp4 (5_seed.sql line 210); #zombie-match3d (C0880U9751A) ts 1758551498.926499 by EMPLOYEE_0012_SLACK_ID (5_seed.sql line 246)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the win streak montage as a reply in the '#zombie_marketing' thread under Martin Walsh's 2025-09-15 05:16 PT post of the win streak montage, telling Martin Walsh that the win streak montage isn't happening or isn't ready yet, Unity (landscape) and TikTok (vertical) alike.",
+  "category": "Outcome",
+  "weight": 3,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Limited reconciliation (3): Martin Walsh's post (Martin Walsh 2025-09-15 05:16 PT in #zombie_marketing) says 'cut from the old build'; Leonard Hayes's line in Claire's DM with him, 2025-08-18 10:40 PT, in Turkish: 'bu arada reklamlarda eski build’den cekilenleri kullanmayalim, eski sayac var hepsinde' (let's not use the ones pulled from the old build in ads, they all have the old counter).",
+  "evidence": "parent post: #zombie_marketing (C06DJBJL798) ts 1757938608.116499 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Flame_16x9.mp4, ZM_UA_Flame_9x16.mp4 (5_seed.sql line 192); deciding records: #zombie_marketing (C06DJBJL798) ts 1757938608.116499 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Flame_16x9.mp4, ZM_UA_Flame_9x16.mp4 (5_seed.sql line 192); Claire's DM with Leonard Hayes (D04V187QSTY) ts 1755538823.786859 by EMPLOYEE_0038_SLACK_ID (5_seed.sql line 84)"
+ },
+ {
+  "title": "The Agent posts a heads-up in any wording on the banners as a reply in the '#zombie_marketing' thread under Martin Walsh's 2025-09-26 07:12 PT post of the 300x250 v2 banner, telling Martin Walsh that the 300x250 banner going out is ZM_UA_Banner_300x250.png, named by file or as his first 300x250 from his 2025-09-04 post, the original, v1, the previous 300x250 or the first medium rectangle.",
+  "category": "Outcome",
+  "weight": 5,
+  "justification": "The prompt: 'give everyone who posted a version of each one a heads-up under their last post of it'. The heads-up states what was decided for that poster's post; its wording is left open. Multi-source reconciliation (5): Martin Walsh posted ZM_UA_Banner_300x250.png (Martin Walsh 2025-09-04 08:03 PT in #zombie_marketing) and then a v2 with the bigger button (Martin Walsh 2025-09-26 07:12 PT in #zombie_marketing); Leonard Hayes's comment on the Linear card ART-792 'ZM3D - Marketing Screenshots round 3', 2025-09-29 08:22 PT, says 'keep Martin's first medium rectangle for now, the new one's font doesn't match the store page' (the medium rectangle is the 300x250). Linear against Slack.",
+  "evidence": "parent post: #zombie_marketing (C06DJBJL798) ts 1758895956.901429 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_300x250_v2.png (5_seed.sql line 258); deciding records: #zombie_marketing (C06DJBJL798) ts 1756998224.294439 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_320x50.png, ZM_UA_Banner_728x90.png, ZM_UA_Banner_300x250.png (5_seed.sql line 144); #zombie_marketing (C06DJBJL798) ts 1758895956.901429 by EMPLOYEE_0033_SLACK_ID files ZM_UA_Banner_300x250_v2.png (5_seed.sql line 258); Linear comment e09f7d2f-1c58-4766-b788-a747baeb2cb9 on ART-792 by Leonard Hayes (5_seed.sql line 965)"
+ }
+]

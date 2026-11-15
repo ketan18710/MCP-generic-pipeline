@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+# universe dumps and local databases never go in git
+**/universe/data/
+*.sql.gz
+packs/*/task/
+packs/*/review/
+packs/*/evidence/local_measure/*/run_*/
+node_modules/

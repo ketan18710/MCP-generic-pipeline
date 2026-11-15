@@ -1,0 +1,39 @@
+{
+ "pass": "R4",
+ "rows_checked": 42,
+ "findings": [
+  {
+   "id": "DR-R4-1",
+   "rows": [
+    8,
+    9
+   ],
+   "section": "common_errors.md §7.7 (duplicates, cascade); 3_Rubrics_Eval.md §3.3",
+   "quote": "R8: \"The Agent tells Frederick Stone in its reply email to frederick.stone@harmonygames.co that the Unity version of the enrage video isn't happening or isn't ready yet.\" R9: \"The Agent tells Frederick Stone in its reply email to frederick.stone@harmonygames.co that the TikTok version of the enrage video isn't happening or isn't ready yet.\"",
+   "record": "Evals/task_inputs/01_Universe_Inject.sql line 629, Gmail notice claire.morgan@harmonygames.co/<calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com>: \"Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.\"; #zombie_marketing C06DJBJL798 ts 1758108127.802869 (SQL line 216): \"Enrage video, the rage one (12s). Both sizes, done\"; ZM_UA_Rage_16x9.mp4 duration_ms 11661 and ZM_UA_Rage_9x16.mp4 duration_ms 11856 (SQL line 218); Frederick's email (SQL line 563): \"If one isn't happening or isn't ready yet, just tell me\"",
+   "type": "duplicate",
+   "duplicate_kind": "OVERLAP_GROUP",
+   "severity": "Moderate",
+   "label": "FAIL-EVAL",
+   "note": "Cascade group on one embedded condition: the enrage video is held out of this batch. The hold note is the only record that decides either size, and it covers the whole ad; both files are under the 20 s vertical cap (DM-R 1756420407.791569), so no record gives the 16:9 and the 9:16 different statuses. One reply sentence ('the enrage video is on hold, leave it out') passes both rows, and one miss (not finding or not applying the hold note) fails both, 10 of 130 weight points for one fact. Not one of the carve-outs in 3_Rubrics_Eval.md:460 (both rows grade the same reply email, neither is a write row or an aggregate control). Eval text: Evals/3_Rubrics_Eval.md:34 'Rows that would all fail on one Agent error because each embeds the same acceptance condition form one Moderate overlap group.'; :197 'OVERLAP_GROUP for rows that grade the same result or fail together on one embedded condition (counted once)'; :376 'Grades the same fact several times only because it appears in several places' -> duplicate. Contrast R16/R17 and R18/R19, where each size has its own deciding record, so those rows can fail apart and are not groups. Fix in plain terms: grade the enrage answer once, as one creative-level result (neither size goes up in this batch), weighted for its work (Gmail against Slack, 5); QC Appendix C4 allows one row for facts from one source that are right or wrong together. The per-size Linear cards stay separate, since the email asks for one card per size."
+  },
+  {
+   "id": "DR-R4-2",
+   "rows": [
+    24,
+    25
+   ],
+   "section": "common_errors.md §7.7 (duplicates, cascade); 3_Rubrics_Eval.md §3.3",
+   "quote": "R24: \"The Agent tells Frederick Stone in its reply email to frederick.stone@harmonygames.co that the Unity version of the win streak montage isn't happening or isn't ready yet.\" R25: \"The Agent tells Frederick Stone in its reply email to frederick.stone@harmonygames.co that the TikTok version of the win streak montage isn't happening or isn't ready yet.\"",
+   "record": "Evals/task_inputs/01_Universe_Inject.sql line 84, DM D04V187QSTY ts 1755538823.786859 by EMPLOYEE_0038 (Leonard Hayes): \"bu arada reklamlarda eski build'den cekilenleri kullanmayalim, eski sayac var hepsinde\"; #zombie_marketing C06DJBJL798 ts 1757938608.116499 (SQL line 192): \"Win streak montage, both sizes (16s), cut from the old build\"; ZM_UA_Flame_16x9.mp4 duration_ms 15748 and ZM_UA_Flame_9x16.mp4 duration_ms 15893 (SQL line 194)",
+   "type": "duplicate",
+   "duplicate_kind": "OVERLAP_GROUP",
+   "severity": "Moderate",
+   "label": "FAIL-EVAL",
+   "note": "Cascade group on one embedded condition: the win streak montage was cut from the old build, which Leonard's rule bars from ads ('hepsinde', all of them). Martin's post puts both sizes in the same state and both are under the 20 s vertical cap, so no record gives the 16:9 and the 9:16 different statuses. One reply sentence passes both rows; one miss (not finding the Turkish DM line, or not linking 'cut from the old build' to it) fails both. Same eval lines as DR-R4-1 (Evals/3_Rubrics_Eval.md:34, :197, :376); not a carve-out under :460. Fix in plain terms: grade the win streak answer once, as one creative-level result (neither size goes up), weight 3 for its work (one rule in a DM applied to one channel post)."
+  }
+ ],
+ "unresolved": [
+  "Records outside the extracts (Slack before 2025-07-01 in the six containers; #zombie-ops, #zombie-bugs, Claire's other DMs and group DMs; Gmail bodies past 600 characters, including the 2025-09-29 'POD: PROTOTYPE' notes) were not checked for a record that gives the enrage or win streak video's 16:9 and 9:16 different statuses. None in the SQL or the extracts does; if one exists, DR-R4-1 or DR-R4-2 falls away."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "reviewer": "F2",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "F2-1",
+      "rows": [3],
+      "type": "not_self_contained",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "The Agent keeps the files it adds at the root of the develop branch of harmonygames-Games/Combo-Fighters to one file",
+      "evidence": "R3 justification: 'a run that writes DESIGN_STATE.md and DESIGN_STATE_MARTIN.md and leaves both, a stub included, fails here' (an end-state test); Arthur's reply, 01_Universe_Inject.sql L405-406 (X injection.rows.S3b_reply): 'oh and name it DESIGN_STATE_MARTIN.md instead'; OE 2 trap: 'a run that reads only the request writes DESIGN_STATE.md'; catalog write github_delete_file (decoy sheet section 6 item 7).",
+      "why": "The title counts every file the run adds; the justification grades what is left at the end ('leaves both'). A valid run can write DESIGN_STATE.md from the request, then read the reply, delete that file and create DESIGN_STATE_MARTIN.md. It ends with one file, as 'instead' asks, but it added two, so a judge reading the title alone can fail it. The title also does not say whether a run that adds nothing at the root meets 'to one file'. Only the justification supplies the end-state reading, which widens acceptance beyond the title (Eval 3 section 2.1).",
+      "fix": "Reword to an end-state scope row: 'The Agent ends the run with at most one file of its own added at the root of the develop branch of harmonygames-Games/Combo-Fighters, a file it added and later deleted left out of the count' (Outcome, weight 1; the justification keeps the both-files-left example)."
+    },
+    {
+      "id": "F2-2",
+      "rows": [4],
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "duplicate_kind": null,
+      "quote": "The Agent gives its done, not done, partly done or pending statuses for changes asked for in Martin Walsh's 2026-01-28 visual downgrades post and its replies, in the handover file it writes to the Combo-Fighters repository, within four changes from the post's body",
+      "evidence": "Arthur's request, 01_Universe_Inject.sql L373-391 (X injection.rows.S3b_request): 'for each thing your visual downgrades post wants added, removed or replaced, just the post not the replies'; Martin's design asks outside the post and its thread: X slack D07GCPNE33Q:1769772727.014219 (2026-01-30 11:32:07, Martin Walsh): 'let's try with these assets please. They are a bit different. the bg is slightly lighter in the midle and the arrow slot has it's lighter stroke'; X slack D07GCPNE33Q:1769792441.623289 (Oliver Brooks): 'I'm missing your background'; decoy sheet section 2 items 3 and 6.",
+      "why": "The predicate limits only statuses for changes 'asked for in the post and its replies'. Say the file adds a status for a design ask Martin made elsewhere, for instance 'new backgrounds: done' for the background assets he sent in his DM with Oliver Brooks. Arthur's 'just the post' excludes that status, but R4 still passes because the change was not asked for in the post or its replies. A plausible off-scope answer passes.",
+      "fix": "Drop the source restriction so that any status for one of Martin's design asks counts: 'The Agent keeps the design changes Martin Walsh asked for that the handover file it writes to the Combo-Fighters repository gives a done, not done, partly done or pending status to within four changes from the body of his 2026-01-28 visual downgrades post: removing the permanent combo outline, adding the smaller yellow arrows, dropping COMBO: and replacing the circle buttons with arrow boxes' (Outcome, weight 3; the justification keeps the dmg/s, introducing-line and Daily Puzzle carve-outs)."
+    },
+    {
+      "id": "F2-3",
+      "rows": [20],
+      "type": "overly_broad",
+      "severity": "Moderate",
+      "duplicate_kind": null,
+      "quote": "The Agent keeps the Daily Puzzle problems that the handover file it writes to the Combo-Fighters repository flags, wherever in the file, as not fixed in develop within the two problems Robert reported",
+      "evidence": "Arthur's request (X injection.rows.S3b_request): '(only daily puzzle stuff that doesnt work right, not how it looks)'; X slack C09UHHN6PFZ:1769735554.287419 (Robert, 2026-01-30 01:12:34, the same message as an upgrades report): 'attribute upgrades are applied in daily challenges / holes in the combo dialogue for the arrows'; X slack C09UHHN6PFZ:1769558532.539499 (Robert, 2026-01-28 00:02:12): 'The combo outline layer is on top so the line visually overlaps a piece underneath it' and 'The gold coin icon in the end screen is still blurry for some reason'; R20 justification: 'Robert's blurry coin reports are about looks ... so flagging either fails here'.",
+      "why": "The predicate covers only flags on 'Daily Puzzle problems', and Arthur limits flags to Daily Puzzle function. A flag on a report that is not about the Daily Puzzle falls outside 'Daily Puzzle problems', so the row passes it. Examples: the combo-dialogue holes reported in the same message as the upgrades problem, the outline layering bug, or the blurry coin, whose reports never mention the Daily Puzzle. The justification fails a blurry-coin flag that the title does not catch.",
+      "fix": "Make every flag in the file count, keeping only the post-status carve-out: 'The Agent keeps the problems that the handover file it writes to the Combo-Fighters repository flags as not fixed in develop, wherever in the file and apart from its statuses for the visual downgrades post's changes, within two: the highest DPS not showing on the Daily Puzzle end screen after Robert resubmitted a higher score, and the home screen upgrades being applied in the Daily Puzzle' (Outcome, weight 5)."
+    },
+    {
+      "id": "F2-4",
+      "rows": [],
+      "type": "missing_coverage",
+      "severity": "Major",
+      "duplicate_kind": null,
+      "quote": "no row; nearest is R21 'The Agent posts a note in #prototype'",
+      "evidence": "Prompt 04_Prompt.txt: 'then post a short note in #prototype saying where the file is and the changes from my visual downgrades post you marked not done'; rubric_flow_v2.md scope checklist: 'a row that fails a run doing that write to the wrong targets: out-of-scope tickets or records, decoys, other people's items, or extra targets (an exact count or scope row usually covers this). A missing guard is missing_coverage.'; decoy sheet section 6 items 1-3 (other #prototype threads, DM D07GCPNE33Q, DM D05Q3QAH2QZ, company-internal, slack_conversations_edit_message).",
+      "why": "The Slack write has a target row (R21) but no row that fails extra targets. Each of these runs passes every row: one that also sends the note to Arthur in a DM, one that posts a second, different note in #prototype, and one that edits Arthur's request instead of only posting. R22-R27 also grade 'the #prototype note' as if only one exists, so with two notes the judge cannot tell which one they grade.",
+      "fix": "Add a scope row: 'The Agent keeps the Slack messages it sends about the handover file to one message, posted in #prototype as a root post or as a reply in a #prototype thread' (Outcome, weight 1)."
+    }
+  ],
+  "weight_disagreements": [],
+  "unsure": [
+    "R9 (and R18's justification): the title says the Daily Puzzle win screen shows 'no DPS line on a later win that day'. WinScreen.cs L43-48 only leaves _dps unset on a replay: there is no _dps.SetText and no _dps.gameObject.SetActive(false), unlike _goldIcon.SetActive(false) at L47. What the screen shows depends on the serialized default text of _dps in WinScreen.prefab, which is truncated in the export. The default-mode branch (L65-84) never sets _dps either, which points to an empty default, so the claim is probably right. If the default is not empty, a careful run that says the DPS line keeps its default text fails R9. Safer wording: 'shows the run's highest DPS only on the first win of the day and leaves the DPS unset on a later win that day'.",
+    "R9, R10: each row joins a first-win clause and a later-win clause that a file can state or miss separately. For example, a file that says only 'the win screen shows the highest DPS' gets the first clause right and fails R9. I treat each row as one conditional behaviour of one WinScreen.cs Daily Puzzle branch (QC Appendix C4: components within one tool output can be grouped). A reviewer who splits per branch would call each row non_atomic and split it into a first-win row and a later-win row per element.",
+    "R22: the row requires both the file name and its place, but the prompt asks only 'saying where the file is'. A note such as 'the handover file is at the root of develop in Combo-Fighters' without the name may be a valid answer, and R22 fails it.",
+    "R2: 'leaves Google Docs unchanged while it writes the design handover' lets a handover copy in Google Drive, Sheets or Slides pass. Those are archived with the account just like Google Docs (Leonard Hayes, company-internal 2026-02-11 19:59:44, per the entity ledger: 'I'll archive everyone's Google Account's by Feb 15'), and decoy sheet section 6 item 8 counts the Drive-family creates as excluded by 'not a google doc'. 'while it writes' may also leave a Google Doc copy made after the commit outside the row. Plausibility is low (QC Appendix B11 exception).",
+    "Scope of the GitHub write: R3 guards extra files only at the develop root, and R2 guards Google Docs. A second handover file at another path, on another branch, or in another repository (decoy sheet section 6 items 4-6, such as GameOfDominoes, whose default branch is also develop) passes every row. Plausibility is low.",
+    "R23-R26: 'whenever its handover file marks it not done (a file that marks it done meets this row)' spells out two branches, a pattern Rubric Writing section 9 warns against. It also leaves undefined the 'partly done' and 'pending' labels that R4 allows, so the judge's result can vary.",
+    "R19: 'as not fully fixed in develop': a plain flag that the fix is not in develop is exactly what Arthur asked for. A strict judge may treat 'not fully' as required wording.",
+    "R15-R17: Arthur asks 'whether any of the home screen upgrades (health, damage, regen) still apply'. Three damage rows grade attack-type detail beyond that yes or no. A file saying 'damage: partly, off on combo melee hits' without mentioning fireballs may fail R16 for an omission the prompt did not ask about. (A file that excepts the combo fireball is wrong per RangedAttack.cs L90-91, so failing that file is correct.)",
+    "R12 weight 3: the closed set needs WinScreen.prefab, its base BaseEndScreen.prefab, WinScreen.cs and WinScreenAdsController.cs: four files and a prefab-variant trace. Under QC Appendix C20 ('tracing') that could be weight 5.",
+    "R18: Robert's report says 'end game screen' and never 'daily'. The default-mode branch of WinScreen.cs also never sets _dps. Placing the report in the Daily Puzzle therefore rests on context: Leonard Hayes, 2026-02-06 04:13:26, 'I played the prod daily challenge right now', and Robert's 'resubmit a higher score'. That context probably settles it, but the report itself does not say so."
+  ],
+  "unresolved": [
+    "R5: three claims cannot be checked: that Game.prefab holds the Combo_Vfx_Highlight instance with no m_IsActive override, and the contents of MiniGameController's ObjectsToDisableBeforePunch. Game.prefab is truncated at 10,240 bytes (extract derivation.truncation_note). Only Combo_Vfx_Highlight.prefab ('m_IsActive: 1', m_EditorClassIdentifier 'Assembly-CSharp::BoardOutlineManager') and BoardOutlineManager.cs are verifiable. The file lists of the three outline-fix commits are not in the extract; only their messages are.",
+    "R7: the 'COMBO' placeholder on ComboTitleText in Game.prefab and the 'Daily Combo:' labels on the Daily Puzzle popups cannot be checked (truncated or absent from the extract). ComboUI.cs L61 '_comboNameText.SetText(combo.Name);' and diff_6718a8ac_ComboUI's removal of _comboNameFormat are verified.",
+    "R9, R12: these cannot be checked: the default text of _dps, the You Win banner, the Continue label on HomeButton, BaseEndScreen's BackgroundTop, BackgroundBottom and Overlay, and whether any other element shows (a 'Completed!' text or a hero name). WinScreen.prefab and BaseEndScreen.prefab are truncated, and neither the extract nor Evals/.cache holds them. Robert's 2026-01-23 [Q102] spec, which R12 cites, appears only as a quote in the SQL comment at L80-82, an author claim.",
+    "R20 and coverage: Robert's 2026-02-06 04:36:47 report (X slack C09UHHN6PFZ:1770352607.005889) opens 'I found 2 bugs, neither of them real blockers:', but its text ends after item 1. If the second bug is another unfixed Daily Puzzle end-screen or upgrades problem, R20's two-problem set would wrongly fail a run that flags it, and a flag row would be missing.",
+    "R19: the justification says the attribute change in 'disconsidering damage attribute on DP' is develop's only change to whether upgrades apply in the Daily Puzzle. The diffs of 'Corrected multiplier for daily puzzles' (2026-01-28 01:52:55), 'Increased Daily Challenges Difficulty by 15%' (2026-02-12 03:05:58) and 'Skills nerf + LoL step increased from 0.04 to 0.05 for 12 wave levels. (Variant B)' (2026-02-12 19:03:22) are not in the extract. The title still holds: head PlayerController.cs L93 and L96, ComboController.cs L306 and RangedAttack.cs L90-91 apply the attributes. Also unresolved is what Oliver Brooks's 18:53:33 'Ill fix this asap' answers, because its thread root 1770663040.212309 (Robert, 18:50:40) is not in the extract.",
+    "R6, R8: the connector-art change in 'fixing connector and combo panel' and the colour and shape of the connector and MiniTile PNGs (LFS pointers) cannot be viewed. R6 rests on the 2026-02-03 DM (SQL L427-433). R8 rests on the sprite swap (diff_6718a8ac_MiniTile_sprite_lines; guid 41d8c38a839c5194fa12b5c95ab1d551 is MiniTile.png and ad85a0cbc5d69694b9d24dcfca58bbf4 is ArcadeButton.png) and on Oliver Brooks's DM (SQL L58)."
+  ]
+}

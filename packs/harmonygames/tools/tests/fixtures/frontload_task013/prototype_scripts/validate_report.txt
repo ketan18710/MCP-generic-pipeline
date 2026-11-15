@@ -1,0 +1,54 @@
+== VOCAB (pf_1a-c) against every saved b_word
+  0002: 13077 messages, 7930 distinct tokens, 7930 parsed
+  0005: 15126 messages, 20567 distinct tokens, 20567 parsed
+  0009: 3413 messages, 5063 distinct tokens, 5063 parsed
+  0012: 29027 messages, 24407 distinct tokens, 24407 parsed
+  0016: 37377 messages, 14149 distinct tokens, 14149 parsed
+  0026: 21876 messages, 27611 distinct tokens, 27611 parsed
+  0033: 4721 messages, 3631 distinct tokens, 3631 parsed
+  0038: 46933 messages, 26440 distinct tokens, 26440 parsed
+  msgs_365d against round 4: same for all
+  single-word b_word items: 276; zero/non-zero agree 276, disagree 0; exact count 219; multi-word skipped 186
+  non-exact counts: 57 (3 below saved, 54 above); ratio table/saved min 0.01, median 1.04, max 2.00
+    0.01 0012 'm.h.r' saved 100 table 1
+    0.07 0002 'i.ll' saved 120 table 9
+    0.94 0005 '\\msprint' saved 17 table 16
+    1.33 0038 '\\macid' saved 6 table 8
+    1.50 0026 '\\mtower' saved 2 table 3
+    2.00 0038 '\\mshield' saved 2 table 4
+
+== PROFILE (pf_2) against r6_4b, r4_3, r6_4a, r6_1b
+  f_len/f_jlen (17 rows, mapped by ORDER BY as K-R6.1 records): match 17, diff 0
+  d_vin dm_claire: saved {'n': '68', 'lower': '0.57', 'curly': '0.00', 'straight': '0.00', 'mention': '0.01', 'med': '31.5', 'p90': '61.20000000000002'}, profile {'n': '68', 'lower': '0.57', 'curly': '0.00', 'straight': '0.00', 'mention': '0.01'}: MATCH
+  e_vin_hours: MATCH
+  d_act: match 268, diff 0
+  c_lang 0012: saved '48 msgs, ascii_only=48', profile '48 msgs, ascii_only=48': MATCH
+  c_lang 0026: saved '18 msgs, ascii_only=14', profile '18 msgs, ascii_only=14': MATCH
+  a_size 2025-05: 6462 msgs 373911 chars
+  a_size 2025-06: 7174 msgs 397949 chars
+  a_size 2025-07: 7512 msgs 451452 chars
+  a_size 2025-08: 2959 msgs 179217 chars
+  a_size 2025-09: 3473 msgs 201916 chars
+  a_size 2025-10: 5 msgs 159 chars
+  member-visible messages 2025-06-01 to the clock: 21123
+
+== DUMP_ZART (pf_3a-b) against b_cnt, b_day, j_vol, thread and root reads
+  rows: {'pf_3a_zart_jun01_jul15.result.json': 1031, 'pf_3a_zart_jun01_jul15.result.json parsed': 1031, 'pf_3b_zart_jul16_clock.result.json': 1219, 'pf_3b_zart_jul16_clock.result.json parsed': 1219}
+  b_cnt r6_4a            match   67  diff 0
+  b_cnt r7_2             match   25  diff 0
+  b_day r4_3             match    6  diff 0
+  b_day r6_4             match   24  diff 0
+  c_thr r4_3_            match   21  diff 0
+  d_thr r5_2_            match    5  diff 0
+  d_thr r6_3a            match   63  diff 0
+  e_root r6_3a           match   13  diff 0
+  e_root r7_3            match   14  diff 0
+  i_jul r6_3b            match   12  diff 0
+  j_vol zart r6_3        match    9  diff 0
+  j_vol zart r7_2        match    8  diff 0
+  j_vol zart r8_2        match    5  diff 0
+  k_thr r6_3c            match  299  diff 0
+  k_thr r6b_2            match   32  diff 0
+  all dump checks: match 603, diff 0
+
+Verdicts: K-PF.3 not fired, K-PF.4 PASS, K-PF.5 PASS, K-PF.6 window dump too large; token table instead

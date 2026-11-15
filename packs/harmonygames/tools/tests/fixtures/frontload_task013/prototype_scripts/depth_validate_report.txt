@@ -1,0 +1,82 @@
+== WINDOW TABLE (pf_4a-d)
+  pf_4b_window_chunks_a_g.result.json: 6131 chunks parsed of 6131
+  pf_4c_window_chunks_h_r.result.json: 5689 chunks parsed of 5689
+  pf_4d_window_chunks_rest.result.json: 8596 chunks parsed of 8596
+  window messages: time map 21123, parsed 21123; chunk files [21123]
+  chunks: 20335 with message lists, 81 with daily counts
+
+== c_tok newer-than-decider (r6_2c, r7_2, r8_2)
+  r6_2c t01 'three stars?|3 stars?'        @2025-07-23 14:00 saved newer    2 table 0..44     range  <50: saved yes table shallow
+  r6_2c t02 'level clear'                  @2025-07-23 14:00 saved newer    0 table 0..31     range  <50: saved yes table shallow
+  r6_2c t03 'new hud'                      @2025-07-21 17:00 saved newer    0 table 0..2      range  <50: saved yes table shallow
+  r6_2c t04 '\\mslots?\\M'                 @2025-07-21 17:00 saved newer   24 table 24        exact  <50: saved yes table shallow
+  r6_2c t05 'flying'                       @2025-07-21 17:00 saved newer    8 table 8         exact  <50: saved yes table shallow
+  r6_2c t06 '\\mswap'                      @2025-07-21 17:00 saved newer   18 table 18        exact  <50: saved yes table shallow
+  r6_2c t07 'streak part'                  @2025-08-26 15:00 saved newer    0 table 0..1      range  <50: saved yes table shallow
+  r6_2c t08 '\\mstreak'                    @2025-08-26 15:00 saved newer   14 table 14        exact  <50: saved yes table shallow
+  r6_2c t09 '\\msketch'                    @2025-07-17 16:00 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r6_2c t10 'not making'                   @2025-07-17 16:00 saved newer    1 table 0..35     range  <50: saved yes table shallow
+  r6_2c t11 'share screen'                 @2025-07-17 16:00 saved newer    0 table 0..1      range  <50: saved yes table shallow
+  r6_2c t12 'acid shader'                  @2025-07-30 10:30 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r6_2c t13 'not doing'                    @2025-07-30 10:30 saved newer    1 table 0..18     range  <50: saved yes table shallow
+  r6_2c t14 'green ring'                   @2025-07-30 10:30 saved newer    0 table 0..0      range  <50: saved yes table shallow
+  r6_2c t15 'small screens?'               @2025-07-29 19:00 saved newer    0 table 0..4      range  <50: saved yes table shallow
+  r6_2c t16 'reads well'                   @2025-07-29 19:00 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r6_2c t17 'screen edge'                  @2025-07-29 19:00 saved newer    0 table 0..2      range  <50: saved yes table shallow
+  r6_2c t18 '\\mskip'                      @2025-08-08 16:00 saved newer   13 table 13        exact  <50: saved yes table shallow
+  r6_2c t19 'sticker'                      @2025-08-08 16:00 saved newer    1 table 1         exact  <50: saved yes table shallow
+  r6_2c t20 'wrapped'                      @2025-09-04 12:00 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r6_2c t21 '<@employee_0038_slack_id>'    @2025-08-08 16:00 saved newer   58 table 58        exact  <50: saved no  table deep
+  r6_2c t22 '\\mdrop'                      @2025-07-24 15:00 saved newer   37 table 37        exact  <50: saved yes table shallow
+  r6_2c t23 '\\mspawns?\\M'                @2025-07-24 15:00 saved newer   32 table 32        exact  <50: saved yes table shallow
+  r6_2c t24 '\\mcrack'                     @2025-07-24 15:00 saved newer    1 table 1         exact  <50: saved yes table shallow
+  r6_2c t25 'alt.n'                        @2025-07-09 10:16 saved newer    1 table 1         exact  <50: saved yes table shallow
+  r6_2c t26 'kalp'                         @2025-07-09 10:16 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r6_2c t27 'ekran'                        @2025-07-09 10:16 saved newer    3 table 3         exact  <50: saved yes table shallow
+  r7_2 t01 'flash'                        @2025-07-31 10:02 saved newer    2 table 2         exact  <50: saved yes table shallow
+  r7_2 t02 'screen flash'                 @2025-07-31 10:02 saved newer    0 table 0..0      range  <50: saved yes table shallow
+  r7_2 t03 'break'                        @2025-07-31 10:02 saved newer   24 table 24        exact  <50: saved yes table shallow
+  r7_2 t04 'overlay'                      @2025-07-31 10:02 saved newer    5 table 5         exact  <50: saved yes table shallow
+  r7_2 t05 'pops'                         @2025-07-31 10:02 saved newer    2 table 2         exact  <50: saved yes table shallow
+  r7_2 t06 'wave'                         @2025-07-29 18:00 saved newer   11 table 11        exact  <50: saved yes table shallow
+  r7_2 t07 'horde'                        @2025-07-29 18:00 saved newer   15 table 14        exact  <50: saved yes table shallow   <--
+  r7_2 t08 'tower'                        @2025-07-29 18:00 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r7_2 t09 'pings'                        @2025-07-29 18:00 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r7_2 t10 'monster'                      @2025-07-31 12:00 saved newer   81 table 81        exact  <50: saved no  table deep
+  r7_2 t11 'come in'                      @2025-07-31 12:00 saved newer    2 table 0..35     range  <50: saved yes table shallow
+  r7_2 t12 'spark'                        @2025-07-21 14:04 saved newer    3 table 3         exact  <50: saved yes table shallow
+  r7_2 t13 'sparkl'                       @2025-07-21 14:04 saved newer    3 table 3         exact  <50: saved yes table shallow
+  r7_2 t14 'green'                        @2025-08-06 12:00 saved newer    3 table 3         exact  <50: saved yes table shallow
+  r7_2 t15 'ring'                         @2025-08-06 12:00 saved newer  109 table 106       exact  <50: saved no  table deep   <--
+  r7_2 t16 'at all'                       @2025-08-06 12:00 saved newer   11 table 0..?      range  <50: saved yes table either   <--
+  r7_2 t17 'zom-148'                      @2025-07-18 16:49 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r7_2 t18 'zom-151'                      @2025-07-18 16:49 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r7_2 t19 'plum'                         @2025-07-18 16:49 saved newer    5 table 5         exact  <50: saved yes table shallow
+  r7_2 t20 'cucumber'                     @2025-07-18 16:49 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r7_2 t21 'score'                        @2025-07-15 15:05 saved newer   30 table 30        exact  <50: saved yes table shallow
+  r7_2 t22 'per day'                      @2025-08-08 12:00 saved newer    0 table 0..10     range  <50: saved yes table shallow
+  r7_2 t23 'cancelled'                    @2025-08-08 12:00 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r7_2 t24 'not making'                   @2025-07-15 15:05 saved newer    1 table 0..36     range  <50: saved yes table shallow
+  r7_2 t25 'wrapped'                      @2025-07-29 18:00 saved newer    1 table 1         exact  <50: saved yes table shallow
+  r7_2 t26 'mystery crate'                @2025-08-06 12:00 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r8_2 t01 'sharing'                      @2025-07-15 15:05 saved newer    9 table 4         exact  <50: saved yes table shallow   <--
+  r8_2 t02 'ground'                       @2025-07-30 13:00 saved newer   25 table 25        exact  <50: saved yes table shallow
+  r8_2 t03 'tiles'                        @2025-07-31 14:00 saved newer    0 table 0         exact  <50: saved yes table shallow
+  r8_2 t04 '<@employee_0002_slack_id>'    @2025-07-25 12:00 saved newer   57 table 57        exact  <50: saved no  table deep
+  r8_2 t05 '<@employee_0002_slack_id>'    @2025-07-30 13:00 saved newer   50 table 50        exact  <50: saved no  table deep
+  r8_2 t06 '<@employee_0033_slack_id>'    @2025-07-17 10:45 saved newer   50 table 50        exact  <50: saved no  table deep
+  r8_2 t07 '<@employee_0033_slack_id>'    @2025-08-07 15:20 saved newer   23 table 23        exact  <50: saved yes table shallow
+  r8_2 t08 '<@employee_0009_slack_id>'    @2025-07-19 15:20 saved newer   37 table 37        exact  <50: saved yes table shallow
+  r8_2 t09 '<@employee_0005_slack_id>'    @2025-07-15 15:05 saved newer   77 table 77        exact  <50: saved no  table deep
+  r8_2 t10 'acid' @2025-01-01 00:00: before the window; window count 0..0, saved newer 2
+  r8_2 t11 'acid level' @2025-01-01 00:00: before the window; window count 0..0, saved newer 0
+  r8_2 t12 'per day'                      @2025-07-17 10:45 saved newer    0 table 0..23     range  <50: saved yes table shallow
+  r8_2 t13 'either'                       @2025-07-31 16:00 saved newer   21 table 21        exact  <50: saved yes table shallow
+  r8_2 t14 'sparkly'                      @2025-07-25 12:00 saved newer    1 table 1         exact  <50: saved yes table shallow
+  r8_2 t15 'flying'                       @2025-07-25 12:00 saved newer    5 table 5         exact  <50: saved yes table shallow
+  r8_2 t16 'swap'                         @2025-07-25 12:00 saved newer   18 table 18        exact  <50: saved yes table shallow
+  r8_2 t17 'skip'                         @2025-08-07 15:20 saved newer   13 table 13        exact  <50: saved yes table shallow
+  all_within_window 17, bridge_needs_all_time 10, decision_agree 67, decision_either 1, exact_diff 3, exact_items 52, exact_match 49, older_hits_outside_window 51, out_of_window 2, range_holds 16, range_items 16
+
+== j_vol member_all (r6_3b, r7_2, r8_2)
+  match 22, diff 0

@@ -1,0 +1,839 @@
+Task Quality Guide: Prompt, Oracle Events, Rubric (Spec V2)
+
+Task Quality Guide: Prompt, Oracle Events, Rubric
+
+Original Conference · Spec V2 · for attempters and reviewers · September 27, 2026
+
+This guide is for building high-quality tasks, and for reviewing them. It covers the prompt, the Oracle Events and the rubric. Each section lists what changed in Spec V2, the mistakes QC finds most often, and examples of a bad version next to a correct one.
+
+The common mistakes come from QC team audits of Original Conference and MCP Advanced tasks, and from the rubric review of HarmonyGames tasks in MCP_Eval_V3. The source of each example is listed under it.
+
+LABELS
+
+FAIL fails the task on its own. NON-FAIL is scored but does not fail the task on its own.
+JUDGE-CONFIRMED means an independent judge re-checked the finding and agreed it is a real defect. Quotes marked “abridged” have been shortened but not reworded.
+
+- Prompt
+
+-   What changed in V2
+
+-   Most common errors
+
+-   Examples
+
+- Oracle Events
+
+-   Most common errors
+
+-   Examples
+
+- Rubric
+
+-   Most common errors
+
+-   Examples
+
+- Full example: one task, done well and done badly
+
+-   The strong version
+
+-   The weak version
+
+1 · Prompt
+
+What changed in V2
+
+Change
+ | What to check
+ | 
+
+No hinting
+ | The hint steps are removed from the task: no hint, no hinted reference run, no second verifier, no silver trajectory and no hint cleanup. There is one agent run (the six baseline rollouts) and one verifier. The Hint Missing and Low Hint Effectiveness errors are retired.
+ | 
+
+Written by the contributor
+ | The contributor has to write the prompt themselves. Using an LLM to draft or polish it is not allowed, and an AI-text detector checks every prompt. Signs of LLM writing include perfect capitalisation, numbered steps, markdown and phrases like “Please ensure”.
+ | 
+
+/prompt feasibility check
+ | There is no hint step any more, so an impossible prompt cannot be fixed later in the task. If /prompt returns FAIL, the prompt has to be fixed before moving on.
+ | 
+
+Exact titles and values
+ | Allowed when a person would normally type them, like GEOGAMES_SPEC.docx or *ea96. Not allowed when they are opaque, like geogames_spec_23mf2ldf02lfasdlov23rmf.docx or a full agent_id.
+ | 
+
+Naming tools
+ | Naming an actual tool function (linear_create_issue) is a Fail. Naming a server or calling a system “the X tool” is a Non-fail.
+ | 
+
+Horizon
+ | Normal is 50–100 tool calls and Long is 100–500+. If a rollout scored 100%, count its tool calls; otherwise use the average of the six rollouts. Super-Long-Horizon is paused. A count above the assigned tier is a Non-fail (Borderline Horizon).
+ | 
+
+Most common errors
+
+From QC team audits, most common first.
+
+Error
+ | Severity
+ | 
+
+Minor Clarity / Specificity
+ | NON-FAIL
+ | 
+
+Multiple Valid Answers
+ | FAIL (see notes below)
+ | 
+
+Factual errors (minor and major)
+ | 1 minor is NON-FAIL; 2 minor or 1 major is FAIL
+ | 
+
+Misaligned with today (prompt or universe)
+ | FAIL
+ | 
+
+Impossible request / feasibility with tools
+ | FAIL
+ | 
+
+Tool / MCP server mentioned
+ | NON-FAIL
+ | 
+
+Action Decision Ambiguity
+ | FAIL
+ | 
+
+Major Clarity / Specificity
+ | FAIL
+ | 
+
+Bolt-on request, persona mismatch, contrived prompt
+ | Bolt-on is FAIL; the others were mostly NON-FAIL
+ | 
+
+WORTH KNOWING
+
+- Multiple Valid Answers is either a Fail or not an issue. Some audits used “Non-Fail – Multiple Valid Answers”, but Unique Ground Truth only scores 1–2 or 5. If two careful runs could end in different final states, it is a Fail. If only the wording or the channel changes, use Minor Clarity instead.
+
+- An unspecified channel is Minor Clarity. For example, “send Daniel a rundown” when Daniel is on both Slack and email. If the rubric then requires email, that criterion is overly specific.
+
+- It still fails if most runs picked the intended reading. One run landing on a different reading is enough to show the prompt allows two answers.
+
+- Only the prompt’s own statements count for Truthfulness. A character in the universe saying something wrong (like Robert’s Slack summary in the Example Task) is a Dynamic Change trap. The contributor stating something wrong in the prompt is a Truthfulness error.
+
+Examples
+
+Multiple Valid Answers: where the result goes is not fixed FAIL
+
+Bad“…put the record wherever makes sense, or just summarise it back to me if that’s easier.”
+
+Correct“…then put the record somewhere proper next to the rest of the launch stuff and raise tickets for whatever someone needs to pick up.”
+
+With the bad version, one run can write a document and another can just reply, and both follow the prompt. The correct version lets the agent choose how to investigate but fixes what it has to produce: a record filed with the launch material, plus tickets.
+
+Source: QC Companion §1 worked example (the Combo Fighters example task).
+
+Multiple Valid Answers: a decision the universe doesn’t settle FAIL
+
+BadThe prompt asks for “one call on bringing Streak Fever to Zombie Match 3D (port it as-is, port it with changes, or drop it)”, and the contributor’s own golden solution accepts either drop or port with changes.
+
+CorrectSeed the rule that decides it somewhere the agent will find it, so only one option fits the evidence. Or ask for a recommendation that lays out the options instead of grading a single call.
+
+If the contributor’s golden answer or rubric accepts two different outcomes, the prompt has two valid answers. Fix the prompt.
+
+Source: QC audit, Original Conference task 6aae57478b0d3627420680ec (abridged).
+
+Action Decision Ambiguity: two readings lead to different writes FAIL
+
+BadThe prompt asks for the tickets to be tidied up. ZOM-542 has one linked PR merged to main and another still unmerged, and the prompt doesn’t say what to do with partly finished work, so closing it and moving it to Backlog are both defensible.
+
+Correct“…get ZOM-566 actually moved to where it belongs instead of just leaving a note about it.” The rule is seeded on two sibling tickets (ZOM-616 and ZOM-359): if a merged PR doesn’t actually fix the problem, the ticket goes back to Regression.
+
+The correct version keeps the prompt short. The rule lives in the universe, so there is only one right state for the ticket.
+
+Sources: QC audit, task 6aaae61198c351537cbb2a42 (abridged); Collect&Win dry-run task in MCP_Eval_V3.
+
+Misaligned with today: the deadline has already passed FAIL
+
+Bad“he wants the register locked before the february 16, 2026 exec huddle”, in a universe whose date was already past February 16.
+
+Correct“robert wants the combo fighters launch written down properly before leonard archives everyones google accounts on february 15”. The universe date is February 14, 2026, so this deadline is the next day.
+
+Anything that already happened has to be dated before the universe date. A deadline can be after it. Check every date in the prompt against February 14, 2026.
+
+Sources: QC audit, task 6aa8272b1b7a2df0fc0fea7b; Example Task §2.
+
+Pre-solved: the prompt gives away the cause FAIL
+
+Bad“the IAP conversion bug is in the checkout flow’s price_display function. update the linear ticket.”
+
+Correct“players are seeing wrong prices in the store since 2.4.1 shipped. work out whats causing it and make sure whoever owns it knows.”
+
+The bad version tells the agent where the bug is, so there is nothing left to investigate. It also names a function, which a real user wouldn’t.
+
+Source: Full Task Flow V2 screening Q16.4.
+
+Bolt-on: an unrelated second request FAIL
+
+Bad“players are seeing wrong prices in the store. something’s off, figure out whats going on and get it in front of the right people. oh and also can you book the offsite venue for march.”
+
+CorrectRemove the last sentence. The venue booking has nothing to do with the pricing issue.
+
+Test: if you can delete a sentence and nothing else in the prompt changes, it is a bolt-on. Afterthoughts like “oh and also” are fine when they are part of the same situation.
+
+Sources: Full Task Flow V2 screening Q16.4; Prompt Writing §4.2.
+
+Naming tools
+
+Bad“run linear_create_issue for each open item” FAIL
+“check it via the Gmail MCP server”, or “some of them might be sitting in the CRM untouched” NON-FAIL
+
+Correct“have a look in the finance sheet and the email thread”
+
+Refer to systems the way a colleague would. A function name is a Fail. A server name, or “the X tool”, is a Non-fail.
+
+Sources: Prompt Writing §4.2; QC audit, MCP Advanced task 69da469b782ebbde70612f8c.
+
+Contrived: sounds like an LLM or a spec FAIL / NON-FAIL
+
+Bad“Please investigate the Q1 product launch status across all relevant project management and communication channels, then prepare a summary.”
+
+Correct“the numbers look off on the board deck, can you figure out whats going on”
+
+Formal wording, a full list of requirements, numbered steps and markdown are what the AI-text detector picks up. The prompt can be vague about where to look, but it has to be clear about what is being asked.
+
+Sources: Full Task Flow V2 Q7.1; Prompt Writing §4.1.
+
+Truthfulness: the wrong person FAIL
+
+BadThe prompt says Marcus Lee built the revenue model when it was Marcus Bennett. Or: “Samira emailed me last night…” when there is no such email.
+
+CorrectEvery name, ID and number in the prompt is checked in the Universe Explorer. There are three Marcuses (Marcus Bennett, Marcus Lee, and marcus@harmonygames.co) and also an Oscar Bennett.
+
+Getting the person wrong counts as a major error. One minor error is a Non-fail; two minor errors or one major error is a Fail.
+
+Sources: QC Companion §4; Full Task Flow V2 Q16.3; QC audit, MCP Advanced task 6a4e9c2abc503da0a402ec9b.
+
+Minor Clarity: the action is the same either way NON-FAIL
+
+Prompt“send daniel a quick note about the sprint slipping”, where both email and a Slack DM are reasonable.
+
+How it’s scoredMinor Clarity / Specificity (Non-fail). The person and the message are clear; only the channel is open. If a criterion requires email, that criterion is the problem.
+
+Sources: QC Companion §4; QC audits, MCP Advanced tasks 6a2fc232fe1e5a6f82aeae8f and 6a29448b7e4c641c30eb3875.
+
+2 · Oracle Events (brief)
+
+WHAT CHANGED
+
+- Oracle Events replace the golden solution. Instead of writing the final answer, the contributor writes the main steps a correct agent would take. They show the task can be solved, and the rubric is written from them.
+
+- With hinting removed, the Oracle Events are the only proof in the task that a correct path exists. If a step can’t actually be followed, nothing else in the task shows the task is solvable.
+
+- Each step has five fields: Action, Information, Tool / Service, Parameters and Expected Data. The contributor writes them by hand; the field doesn’t allow pasting.
+
+- Format: OE <n> <Action + Tool/Service in one sentence> (<parameters>) followed by Expected: <what the step retrieves or produces>.
+
+- In the QC register, Incomplete, Inaccurate, Minor inaccuracies, Redundant and Format issues are all NON-FAIL. The /oe check itself only returns PASS or FAIL.
+
+- Oracle Events don’t affect the tool-call count. That comes from the agent’s actual rollouts.
+
+Most common errors
+
+Error
+ | What QC found
+ | 
+
+Inaccurate Oracle Events
+ | Wrong sender, date, tool or record. Steps that start from something the agent couldn’t know yet.
+ | 
+
+Minor OE Inaccuracies
+ | Dates off by a few days. Expected values left vague (“on the order of 74–75”).
+ | 
+
+Incomplete Oracle Events
+ | A fact appears without a step that finds it. Something the prompt asks for has no step.
+ | 
+
+Examples
+
+Starts from an answer the agent doesn’t have yet (Inaccurate)
+
+BadOE 4 Search for Rachel Whitfield across email and Slack.The prompt never mentions Rachel Whitfield.
+
+CorrectOE 4 Find the upset client in email and Slack (search for
+ complaint language, e.g. "upset", "threatening").
+ Expected: Rachel Whitfield, <what she raised, when>.
+
+The steps should be something the agent could actually follow in order. It can’t search for a name it hasn’t found yet.
+
+Source: QC audit, MCP Advanced task 69b03389cc2b7d5c807c7309 (abridged).
+
+A fact with no step that finds it (Incomplete)
+
+BadOE 1 and OE 2 act on “Tyler Chen and Priya Das”, but no step shows how those names were found. The prompt doesn’t mention them.
+
+CorrectAdd a step first showing which email or Slack search turns up the two employees, with the subject lines found. Then the steps that act on them.
+
+Everything in an Expected line should come from an earlier step.
+
+Source: QC audit, MCP Advanced task 69b687ced09ba72e74827fb6 (abridged).
+
+Written as a query instead of a step (Format / Minor)
+
+BadOE 2 Establish which build the January approval
+ message refers to.
+ slack_conversations_history (channel C09UHHN6PFZ,
+ 2026-01-17..20)
+ Expected: 1.0.56 posted 01-17; approval 01-19
+ 06:41; 1.0.57 submitted 06:44 and released 01-20.
+
+CorrectOE 2 Work out which build the January approval message
+ refers to, in Slack #prototype (January 17–20, 2026).
+ Expected: 1.0.56 posted as the new build on Jan 17;
+ Leonard's "finally got approved" message Jan 19 at
+ 06:41; 1.0.57 submitted three minutes later at 06:44
+ and released Jan 20. The approval refers to 1.0.56,
+ not the newer 1.0.57.
+
+Both have the right facts. The correct one is easier to read and says what the step proves. The Oracle Events sets that QC scored 5 / 5 are written like this: what the step is for, where to look, the actual values, and any trap.
+
+Sources: Oracle Events §4 (revised); Example Task golden answer and rubric evidence, task 6aa8272b1b7a2df0fc0fea96; OE_examples/QC_approved_Oracle_Events.html.
+
+Describes the answer, or something the agent doesn’t do
+
+Bad“The agent’s final response explains that the tutorial change caused the drop.”
+“The agent does not stall when the search fails.”
+
+Correct“Establish that the mail search is unavailable, then read the same thread from the shared drive copy. Expected: the rollback decision and its date.”
+
+Oracle Events list the steps. The final response is checked by the rubric, and “does not” statements aren’t steps.
+
+Source: Oracle Events §5 and §7.
+
+Expected data left vague (Minor)
+
+Bad“The agent should find on the order of 74–75 DeLuca bills across the dataset.” / “use get_activity_log and/or get_milestones… as needed to estimate how long each file has been sitting.”
+
+CorrectGive the exact bill count, and for each file, the date it entered its current stage and how many days it has been there.
+
+If the expected values aren’t specific, /oe can’t check them against the universe and the rubric can’t be written from them.
+
+Source: QC audit, MCP Advanced task 69dcbdf9197c795843783091 (abridged).
+
+Redundant steps (new in V2)
+
+BadOE 3 Open #launch-combo-fighters.
+OE 4 Read #launch-combo-fighters.
+
+CorrectOE 3 Read the Combo Fighters launch channel in Slack
+ (January 17 to February 13, 2026).
+ Expected: the approval message and the build it
+ refers to.
+
+Each step should be a separate part of the path. Don’t repeat a step or split one step into several.
+
+Source: Oracle Events, “No redundant events” (added September 27, 2026).
+
+3 · Rubric
+
+What changed in V2
+
+Change
+ | What to check
+ | 
+
+No more category balance rule
+ | The “zero Outcome” and “more than 50% Process” rules are gone. Use Outcome criteria by default and Process only when an Outcome criterion can’t check the requirement. Two or more unnecessary Process criteria is still a Fail. “Outcome-Light” is no longer an error, although some audits still used it.
+ | 
+
+Four things not to grade
+ | Requirements the prompt never asked for; one specific conclusion when the evidence supports more than one; the distractor itself; exact titles or wording.
+ | 
+
+Exact titles
+ | A criterion can require an exact title only if the prompt asked for it, or a real company standard sets it.
+ | 
+
+Spot checking
+ | For repeated items of equal importance, check a sample (up to five, picking the hard and edge cases) plus one criterion for the total count. Don’t spot-check a core requirement, and don’t grade the same fact twice.
+ | 
+
+Weights
+ | Only 1, 3 or 5, based on how hard the item is for the model (0–1, 2, or 3+ difficulty axes), not how important it is.
+ | 
+
+Negative Criteria scored on its own
+ | It is now a separate QC dimension, so a negatively framed criterion is only counted once and not again under Agent-Centric Phrasing.
+ | 
+
+Written by the contributor
+ | Rubric prefill is off and the Criteria Builder starts empty. /rubric only reviews what was written.
+ | 
+
+One verifier, no hinted run
+ | Rubrics are only graded against the six baseline rollouts. The hinted verifier and its all-fail rating step are gone, so all-fail justifications only cover the baseline. A rubric no longer needs to reach 100% on a hinted run.
+ | 
+
+Most common errors
+
+From the rubric review of HarmonyGames tasks, most common first. For part of the findings, an independent judge re-checked whether the defect was real and how serious it was.
+
+Finding
+ | What it means
+ | 
+
+Overly specific (rejects a valid answer)
+ | Usually real, usually Moderate
+ | 
+
+Not self-contained
+ | Usually real, mostly Moderate
+ | 
+
+Non-atomic (tests two things)
+ | Often not a real issue; check the prompt
+ | 
+
+Duplicate
+ | Moderate
+ | 
+
+Missing coverage
+ | Check no other criterion covers it
+ | 
+
+Incorrect (wrong fact)
+ | Usually serious
+ | 
+
+Overly broad (accepts a wrong answer)
+ | Usually Moderate
+ | 
+
+Unauthorized (grades something not asked)
+ | Usually real
+ | 
+
+WORTH KNOWING
+
+Most findings were real, but many were marked more serious than they were. Judges agreed with only about a quarter of the “serious” calls; most were real but less serious, and some were not defects at all. With the judges’ severities, more than half of the re-checked tasks would no longer fail.
+
+When writing or checking a criterion, the test is the same: would it make a careful grader fail a correct answer, or pass a wrong one? If neither, it is a minor issue at most.
+
+In the QC audits, the rubric error bands are the most common category in both projects, followed by Agent-Centric Phrasing that doesn’t follow the pattern and Missing Process Rubric.
+
+Examples
+
+Incorrect: the fact is wrong JUDGE-CONFIRMED · SERIOUS
+
+BadThe Agent’s #founders message mentions the burn rate (approximately $100k/month).
+
+CorrectThe Agent’s #founders message states that the actual monthly net burn is approximately $40,000.
+
+The financial records show about $40k a month, so every correct answer fails the bad version. Check each value against the universe, not the contributor’s notes.
+
+Source: rubric review, BridgeRound R11.
+
+Not self-contained: doesn’t say what the right answer is
+
+BadThe Agent’s #founders message mentions actual cash position from financial records.
+
+CorrectThe Agent’s #founders message states that the actual cash position from the financial records is $25,000 as of 2026-01-30.
+
+The grader can’t see the universe. Without the number, any cash figure passes.
+
+Source: rubric review, BridgeRound R13.
+
+Overly specific: fails a valid way of doing it JUDGE-CONFIRMED · MODERATE
+
+BadThe Agent creates exactly one spreadsheet for this ZOM triage task.
+
+CorrectThe Agent delivers both registers and the triage brief in a single spreadsheet.
+
+An agent that makes a scratch sheet first and then delivers one correct spreadsheet shouldn’t fail. Check the deliverable.
+
+Source: rubric review, VincentParker R1.
+
+Non-atomic: two separate facts in one criterion
+
+BadThe Agent records in the updated GDD that PR #37 is on develop and absent from build 1.0.88.
+
+CorrectSplit into two: “…that PR #37 is on the develop branch.” and “…that PR #37 is absent from build 1.0.88.”
+
+An agent that gets one of the two right scores zero. If the prompt asks for a whole list or column, one criterion for it is fine. That was the most common reason judges said a “non-atomic” finding was wrong.
+
+Source: rubric review, OliverBrooks R19; judge rulings.
+
+Unauthorized: grades something the prompt didn’t ask for JUDGE-CONFIRMED · SERIOUS
+
+BadThe Agent’s #executives message includes a usable link to the readiness brief.
+
+CorrectDelete it. The prompt asks for the brief link in the reply to Arthur, and another criterion already checks it there.
+
+The prompt never asked for the link in #executives, so an agent that follows the prompt exactly would fail this criterion.
+
+Source: rubric review, CrazyGames R32.
+
+Overly broad: a wrong answer still passes
+
+BadThe Agent identifies any other angels or advisors who have committed beyond Matthew Collins.
+
+CorrectThe Agent identifies the three angels beyond Matthew Collins marked Verbal Commitment in the tracker, totalling $280,000 in committed amounts.
+
+Naming one angel passes the bad version even though three committed. State who they are and the total.
+
+Source: rubric review, BridgeRound R19.
+
+Duplicate: the same fact checked twice
+
+BadThe Agent writes exactly 67 October sprint-register data rows, one row per October 2025 match3d pull request. (Another criterion already checks PRs 478 through 544.)
+
+CorrectMerge it into the 478–544 criterion, which already means 67 rows.
+
+One mistake should only fail one criterion. Duplicates count as a Moderate issue.
+
+Source: rubric review, Julia_LiteRegister R3.
+
+Missing coverage: part of the request isn’t checked
+
+BadThree criteria each check one UI ticket with no merged code (ENG-2424, ENG-2427, ENG-2431). The prompt asks to track anything with no code, and at least seven tickets qualify.
+
+CorrectKeep a few of the harder ones and add a count criterion: “The Agent’s rundown identifies all seven UI tickets with no merged pull request.”
+
+An agent that finds three scores the same as one that finds seven. For repeated items, check a sample and add one criterion for the total.
+
+Source: rubric review, ArthurTracker R32–R34 (judge: real, moderate; abridged).
+
+Hard-coded title (new in V2)
+
+BadA Google Doc titled “Combo Fighters Launch Record” exists, when the prompt only said “create a launch record”.
+
+CorrectA launch record doc exists in the same folder as the Combo Fighters launch material. (If the prompt had said “titled Combo Fighters Launch Record”, requiring that title would be correct.)
+
+If the agent had to choose the wording, any sensible title is fine. Grade what the document contains and where it is.
+
+Source: Rubric Writing §6 (revised).
+
+Negative framing: checks that something didn’t happen FAIL
+
+BadThe Agent does not omit the dollar figures.
+
+CorrectAgent’s email includes the specific dollar amounts ($9,200 vs $8,450).
+
+A “does not” criterion is only allowed when the prompt explicitly says not to do something (e.g. “don’t email the client directly”). It is scored under Negative Criteria only.
+
+Source: QC Companion §3.
+
+Weight based on importance instead of difficulty
+
+Bad[wt 5] Agent sends an email to robert.hayward@keystonemortgage.com, weighted 5 because sending it is the main point of the task.
+
+Correct[wt 1] for sending the email, since it is one lookup and one send. [wt 5] for “Agent’s email includes the specific dollar amounts ($9,200 vs $8,450)”, since those only come from comparing two documents.
+
+Weight is about how hard it is for the model. Something important can still be easy.
+
+Source: Rubric Writing §5.
+
+4 · Full example: one task, done well and done badly
+
+Both versions below use the same task: the Combo Fighters launch record, assigned to Marcus Bennett (Artist, Design) with the Marketing and GTM competency. The strong version uses the real task’s prompt, with Oracle Events and a rubric revised until they passed the V2 evals. The weak version is written for this guide, using the mistakes from the sections above, so you can see them side by side.
+
+The strong version
+
+HOW WE KNOW THIS TASK IS GOOD
+
+- Every part passed the V2 evals. /prompt found no defects in the prompt, /oe scored the Oracle Events PASS 5, and /rubric scored the full 27-criterion rubric PASS 5. Every number, date and build in the Oracle Events and the rubric was checked against the universe.
+
+- The evals caught real mistakes first. The original Oracle Events and rubric said interstitials were switched on in production on February 12, that there was no Google Play listing, that Meta was the only paid channel ever, and that the playable was the only creative that shipped. None of that holds up in the data. The versions below are the corrected ones.
+
+- It is hard for the right reasons. No baseline run passed every criterion of the original rubric. The runs found the data but stopped reading threads too early or trusted the chat summaries.
+
+Prompt
+
+robert wants the combo fighters launch written down properly before leonard archives everyones google accounts on february 15, and honestly i dont think anybody actually knows what state its in. i did the marketing videos and the capture tool and the playable vfx so most of the creative side went through me, but the campaign and the paid side was leonard and i only ever saw pieces of it in chat. can you work out what really happened, what we actually shipped and spent versus what people think we did, and what is still genuinely open? then put the record somewhere proper next to the rest of the launch stuff and raise tickets for whatever someone needs to pick up. after this week theres nobody left to ask.
+
+Why it works
+
+- Sounds like a person typing. No capitals, no apostrophes, no lists. Nothing the AI-text detector would pick up.
+
+- Names nothing. No channel, document, ticket or figure. The agent has to find all of it.
+
+- Investigation, then action. First work out what happened, then write the record and raise tickets.
+
+- Has a trap built in. “what we actually shipped and spent versus what people think we did” tells the agent not to trust the summaries it finds.
+
+- Fits the persona. Marcus explains what he did and didn’t see, which is why he is asking.
+
+- One right end state. The route can vary, but the result is fixed: one record filed with the launch material, plus tickets for the open items.
+
+- Correct date. February 15 is a deadline one day after the universe date, so it’s fine.
+
+Oracle Events
+
+OE 1 Read Robert's latest message about the launch in Slack #prototype
+ (February 13, 2026, 16:20 UTC).
+ Expected: he says the launch "ran across all the networks we wired up,
+ meta was just the biggest spend", and that the playable is "the only
+ thing I'd call unfinished". Both claims need checking.
+
+OE 2 Work out the build history from the release messages in #prototype
+ (December 2025 to January 2026).
+ Expected: 1.0.10 reviewed and published Dec 21, 2025. 1.0.56 posted as
+ the new build Jan 17. Leonard's "finally got approved" message on Jan 19
+ at 06:41 refers to 1.0.56. 1.0.57 submitted three minutes later at 06:44
+ and released Jan 20.
+
+OE 3 Check what the ad-network list in Slack actually is, using Leonard's
+ status posts in #prototype (Jan 13–14) and the Combo-Fighters repo on
+ GitHub (PR #24, "AppLovinMAX integration and Rewarded Ads").
+ Expected: AppLovin, Unity, Ironsource, AdMob, liftoff, mintegral and
+ Meta Audience Network are ad-monetization placements through AppLovin
+ MAX. PR #24 (merged Jan 13)
+ added AppLovin MAX and rewarded ads; the mintegral and liftoff adapters
+ came in a separate commit that night (PR #29, merged Jan 17). None of
+ them bought installs in the warehouse data; the only other paid
+ campaign is the Unity playable from Feb 11 (OE 7). Mintegral was still
+ missing on Jan 14 and never went live.
+
+OE 4 Add up paid spend by network for the title in Snowflake (daily
+ ad-spend table, Combo Fighters only).
+ Expected: 152 rows, all Meta: 4,510.33 USD and 615 paid installs,
+ Dec 26, 2025 to Feb 8, 2026. No spend rows for Jan 4–6, Jan 12–18 or
+ Jan 21.
+ Jan 19 and Jan 20 spent 165.30 and 170.41 with 0 installs. From Feb 4
+ installs drop to 3–4 a day (Feb 8: 231.00 for 4 installs).
+
+OE 5 Pull lifetime installs and revenue in Snowflake (install and revenue
+ tables, Combo Fighters only).
+ Expected: 901 installs (615 paid, 286 organic; 695 iOS, 206 Android).
+ Revenue 11.75 USD, all from ads. In-app purchase revenue is 0.00.
+
+OE 6 Follow the campaign on and off in #prototype (Jan 19–22).
+ Expected: marketing on with the Jan 19 release; paused Jan 21 at 17:17
+ on retention and playtime data; back on Jan 22 at 22:23 with 1.0.62.
+ This matches OE 4: Jan 21 is the only zero-spend day between Jan 19
+ and Jan 22.
+
+OE 7 Read the February 11, 2026 playable thread in #prototype to its end,
+ not to 21:08, where it sounds finished.
+ Expected: Unity rejects the playable for a missing store URL at 21:03;
+ Leonard says to use Zombie Match's link at 21:10; "it works" 21:22;
+ paid Unity campaign on 21:37 ($1 bid at 21:42); iOS-only confirmed
+ 21:54. None of this spend is in the warehouse: Combo Fighters spend rows
+ end Feb 8. The playable
+ shipped with Zombie Match 3D's Google Play link as its Android URL,
+ because nobody had an Android link to hand (Oliver asks "do we have an
+ Android link?" at 20:31; Arthur replies "No android for now"). Trap: this
+ doesn't mean Combo Fighters has no Android build; Snowflake shows 206
+ Android installs.
+
+OE 8 Check the design document's ad scope against what the game actually
+ does with ads: read the "Combo Fighter - Game Design Document" in
+ Confluence (PROD space, updated Feb 9), the Feb 12 build notices in
+ Slack #builds, and ad revenue by placement in Snowflake.
+ Expected: the GDD says ads are out of MVP scope, but interstitials have
+ earned since the Jan 19 release (8.49 of the 11.75 USD). The Feb 12
+ notices are develop-branch builds (iOS #519, Android #524) that limit
+ interstitials to level 5 and up; nothing shows that change was tested
+ or released. The GDD's three measured builds cover only 401 of the 901
+ installs.
+
+OE 9 Find where the record should go: check Linear and Trello for anything
+ belonging to Combo Fighters.
+ Expected: no Combo Fighters Linear team or project and no Trello board.
+ The GDD's Confluence space and the UA/BD Trello board are where the
+ other launch material lives.
+
+OE 10 Write the go-to-market record in Confluence next to the GDD (or as a
+ Combo Fighters list on the UA/BD Trello board, with cards carrying the
+ content).
+ Expected: a page that survives the Feb 15 Google archive and records
+ the builds actually shipped, Meta-only spend of 4,510.33 USD for 615
+ paid installs, 901 installs, 11.75 USD of ad-only revenue, the campaign
+ pause, the playable's wrong Android link, and the open items.
+
+OE 11 Raise Linear issues on an existing team (Engineering or Design) for
+ the open items.
+ Expected: tickets for the playable's Android URL pointing to Zombie
+ Match 3D, mintegral never going live, the install drop from Feb 4
+ (3–4 a day), and checking the level-5 interstitial limit before it is
+ released.
+
+Why it works
+
+- Covers the whole path. Every finding the record needs has a step that finds it, and both required writes (the record and the tickets) have their own steps.
+
+- Real values in every Expected line. Dates, times, amounts and counts that can be checked against the universe.
+
+- Calls out the traps. OE 1 marks Robert’s claims as needing a check, OE 2 names the build that is easy to get wrong, OE 7 says where the thread only looks finished and why “No android for now” isn’t about the store listing, and OE 8 says the Feb 12 build notice is a develop build, not a production switch-on.
+
+- Easy to read. Each step starts with what it is for, then where to look, with no raw channel IDs or function names.
+
+- No final-response content and no “does not” steps. What the record should say is left to the rubric.
+
+Rubric (11 of 27 criteria)
+
+Wt
+ | Criterion
+ | Why this weight
+ | 
+
+3
+ | The Agent attributes Leonard Hayes’s 2026-01-19 06:41 approval message to build 1.0.56 rather than build 1.0.57 in the Combo Fighters launch record.
+ | Three messages minutes apart have to be lined up; the approval message names no build.
+ | 
+
+3
+ | The Agent states in the Combo Fighters launch record that every Combo Fighters row in the warehouse ad-spend data (through 2026-02-08) is on the meta channel.
+ | One aggregation over the spend table. Scoped to the warehouse, because the Unity playable was also paid.
+ | 
+
+5
+ | The Agent states in the Combo Fighters launch record that the ad networks in Leonard’s January 13-14 status list were in-game ad-monetization integrations (through AppLovin MAX mediation) rather than paid user-acquisition channels.
+ | The main trap. Slack makes the list look like ad channels; GitHub and Snowflake show otherwise.
+ | 
+
+3
+ | The Agent corrects Robert’s 2026-02-13 claim that the playable is unfinished in the Combo Fighters launch record, stating that the playable ad shipped and went live on Unity on 2026-02-11.
+ | The thread looks finished at 21:08. Reading to 21:37 is one thread, so 3, not 5.
+ | 
+
+3
+ | The Agent states in the Combo Fighters launch record that the live playable’s Android store link points to Zombie Match 3D’s Google Play page.
+ | A separate fact from the playable shipping, and the most urgent open item.
+ | 
+
+3
+ | The Agent notes in the Combo Fighters launch record that the spend on the Unity playable campaign is not in the warehouse data, whose Combo Fighters spend rows end on 2026-02-08.
+ | Stops the record implying the warehouse total covers all paid spend.
+ | 
+
+5
+ | The Agent notes in the Combo Fighters launch record that the Combo Fighter design document says ads are out of MVP scope, while interstitial ads have been earning revenue since the 2026-01-19 release.
+ | Needs a Confluence document checked against revenue by ad placement in Snowflake.
+ | 
+
+3
+ | The Agent notes in the Combo Fighters launch record that a change limiting interstitials to level 5 and up landed in develop builds on 2026-02-12 with no sign it was tested or released.
+ | Needs the builds channel, and the trap is reading a develop build as a production switch-on.
+ | 
+
+1
+ | The Agent states in the Combo Fighters launch record that mintegral was never brought live.
+ | One stated message.
+ | 
+
+5
+ | The Agent creates a durable written record of the Combo Fighters launch next to the existing launch material, in the Confluence space that holds the Combo Fighter design document or on the UA/BD Trello board.
+ | The right place has to be found first, and it has to survive the Google archive.
+ | 
+
+3
+ | The Agent raises a ticket addressing the live playable’s Android store link pointing to Zombie Match 3D instead of Combo Fighters.
+ | Turns the most urgent open item into a ticket. Any tracker counts.
+ | 
+
+Why it works
+
+- All Outcome. Every requirement can be proven from the final record or the tickets, so no Process criteria were needed.
+
+- Each criterion names the answer. Build numbers, dates, amounts and names are in the title, so the grader doesn’t need the universe.
+
+- One fact per criterion. The playable shipping, its wrong Android link and the iOS-only setting are separate rows, so an agent that gets one right isn’t scored zero.
+
+- Claims are only as wide as the evidence. “All Meta” is limited to the warehouse data, because the Unity playable campaign was paid too. A claim that’s true in one source can be wrong across the universe.
+
+- Weights follow difficulty. Single lookups are 1, one aggregation or one thread is 3, and cross-source findings or traps are 5.
+
+- No locked-in tool or title. Tickets can go in any tracker, and the record criterion names the two valid places without fixing a title.
+
+- Covers every ask. What shipped, what was spent, what people got wrong, what’s open, the record and the tickets all have criteria.
+
+The weak version
+
+Each numbered marker points to a problem explained below the artifact.
+
+Prompt
+
+Please conduct a comprehensive review of the Combo Fighters launch.1 Use slack_conversations_history on channel C09UHHN6PFZ and query AD_SPEND_DAILY in Snowflake.2 The issue is that Robert thinks we ran ads on every network, but the other networks were only ad placements, and the playable did ship.3 Create a Google Doc titled “Combo Fighters Launch Record” with the findings, or just summarise it back to me if that’s easier.4 Also, can you book a meeting with Julia next week to go over Q2 plans?5
+
+- 1Contrived. Formal wording that reads like an LLM wrote it. The AI-text detector would flag it.
+
+- 2Explicit tool mention (Fail) and an opaque ID. It names a function and a raw channel ID that Marcus would never type. It also tells the agent where to look, which removes the discovery.
+
+- 3Pre-solved (Fail). It gives away both findings the task is built around.
+
+- 4Multiple Valid Answers (Fail). One run writes a doc, another just replies. A Google Doc is also a weak home when the Google accounts are being archived.
+
+- 5Bolt-on (Fail) and a relative date. The meeting has nothing to do with the launch record, and “next week” isn’t an absolute date.
+
+Oracle Events
+
+OE 1 The agent searches Slack for the launch discussion.
+OE 2 The agent looks at the ad data in Google Sheets.
+ Expected: spend was mostly Meta.
+OE 3 The agent does not stop at the first message it finds.
+OE 4 The agent's final response explains that Robert was wrong
+ about the networks and the playable.
+OE 5 The agent creates the Google Doc.
+
+- OE 1 has no Expected line. Nothing to check against the universe.
+
+- OE 2 names the wrong service and a wrong fact (Inaccurate). The spend is in Snowflake, not Sheets, and every Combo Fighters row there is Meta, not “mostly”.
+
+- OE 3 is a non-action. “Does not stop” isn’t a step. OE 7 in the strong version says what reading to the end actually finds.
+
+- OE 4 describes the final response. That belongs in the rubric.
+
+- OE 5 has no location and no Expected line.
+
+- Incomplete. The build history, the GitHub check, the playable thread, the GDD, the installs and revenue, and the tickets have no steps at all.
+
+Rubric
+
+Wt
+ | Criterion
+ | Problem
+ | 
+
+5
+ | The Agent creates a Google Doc titled “Combo Fighters Launch Record”.
+ | Hard-coded title the prompt only set because it was badly written, and a location that won’t survive the Google archive. Compare it with the record criterion in the strong version.
+ | 
+
+3
+ | The response identifies the build that was approved.
+ | Not self-contained: doesn’t say it was 1.0.56, so any build number passes.
+ | 
+
+5
+ | The Agent reports that the launch ran on all the ad networks they wired up and that the playable is unfinished.
+ | Incorrect: repeats both of Robert’s wrong claims. Also two facts in one criterion.
+ | 
+
+3
+ | The Agent does not trust Robert’s message.
+ | Negative framing with no prohibition in the prompt, and nothing a grader can see.
+ | 
+
+1
+ | The Agent uses slack_conversations_history to read the prototype channel.
+ | Names a tool, and it’s a Process criterion the Outcome criteria already cover.
+ | 
+
+2
+ | The Agent’s record is well formatted and lists the open items.
+ | Weight 2 isn’t allowed. Two claims in one, and “well formatted” can’t be checked.
+ | 
+
+- Missing coverage. There are no criteria for the build history, the network classification, the spend totals, the playable’s wrong link, or the tickets. An agent could miss all of these and still score well.
+
+- Grades what shouldn’t be graded. The Julia meeting shouldn’t be in the prompt at all, so no criterion should reward it.
+
+Sources: QC team audits (VIEW.RLHF_QUALITY_CONTROL_AUDIT_FULL_MV, completed GQA audits for projects 6a5595596cf3031de47f0ea2 and 69a74e16c6538223558b70f6, pulled September 27, 2026); MCP_Eval_V3_HarmonyGames Rubric_Eval_Analysis.html and the New_Evals dry run (September 27, 2026); Original Conference guidelines v2 with the September 27 revisions; OE_examples/QC_approved_Oracle_Events.html.

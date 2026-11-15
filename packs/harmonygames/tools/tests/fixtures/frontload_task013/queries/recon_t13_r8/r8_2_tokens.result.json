@@ -1,0 +1,117 @@
+[
+    {
+     "k": "member_msgs",
+     "sec": "a_control",
+     "v": "153666"
+    },
+    {
+     "k": "t01 sharing @2025-07-15 15:05",
+     "sec": "c_tok",
+     "v": "all=119 newer=9"
+    },
+    {
+     "k": "t02 ground @2025-07-30 13:00",
+     "sec": "c_tok",
+     "v": "all=895 newer=25"
+    },
+    {
+     "k": "t03 tiles @2025-07-31 14:00",
+     "sec": "c_tok",
+     "v": "all=2085 newer=0"
+    },
+    {
+     "k": "t04 \u003c@employee_0002_slack_id\u003e @2025-07-25 12:00",
+     "sec": "c_tok",
+     "v": "all=1113 newer=57"
+    },
+    {
+     "k": "t05 \u003c@employee_0002_slack_id\u003e @2025-07-30 13:00",
+     "sec": "c_tok",
+     "v": "all=1113 newer=50"
+    },
+    {
+     "k": "t06 \u003c@employee_0033_slack_id\u003e @2025-07-17 10:45",
+     "sec": "c_tok",
+     "v": "all=845 newer=50"
+    },
+    {
+     "k": "t07 \u003c@employee_0033_slack_id\u003e @2025-08-07 15:20",
+     "sec": "c_tok",
+     "v": "all=845 newer=23"
+    },
+    {
+     "k": "t08 \u003c@employee_0009_slack_id\u003e @2025-07-19 15:20",
+     "sec": "c_tok",
+     "v": "all=678 newer=37"
+    },
+    {
+     "k": "t09 \u003c@employee_0005_slack_id\u003e @2025-07-15 15:05",
+     "sec": "c_tok",
+     "v": "all=1016 newer=77"
+    },
+    {
+     "k": "t10 acid @2025-01-01 00:00",
+     "sec": "c_tok",
+     "v": "all=20 newer=2"
+    },
+    {
+     "k": "t11 acid level @2025-01-01 00:00",
+     "sec": "c_tok",
+     "v": "all=0 newer=0"
+    },
+    {
+     "k": "t12 per day @2025-07-17 10:45",
+     "sec": "c_tok",
+     "v": "all=17 newer=0"
+    },
+    {
+     "k": "t13 either @2025-07-31 16:00",
+     "sec": "c_tok",
+     "v": "all=586 newer=21"
+    },
+    {
+     "k": "t14 sparkly @2025-07-25 12:00",
+     "sec": "c_tok",
+     "v": "all=10 newer=1"
+    },
+    {
+     "k": "t15 flying @2025-07-25 12:00",
+     "sec": "c_tok",
+     "v": "all=199 newer=5"
+    },
+    {
+     "k": "t16 swap @2025-07-25 12:00",
+     "sec": "c_tok",
+     "v": "all=194 newer=18"
+    },
+    {
+     "k": "t17 skip @2025-08-07 15:20",
+     "sec": "c_tok",
+     "v": "all=225 newer=13"
+    },
+    {
+     "k": "0002 after 2025-07-31 14:00",
+     "sec": "j_vol",
+     "v": "zart=53 member_all=263"
+    },
+    {
+     "k": "0009 after 2025-07-21 16:41",
+     "sec": "j_vol",
+     "v": "zart=87 member_all=315"
+    },
+    {
+     "k": "0012 after 2025-07-17 10:45",
+     "sec": "j_vol",
+     "v": "zart=40 member_all=539"
+    },
+    {
+     "k": "0016 after 2025-07-19 15:20",
+     "sec": "j_vol",
+     "v": "zart=437 member_all=2034"
+    },
+    {
+     "k": "0038 after 2025-07-30 13:00",
+     "sec": "j_vol",
+     "v": "zart=43 member_all=686"
+    }
+   ]

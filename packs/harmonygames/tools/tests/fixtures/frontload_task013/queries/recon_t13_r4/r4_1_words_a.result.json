@@ -1,0 +1,252 @@
+[
+    {
+     "k": "msgs_365d 0016",
+     "sec": "a_control",
+     "v": "37377"
+    },
+    {
+     "k": "msgs_365d 0038",
+     "sec": "a_control",
+     "v": "46933"
+    },
+    {
+     "k": "0016 \\mbtw\\M",
+     "sec": "b_word",
+     "v": "80"
+    },
+    {
+     "k": "0016 \\mdolls?\\M",
+     "sec": "b_word",
+     "v": "27"
+    },
+    {
+     "k": "0016 \\mfreeze",
+     "sec": "b_word",
+     "v": "63"
+    },
+    {
+     "k": "0016 \\mheart",
+     "sec": "b_word",
+     "v": "35"
+    },
+    {
+     "k": "0016 \\mrevive",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0016 \\mscrap",
+     "sec": "b_word",
+     "v": "10"
+    },
+    {
+     "k": "0016 \\mskip",
+     "sec": "b_word",
+     "v": "63"
+    },
+    {
+     "k": "0016 \\mskull",
+     "sec": "b_word",
+     "v": "7"
+    },
+    {
+     "k": "0016 \\mstreak",
+     "sec": "b_word",
+     "v": "178"
+    },
+    {
+     "k": "0016 can wait",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0016 could use",
+     "sec": "b_word",
+     "v": "45"
+    },
+    {
+     "k": "0016 crystal",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 enrage",
+     "sec": "b_word",
+     "v": "61"
+    },
+    {
+     "k": "0016 finale",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 for now",
+     "sec": "b_word",
+     "v": "151"
+    },
+    {
+     "k": "0016 instead",
+     "sec": "b_word",
+     "v": "235"
+    },
+    {
+     "k": "0016 later batch",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 lockbox",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 pops? open",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0016 proportion",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0016 purple",
+     "sec": "b_word",
+     "v": "36"
+    },
+    {
+     "k": "0016 signed off",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0016 treasure",
+     "sec": "b_word",
+     "v": "6"
+    },
+    {
+     "k": "0016 trophy",
+     "sec": "b_word",
+     "v": "90"
+    },
+    {
+     "k": "0016 up here",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0016 wax seal",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 what if",
+     "sec": "b_word",
+     "v": "27"
+    },
+    {
+     "k": "0038 \\macid",
+     "sec": "b_word",
+     "v": "6"
+    },
+    {
+     "k": "0038 \\mbtw\\M",
+     "sec": "b_word",
+     "v": "235"
+    },
+    {
+     "k": "0038 \\mcrate",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0038 \\mefekt",
+     "sec": "b_word",
+     "v": "4"
+    },
+    {
+     "k": "0038 \\memote",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 \\mhorde",
+     "sec": "b_word",
+     "v": "9"
+    },
+    {
+     "k": "0038 \\mkullan",
+     "sec": "b_word",
+     "v": "50"
+    },
+    {
+     "k": "0038 \\mradar",
+     "sec": "b_word",
+     "v": "7"
+    },
+    {
+     "k": "0038 \\mshield",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0038 \\mtile",
+     "sec": "b_word",
+     "v": "550"
+    },
+    {
+     "k": "0038 \\mvisor",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 \\myerine",
+     "sec": "b_word",
+     "v": "15"
+    },
+    {
+     "k": "0038 \\mzemin",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 beacon",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 bu arada",
+     "sec": "b_word",
+     "v": "34"
+    },
+    {
+     "k": "0038 doable",
+     "sec": "b_word",
+     "v": "23"
+    },
+    {
+     "k": "0038 hazard",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 mystery",
+     "sec": "b_word",
+     "v": "7"
+    },
+    {
+     "k": "0038 one more",
+     "sec": "b_word",
+     "v": "101"
+    },
+    {
+     "k": "0038 puddle",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 radial",
+     "sec": "b_word",
+     "v": "0"
+    }
+   ]

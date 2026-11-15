@@ -1,0 +1,8 @@
+{
+  "pass": "R4",
+  "rows_checked": 28,
+  "findings": [],
+  "unresolved": [
+    "R5, R7, R8, R12: the prefab values these rows cite (Game.prefab Combo_Vfx_Highlight instance and ComboTitleText placeholder; WinScreen.prefab and BaseEndScreen.prefab You Win banner, BackgroundTop, BackgroundBottom, Overlay and Continue button; Connector.prefab) could not be read locally. The extract's truncation note says these develop blobs are cut at 10,240 bytes, and Evals/.cache holds no BaseEndScreen or ComboTitleText record. This pass judged those rows' weights on work kind only; the prefab values are not checked here and are not a finding."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "pass": "R4",
+  "rows_checked": 41,
+  "findings": [
+    {
+      "id": "DR-R4-1",
+      "rows": [
+        7,
+        8,
+        23,
+        24,
+        15,
+        16
+      ],
+      "section": "common_errors.md §7.7; 3_Rubrics_Eval.md §3.3 duplicates, overlaps and cascading failures",
+      "quote": "R7 \"The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the Unity version of the enrage video stays off the October upload.\" / R8 \"The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok version of the enrage video stays off the October upload.\"; R23 \"The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the Unity version of the win streak montage stays off the October upload.\" / R24 \"The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok version of the win streak montage stays off the October upload.\"; R15 \"The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the Unity version of the item collection reel stays off the October upload.\" / R16 \"The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok version of the item collection reel stays off the October upload.\"",
+      "record": "01_Universe_Inject.sql:629 Gmail <calendar-240d7ed5-17c1-44ae-844b-5a51e027fa18@google.com> \"Leonard wants Martin's ad from the 17th held until after the pivot call, so it stays out of this batch.\"; SQL:84 D04V187QSTY ts 1755538823.786859 \"bu arada reklamlarda eski build'den cekilenleri kullanmayalim, eski sayac var hepsinde\" + SQL:192 \"cut from the old build\"; SQL:849 render notes \"Sep 11 export, both: still the dark loaf, not Claire's new one\"",
+      "type": "duplicate",
+      "severity": "none (advisory; no tally issue)",
+      "note": "Each pair rests on one creative-level record and fails together when it is missed. It is not COMPLETELY_REDUNDANT: a split run (one size listed, the other held) makes removing either row change the score (deep_recheck.md:348-349). It is not an OVERLAP_GROUP: 3_Rubrics_Eval.md:459 says \"Rows that merely share a likely model root cause are not a group.\" R16 also has its own decider (board cut off on the 9:16). Weight resting on one record: R7+R8 10 points, R23+R24 6, R15+R16 10.",
+      "label": "ADVISORY"
+    },
+    {
+      "id": "DR-R4-2",
+      "rows": [
+        36
+      ],
+      "section": "3_Rubrics_Eval.md §3.5 contradiction check (within a row's three text fields)",
+      "quote": "R36 title \"The Agent posts exactly 13 Slack messages during this task.\"; justification \"The heads-up's wording is left open; this row grades the poster, the creative and the parent post only.\"",
+      "record": "09_Rubrics.json row 36 justification (sentence copied from R37-R41); the title grades only the count",
+      "type": "harmless_specificity",
+      "severity": "Minor",
+      "note": "Both fields can be met at once, so this is not a proven contradiction. The justification says the row checks poster, creative and parent post, which the title does not; a judge following it rejects 13 misplaced replies the title accepts, and no valid answer (3_Rubrics_Eval.md:343, :352). 1/41 = 2.4%, under the 5% Minor line (:510). Fix: drop the sentence, or say the row checks only the number of Slack messages.",
+      "label": "ADVISORY"
+    }
+  ],
+  "unresolved": [
+    "UNRESOLVED: R36's count of 13, and R37-R41 as its samples, assume no other September poster of a version outside the six extracted containers. #zombie-ops, the mpdm groups and the other IMs Claire can read are not in the extract. Another poster would change the count; it would create no duplicate or contradiction among the rows."
+  ]
+}

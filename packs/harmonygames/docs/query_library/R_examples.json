@@ -1,0 +1,101 @@
+{
+  "_note": "Example fills for tools/ql_check.py. Values are L1_006's (Marcus Bennett) from its saved results and are illustrative only; a task fills its own from QL I3 and the entity ledger.",
+  "R1_persona_scope.sql": {
+    "PERSONA_SLACK_ID": "",
+    "PERSONA_EMAIL": "marcus.bennett@harmonygames.co",
+    "PERSONA_MAILBOX": "marcus@harmonygames.co",
+    "UNIVERSE_DATE": "2026-02-14"
+  },
+  "R2_confluence_snowflake_refresh.sql": {
+    "PERSONA_EMAIL": "marcus.bennett@harmonygames.co",
+    "REFRESH_SINCE": "2026-10-01",
+    "LIMIT": "25"
+  },
+  "R3_thread_depth_surfaces.sql": {
+    "PERSONA_SLACK_ID": "",
+    "UNIVERSE_DATE": "2026-02-14",
+    "OLD_DAYS": "21",
+    "CHANNEL_RE": ".",
+    "CHANNEL_IDS_QUOTED": "''",
+    "CLOSE_RE": "(done|fixed|resolved|shipped|merged|sorted|approved|lgtm)",
+    "LIMIT": "40",
+    "PERSONA_EMAIL": "marcus.bennett@harmonygames.co"
+  },
+  "R4_dm_owner_surfaces.sql": {
+    "PERSONA_SLACK_ID": "EMPLOYEE_0002_SLACK_ID",
+    "PERSONA_EMAIL": "marcus.bennett@harmonygames.co",
+    "UNIVERSE_DATE": "2026-02-14",
+    "SINCE_DAYS": "60",
+    "LIMIT": "40"
+  },
+  "R5_volume_cohort_surfaces.sql": {
+    "PERSONA_SLACK_ID": "EMPLOYEE_0002_SLACK_ID",
+    "PERSONA_EMAIL": "marcus.bennett@harmonygames.co",
+    "UNIVERSE_DATE": "2026-02-14",
+    "LIMIT": "15"
+  },
+  "R8_voice_samples.sql": {
+    "SENDER_ROWS": "('persona', 'EMPLOYEE_0002_SLACK_ID',\n    'marcus.bennett@harmonygames.co'),\n  ('oliver', 'EMPLOYEE_0003_SLACK_ID', 'oliver.grant@harmonygames.co')",
+    "WORD_ROWS": "('luna'), ('playable'), ('trails'), ('build')",
+    "UNIVERSE_DATE": "2026-02-14",
+    "PER_SENDER": "12",
+    "OTHER_PER_SENDER": "3"
+  },
+  "R9_seed_ids_collisions.sql": {
+    "PLANNED_SLACK_ROWS": "('C09UHHN6PFZ', '1770996619.512839', '1770994957.512830'),\n  ('D05UDNCCFEW', '1770930011.204519', '')",
+    "PLANNED_IDS": "('drive', 'f_092dbe2717137cbff26fc2'), ('gcal', 'evt_luna_check'),\n  ('linear', 'ZOM-468')",
+    "LINEAR_TEAM_KEYS_QUOTED": "'ZOM', 'ENG'",
+    "GITHUB_REPOS_QUOTED": "'Combo-Fighters'"
+  },
+  "R6a_people_identity_aliases.sql": {
+    "PEOPLE_ROWS": "('persona', 'EMPLOYEE_0002_SLACK_ID', 'marcus.bennett@harmonygames.co',\n    'marcus', 'bennett'),\n  ('oliver', 'EMPLOYEE_0003_SLACK_ID', 'oliver.grant@harmonygames.co',\n    'oliver', 'grant')",
+    "ALIAS_RE": "zm ?3d|zombie ?match|combo ?fighters?"
+  },
+  "R6b_people_chronology.sql": {
+    "PEOPLE_ROWS": "('persona', 'EMPLOYEE_0002_SLACK_ID', 'marcus.bennett@harmonygames.co',\n    'marcus', 'bennett'),\n  ('oliver', 'EMPLOYEE_0003_SLACK_ID', 'oliver.grant@harmonygames.co',\n    'oliver', 'grant')",
+    "DEPART_RE": "(last day|leaving|farewell|let go|laid off|resign|offboard)",
+    "UNIVERSE_DATE": "2026-02-14",
+    "LIMIT": "20"
+  },
+  "R7a_second_source_slack.sql": {
+    "PERSONA_EMAIL": "marcus.bennett@harmonygames.co",
+    "PERSONA_MAILBOX": "marcus@harmonygames.co",
+    "UNIVERSE_DATE": "2026-02-14",
+    "SINCE": "2025-11-01",
+    "FACT_ROWS": "('CTRL', 'combo fighter', '.', 'combo'),\n    ('NEG', 'combo fighter', 'zzqq', 'combo'),\n    ('size', '(luna|playable).{0,40}m ?b',\n      '\\m3[.]62 ?mb', '[0-9]+(?:[.][0-9]+)? ?mb'),\n    ('trails', '\\mtrails?\\M', '(off|disabled|removed)',\n      '(on|off|disabled|removed|kept)')",
+    "PER_FACT": "6",
+    "PERSONA_SLACK_ID": ""
+  },
+  "R7b_second_source_gmail.sql": {
+    "PERSONA_EMAIL": "marcus.bennett@harmonygames.co",
+    "PERSONA_MAILBOX": "marcus@harmonygames.co",
+    "UNIVERSE_DATE": "2026-02-14",
+    "SINCE": "2025-11-01",
+    "FACT_ROWS": "('CTRL', 'combo fighter', '.', 'combo'),\n    ('NEG', 'combo fighter', 'zzqq', 'combo'),\n    ('size', '(luna|playable).{0,40}m ?b',\n      '\\m3[.]62 ?mb', '[0-9]+(?:[.][0-9]+)? ?mb'),\n    ('trails', '\\mtrails?\\M', '(off|disabled|removed)',\n      '(on|off|disabled|removed|kept)')",
+    "PER_FACT": "6"
+  },
+  "R7c_second_source_docs_family.sql": {
+    "PERSONA_EMAIL": "marcus.bennett@harmonygames.co",
+    "PERSONA_MAILBOX": "marcus@harmonygames.co",
+    "UNIVERSE_DATE": "2026-02-14",
+    "SINCE": "2025-11-01",
+    "FACT_ROWS": "('CTRL', 'combo fighter', '.', 'combo'),\n    ('NEG', 'combo fighter', 'zzqq', 'combo'),\n    ('size', '(luna|playable).{0,40}m ?b',\n      '\\m3[.]62 ?mb', '[0-9]+(?:[.][0-9]+)? ?mb'),\n    ('trails', '\\mtrails?\\M', '(off|disabled|removed)',\n      '(on|off|disabled|removed|kept)')",
+    "PER_FACT": "6"
+  },
+  "R7d_second_source_linear_github.sql": {
+    "UNIVERSE_DATE": "2026-02-14",
+    "SINCE": "2025-11-01",
+    "FACT_ROWS": "('CTRL', 'combo fighter', '.', 'combo'),\n    ('NEG', 'combo fighter', 'zzqq', 'combo'),\n    ('size', '(luna|playable).{0,40}m ?b',\n      '\\m3[.]62 ?mb', '[0-9]+(?:[.][0-9]+)? ?mb'),\n    ('trails', '\\mtrails?\\M', '(off|disabled|removed)',\n      '(on|off|disabled|removed|kept)')",
+    "PER_FACT": "6"
+  },
+  "R7e_second_source_trello_confluence.sql": {
+    "UNIVERSE_DATE": "2026-02-14",
+    "SINCE": "2025-11-01",
+    "FACT_ROWS": "('CTRL', 'combo fighter', '.', 'combo'),\n    ('NEG', 'combo fighter', 'zzqq', 'combo'),\n    ('size', '(luna|playable).{0,40}m ?b',\n      '\\m3[.]62 ?mb', '[0-9]+(?:[.][0-9]+)? ?mb'),\n    ('trails', '\\mtrails?\\M', '(off|disabled|removed)',\n      '(on|off|disabled|removed|kept)')",
+    "PER_FACT": "6"
+  },
+  "R10_base_invariants.sql": {
+    "CHANNEL_IDS_ROWS": "('C09UHHN6PFZ'), ('D05UDNCCFEW')",
+    "UNIVERSE_DATE": "2026-02-14"
+  }
+}

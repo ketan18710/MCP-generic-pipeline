@@ -1,0 +1,9 @@
+{
+  "deciders": [
+    {"name": "d_bare", "status": "counted", "service": "slack", "id": "d_bare"},
+    {"name": "d_thread", "status": "counted", "service": "slack", "id": "d_thread"},
+    {"name": "d_top", "status": "graded", "service": "slack", "id": "d_top"},
+    {"name": "gh82", "status": "counted", "service": "github", "id": "acme/backend#82#c_1"}
+  ],
+  "channel_stats": {"CPOOR": {"roots": 40, "threaded": 2}, "CRICH": {"roots": 100, "threaded": 35}}
+}

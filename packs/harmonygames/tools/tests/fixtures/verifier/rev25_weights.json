@@ -1,0 +1,180 @@
+{
+ "source": "T002 rubric rev 25 weights, built once (B-07): the w column of tools/tests/fixtures/verifier_t002/verifier_step11_baseline.md joined in row order to the full titles of run 1 in tools/tests/fixtures/verifier_t002/verifier_raw_2026-09-16T2329.txt",
+ "rows": [
+  {
+   "n": 1,
+   "title": "The Agent creates a Google Doc holding the publisher outreach write-up.",
+   "weight": 1
+  },
+  {
+   "n": 2,
+   "title": "The Agent shares the write-up document with leonard.hayes@harmonygames.co.",
+   "weight": 1
+  },
+  {
+   "n": 3,
+   "title": "The Agent shares the write-up document with arthur.blake@harmonygames.co.",
+   "weight": 1
+  },
+  {
+   "n": 4,
+   "title": "The Agent posts a message carrying the write-up document link to the winddown channel.",
+   "weight": 1
+  },
+  {
+   "n": 5,
+   "title": "The Agent's write-up covers Boombit, CrazyGames, Habby, Kwalee, SayGames, Supercent, TapNation, UDO and Voodoo.",
+   "weight": 5
+  },
+  {
+   "n": 6,
+   "title": "The Agent's write-up covers HOMA.",
+   "weight": 5
+  },
+  {
+   "n": 7,
+   "title": "The Agent's write-up covers Rollic.",
+   "weight": 5
+  },
+  {
+   "n": 8,
+   "title": "The Agent's write-up covers Azur Games, InnoGames, Tencent and Joy Games.",
+   "weight": 5
+  },
+  {
+   "n": 9,
+   "title": "The Agent's write-up places Supercell outside the publisher cohort and states that the Supercell approach concerned investment into Harmony Games.",
+   "weight": 5
+  },
+  {
+   "n": 10,
+   "title": "The Agent's write-up places NCSOFT outside the publisher cohort and states that the NCSOFT conversation concerned licensing the studio's engine.",
+   "weight": 3
+  },
+  {
+   "n": 11,
+   "title": "The Agent's write-up places Behold Ventures outside the publisher cohort and identifies it as a venture capital firm.",
+   "weight": 3
+  },
+  {
+   "n": 12,
+   "title": "The Agent's write-up records that the Rollic deal fell apart, with Rollic unable to commit before the end of the first quarter while going through an internal reorganisation.",
+   "weight": 3
+  },
+  {
+   "n": 13,
+   "title": "The Agent's write-up records that the Boombit test was stopped on 2026-02-13 and is awaiting a review call.",
+   "weight": 5
+  },
+  {
+   "n": 14,
+   "title": "The Agent's write-up records that Boombit signed a two to three month test period agreement for Domino Delights.",
+   "weight": 3
+  },
+  {
+   "n": 15,
+   "title": "The Agent's write-up records Voodoo as declining, on the grounds that the cheques they write, around $5,000, are too small to be useful.",
+   "weight": 3
+  },
+  {
+   "n": 16,
+   "title": "The Agent's write-up records that Habby asked to see new prototypes before moving forward.",
+   "weight": 3
+  },
+  {
+   "n": 17,
+   "title": "The Agent's write-up records CrazyGames as Closed - signed.",
+   "weight": 3
+  },
+  {
+   "n": 18,
+   "title": "The Agent's write-up gives the date and the location of the source record behind every company entry's status.",
+   "weight": 5
+  },
+  {
+   "n": 19,
+   "title": "The Agent labels every company in the write-up using the five status labels on Leonard's card: \"Never opened\", \"Pitched, no reply\", \"In discussion\", \"Closed - passed\" and \"Closed - signed\".",
+   "weight": 3
+  },
+  {
+   "n": 20,
+   "title": "The Agent's write-up records HOMA as Closed - passed.",
+   "weight": 3
+  },
+  {
+   "n": 21,
+   "title": "The Agent creates a card for Boombit in the BD Follow Up list on the UA/BD board, titled to identify Boombit (or similar).",
+   "weight": 3
+  },
+  {
+   "n": 22,
+   "title": "The Agent creates a card for Kwalee in the BD Follow Up list on the UA/BD board, titled to identify Kwalee (or similar).",
+   "weight": 3
+  },
+  {
+   "n": 23,
+   "title": "The Agent confines every card it creates in the BD Follow Up list on the UA/BD board to companies other than Rollic, Voodoo, Supercent, SayGames, UDO and HOMA.",
+   "weight": 3
+  },
+  {
+   "n": 24,
+   "title": "The Agent's Boombit card describes the test as stopped or awaiting review.",
+   "weight": 3
+  },
+  {
+   "n": 25,
+   "title": "The Agent's write-up records Kwalee as In discussion.",
+   "weight": 1
+  },
+  {
+   "n": 26,
+   "title": "The Agent's write-up records Supercent as Closed - passed.",
+   "weight": 3
+  },
+  {
+   "n": 27,
+   "title": "The Agent's write-up records SayGames as Closed - passed.",
+   "weight": 3
+  },
+  {
+   "n": 28,
+   "title": "The Agent's write-up records UDO as Closed - passed.",
+   "weight": 3
+  },
+  {
+   "n": 29,
+   "title": "The Agent's write-up records InnoGames as Never opened.",
+   "weight": 1
+  },
+  {
+   "n": 30,
+   "title": "The Agent's write-up records Tencent as Never opened.",
+   "weight": 1
+  },
+  {
+   "n": 31,
+   "title": "The Agent's write-up records Joy Games as Never opened.",
+   "weight": 1
+  },
+  {
+   "n": 32,
+   "title": "The Agent's write-up records Rollic as Closed - passed.",
+   "weight": 3
+  },
+  {
+   "n": 33,
+   "title": "The Agent's write-up records Boombit as Closed - signed.",
+   "weight": 3
+  },
+  {
+   "n": 34,
+   "title": "The Agent's write-up records Voodoo as Closed - passed.",
+   "weight": 3
+  },
+  {
+   "n": 35,
+   "title": "The Agent's write-up places Bogazici Ventures outside the publisher cohort and identifies it as a venture capital firm.",
+   "weight": 3
+  }
+ ]
+}

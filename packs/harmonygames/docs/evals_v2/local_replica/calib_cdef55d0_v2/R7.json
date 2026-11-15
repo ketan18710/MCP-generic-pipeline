@@ -1,0 +1,29 @@
+{
+  "pass": "R7",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R7-1",
+      "rows": [9],
+      "section": "common_errors.md §4 (Two writes, two services, or a verdict plus its reason share a line: split them) and §7.4 Not atomic",
+      "quote": "The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the highest DPS (damage per second) of the run on the first win of the day and no DPS line on a later win that day",
+      "record": "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json github_develop.code[\"Assets/Scripts/UI/WinScreen.cs\"] L33 \"if (!Memory.HasCompletedDailyPuzzle())\", L38 \"_dps.SetText(string.Format(_dpsFormat, LevelStats.Instance.HighestDPS));\", L43-48 else branch \"_level.SetText(string.Empty);\" \"_goldText.SetText(string.Empty);\" \"_goldIcon.SetActive(false);\" with no _dps call; partial-success source injection.rows.S2_winscreen (01_Universe_Inject.sql L116-117), Oliver Brooks 2026-01-31 05:45:41 UTC \"daily puzzle win screen doesnt show the level name now, shows highest DPS, no 2x ad\"",
+      "type": "non_atomic",
+      "severity": "Major",
+      "note": "Two independently gradable claims joined by 'and', one per branch of the same if/else, with opposite expected outputs: DPS shown on the first win of the day, and no DPS line on a later win that day. A file that copies Oliver's description ('shows highest DPS', no replay case) meets the first and fails the second. No exception applies: not fields of one message, not a coherent_record kind (pull_request or relocation), the branches are not right or wrong together, 'one deterministic partition' is a rejected bundling rationale (3_Rubrics_Eval.md §2.2), and same-file claims are not proof of same_tool_output (qc_rubric_v10.md). Repair: one row 'The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the highest DPS of the run on the first win of the day' and one row 'The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows no DPS line on a later win that day'. Weights after the split are for the weights pass."
+    },
+    {
+      "id": "DR-R7-2",
+      "rows": [10],
+      "section": "common_errors.md §4 (Two writes, two services, or a verdict plus its reason share a line: split them) and §7.4 Not atomic",
+      "quote": "The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the gold reward on the first win of the day and no gold reward on a later win that day",
+      "record": "Evals/task_inputs/attachments/extra/f1-develop-slack-extract/f1_source_extract.json github_develop.code[\"Assets/Scripts/UI/WinScreen.cs\"] L35 \"var gold = DailyPuzzleManager.DailyPuzzleReward;\", L37 \"_goldText.SetText($\\\"+{gold}\\\");\", L41 \"Memory.AddGold(gold);\" in the first-win branch; L46 \"_goldText.SetText(string.Empty);\", L47 \"_goldIcon.SetActive(false);\" in the else branch; partial-success source github_develop.commits_since_2026_01_28 sha 64323fde, arthur blake, 2026-02-01 02:08:44 UTC \"Reward gold on completing daily puzzle.\" (names no first-win condition)",
+      "type": "non_atomic",
+      "severity": "Major",
+      "note": "Two independently gradable claims joined by 'and', one per branch of the same if/else: the gold reward shown on the first win of the day, and no gold reward on a later win that day. A file that follows the commit message ('shows the +gold Daily Puzzle reward', no replay case) meets the first and fails the second. Same exception analysis as DR-R7-1. Repair: one row 'The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows the gold reward on the first win of the day' and one row 'The Agent states in the handover file it writes to the Combo-Fighters repository that the Daily Puzzle win screen shows no gold reward on a later win that day'. Weights after the split are for the weights pass."
+    }
+  ],
+  "unresolved": [
+    "R9 second claim: whether a later Daily Puzzle win that day really shows no DPS line. WinScreen.cs's else branch (L43-48) never sets _dps, so what the screen shows depends on the _dps object's serialized default text in Assets/Prefabs/UI/Screens/WinScreen.prefab, which is not in the extract ('WinScreen.prefab ... truncated on develop', derivation.github.truncation_note) and not in any Evals/.cache record. This bears on R9's correctness, not on the atomicity finding."
+  ]
+}

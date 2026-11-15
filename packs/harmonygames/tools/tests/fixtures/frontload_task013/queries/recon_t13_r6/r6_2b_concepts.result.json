@@ -1,0 +1,722 @@
+[
+    {
+     "k": "expect_1_list_root",
+     "sec": "a_control",
+     "v": "1"
+    },
+    {
+     "k": "c01 sl_mem",
+     "sec": "b_concept",
+     "v": "3"
+    },
+    {
+     "k": "c02 li",
+     "sec": "b_concept",
+     "v": "2"
+    },
+    {
+     "k": "c02 sl_mem",
+     "sec": "b_concept",
+     "v": "50"
+    },
+    {
+     "k": "c03 gh",
+     "sec": "b_concept",
+     "v": "1"
+    },
+    {
+     "k": "c03 li",
+     "sec": "b_concept",
+     "v": "6"
+    },
+    {
+     "k": "c03 sl_mem",
+     "sec": "b_concept",
+     "v": "46"
+    },
+    {
+     "k": "c04 gh",
+     "sec": "b_concept",
+     "v": "11"
+    },
+    {
+     "k": "c04 li",
+     "sec": "b_concept",
+     "v": "19"
+    },
+    {
+     "k": "c04 sl_mem",
+     "sec": "b_concept",
+     "v": "26"
+    },
+    {
+     "k": "c05 gh",
+     "sec": "b_concept",
+     "v": "1"
+    },
+    {
+     "k": "c05 li",
+     "sec": "b_concept",
+     "v": "18"
+    },
+    {
+     "k": "c05 sl_mem",
+     "sec": "b_concept",
+     "v": "107"
+    },
+    {
+     "k": "c06 gh",
+     "sec": "b_concept",
+     "v": "1"
+    },
+    {
+     "k": "c06 li",
+     "sec": "b_concept",
+     "v": "3"
+    },
+    {
+     "k": "c06 sl_mem",
+     "sec": "b_concept",
+     "v": "23"
+    },
+    {
+     "k": "c07 gh",
+     "sec": "b_concept",
+     "v": "6"
+    },
+    {
+     "k": "c07 li",
+     "sec": "b_concept",
+     "v": "10"
+    },
+    {
+     "k": "c07 sl_mem",
+     "sec": "b_concept",
+     "v": "34"
+    },
+    {
+     "k": "c08 sl_mem",
+     "sec": "b_concept",
+     "v": "2"
+    },
+    {
+     "k": "c09 sl_mem",
+     "sec": "b_concept",
+     "v": "6"
+    },
+    {
+     "k": "c10 sl_mem",
+     "sec": "b_concept",
+     "v": "3"
+    },
+    {
+     "k": "c11 li",
+     "sec": "b_concept",
+     "v": "1"
+    },
+    {
+     "k": "c11 sl_mem",
+     "sec": "b_concept",
+     "v": "18"
+    },
+    {
+     "k": "c14 sl_mem",
+     "sec": "b_concept",
+     "v": "13"
+    },
+    {
+     "k": "c15 sl_mem",
+     "sec": "b_concept",
+     "v": "1"
+    },
+    {
+     "k": "c16 sl_mem",
+     "sec": "b_concept",
+     "v": "2"
+    },
+    {
+     "k": "c18 sl_mem",
+     "sec": "b_concept",
+     "v": "2"
+    },
+    {
+     "k": "c19 li",
+     "sec": "b_concept",
+     "v": "1"
+    },
+    {
+     "k": "c19 sl_mem",
+     "sec": "b_concept",
+     "v": "19"
+    },
+    {
+     "k": "c20 gh",
+     "sec": "b_concept",
+     "v": "1"
+    },
+    {
+     "k": "c20 sl_mem",
+     "sec": "b_concept",
+     "v": "5"
+    },
+    {
+     "k": "c21 li",
+     "sec": "b_concept",
+     "v": "3"
+    },
+    {
+     "k": "c21 sl_mem",
+     "sec": "b_concept",
+     "v": "17"
+    },
+    {
+     "k": "c22 gh",
+     "sec": "b_concept",
+     "v": "2"
+    },
+    {
+     "k": "c22 li",
+     "sec": "b_concept",
+     "v": "3"
+    },
+    {
+     "k": "c22 sl_mem",
+     "sec": "b_concept",
+     "v": "6"
+    },
+    {
+     "k": "c23 gh",
+     "sec": "b_concept",
+     "v": "9"
+    },
+    {
+     "k": "c23 li",
+     "sec": "b_concept",
+     "v": "13"
+    },
+    {
+     "k": "c23 sl_mem",
+     "sec": "b_concept",
+     "v": "94"
+    },
+    {
+     "k": "c24 sl_mem",
+     "sec": "b_concept",
+     "v": "14"
+    },
+    {
+     "k": "c01 sl_mem C050WGU41HR 1726593257.061019",
+     "sec": "c_samp",
+     "v": "2024-09-17 | revive the mac build machine."
+    },
+    {
+     "k": "c01 sl_mem C05M9QYMZUN 1725547761.679759",
+     "sec": "c_samp",
+     "v": "2024-09-05 | revive-the-blast-subgenre?format=amp\u003e"
+    },
+    {
+     "k": "c01 sl_mem C0880U9751A 1744409153.106759",
+     "sec": "c_samp",
+     "v": "2025-04-11 | revive the boss and kill it again, making a looping death vfx effe"
+    },
+    {
+     "k": "c02 sl_mem C05V5FNLB9V 1731508534.480579",
+     "sec": "c_samp",
+     "v": "2024-11-13 | t gives me the next strake wich is foresite, but there is a gold coin"
+    },
+    {
+     "k": "c02 sl_mem C072LATR10Q 1730755979.995079",
+     "sec": "c_samp",
+     "v": "2024-11-04 | marcus just saw a gem ---\u0026gt; gold coin"
+    },
+    {
+     "k": "c02 sl_mem C072LATR10Q 1730917720.098929",
+     "sec": "c_samp",
+     "v": "2024-11-06 | sics might be broken in the latest build? he can't push the gold coin"
+    },
+    {
+     "k": "c02 sl_mem C072LATR10Q 1730917855.265899",
+     "sec": "c_samp",
+     "v": "2024-11-06 | on mine i dropped 20 and i got all except 2 gold coin"
+    },
+    {
+     "k": "c02 sl_mem C08R6BF4ENN 1746804614.012129",
+     "sec": "c_samp",
+     "v": "2025-05-09 | will do the bakings :slightly_smiling_face: let's make them gold coin"
+    },
+    {
+     "k": "c02 sl_mem C08R6BF4ENN 1747061199.515469",
+     "sec": "c_samp",
+     "v": "2025-05-12 | e_0005_slack_id\u003e hey what's up! i've done this vfx with the gold coin"
+    },
+    {
+     "k": "c03 gh 2",
+     "sec": "c_samp",
+     "v": "2025-08-25 |  by coderabbit * new features * live leaderboards view with medals"
+    },
+    {
+     "k": "c03 sl_mem C0880U9751A 1742972436.511909",
+     "sec": "c_samp",
+     "v": "2025-03-26 | ribbon in pre-level dialog"
+    },
+    {
+     "k": "c03 sl_mem C0880U9751A 1751039520.036259",
+     "sec": "c_samp",
+     "v": "2025-06-27 | i think we can use the medal"
+    },
+    {
+     "k": "c03 sl_mem C08R8CHB0QL 1753289372.811069",
+     "sec": "c_samp",
+     "v": "2025-07-23 | ribbons, padlocks etc."
+    },
+    {
+     "k": "c03 sl_mem C80A50119914 1751626933.316839",
+     "sec": "c_samp",
+     "v": "2025-07-04 | ribbons"
+    },
+    {
+     "k": "c03 sl_mem C80A50119914 1751626985.498389",
+     "sec": "c_samp",
+     "v": "2025-07-04 | ribbons"
+    },
+    {
+     "k": "c04 gh 1790",
+     "sec": "c_samp",
+     "v": "2025-04-15 | level completed - added missing playerdata.commit call to save 15 min infi"
+    },
+    {
+     "k": "c04 gh 29",
+     "sec": "c_samp",
+     "v": "2025-07-25 | level complete \u003c!-- this is an auto-generated comment: release notes by co"
+    },
+    {
+     "k": "c04 gh 438",
+     "sec": "c_samp",
+     "v": "2025-09-15 | level complete shows tokens, lose screen premium flows, tooltip layering, "
+    },
+    {
+     "k": "c04 sl_mem C05V5FNLB9V 1744410162.180939",
+     "sec": "c_samp",
+     "v": "2025-04-11 | level completed!` , we need to update the prefab to use just one text comp"
+    },
+    {
+     "k": "c04 sl_mem C05V5FNLB9V 1746282733.549899",
+     "sec": "c_samp",
+     "v": "2025-05-03 | level completed” flying text - attaching specifically to “completed” text "
+    },
+    {
+     "k": "c04 sl_mem C08R27X0EAH 1754330589.504269",
+     "sec": "c_samp",
+     "v": "2025-08-04 | level completed. 7e974a0e2a improving highlight smoothness for tutorials d"
+    },
+    {
+     "k": "c05 sl_mem C0880U9751A 1752657332.390919",
+     "sec": "c_samp",
+     "v": "2025-07-16 | er should pop big. when the bar reaches the right side some sparks"
+    },
+    {
+     "k": "c05 sl_mem C08R8CHB0QL 1749835927.794989",
+     "sec": "c_samp",
+     "v": "2025-06-13 | we can change that, but yah. i just wanted a star/spark"
+    },
+    {
+     "k": "c05 sl_mem C08R8CHB0QL 1751318957.582849",
+     "sec": "c_samp",
+     "v": "2025-06-30 | sparkle/visibility for these preload boosters"
+    },
+    {
+     "k": "c05 sl_mem C08R8CHB0QL 1751478355.294839",
+     "sec": "c_samp",
+     "v": "2025-07-02 | sparklers to their wheels to mimic this firework effect"
+    },
+    {
+     "k": "c05 sl_mem C08R8CHB0QL 1758209219.112109",
+     "sec": "c_samp",
+     "v": "2025-09-18 | sparkles, together with the frame of the game."
+    },
+    {
+     "k": "c05 sl_mem C09ATAJ220H 1755195675.261079",
+     "sec": "c_samp",
+     "v": "2025-08-14 | sparkles, while vfx like confetti plays in the background, similar "
+    },
+    {
+     "k": "c06 sl_mem C0880U9751A 1752945498.662269",
+     "sec": "c_samp",
+     "v": "2025-07-19 | so red object have a reddish trail"
+    },
+    {
+     "k": "c06 sl_mem C0880U9751A 1752945524.206139",
+     "sec": "c_samp",
+     "v": "2025-07-19 | this trail will be a prefab in all game objects, and can be custom col"
+    },
+    {
+     "k": "c06 sl_mem C0880U9751A 1752945876.532079",
+     "sec": "c_samp",
+     "v": "2025-07-19 | objects part and then ui menu etc. so for example that nice trail, polishing the one click items, having more one click items"
+    },
+    {
+     "k": "c06 sl_mem C08R8CHB0QL 1754062985.756729",
+     "sec": "c_samp",
+     "v": "2025-08-01 | one thing, this guy its the only one that has trail of particles behind him. is it ok? i mean i dont know. he s"
+    },
+    {
+     "k": "c06 sl_mem C09ATAJ220H 1755270755.833129",
+     "sec": "c_samp",
+     "v": "2025-08-15 | e'smy feedbacks • i’m not too sure about using blue for the trail, since the overall game already has a lot of blue tones. bu"
+    },
+    {
+     "k": "c06 sl_mem C09ATAJ220H 1755271006.885219",
+     "sec": "c_samp",
+     "v": "2025-08-15 | mos of our boosters are blue so i think we need blue trail. also i did the similar animation of infinite hearts in the"
+    },
+    {
+     "k": "c07 gh 459",
+     "sec": "c_samp",
+     "v": "2025-09-23 | s - centralized ui event queue orchestrates post-level vfx, daily login"
+    },
+    {
+     "k": "c07 sl_mem C08R27X0EAH 1754669412.504689",
+     "sec": "c_samp",
+     "v": "2025-08-08 |  messages are not persistent after 1 day • and i didn't see daily login"
+    },
+    {
+     "k": "c07 sl_mem C08R27X0EAH 1754669690.768319",
+     "sec": "c_samp",
+     "v": "2025-08-08 | plague race and daily login"
+    },
+    {
+     "k": "c07 sl_mem C08R27X0EAH 1758130096.275899",
+     "sec": "c_samp",
+     "v": "2025-09-17 | i noticed a potential bug that’s beneficial to players - daily login"
+    },
+    {
+     "k": "c07 sl_mem C09ATAJ220H 1757345631.346959",
+     "sec": "c_samp",
+     "v": "2025-09-08 | aiming achievements . added fade animation when claiming on daily login"
+    },
+    {
+     "k": "c07 sl_mem C09ATAJ220H 1759183318.447139",
+     "sec": "c_samp",
+     "v": "2025-09-29 | ugh all possible vfx scenarios i can contemplate, including daily login"
+    },
+    {
+     "k": "c08 sl_mem C050WGU41HR 1720666714.786039",
+     "sec": "c_samp",
+     "v": "2024-07-11 | i look at the time stamps"
+    },
+    {
+     "k": "c08 sl_mem C08R27X0EAH 1758235699.597919",
+     "sec": "c_samp",
+     "v": "2025-09-18 |  engaged for 3 minutes, leaves, but if you look at the time stamp they pretty much immediately comes back, and does nothing i"
+    },
+    {
+     "k": "c09 sl_mem C04RYU8TJ8K 1742004850.367619",
+     "sec": "c_samp",
+     "v": "2025-03-15 | event at my school and some kids have poster boards exhibiting their country"
+    },
+    {
+     "k": "c09 sl_mem C04V7N09LE7 1680885324.742939",
+     "sec": "c_samp",
+     "v": "2023-04-07 |  all the books and watched all the movies and you even have posters of twilight in your closet?"
+    },
+    {
+     "k": "c09 sl_mem C05KNDCHAAG 1697736005.061129",
+     "sec": "c_samp",
+     "v": "2023-10-19 | ign graphics for whatever things they want to use. a flyer, poster, logo, email templates, ig posts, etc."
+    },
+    {
+     "k": "c09 sl_mem C05V5FNLB9V 1731020637.556699",
+     "sec": "c_samp",
+     "v": "2024-11-07 | poster on the wrong channel so reposting here for \u003c@employee_0005_"
+    },
+    {
+     "k": "c09 sl_mem C06DJBJL798 1707526917.709979",
+     "sec": "c_samp",
+     "v": "2024-02-10 | but if you want it on the poster for your game... sorry, [person_name_50231]"
+    },
+    {
+     "k": "c09 sl_mem C06DJBJL798 1716224767.698689",
+     "sec": "c_samp",
+     "v": "2024-05-20 | marketing and poster characters never look like the original ones. look at them "
+    },
+    {
+     "k": "c10 sl_mem C0880U9751A 1739470147.184679",
+     "sec": "c_samp",
+     "v": "2025-02-13 | ing for us to do is to schedule a curation meeting where we share screen and browse items. we get \u003c@employee_0002_slack_id\u003e to show "
+    },
+    {
+     "k": "c10 sl_mem C0880U9751A 1740522831.190669",
+     "sec": "c_samp",
+     "v": "2025-02-25 | i can share screen too"
+    },
+    {
+     "k": "c10 sl_mem D05LBM518RM 1700121914.002709",
+     "sec": "c_samp",
+     "v": "2023-11-16 | would you like to call and share screen"
+    },
+    {
+     "k": "c11 sl_mem C05V5FNLB9V 1734807465.154989",
+     "sec": "c_samp",
+     "v": "2024-12-21 | like [person_name_7904] does acid, acid animation stutters"
+    },
+    {
+     "k": "c11 sl_mem C05V5FNLB9V 1734897217.352169",
+     "sec": "c_samp",
+     "v": "2024-12-22 | the first time [person_name_1711]’s acid triggers the game stuttered, it’s in one of the videos - i "
+    },
+    {
+     "k": "c11 sl_mem C05V5FNLB9V 1734897248.650049",
+     "sec": "c_samp",
+     "v": "2024-12-22 | so pre-caching of the acid animation maybe didn’t work? not sure"
+    },
+    {
+     "k": "c11 sl_mem C05V5FNLB9V 1734903345.831799",
+     "sec": "c_samp",
+     "v": "2024-12-22 | i need to find [person_name_7904]’s first acide"
+    },
+    {
+     "k": "c11 sl_mem C05V5FNLB9V 1741748143.892889",
+     "sec": "c_samp",
+     "v": "2025-03-12 | level (chapter 2 level 5-6ish), [person_name_1711] does his acid attack, it is choopy 5- first julius level (chapter 3 level"
+    },
+    {
+     "k": "c11 sl_mem C0880U9751A 1741856569.170739",
+     "sec": "c_samp",
+     "v": "2025-03-13 | but this one looks more like acid rather than glue"
+    },
+    {
+     "k": "c14 sl_mem C0880U9751A 1743492719.688369",
+     "sec": "c_samp",
+     "v": "2025-04-01 | is is not a good method for organic things. it looks like a sticker texture on a surface"
+    },
+    {
+     "k": "c14 sl_mem C0880U9751A 1758300550.745699",
+     "sec": "c_samp",
+     "v": "2025-09-19 | suitcase variants (you already have some—expand with travel stickers). • compass, globe, binoculars, telescope, camera tripod. "
+    },
+    {
+     "k": "c14 sl_mem C80A50119914 1751626685.025789",
+     "sec": "c_samp",
+     "v": "2025-07-04 | it can be some gift packs with (low detailed) zombie stickers \u003chttps://i.etsystatic.com/14989287/r/il/f660bd/6209215465/"
+    },
+    {
+     "k": "c14 sl_mem D05HMBQUC8Z 1745567713.778209",
+     "sec": "c_samp",
+     "v": "2025-04-25 | bunun için çok güzel bir stickerim var [username_27780] atıyorum :smile:"
+    },
+    {
+     "k": "c14 sl_mem D05HMBQUC8Z 1748590616.967199",
+     "sec": "c_samp",
+     "v": "2025-05-30 | (zıplayan kedi sticker)"
+    },
+    {
+     "k": "c14 sl_mem D05HMBQUC8Z 1752064052.028879",
+     "sec": "c_samp",
+     "v": "2025-07-09 | *zıplayan kedi yavrusu sticker*"
+    },
+    {
+     "k": "c15 sl_mem C05KNDCHAAG 1725031995.227409",
+     "sec": "c_samp",
+     "v": "2024-08-30 | can you just emote reply the requests in the ui channel so i know you saw it?"
+    },
+    {
+     "k": "c16 sl_mem C050WGU41HR 1680715648.154719",
+     "sec": "c_samp",
+     "v": "2023-04-05 | \u003chttps://lucid.app/lucidchart/[identifier_25513]/edit?beaconflowid=d3a98e15673e4a25\u0026amp;invitationid=inv_6417cf88-5813-4"
+    },
+    {
+     "k": "c16 sl_mem C050WGU41HR 1681434880.376959",
+     "sec": "c_samp",
+     "v": "2023-04-14 | \u003chttps://lucid.app/lucidchart/[identifier_25513]/edit?beaconflowid=d3a98e15673e4a25\u0026amp;invitationid=inv_6417cf88-5813-4"
+    },
+    {
+     "k": "c18 sl_mem C0880U9751A 1740654313.333889",
+     "sec": "c_samp",
+     "v": "2025-02-27 | me_36952] walking into view? they have spawn point, without spawn animation they just appear, yes. spawn point should be outsize c"
+    },
+    {
+     "k": "c18 sl_mem C0880U9751A 1741265646.097289",
+     "sec": "c_samp",
+     "v": "2025-03-06 | \u003c@employee_0016_slack_id\u003e added spawn vfx, death vfx for monsters (instead of setting strings u can d"
+    },
+    {
+     "k": "c19 sl_mem C0880U9751A 1746214240.284449",
+     "sec": "c_samp",
+     "v": "2025-05-02 | now the mystery remains as to... why your level 4 looks like that"
+    },
+    {
+     "k": "c19 sl_mem C0880U9751A 1749769747.088879",
+     "sec": "c_samp",
+     "v": "2025-06-12 | but ios is still a mystery right?"
+    },
+    {
+     "k": "c19 sl_mem C0880U9751A 1749770168.383289",
+     "sec": "c_samp",
+     "v": "2025-06-12 |  consistently has worse performance, especially in d1 ret. (mystery) 4. double counting, but that's not really an issue because"
+    },
+    {
+     "k": "c19 sl_mem C08R27X0EAH 1754348126.913709",
+     "sec": "c_samp",
+     "v": "2025-08-04 | and here is another big mystery, i thought in any of our versions right now, there is no tu"
+    },
+    {
+     "k": "c19 sl_mem C08R27X0EAH 1757720189.293609",
+     "sec": "c_samp",
+     "v": "2025-09-12 | every month, some weird mystery"
+    },
+    {
+     "k": "c19 sl_mem D07FZ9EN9SS 1741955171.787319",
+     "sec": "c_samp",
+     "v": "2025-03-14 | yes thats a mystery to me"
+    },
+    {
+     "k": "c20 gh 311",
+     "sec": "c_samp",
+     "v": "2025-07-16 | ets. * added metadata files for new french fries and wooden crate assets. \u003c!-- end of auto-generated comment: release notes b"
+    },
+    {
+     "k": "c20 sl_mem C04RYU8TJ8K 1723257329.235909",
+     "sec": "c_samp",
+     "v": "2024-08-10 | crate train, potty train, middle of the night issues"
+    },
+    {
+     "k": "c20 sl_mem C04S28HSD0U 1680239750.552019",
+     "sec": "c_samp",
+     "v": "2023-03-31 | because of the power crates"
+    },
+    {
+     "k": "c20 sl_mem C0880U9751A 1737263914.482179",
+     "sec": "c_samp",
+     "v": "2025-01-19 | s limited. meanwhile a metal table is pretty good, a wooden crate will also break on impact, and a saw blade is obviously let"
+    },
+    {
+     "k": "c20 sl_mem C0880U9751A 1746018073.097439",
+     "sec": "c_samp",
+     "v": "2025-04-30 | e we don't drop cards as rewards from levels and don't have crates/packs/etc, this is the way to emulate what happens if u rec"
+    },
+    {
+     "k": "c20 sl_mem C08R6BF4ENN 1746603731.955389",
+     "sec": "c_samp",
+     "v": "2025-05-07 | dd sound. but in the mean time i do have sound for when the crate hits the floor, and when you open it"
+    },
+    {
+     "k": "c21 sl_mem C04RYU8TJ8K 1701391761.119039",
+     "sec": "c_samp",
+     "v": "2023-12-01 | ore importantly, you can convert gold into b[username_1612] crystals. that part is important because blue cyrstals are the only"
+    },
+    {
+     "k": "c21 sl_mem C05UQKDLGAU 1704385199.431689",
+     "sec": "c_samp",
+     "v": "2024-01-04 |  i was thinking more of just sparkles being \"casted\" by the crystal ball, and not the entire ball floating into the board"
+    },
+    {
+     "k": "c21 sl_mem C05UQKDLGAU 1704385253.271799",
+     "sec": "c_samp",
+     "v": "2024-01-04 | e sparkles can be similar to what you already have when the crystal ball in the main board disappears"
+    },
+    {
+     "k": "c21 sl_mem C072LATR10Q 1722100032.159499",
+     "sec": "c_samp",
+     "v": "2024-07-27 | i do not see now crystals in top menu, but crystals present in game"
+    },
+    {
+     "k": "c21 sl_mem C0880U9751A 1758300550.745699",
+     "sec": "c_samp",
+     "v": "2025-09-19 |  palette, crayon box. 4. *fantasy / mythical* • magic wand, crystal ball, spell book. • treasure chest, crown, dragon egg, swor"
+    },
+    {
+     "k": "c21 sl_mem C08R27X0EAH 1758082575.772129",
+     "sec": "c_samp",
+     "v": "2025-09-17 | for me the experience difference is crystal clear - i played 100s of levels on 3 screens now, my iphone"
+    },
+    {
+     "k": "c22 gh 403",
+     "sec": "c_samp",
+     "v": "2025-08-26 | stem update grayscale material to display color tint update endless mode icon"
+    },
+    {
+     "k": "c22 gh 456",
+     "sec": "c_samp",
+     "v": "2025-09-22 |  - season pass icon - zombie lane icon - plague race icon - endless mode icon"
+    },
+    {
+     "k": "c22 sl_mem C08R8CHB0QL 1754579397.046109",
+     "sec": "c_samp",
+     "v": "2025-08-07 | we'd have to mirror it right? also we want to find a better endless mode icon"
+    },
+    {
+     "k": "c22 sl_mem C08R8CHB0QL 1754579648.756479",
+     "sec": "c_samp",
+     "v": "2025-08-07 | lad we're being thoughtful! i just didn't like the original endless icon"
+    },
+    {
+     "k": "c22 sl_mem C08R8CHB0QL 1756203740.802769",
+     "sec": "c_samp",
+     "v": "2025-08-26 | icon for the endless mode"
+    },
+    {
+     "k": "c22 sl_mem C08R8CHB0QL 1756218601.469959",
+     "sec": "c_samp",
+     "v": "2025-08-26 | icon of the endless mode like the example above. will see the difference"
+    },
+    {
+     "k": "c23 gh 437",
+     "sec": "c_samp",
+     "v": "2025-09-15 | in-menu tutorial popups for effects: bounce, burn, confuse, freeze, multishot, poison, shock, splash, stun. - tutorial popups"
+    },
+    {
+     "k": "c23 gh 445",
+     "sec": "c_samp",
+     "v": "2025-09-16 | ary by coderabbit * **new features** * extending win streak freeze, infinite lives, and timed boosters now consistently adds "
+    },
+    {
+     "k": "c23 sl_mem C0880U9751A 1758905803.504279",
+     "sec": "c_samp",
+     "v": "2025-09-26 | e lead in the horde and screws everything over if you don't freeze or use aoe effects correctly. i'm still trying to be minim"
+    },
+    {
+     "k": "c23 sl_mem C08R27X0EAH 1757998501.671659",
+     "sec": "c_samp",
+     "v": "2025-09-16 | on the freeze intro level zombie is not moving. "
+    },
+    {
+     "k": "c23 sl_mem C08R27X0EAH 1758000132.434419",
+     "sec": "c_samp",
+     "v": "2025-09-16 | carnage streak freeze has no timer on the pre-level dialogue. remove it from sea"
+    },
+    {
+     "k": "c23 sl_mem C08R27X0EAH 1758031982.956109",
+     "sec": "c_samp",
+     "v": "2025-09-16 | mployee_0031_slack_id\u003e • rearrange rewards until win streak freezer duration is implemented \u003c@employee_0026_slack_id\u003e • divid"
+    },
+    {
+     "k": "c24 sl_mem C0553V44CE4 1728059583.981719",
+     "sec": "c_samp",
+     "v": "2024-10-04 | hics for mini-games? is that on \u003c@employee_0033_slack_id\u003e’s radar?"
+    },
+    {
+     "k": "c24 sl_mem C05M9QYMZUN 1738688093.548029",
+     "sec": "c_samp",
+     "v": "2025-02-04 | \u003chttps://www.linkedin.com/posts/jakubremiar_review-radar-7-reviewed-games-on-the-podcast-activity-729256508304021504"
+    },
+    {
+     "k": "c24 sl_mem C0880U9751A 1738610955.983389",
+     "sec": "c_samp",
+     "v": "2025-02-03 | i’m sure these tasks are already on your radar - just saying before we fix a couple of fundamental issues,"
+    },
+    {
+     "k": "c24 sl_mem C0880U9751A 1745888029.249909",
+     "sec": "c_samp",
+     "v": "2025-04-29 | \u003c@employee_0032_slack_id\u003e just adding this on your radar in case we forget"
+    },
+    {
+     "k": "c24 sl_mem C0880U9751A 1750370862.620709",
+     "sec": "c_samp",
+     "v": "2025-06-19 | s not a submission blocker, but just want to put it on your radar"
+    },
+    {
+     "k": "c24 sl_mem C0880U9751A 1752945606.515879",
+     "sec": "c_samp",
+     "v": "2025-07-19 | just something on your radar"
+    }
+   ]

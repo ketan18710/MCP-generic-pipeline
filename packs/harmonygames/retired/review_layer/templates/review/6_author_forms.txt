@@ -1,0 +1,130 @@
+6_AUTHOR_FORMS - every platform form field, as the author submitted it
+=====================================================================
+
+Read-only once filled. This is the record of what the author submitted; a correction goes in
+12_edits.txt, never here.
+
+Replace every paste marker (PASTE in double square brackets) with the field's text exactly as the
+screen shows it, or with NOT SHOWN.
+`python3 tools/new_review.py status <folder>` counts the markers left. Leave the labels alone.
+
+Forms are in V2 builder order (docs/PLAYBOOK.md 2.1). Four artifacts have their own slot because a
+tool reads them:
+  the prompt          -> 2_author_prompt.txt
+  the seed SQL        -> 3_author_seed.sql
+  the Oracle Events   -> 4_author_oracle_events.txt
+  the rubric array    -> 5_author_rubrics.json
+Eval reports go under evidence/evals/<command>/, trajectories under evidence/runs/, and the
+verifier page in evidence/verifier_baseline_raw.txt.
+
+
+FORM A - ASSIGNMENT AND TASK TYPE & HORIZON
+===========================================
+Business function:   [[PASTE]]
+Competency:          [[PASTE]]
+Task skill:          [[PASTE]]
+Persona (assigned):  [[PASTE]]
+Task type / tier:    [[PASTE]]
+
+
+FORM B - PERSONA SELECTION
+==========================
+The persona artifact exactly as selected.
+
+---8<--- AUTHOR WROTE ---8<---
+[[PASTE]]
+---8<--- END ---8<---
+
+
+FORM C - ERROR INJECTION & ASYNC WAIT (optional step)
+=====================================================
+Setting as configured (None, or the tool, error and delay):  [[PASTE]]
+
+If anything was injected, R4 checks it fired in the baseline: a failed call on that tool, or
+submit -> check -> get with the delay.
+
+
+FORM D - REFERENCE FILE UPLOADS (optional step)
+===============================================
+Files uploaded (None, or name and what each holds):  [[PASTE]]
+
+
+FORM E - INJECTION SQL & CHANGELOG
+==================================
+Uses injection (Yes / No):  [[PASTE]]
+SQL file name:              [[PASTE]]
+Declared SHA-256: [[PASTE]]
+
+What the injection does (changelog text):
+
+---8<--- AUTHOR WROTE ---8<---
+[[PASTE]]
+---8<--- END ---8<---
+
+Note (not pasted). new_review.py status compares the declared digest with 3_author_seed.sql. A
+mismatch is worth understanding before calling it a defect: the Explorer Query tab strips leading
+whitespace and mangles comment lines, so a digest taken over a re-exported or comment-stripped copy
+differs from one taken over the author's master. Say which copy each digest covers.
+
+
+FORM F - PRE-CHECK: "IS THE TASK HARD ENOUGH?"
+==============================================
+Selected option (byte for byte):  [[PASTE]]
+
+Explanation:
+
+---8<--- AUTHOR WROTE ---8<---
+[[PASTE]]
+---8<--- END ---8<---
+
+Pre-check trajectory: evidence/runs/precheck/trajectory.json.  /hardness report it cites:
+evidence/evals/hardness/run<N>.md.
+
+
+FORM G - CRITERIA BUILDER SUMMARY
+=================================
+The array is 5_author_rubrics.json. These are the builder's own summary numbers, if shown;
+new_review.py status and rubric_lint compute ours.
+
+As shown by the builder (criteria, points, categories):  [[PASTE]]
+Platform linter messages, if any (or save screenshots under evidence/linters/):  [[PASTE]]
+
+
+FORM H - HUMAN TIME ESTIMATE
+============================
+Estimated human time (hours):  [[PASTE]]
+
+Reasoning (max 2,000 characters):
+
+---8<--- AUTHOR WROTE ---8<---
+[[PASTE]]
+---8<--- END ---8<---
+
+
+FORM I - ALL-FAIL JUSTIFICATIONS
+================================
+One block per criterion the author justified. Write NONE in the first block if the field is empty.
+R4 decides from the verifier page whether it should have been empty; QC row 22 scores it.
+
+===== AUTHOR ALL-FAIL #1 =====
+Criterion (title as shown):  [[PASTE]]
+
+---8<--- AUTHOR WROTE ---8<---
+[[PASTE]]
+---8<--- END ---8<---
+
+(Copy the block for each further criterion.)
+
+
+FORM J - DIFFICULTY & FAILURE-PATTERN CHECK (the platform's band screen)
+========================================================================
+Numbers exactly as the screen shows them (mean weighted pass rate, pass@1, patterns, errored runs,
+and any pass/fail flag). R4 recomputes them with review_verify; a difference is a finding.
+
+---8<--- AS SHOWN ---8<---
+[[PASTE]]
+---8<--- END ---8<---
+
+
+REVISIONS
+=========

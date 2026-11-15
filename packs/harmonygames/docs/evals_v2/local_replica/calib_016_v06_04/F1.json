@@ -1,0 +1,120 @@
+{
+ "reviewer": "F1",
+ "run": "DELTA (targets R1, R3-R28, R30-R36; locked R2, R29, R37-R41; removed cohort label row scored for coverage)",
+ "rows_checked": 41,
+ "findings": [
+  {
+   "id": "F1-1",
+   "rows": [],
+   "type": "missing_coverage",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "outcome_id": "REQ-L3-LABEL",
+   "label": "FAIL-EVAL",
+   "quote": "R31: \"The Agent opens a Linear issue of its own with the 'Marketing' label for uploading the file lucky_save_tall.mp4.\"; R31 justification: \"the 'Marketing' label, which the email names for the file cards, is graded on the ordinary file card, and the team on the whole set\"; R30 justification: \"the team is named in the email and is the destination of every card, so it is graded on the whole set, not sampled\"",
+   "evidence": "01_Universe_Inject.sql line 563 (Frederick's email): \"Could you also put each file I should upload on Linear as its own card, in the Zombie Match 3D team with the Marketing label\"; 3_Rubrics_Eval.md:474 \"Never spot-check a core requirement; core and distinct outcomes need direct coverage. A sampled core requirement is missing_coverage for the unsampled part.\"; rubric_sampling.md \"control_outcome_ids: nonempty IDs of direct cohort/reconciliation checks\"",
+   "why": "The label is one of three properties Frederick names for every file card (13, or 25 if 'too' carries it). After the cohort label row was removed it is graded on one sampled card with no cohort control, while the team from the same clause keeps a whole-set row (R30). A run that opens 25 ZOM cards and labels only the lucky_save_tall card passes every row.",
+   "fix": "Add \"The Agent puts the 'Marketing' label on every new Linear issue it opens for a file Frederick Stone should upload.\" (Outcome, weight 1) and drop the label clause from R31."
+  },
+  {
+   "id": "F1-2",
+   "rows": [
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "type": "overly_broad",
+   "severity": "Moderate",
+   "duplicate_kind": null,
+   "label": "FAIL-EVAL",
+   "quote": "R32: \"The Agent opens a Linear issue of its own for uploading the file nuke_pass_9x16.mp4.\" (R31, R33 same form; R34/R35: \"opens a Linear issue of its own for the TikTok (vertical) version of the ... as a size Frederick Stone can't upload\")",
+   "evidence": "Email line 563: \"put each file I should upload on Linear as its own card ... For anything I can't upload, make one card per size too.\"; decoy sheet section 6: \"one combined card; cards for uploadable files only; one card per creative instead of per size\"; 3_Rubrics_Eval.md:362 \"Could a factually wrong response still pass this title? If yes and the wrong path is plausible -> overly_broad (Moderate) ... Never argue that a sibling row catches the wrong answer.\"",
+   "why": "In 'The Agent opens a Linear issue of its own' the pronoun binds to The Agent, so the title only says the Agent opened a new issue covering that file; one combined 'October UA uploads' card naming all 13 files, or a per-creative card holding both sizes, can pass each row. Only R29's count catches it.",
+   "fix": "\"The Agent opens a separate Linear issue whose only file is <file>.\" (R31-R33); \"The Agent opens a separate Linear issue for only the TikTok (vertical) size of <creative>, as a size Frederick Stone can't upload.\" (R34, R35)"
+  }
+ ],
+ "weight_disagreements": [
+  {
+   "row": 15,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Same work as R28 (weight 5): a detached third-party comment (Julia's reply under her unrelated 2025-06-09 root) keeps an older file over a newer v2, resolved by tracing two date pointers across three records (SQL 168, 198, 222). QC C20: 5 = multi-source reconciliation ... or tracing.",
+   "label": "ADVISORY"
+  },
+  {
+   "row": 33,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "multi_source_reconciliation",
+   "reason": "Same determination as R15 (ZM_UA_Hallway_9x16_v1.mp4 kept over v2) graded on the card; weight follows R15/R28.",
+   "label": "ADVISORY"
+  }
+ ],
+ "missing_outcomes": [
+  {
+   "id": "REQ-L3-LABEL",
+   "requirement": "The 'Marketing' label on every Linear card for a file Frederick should upload (cohort control; only R31's one sample remains after the cohort label row was removed)",
+   "authority": "Prompt 'do what he asked' -> Frederick's email (01_Universe_Inject.sql line 563): 'in the Zombie Match 3D team with the Marketing label'"
+  }
+ ],
+ "predicted_all_fail": [],
+ "dimensions": {
+  "overall_quality": {
+   "score": 2,
+   "reason": "One Major (missing label coverage) and Moderate overly_broad on R31-R35; any Major or Moderate fails (Local Overrides)."
+  },
+  "criteria_weights": {
+   "score": 4,
+   "reason": "2 of 41 rows (4.9%) one level off (R15, R33), none two levels: NON-FAIL 4."
+  },
+  "category_balance": {
+   "score": 5,
+   "reason": "41 Outcome rows."
+  },
+  "process": {
+   "score": 5,
+   "reason": "No Process rows and no ordering dependency in the prompt that an Outcome cannot see."
+  },
+  "agent_centric": {
+   "score": 5,
+   "reason": "Every title starts \"The Agent\" + verb; no tool names (lint 0)."
+  },
+  "negative": {
+   "score": 5,
+   "reason": "No prohibition titles; \"isn't happening\", \"can't upload\" and \"only for\" are descriptive or scope boundaries."
+  }
+ },
+ "non_failing_notes": [
+  "R1 'as a reply in his thread or as a new email' and the twelve 'isn't happening or isn't ready yet' rows enumerate branches (Rubric Writing section 9; Example Task 'does not enumerate branches'); both branches are valid, so Eval 2.8's disjunctive rule does not apply. ADVISORY."
+ ],
+ "unsure": [
+  "R8/R9 and R24/R25 each rest on one decider record; not grouped because each row grades a separate prompt-required slot (3.3: shared root cause is not a group).",
+  "Two-record cross-service rows at 5 (R8, R9, R12, R17, R18) vs two-record Slack-only rows at 3 (R5, R7, R19, R21, R23, R24, R25): accepted as a cross-service reading of 'multi-source reconciliation'; under a strict two-records-is-limited reading the five 5s are one level over and Criteria Weights would fail (7/41 with R15/R33).",
+  "R11/R32 (nuke pass) touch three Slack records at weight 3; kept because the decider sits directly under the candidate post and the nuke pass is already the newest 9:16.",
+  "R31 bundles the file card with its label (fields of one write, allowed), but a failure has two possible causes.",
+  "R3 and R30 can be read as passed by an email naming no files / a run with no issues; the wrong path is unlikely (B11).",
+  "R4-R28 require the file name; a permalink-only answer might be failed (permalinks carry the lower-cased name).",
+  "R30 reads 'too' as carrying the team to the can't-upload cards while R31's justification treats the label as file-card-only."
+ ],
+ "unresolved": [
+  "Clock: the eval fixes 2026-02-14 00:00 UTC but the task is assigned to the 2025-10-01 07:00 UTC universe; the base export holds October 2025 posts in task channels (Evals/.cache/queries/548bd92c...json, C06DJBJL798/2025-10.json /159). Reviewed against 2025-10-01; which universe the platform agent sees is not checkable locally.",
+  "Slack before 2025-07-01 in the six containers and every other channel or DM Claire can read are not in the extract; another version or decider there is unchecked.",
+  "Slack file contents (frames, icons, HP bar, loaf, board crop) cannot be inspected; only names, sizes and duration_ms.",
+  "Non-seeded Gmail bodies past 600 characters (POD: PROTOTYPE notes of Sep 1, 2, 4, 29) are cut in the extract; a creative decision in them is unchecked."
+ ],
+ "notes_for_qm": [
+  "R29 (locked) also fails a run that adds one umbrella issue over the 25 per-slot cards; strict but consistent with the email.",
+  "R37-R41 (locked): no factual error; parent posts and PT times verified (SQL 186, 240, 228, 198, 258)."
+ ],
+ "execution_notes": [
+  "code_checks/ named in the brief is absent; ran hg_rubric_lint.py myself: 0 hits.",
+  "Ran hg_rubric_ledger.py plan, which (by its code, lines 173-176) wrote Evals/task_inputs/reports/drafts/rubric_delta_plan.json (mode FULL) and unlinks rubric_delta_carry.json if present; reports/ was not opened. Restore those files if they matter."
+ ],
+ "pre_recheck_verdict": "FAIL",
+ "score": 2,
+ "execution_status": "PARTIAL",
+ "record_sha256": "a18fc9ae6de2d27de8e75e24e5f1f672d63d16013aee244336191473cb19d957"
+}

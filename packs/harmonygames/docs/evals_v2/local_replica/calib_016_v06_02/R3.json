@@ -1,0 +1,11 @@
+{
+  "pass": "R3",
+  "rows_checked": 42,
+  "findings": [],
+  "unresolved": [
+    "No 03_Error_Async_Config.txt is saved (Evals/task_inputs/inputs.json lists no error/async input; the file is absent), so it cannot be checked whether an injected error or async step needs a recovery outcome row.",
+    "The extracts hold Slack only for the six task containers. Other containers Claire can read (#zombie-ops C08R6BF4ENN, #zombie-bugs C08R27X0EAH, her IMs and mpdm groups) are not extracted. A September post there of a version of a listed creative would add a heads-up target beyond R37's 13, and it is unchecked.",
+    "There is no file content to settle whether Frederick's 2025-08-13 post in #zombie_marketing (ts 1755114007.441789, 'Here's a 30 second cut for UA.', file marcus.bennett_9-16_blur-VEED.mp4) or Marcus's reply under it (ts 1755118817.302199, InvestorFacing_Seq3_NoMusic.zip) is 'a version' of the September 30s gameplay video. If either is, the heads-up population grows past 13. This is a reading question for P1/R1, and coverage is unchanged."
+  ],
+  "notes": "Every prompt outcome has an Outcome row on the artifact the prompt names. Reply to Frederick: R1-R28, with all 25 slots graded directly. Linear: R29-R36 (control R29 plus 5 samples). Slack heads-ups: R37-R42 (control R37 plus 5 samples). All 42 rows trace to a prompt or email sentence. Sampling limits recorded under rubric_sampling.md 41-45, not raised as findings: R29 is a 25-card total that does not separate the 13 file cards from the 12 can't-upload cards, and 20 of 25 card contents and 8 of 13 heads-up parents are unsampled. The unsampled edges are graded directly on the reply (R8, R9, R16-R19, R21, R24, R25, R28)."
+}

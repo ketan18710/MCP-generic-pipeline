@@ -1,0 +1,13 @@
+{
+  "name": "seed-replay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Replay a seed SQL file block by block on a local Postgres (PGlite); see README.md",
+  "main": "seed_replay.js",
+  "scripts": {
+    "self-test": "node seed_replay.js --self-test"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.5.8"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pass": "R3",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R3-1",
+      "rows": [],
+      "section": "common_errors.md §4 (no row for an outcome); §7.1",
+      "quote": "Prompt: \"then post a short note in #prototype saying where the file is and the changes from my visual downgrades post you marked not done.\" No row grades \"short\"; R27 justification: \"other content in the note, the Daily Puzzle flags included, is outside this row\" (R27); R21: \"The Agent posts a note in #prototype\" (R21)",
+      "record": "Evals/task_inputs/04_Prompt.txt: \"post a short note in #prototype\"; Evals/task_inputs/09_Rubrics.json R21-R27: no title or field limits the note's length or content beyond the file location and the not-done changes",
+      "type": "missing_coverage",
+      "severity": "Major",
+      "note": "A run that pastes the whole handover (four statuses, win screen, upgrades, flags) into #prototype passes R21-R27; the prompt's 'short' qualifier has no covering Outcome row (3_Rubrics_Eval: coverage includes qualifier and format). A fix needs an objective limit that a short note mentioning the Daily Puzzle flags in passing still meets; no ready wording is given. The main session should weigh whether 'short' is a gradable qualifier here or tone only."
+    }
+  ],
+  "unresolved": [
+    "R18, R19, R20: it is not settled whether the two flag rows cover every #prototype report the flag rule reaches. The full set of Daily Puzzle end-screen and upgrades reports cannot be listed locally: the Slack export is absent, the extract holds selected messages, and the cached C09UHHN6PFZ/2026-02.json records are partial (/53/text truncated). No missing flag outcome is counted on this.",
+    "R18: Robert's 2026-02-06 04:36:47 UTC message (C09UHHN6PFZ:1770352607.005889) opens 'I found 2 bugs, neither of them real blockers:' but lists only '1.'. A second bug may sit in the thread and would need its own flag row if it is a Daily Puzzle end-screen or upgrades report; the extract holds only Arthur Blake's reply 1770389526.061029.",
+    "R20: Leonard Hayes's 2026-02-06 04:13:26 UTC message (C09UHHN6PFZ:1770351206.105659), 'The dmg/s I saw in the game is completely different than what's in the leaderboard', names the in-game value and the leaderboard, not the end screen or the upgrades, so this pass counts no missing flag. Whether a later follow-up places it on the end screen or the upgrades cannot be read locally."
+  ]
+}

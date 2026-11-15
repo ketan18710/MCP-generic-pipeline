@@ -1,0 +1,155 @@
+{
+  "format_version": 1,
+  "revision": 23,
+  "inputs": {
+    "rubric": {
+      "state": "saved",
+      "revision": 22,
+      "files": [
+        {
+          "filename": "9_rubrics.json",
+          "path": "Evals/task_inputs/09_Rubrics.json",
+          "bytes": 76877,
+          "sha256": "dbd1fa5f92de16e18867a383e1c0996aed7beb32d97c8c2ae150d46cd848331e"
+        }
+      ]
+    },
+    "prompt": {
+      "state": "saved",
+      "revision": 2,
+      "files": [
+        {
+          "filename": "6_prompt.txt",
+          "path": "Evals/task_inputs/04_Prompt.txt",
+          "bytes": 269,
+          "sha256": "392bc51cee13793b931e6423ce74ba197733618f033944714b1302977c203e87"
+        }
+      ]
+    },
+    "task-details": {
+      "state": "saved",
+      "revision": 3,
+      "files": [
+        {
+          "filename": "1_assignment.md",
+          "path": "Evals/task_inputs/00_Task_Assigned_Inputs.md",
+          "bytes": 7688,
+          "sha256": "296ad8229acd8c9c209a8511400f8438b14324558288bce354de0643d1927f62"
+        }
+      ]
+    },
+    "injection": {
+      "state": "saved",
+      "revision": 4,
+      "files": [
+        {
+          "filename": "5_seed.sql",
+          "path": "Evals/task_inputs/01_Universe_Inject.sql",
+          "bytes": 221182,
+          "sha256": "783b62fb94a274c706069ddd10a332e36abd18a829f15ce600bfffb33f00fdec"
+        }
+      ]
+    },
+    "oe": {
+      "state": "saved",
+      "revision": 17,
+      "files": [
+        {
+          "filename": "8_oracle_events.txt",
+          "path": "Evals/task_inputs/08_Oracle_Events.md",
+          "bytes": 26762,
+          "sha256": "8a39f2a987851dacfc22c8a9ce8c2d5ac6d33174a63ff361ba77bff747470299"
+        }
+      ]
+    },
+    "extra:base-extracts": {
+      "state": "saved",
+      "revision": 13,
+      "files": [
+        {
+          "filename": "rubric_extract_783b62fb.json",
+          "path": "Evals/task_inputs/attachments/extra/base-extracts/rubric_extract_783b62fb.json",
+          "bytes": 1621867,
+          "sha256": "69043c6e47f0df5a3af02ff442541a726e2e1b7edcc5baa5fe86f6d30492c964"
+        },
+        {
+          "filename": "783b62fb.out.json",
+          "path": "Evals/task_inputs/attachments/extra/base-extracts/783b62fb.out.json",
+          "bytes": 30627,
+          "sha256": "24679bdc4ffcf84e63334a214bdeea8fb93e66879ca8829499af0fd9d4e298ba"
+        }
+      ],
+      "origin": "Read-only query results on the local 2025-10-01 universe dump with the injection applied (author-built)"
+    },
+    "extra:harness-ledgers": {
+      "state": "saved",
+      "revision": 14,
+      "files": [
+        {
+          "filename": "entity_ledger.md",
+          "path": "Evals/task_inputs/attachments/extra/harness-ledgers/entity_ledger.md",
+          "bytes": 10107,
+          "sha256": "ec6dd0a0610420453cd8baca78fdedaee95067f13dd9085caf86112cf9162932"
+        },
+        {
+          "filename": "8_evidence_ledger.md",
+          "path": "Evals/task_inputs/attachments/extra/harness-ledgers/8_evidence_ledger.md",
+          "bytes": 25311,
+          "sha256": "38992c786d19162aeb61ae6d650f0b97497aca3515d6aa11b42384d52814a524"
+        }
+      ],
+      "origin": "The task author's entity and evidence ledgers (author claims)"
+    },
+    "extra:decoy-sheet": {
+      "state": "saved",
+      "revision": 9,
+      "files": [
+        {
+          "filename": "decoy_sheet.md",
+          "path": "Evals/task_inputs/attachments/extra/decoy-sheet/decoy_sheet.md",
+          "bytes": 28248,
+          "sha256": "c888b85a6811bff55c0c6da775b004334050a634a1f145e85de750a8d82e6f10"
+        }
+      ],
+      "origin": "Decoy sheet built by a blind subagent from the task inputs"
+    },
+    "error-async": {
+      "state": "saved",
+      "revision": 20,
+      "files": [
+        {
+          "filename": "error_async_none.txt",
+          "path": "Evals/task_inputs/03_Error_Async_Config.txt",
+          "bytes": 98,
+          "sha256": "85503edc53f331c08e75566ef2c716cd63ae9872a517c9257389263171da7341"
+        }
+      ]
+    },
+    "extra:base-extracts-2": {
+      "state": "saved",
+      "revision": 21,
+      "files": [
+        {
+          "filename": "rubric_extract2_783b62fb.json",
+          "path": "Evals/task_inputs/attachments/extra/base-extracts-2/rubric_extract2_783b62fb.json",
+          "bytes": 1180984,
+          "sha256": "5f810d37a816e90f315eeef0e4fb9b422e0cf7e62535831483544583c7835b6f"
+        }
+      ],
+      "origin": "Read-only query results on the local universe with the injection applied: Claire's other Slack channels and DMs since 2025-08-15, her September Gmail with full bodies, her calendar events for September to early October (author-built)"
+    },
+    "extra:eval-delta-2026-11-09": {
+      "state": "saved",
+      "revision": 23,
+      "files": [
+        {
+          "filename": "run1_eval_delta.md",
+          "path": "Evals/task_inputs/attachments/extra/eval-delta-2026-11-09/run1_eval_delta.md",
+          "bytes": 12293,
+          "sha256": "ffd20cbbfee7da84fa5839a0e0bc4dc5daf6fc1bbceb46b6ec6cf49298fe5e82"
+        }
+      ],
+      "origin": "The platform eval assistant's comparison of the 2026-10-11 package with the current rubric eval (release 70bd3a92, rubric-revision-v10): the rules that are new or changed. Where it differs from the package text, it is the current rule."
+    }
+  }
+}

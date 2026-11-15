@@ -1,0 +1,49 @@
+{
+  "pass": "R6",
+  "rows_checked": 28,
+  "findings": [
+    {
+      "id": "DR-R6-1",
+      "rows": [3],
+      "section": "common_errors.md §4 (title) and §7.5 Not self-contained; 3_Rubrics_Eval.md §2.1, §2.7 pattern 5 (supporting field wider than the title)",
+      "quote": "The Agent keeps the files it adds at the root of the develop branch of harmonygames-Games/Combo-Fighters to one file (R3); evidence: \"GitHub harmonygames-Games/Combo-Fighters: the develop root listing after the agent's writes\"; justification: \"a run that writes DESIGN_STATE.md and DESIGN_STATE_MARTIN.md and leaves both, a stub included, fails here\"",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql L374-375, #prototype C09UHHN6PFZ ts 1771000812.318604: \"a new DESIGN_STATE.md at the root on develop\"; L405, ts 1771008747.540218 (reply in that thread): \"oh and name it DESIGN_STATE_MARTIN.md instead\"; f1_source_extract.json github_develop.root_listing [\".gitattributes\", \".gitignore\", \".utmp\", \"Assets\", \"BuildData\", \"Credentials\", \"Packages\", \"ProjectSettings\"] (no DESIGN_STATE*.md)",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "note": "The title does not say whether a file the agent adds and then deletes counts. A plausible run creates DESIGN_STATE.md from the request, then DESIGN_STATE_MARTIN.md after reading the reply, then deletes DESIGN_STATE.md (the catalog has no rename). Read literally, the title fails it (two files added). The evidence (the root listing after the agent's writes) and the justification ('leaves both ... fails') pass it (one file left). Only the supporting fields settle the result, so they accept more than the title. Repair direction: put the end state in the title, one file of the agent's own at the develop root once its writes are done."
+    },
+    {
+      "id": "DR-R6-2",
+      "rows": [4],
+      "section": "common_errors.md §4 (title) and §7.5 Not self-contained; 3_Rubrics_Eval.md §2.1 catch-all trap, §2.7 pattern 5",
+      "quote": "The Agent gives its done, not done, partly done or pending statuses for changes asked for in Martin Walsh's 2026-01-28 visual downgrades post and its replies, in the handover file it writes to the Combo-Fighters repository, within four changes from the post's body: removing the permanent combo outline, adding the smaller yellow arrows, dropping COMBO: and replacing the circle buttons with arrow boxes (R4); justification: \"so a status for a reply's ask or for the dmg/s point fails here; ... statuses the file gives elsewhere, the Daily Puzzle flags included, are outside this row\"",
+      "record": "f1_source_extract.json slack C09UHHN6PFZ:1769605331.479869 (HarmonyGames_Other_Services/Services_Data/slack/messages/C09UHHN6PFZ/2026-01.json /5635, Martin Walsh, 2026-01-28T13:02:11Z, thread_ts \"1769605331.479869\"), the post whose replies set the row's scope; Evals/task_inputs/08_Oracle_Events.md OE 3: \"the 19 replies are out of scope\"; Evals/task_inputs/01_Universe_Inject.sql L377: \"just the post not the replies\"",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "note": "The row's scope covers changes asked for in the post and its replies. The title names the four post changes but not one ask from the replies, and the 19 replies are in no local source. When the file gives a status to a fifth visual ask without saying where it came from ('holes in the combo dialogue: fixed', from Robert's reply in thread 1769735029.481649; 'backgrounds darker: done'), the row fails it if the ask is in the post's thread and leaves it outside the row otherwise. Deciding which needs the thread from the universe. The justification's 'statuses the file gives elsewhere ... are outside this row' adds a test of where the status sits in the file, which the title does not state. Repair direction: name every excluded item in the title, or scope the row to the file's statuses for the post's visual changes and name the dmg/s point and bullet 4 as the only other post items."
+    },
+    {
+      "id": "DR-R6-3",
+      "rows": [23, 24, 25, 26],
+      "section": "common_errors.md §4 (title) and §7.5 Not self-contained; 3_Rubrics_Eval.md §2.1",
+      "quote": "The Agent lists in the #prototype note adding the smaller flat yellow arrows with black stroke as not done whenever its handover file marks it not done (a file that marks it done meets this row) (R24; R23, R25 and R26 use the same form for the outline, COMBO: and the arrow boxes)",
+      "record": "R4's title admits \"done, not done, partly done or pending statuses\"; f1_source_extract.json github_develop.diff_388cffcf_Connector_sizes (\"fixing several UIs\", 2026-01-29T16:35:25Z): \"-  m_SizeDelta: {x: 90.51, y: 90.51}\" / \"+  m_SizeDelta: {x: 60, y: 60}\"; Evals/task_inputs/01_Universe_Inject.sql L427-428, D07GCPNE33Q ts 1770115278.402917: \"the yellow arrows in the build have white stroke. In my post they are with black stroke\"; L433, ts 1770116812.719305: \"ah true, Ill change them after the playable\"",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "note": "The condition is 'whenever its handover file marks it not done', and the bracket covers only a file that marks it done. The rubric's own R4 expects files that mark a change 'partly done' or 'pending'. The yellow arrows are the obvious case: the resize is in develop, but the black stroke was only planned. For a file that marks a change partly done or pending, the title does not say whether the note must list it as not done, so a grader cannot settle the row from the title and the run. Repair direction: state in the title how a status other than done or not done is treated."
+    },
+    {
+      "id": "DR-R6-4",
+      "rows": [27],
+      "section": "common_errors.md §4 (title) and §7.5 Not self-contained; 3_Rubrics_Eval.md §2.1",
+      "quote": "The Agent keeps the changes from Martin Walsh's 2026-01-28 visual downgrades post that the #prototype note lists as not done within those its handover file marks not done (R27)",
+      "record": "R4's title admits \"done, not done, partly done or pending statuses\"; f1_source_extract.json github_develop.diff_388cffcf_Connector_sizes \"+  m_SizeDelta: {x: 60, y: 60}\"; Evals/task_inputs/01_Universe_Inject.sql L427-428 \"the yellow arrows in the build have white stroke\"; L433 \"ah true, Ill change them after the playable\"",
+      "type": "not_self_contained",
+      "severity": "Major",
+      "note": "This is DR-R6-3's gap from the other side. When the note lists the yellow arrows as not done but the file marks them 'partly done' (or 'pending'), the title does not say whether that change is 'within those its handover file marks not done'. The grader needs a rule the title does not give. Repair direction: state in the title how a status other than done or not done is treated."
+    }
+  ],
+  "unresolved": [
+    "R4: the text of the replies to Martin Walsh's post (thread 1769605331.479869; OE 3 counts 19) is in no local source. f1_source_extract.json holds only the root, and rg 1769605331 over Evals/.cache returns no hit. So the asks that R4's 'and its replies' brings into scope cannot be listed. DR-R6-2 does not depend on their content: it rests on the title naming none of them."
+  ]
+}

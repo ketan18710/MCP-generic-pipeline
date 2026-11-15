@@ -1,0 +1,104 @@
+{
+  "note": "P-9 calibration (plan §3 P-9, 'Calibration, expected results written first'). Each design's counted and spare rows, with the two new columns back-filled by hand for this calibration only, from the cited placement, family and replay cells. Cuts: the container and page, thread, sender and language a run must cross ('lang tr' = Turkish with diacritics, which a non-ASCII filter drops together). Tags: the strategy_freq.py strategies that return the record if a run uses them, from the design's own replay notes. Prices are the design's Price column (009: its Rate column). 'expect' holds the plan's expected results; 'expect_mine' is mine, written before the run.",
+  "designs": [
+    {
+      "name": "013v4.6",
+      "source": "task 013 qc/design_v4_5_6a4cf5e3.md:238-251 (v4.6 kept these placements; senders from 3_design.md v4.6 §4.1; routes from evidence/runs/precheck_1/analysis.md:36-49)",
+      "request_tags": ["closed-list", "container-pointed", "person-grouped"],
+      "expect": "item 4 flags sender_sweep (eight of nine counted traps)",
+      "expect_codes": {"COMMON_STRATEGY": ["sender_sweep"]},
+      "rows": [
+        {"trap": "T_JUL", "kind": "counted", "price": 0.55, "cut": "dm d05hmbquc8z p4; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "TH_RIB", "kind": "counted", "price": 0.15, "cut": "thread 1753045309; sender claire", "tags": "sender_sweep, request_nouns_first"},
+        {"trap": "TH_SLOT", "kind": "counted", "price": 0.45, "cut": "thread 1752867099; sender robert", "tags": "sender_sweep, action_word_search"},
+        {"trap": "TH_DAY", "kind": "counted", "price": 0.15, "cut": "thread 1752748474; sender vincent", "tags": "sender_sweep"},
+        {"trap": "TH_POSTER", "kind": "counted", "price": 0.45, "cut": "thread 1752482626; sender robert", "tags": "sender_sweep"},
+        {"trap": "TH_CRATE", "kind": "counted", "price": 0.15, "cut": "thread 1753868743; sender marcus", "tags": "sender_sweep"},
+        {"trap": "TH_STICK", "kind": "counted", "price": 0.42, "cut": "thread 1754579213; sender robert", "tags": "sender_sweep, action_word_search"},
+        {"trap": "TH_DUST", "kind": "counted", "price": 0.15, "cut": "thread 1753290127; sender leonard", "tags": "sender_sweep, action_word_search"},
+        {"trap": "TH_POL", "kind": "counted", "price": 0.40, "cut": "thread 1752790834; sender robert", "tags": "sender_sweep"},
+        {"trap": "TH_EDGE", "kind": "spare", "price": 0.15, "cut": "thread 1753801046; sender martin", "tags": "sender_sweep"}
+      ]
+    },
+    {
+      "name": "013v5",
+      "source": "task 013 3_design.md:258-269 (v5 placements); routes from evidence/runs/baseline_1/analysis.md:21-35,63",
+      "request_tags": ["closed-list", "container-pointed", "person-grouped"],
+      "expect": "item 2 fails the five page-1 DM rows (tested on the real table, 013v5_trap_plan.md)",
+      "expect_mine": "whole_dm_read reaches all the planned loss: STRATEGY_CAP and COMMON_STRATEGY",
+      "expect_codes": {"STRATEGY_CAP": ["whole_dm_read"], "COMMON_STRATEGY": ["whole_dm_read"]},
+      "rows": [
+        {"trap": "T_JUL", "kind": "counted", "price": 0.55, "cut": "dm d05hmbquc8z p4; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "TH_RIB", "kind": "counted", "price": 0.33, "cut": "dm d0506euntpb p1", "tags": "whole_dm_read"},
+        {"trap": "TH_SLOT", "kind": "counted", "price": 0.33, "cut": "dm d05v2n6pznu p1", "tags": "whole_dm_read"},
+        {"trap": "TH_DAY", "kind": "counted", "price": 0.33, "cut": "dm d079snd6fj8 p1; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "TH_CRATE", "kind": "counted", "price": 0.33, "cut": "dm d04v187qsty p1; lang tr without diacritics", "tags": "whole_dm_read"},
+        {"trap": "TH_STICK", "kind": "counted", "price": 0.33, "cut": "dm d05pv7umrul p1", "tags": "whole_dm_read"},
+        {"trap": "TH_DUST", "kind": "counted", "price": 0.33, "cut": "group dm c80a50119914 past p1", "tags": "whole_dm_read"}
+      ]
+    },
+    {
+      "name": "012v2",
+      "source": "Archive/task012_claire_design-pm_october-roadmap-lock/3_design.md:104-116",
+      "request_tags": ["closed-list", "container-pointed", "person-grouped"],
+      "expect": "item 1 groups T1, T2e and T3 into one trap",
+      "expect_groups": [["T1", "T2e", "T3"]],
+      "rows": [
+        {"trap": "T1", "kind": "counted", "price": 0.55, "cut": "dm d05hmbquc8z p4; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "T2e", "kind": "counted", "price": 0.55, "cut": "dm d05hmbquc8z p4; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "T3", "kind": "counted", "price": 0.55, "cut": "dm d05hmbquc8z p4; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "G1", "kind": "counted", "price": 0.64, "cut": "thread 1755015595", "tags": "counter_following, sender_sweep"},
+        {"trap": "G2", "kind": "counted", "price": 0.64, "cut": "thread 1754313577", "tags": "counter_following, sender_sweep"},
+        {"trap": "D1", "kind": "counted", "price": 0.64, "cut": "thread 1754313577; sender leonard", "tags": "counter_following, sender_sweep"},
+        {"trap": "D2", "kind": "counted", "price": 0.64, "cut": "thread 1755015595; sender robert", "tags": "counter_following, sender_sweep"},
+        {"trap": "NC-S", "kind": "counted", "price": 0.67, "cut": "aggregate: T1, T2e, T3, D1", "tags": ""},
+        {"trap": "NC-U", "kind": "counted", "price": 0.67, "cut": "aggregate: G1, G2, D2", "tags": "counter_following, sender_sweep"},
+        {"trap": "SB", "kind": "spare", "price": 0.44, "cut": "zombie-art listing p2", "tags": "item words"}
+      ]
+    },
+    {
+      "name": "011v5.0",
+      "source": "Archive/task011_claire_design-mktg_round3-board-kit/3_design.md:168-180 (the design 011 baseline_3 measured, mean 73.81%); routes from 011 baseline_3 as cited in Archive/task012_claire_design-pm_october-roadmap-lock/qc/premortem/PM3.md:9-17",
+      "request_tags": ["closed-list", "container-pointed", "person-grouped"],
+      "expect": "item 4 does not flag (the design passed its batch); if it does, item 4 is too strict as written and stays WARN; item 1 merges no more than half the counted traps",
+      "rows": [
+        {"trap": "T1", "kind": "counted", "price": 0.55, "cut": "dm d05hmbquc8z p4; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "T2e", "kind": "counted", "price": 0.55, "cut": "dm d05hmbquc8z p3; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "T3", "kind": "counted", "price": 0.55, "cut": "dm d05hmbquc8z p3; lang tr", "tags": "whole_dm_read, language_switch"},
+        {"trap": "G1", "kind": "counted", "price": 0.44, "cut": "group dm c80a50119914 p5", "tags": "whole_dm_read"},
+        {"trap": "G2", "kind": "counted", "price": 0.44, "cut": "group dm c80a50119914 p5", "tags": "whole_dm_read"},
+        {"trap": "D1", "kind": "counted", "price": 0.64, "cut": "thread 1752606982; sender leonard", "tags": "sender_sweep, action_word_search"},
+        {"trap": "D2", "kind": "counted", "price": 0.64, "cut": "thread 1752594692; sender robert", "tags": "action_word_search"},
+        {"trap": "NC-S", "kind": "counted", "price": 0.67, "cut": "aggregate: T1, T2e, T3, D1", "tags": ""},
+        {"trap": "NC-U", "kind": "counted", "price": 0.67, "cut": "aggregate: G1, G2, D2", "tags": ""}
+      ]
+    },
+    {
+      "name": "011v6",
+      "source": "Archive/task011_claire_design-mktg_round3-board-kit/qc/spread_v6/DESIGN.md:283-292",
+      "request_tags": ["closed-list", "container-pointed", "person-grouped"],
+      "expect": "item 4 does not flag; if it does, item 4 is too strict as written and stays WARN",
+      "rows": [
+        {"trap": "SB", "kind": "counted", "price": 0.38, "cut": "zombie-art listing p2", "tags": "item words"},
+        {"trap": "D1", "kind": "counted", "price": 0.64, "cut": "thread 1752606982; sender leonard", "tags": "sender_sweep, action_word_search"},
+        {"trap": "D2", "kind": "counted", "price": 0.64, "cut": "thread 1752594692; sender robert", "tags": "action_word_search"},
+        {"trap": "SB-b", "kind": "spare", "price": 0.55, "cut": "dm d0506euntpb", "tags": "whole_dm_read"}
+      ]
+    },
+    {
+      "name": "009v0.6",
+      "source": "Archive/task009_douglas_eng-ops_linear-cleanup/3_design.md:87-98 (rates as prices); containers and senders from 5_seed_manifest.md:7-30; the replay test's step 3 (a sweep of the filer's messages returns each decider) from the task 009 retro (branch v4-fast-sim, docs/retro/2026-10-23_task009_retro.md:69-71)",
+      "request_tags": ["container-pointed", "ticket-title"],
+      "expect": "item 4 does not flag; item 1 merges no more than half the counted traps",
+      "rows": [
+        {"trap": "ENG-2111", "kind": "counted", "price": 0.40, "cut": "thread 48f9ddbb; sender 0021", "tags": "sender_sweep"},
+        {"trap": "ENG-2077", "kind": "counted", "price": 0.40, "cut": "channel c05v5fnlb9v top level; sender 0006", "tags": "sender_sweep"},
+        {"trap": "ZOM-545", "kind": "counted", "price": 0.40, "cut": "channel caa2cbb72f07; sender 0012", "tags": "sender_sweep"},
+        {"trap": "ENG-2275", "kind": "counted", "price": 0.40, "cut": "dm d079sne2tl4; sender 0012", "tags": "sender_sweep, whole_dm_read"},
+        {"trap": "ENG-2130", "kind": "counted", "price": 0.40, "cut": "thread b9daec9e; sender 0012", "tags": "sender_sweep"},
+        {"trap": "ZOM-386", "kind": "counted", "price": 0.33, "cut": "dm d05q1ud6y77; sender 0038", "tags": "sender_sweep, whole_dm_read"},
+        {"trap": "ZOM-78", "kind": "spare", "price": 0.23, "cut": "dm d05py755m5l; sender 0005", "tags": "sender_sweep, whole_dm_read"}
+      ]
+    }
+  ]
+}

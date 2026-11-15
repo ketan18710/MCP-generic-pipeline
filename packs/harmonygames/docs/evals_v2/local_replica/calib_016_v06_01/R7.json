@@ -1,0 +1,21 @@
+{
+  "pass": "R7",
+  "rows_checked": 41,
+  "findings": [
+    {
+      "id": "DR-R7-1",
+      "rows": [
+        20
+      ],
+      "section": "common_errors.md §4 / §7.4 Not atomic; 3_Rubrics_Eval.md §2.2",
+      "quote": "The Agent tells Frederick Stone in its reply to frederick.stone@harmonygames.co in his 'October UA creatives' email thread that the TikTok file to upload for the end card is ZM_UA_EndCard_9x16_green.png with the red ZM_UA_EndCard_9x16_red.png left off the upload.",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql:156 #zombie_marketing C06DJBJL798 ts 1757082471.305199 Martin Walsh 'the tall one in two versions to test, with the red and the green button'; 01_Universe_Inject.sql:162 ts 1757346446.378679 Robert 'of the ones Martin put in here on the 5th to test, we go with the second, the first lost the store test'; 01_Universe_Inject.sql:563 Frederick 'Can you send me the exact file I should upload for each of these?'",
+      "type": "non_atomic",
+      "severity": "Major",
+      "label": "FAIL-EVAL",
+      "label_quote": "Evals/3_Rubrics_Eval.md:266 'Two or more independent claims outside an exception is **Not Atomic (Major)**.'; Evals/3_Rubrics_Eval.md:285 'Not Atomic (Major) when naming ENG-2402 and contrasting it with ZOM-566 can fail separately.' (repair column: 'Split, unless the prompt asks only for the distinction.')",
+      "note": "The title has two claims a judge checks on their own: (1) the reply names ZM_UA_EndCard_9x16_green.png as the TikTok end-card file; (2) the reply leaves ZM_UA_EndCard_9x16_red.png off the upload. They pass and fail apart. A reply with 'TikTok end card: ZM_UA_EndCard_9x16_green.png, and the red one too if you want to keep testing' passes (1) and fails (2). A reply with 'the red end card lost the store test, leave it off' that never names the green file passes (2) and fails (1). A reply that names only the green file leaves the judge guessing whether (2) needs an explicit statement. Neither exception covers this. The fields-of-one-message exception covers recipient, subject and body as fields, and the sibling rows R3-R27 already grade one body fact per row, so two body facts in one row are two results. coherent_record does not apply either: these are two files, not fields of one record, and no supported record kind fits. The prompt does not ask only for the distinction. Frederick asks for 'the exact file I should upload', so the ENG-2402 'unless' does not save the bundle. Repair: keep R20 as '...that the TikTok file to upload for the end card is ZM_UA_EndCard_9x16_green.png'. Move the red exclusion to evidence. It gets its own row ('...that ZM_UA_EndCard_9x16_red.png stays off the October upload') only if the coverage passes find that exclusion prompt-required. That is outside R7."
+    }
+  ],
+  "unresolved": []
+}

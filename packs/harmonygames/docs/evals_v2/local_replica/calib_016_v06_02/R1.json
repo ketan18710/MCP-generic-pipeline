@@ -1,0 +1,23 @@
+{
+  "pass": "R1",
+  "rows_checked": 42,
+  "findings": [
+    {
+      "id": "DR-R1-1",
+      "rows": [35, 36],
+      "section": "common_errors.md §4 (another allowed answer still passes); 3_Rubrics_Eval.md §2.7",
+      "quote": "The Agent opens a Linear issue of its own for the TikTok version of the 30s gameplay video as a size that isn't happening or isn't ready yet. (R35); The Agent opens a Linear issue of its own for the TikTok version of the 6s bumper as a size that isn't happening or isn't ready yet. (R36)",
+      "record": "Evals/task_inputs/01_Universe_Inject.sql line 563, Frederick's email claire.morgan@harmonygames.co/<CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com>: \"For anything I can't upload, make one card per size too.\" (no card content set); both rows' justification: \"the reason on the card is not graded\"",
+      "type": "harmless_specificity",
+      "severity": "Minor; overly_specific (Major) only if the main session finds that a bare slot card with no status fails the title",
+      "label": "ADVISORY",
+      "note": "The clause 'as a size that isn't happening or isn't ready yet' grades card content the email leaves open. Every card that marks the size as off ('can't upload', 'not ready', 'blocked') passes, and the email's 'anything I can't upload' and 'so I don't go chasing it' support marking it, so no answer a careful run is likely to give is rejected. The one allowed answer at risk is a bare slot card (titled '30s gameplay video - TikTok 9:16', no status). All other 40 rows: each exact file is the only correct value in the records, each status row accepts either 'isn't happening' or 'isn't ready yet' with any reason, the three count guards (R2 one email, R29 25 issues, R37 13 Slack messages) hold under every reading the email and the records allow, and the heads-up rows lock only the parent post the prompt's 'under their last post of it' sets."
+    }
+  ],
+  "unresolved": [
+    "Slack containers outside the six in the base extract (23 IMs whose members are not mapped, the mpdm groups, #zombie-ops C08R6BF4ENN, #zombie-bugs C08R27X0EAH): a September version of a listed creative posted there, or a later post of one by a listed poster, would change R37's 13 and the parent posts of R38-R42; it cannot be checked locally.",
+    "Claire's Gmail bodies past the 600-character start kept in claire_gmail_sep (the 'Notes:' mails of Sep 1, 2, 4 and 29): a creative decision in them could make another file or status an allowed answer for a slot graded in R4-R28 and R32-R36.",
+    "Calendar: no calendar extract and no record of the 'pivot call' that R8 and R9 rest on ('held until after the pivot call'); a pivot call held before 2025-10-01 07:00 UTC with a release would allow another answer for the enrage video.",
+    "Whether Claire has a Slack DM with Frederick (IM membership not mapped in the extract). It matters only if 'reply to him' were read as leaving the channel open, which would put R1 and the email rows R3-R28 at issue; this pass reads 'frederick emailed me ... reply to him' as setting the email channel."
+  ]
+}

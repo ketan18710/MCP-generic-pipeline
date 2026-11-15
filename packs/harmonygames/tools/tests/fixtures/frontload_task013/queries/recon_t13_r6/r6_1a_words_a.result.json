@@ -1,0 +1,497 @@
+[
+    {
+     "k": "msgs_365d 0002",
+     "sec": "a_control",
+     "v": "13077"
+    },
+    {
+     "k": "msgs_365d 0016",
+     "sec": "a_control",
+     "v": "37377"
+    },
+    {
+     "k": "msgs_365d 0033",
+     "sec": "a_control",
+     "v": "4721"
+    },
+    {
+     "k": "msgs_365d 0038",
+     "sec": "a_control",
+     "v": "46933"
+    },
+    {
+     "k": "0002 \\mleonard",
+     "sec": "b_word",
+     "v": "37"
+    },
+    {
+     "k": "0002 acid level",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 acid shader",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 add it",
+     "sec": "b_word",
+     "v": "31"
+    },
+    {
+     "k": "0002 but not",
+     "sec": "b_word",
+     "v": "23"
+    },
+    {
+     "k": "0002 check with",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 could you do",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 goes there",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 green ring",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 is sorted",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 my list",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0002 not doing",
+     "sec": "b_word",
+     "v": "4"
+    },
+    {
+     "k": "0002 sorted",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 too much",
+     "sec": "b_word",
+     "v": "66"
+    },
+    {
+     "k": "0002 until the new",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0002 vfx stuff",
+     "sec": "b_word",
+     "v": "5"
+    },
+    {
+     "k": "0002 wants the",
+     "sec": "b_word",
+     "v": "5"
+    },
+    {
+     "k": "0016 \\mdolls?\\M",
+     "sec": "b_word",
+     "v": "27"
+    },
+    {
+     "k": "0016 \\meffect",
+     "sec": "b_word",
+     "v": "311"
+    },
+    {
+     "k": "0016 \\mgold\\M",
+     "sec": "b_word",
+     "v": "231"
+    },
+    {
+     "k": "0016 \\midea\\M",
+     "sec": "b_word",
+     "v": "179"
+    },
+    {
+     "k": "0016 \\mkeep\\M",
+     "sec": "b_word",
+     "v": "183"
+    },
+    {
+     "k": "0016 \\mlater\\M",
+     "sec": "b_word",
+     "v": "166"
+    },
+    {
+     "k": "0016 \\mleave\\M",
+     "sec": "b_word",
+     "v": "57"
+    },
+    {
+     "k": "0016 \\mmenu",
+     "sec": "b_word",
+     "v": "123"
+    },
+    {
+     "k": "0016 \\msketch",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0016 \\mskip\\M",
+     "sec": "b_word",
+     "v": "43"
+    },
+    {
+     "k": "0016 \\mslots?\\M",
+     "sec": "b_word",
+     "v": "103"
+    },
+    {
+     "k": "0016 \\mswap",
+     "sec": "b_word",
+     "v": "109"
+    },
+    {
+     "k": "0016 add them",
+     "sec": "b_word",
+     "v": "5"
+    },
+    {
+     "k": "0016 after all",
+     "sec": "b_word",
+     "v": "3"
+    },
+    {
+     "k": "0016 busy enough",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 can we add",
+     "sec": "b_word",
+     "v": "7"
+    },
+    {
+     "k": "0016 continue screen",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0016 don't need",
+     "sec": "b_word",
+     "v": "35"
+    },
+    {
+     "k": "0016 fly to",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0016 flying",
+     "sec": "b_word",
+     "v": "46"
+    },
+    {
+     "k": "0016 for chat",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 for sharing",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0016 holding up",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 level clear",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 linear\\.app",
+     "sec": "b_word",
+     "v": "63"
+    },
+    {
+     "k": "0016 long green",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 new hud",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 not making",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0016 now that",
+     "sec": "b_word",
+     "v": "79"
+    },
+    {
+     "k": "0016 open too",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 per day",
+     "sec": "b_word",
+     "v": "12"
+    },
+    {
+     "k": "0016 second chance",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 share screen",
+     "sec": "b_word",
+     "v": "3"
+    },
+    {
+     "k": "0016 skate board",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0016 slot effect",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 sticker",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0016 still need",
+     "sec": "b_word",
+     "v": "13"
+    },
+    {
+     "k": "0016 swap in",
+     "sec": "b_word",
+     "v": "6"
+    },
+    {
+     "k": "0016 the score",
+     "sec": "b_word",
+     "v": "3"
+    },
+    {
+     "k": "0016 three stars?",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 what about",
+     "sec": "b_word",
+     "v": "24"
+    },
+    {
+     "k": "0016 would be fun",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0016 you play",
+     "sec": "b_word",
+     "v": "40"
+    },
+    {
+     "k": "0033 \\mflash",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0033 \\mhook",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0033 \\mleonard",
+     "sec": "b_word",
+     "v": "35"
+    },
+    {
+     "k": "0033 \\mnow\\M",
+     "sec": "b_word",
+     "v": "180"
+    },
+    {
+     "k": "0033 \\msent\\M",
+     "sec": "b_word",
+     "v": "13"
+    },
+    {
+     "k": "0033 can make",
+     "sec": "b_word",
+     "v": "40"
+    },
+    {
+     "k": "0033 few options",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0033 reads well",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0033 screen edge",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0033 sent it",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0033 small screens",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0033 still testing",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0033 streak",
+     "sec": "b_word",
+     "v": "14"
+    },
+    {
+     "k": "0033 will try",
+     "sec": "b_word",
+     "v": "10"
+    },
+    {
+     "k": "0038 \\mcrack",
+     "sec": "b_word",
+     "v": "16"
+    },
+    {
+     "k": "0038 \\mdrop\\M",
+     "sec": "b_word",
+     "v": "199"
+    },
+    {
+     "k": "0038 \\meffect",
+     "sec": "b_word",
+     "v": "99"
+    },
+    {
+     "k": "0038 \\mfine\\M",
+     "sec": "b_word",
+     "v": "71"
+    },
+    {
+     "k": "0038 \\mring\\M",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0038 \\mslots",
+     "sec": "b_word",
+     "v": "43"
+    },
+    {
+     "k": "0038 \\mspawns?\\M",
+     "sec": "b_word",
+     "v": "9"
+    },
+    {
+     "k": "0038 \\mtower",
+     "sec": "b_word",
+     "v": "14"
+    },
+    {
+     "k": "0038 acid level",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 as they are",
+     "sec": "b_word",
+     "v": "1"
+    },
+    {
+     "k": "0038 extra",
+     "sec": "b_word",
+     "v": "156"
+    },
+    {
+     "k": "0038 glowing",
+     "sec": "b_word",
+     "v": "9"
+    },
+    {
+     "k": "0038 green edge",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 green ring",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 horde mode",
+     "sec": "b_word",
+     "v": "2"
+    },
+    {
+     "k": "0038 lets go with",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 look fine",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 screen edge",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 should flash",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 small one",
+     "sec": "b_word",
+     "v": "0"
+    },
+    {
+     "k": "0038 under the",
+     "sec": "b_word",
+     "v": "27"
+    }
+   ]

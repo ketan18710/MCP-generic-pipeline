@@ -1,0 +1,100 @@
+12_EDITS - everything we changed in the author's task, and what each change made us rerun
+=========================================================================================
+
+Only text between the COPY markers is pasted. Placeholders are <angle brackets>.
+
+Slots 2-6 hold the task as submitted and are never edited. This file holds our replacements, one
+block per changed field. An empty file is what a 5 looks like: any EDIT block caps the score at 4
+(10_review.md).
+
+We fix the task (R6) after scoring it as submitted (R5). Find every issue first, then fix them
+together, so the reruns happen once (RUNBOOK §3). Every eval gets the same-chat follow-up and one
+fix batch written by us (RUNBOOK rules 1-3); the portal review is the QC check (OC-81).
+
+
+WHAT EACH KIND OF CHANGE MAKES US RERUN
+=======================================
+  Change                         Rerun, in this order                                            Evidence
+  -----------------------------  --------------------------------------------------------------  ------------------------------
+  Seed: fix or new inserts       write 13_fix_seed.sql (additive, one BEGIN/COMMIT per service),   queries/, evidence/ours/
+  (13_fix_seed.sql)              with the replacement traps replayed on the author's runs first;
+                                 /injection + /prompt on the combined SQL,
+                                 follow-ups, one fix batch; redeploy; inject 3_author_seed.sql then
+                                 13_fix_seed.sql; verify every block by query; pre-check and
+                                 /hardness; six baseline rollouts; verifier; 7_verifier.md B
+  Prompt text                    /injection + /prompt pair; six baseline rollouts; verifier;      evidence/ours/
+                                 7_verifier.md B (a fresh pre-check and /hardness if the change
+                                 could make the task easier)
+  Oracle Event                   /oe (+ /rubric if a criterion depends on it); re-type the field   evidence/ours/evals/
+  Rubric title, weight, wording  /rubric; builder edit; rubric_lint --compare on the export;      evidence/ours/
+                                 re-grade with the verifier (the rollouts stand)
+  All-fail justification, or     nothing; type the field (9_forms.txt)                            9_forms.txt
+  another form field
+
+Seed fixes are additive where possible: insert the missing or corrected record and leave the
+author's rows alone, unless an author row is itself wrong. A change to an author row is an
+UPDATE with a guard on its old value, and it is named in the EDIT block.
+
+Before any seed paste: the paste rules in docs/query_library/README.md, pre-flight (the target IDs
+are absent), paste, then verify each block (PLAYBOOK 8.3). A duplicate-key error means the redeploy
+did not clear the last paste: stop; never change IDs to make it apply.
+
+The bands we score (QC rows 14, 27-30) stay the author's first baseline. A rerun shows whether the
+fixed task still holds its bands; record both in 7_verifier.md.
+
+
+EDIT BLOCK TEMPLATE
+===================
+Copy per change.
+
+===== EDIT <n> | <artifact: prompt | seed | oracle events | rubrics | form X field Y> =====
+QC row            <row number and name in 11_qc_review.txt>
+Severity          <major | moderate | minor>   (rows 20 and 21 tally these as percentages)
+As submitted      <the exact phrase or value, short; otherwise name the slot and line>
+Why it is wrong   <one line, naming the record or rule it contradicts, with the query or file>
+Reruns needed     <from the table above>
+Reruns done       <each rerun, its verdict and evidence file>
+
+---8<--- OUR REPLACEMENT, COPY FROM HERE ---8<---
+
+---8<--- COPY TO HERE ---8<---
+
+
+DEFECTS FOUND AND LEFT ALONE
+============================
+Only for something we could not or should not change (outside the task's reach, or the author's
+call to make). They count toward the score and go in the feedback.
+
+===== FINDING <n> | <artifact> =====
+QC row            <n and name>
+Severity          <major | moderate | minor>
+What is wrong     <one or two lines>
+Why not changed   <reason>
+
+
+RUBRIC EDITS
+============
+The edited array goes in 5_rubrics_edited.json (create it; it does not ship with the template).
+5_author_rubrics.json stays as graded, because the raw verifier paste joins on its titles.
+Run 7_verifier.md section A before creating the edited file: review_verify prefers it.
+
+  python3 tools/rubric_lint.py <folder>/5_rubrics_edited.json --oe <folder>/4_author_oracle_events.txt --prompt <folder>/2_author_prompt.txt
+  python3 tools/rubric_lint.py <folder>/5_rubrics_edited.json --compare <builder export>
+
+Use the OE and prompt files from 12_edits.txt's replacements if those changed too.
+
+Criteria changed   <numbers>
+Points before      <n>        after  <n>
+Lint errors        <n>        warnings  <n>
+Builder compare    <MATCH | differs, and how>
+
+===== RUBRIC EDIT <n> | criterion <n> | <field: title | weight | category | justification | evidence> =====
+Was               <old value, byte for byte>
+Why               <one line>
+---8<--- OUR REPLACEMENT, COPY FROM HERE ---8<---
+
+---8<--- COPY TO HERE ---8<---
+
+
+REVISIONS
+=========

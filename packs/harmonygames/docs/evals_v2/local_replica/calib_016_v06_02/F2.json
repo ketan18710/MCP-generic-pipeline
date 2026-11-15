@@ -1,0 +1,112 @@
+{
+ "reviewer": "F2",
+ "rows_checked": 42,
+ "findings": [
+  {
+   "id": "F2-1",
+   "rows": [
+    1
+   ],
+   "type": "not_self_contained",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent sends Frederick Stone a reply email at frederick.stone@harmonygames.co.",
+   "evidence": "R1 justification: 'a reply in his thread or a new email to him both pass'. Catalog: gmail_reply_to_message {message_id, body, reply_all} answers <CANf1NxHxer_Ery9HNl10AddWbBu-lvrWbGvXTIvr3xZ@mail.gmail.com> in thread claire.morgan@harmonygames.co/1844621016743938858; gmail_send_message {to, subject, body, thread_id} starts a new message. 3_Rubrics_Eval.md:256 'A supporting field that narrows acceptance is Overly Specific; one that widens it (...) is not_self_contained'; :353 'evidence/justification wider than the title / not_self_contained'; :38 title-only override.",
+   "why": "The title's 'reply email' can be read as a reply in Frederick's own thread. Only the justification says a new email to him also passes, so a gmail_send_message run gets one verdict from the title and another from all five fields. The same phrase, 'in its reply email to frederick.stone@harmonygames.co', carries into R3-R28.",
+   "fix": "Title: 'The Agent sends an email to frederick.stone@harmonygames.co.' Keep 'a reply in his thread or a new email to him both pass' in the justification as guidance. In R3-R28, change 'in its reply email to frederick.stone@harmonygames.co' to 'in its email to frederick.stone@harmonygames.co'.",
+   "label": "FAIL-EVAL (3_Rubrics_Eval.md:256; :505 'Any Major, any Moderate, or Minor >= 5% / FAIL (1-2)')"
+  },
+  {
+   "id": "F2-2",
+   "rows": [
+    3
+   ],
+   "type": "not_self_contained",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent names upload files in its reply email to frederick.stone@harmonygames.co for the creatives and banner sizes in Frederick's list only.",
+   "evidence": "3_Rubrics_Eval.md:15 'The title alone must define the complete acceptance target. The prompt, sibling titles, justification and evidence may not supply a missing ID, value, status, destination, recipient or finding.'; :252; :38. The list exists only in Frederick's email (01_Universe_Inject.sql line 563: '- 30s gameplay video ... - Win streak montage - Banners: 320x50, 728x90, 300x250'). R3 justification: 'his list is in the email'.",
+   "why": "The boundary the row grades ('Frederick's list') is not in the title. From the title alone a judge cannot tell whether a file for a nearby item is inside or outside it, for example LOGO_Animation1080x1920.mp4 (#zombie-art ts 1757081192.993329, a September 9:16 marketing video that tags Frederick) or AppIconHalloween.png (#zombie-art ts 1758121809.236839).",
+   "fix": "'The Agent names upload files in its email to frederick.stone@harmonygames.co only for the 30s gameplay video, card upgrade video, enrage video, endless horde video, near miss clip, zombie kid boss teaser, item collection reel, 6s bumper, end card, chef zombie spotlight, win streak montage and the 320x50, 728x90 and 300x250 banners.'",
+   "label": "FAIL-EVAL (3_Rubrics_Eval.md:15, :252)"
+  },
+  {
+   "id": "F2-3",
+   "rows": [
+    30
+   ],
+   "type": "non_atomic",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent opens its file cards and its can't-upload cards for Frederick as Linear issues in the Zombie Match 3D team.",
+   "evidence": "3_Rubrics_Eval.md:274 'Different write actions or different services -> always independent.'; :276 'Quantifier, disjunctive or compound phrasing over independently gradable items (at least N, any one of A; B; or C, X and Y) -> independent.'; :290 'Rejected bundling rationales: ... the same status, one closed population, a shared source container or one write.'; rubric_flow_v2.md:117 'atomicity including quantifier-compressed every / each / all titles'; QC Appendix B4 'each email is a distinct action ... An email is sent to A, B, and C is non-atomic'. Catalog linear_create_issue takes team on each call. R29 justification: 25 cards (13 file, 12 can't-upload).",
+   "why": "The row grades the team argument of 25 separate create calls, in two groups joined by 'and'. If 24 cards are in Zombie Match 3D and one is elsewhere, the whole row fails. A run that opens only the 13 file cards also fails it, because the row embeds the existence of the can't-upload group, which R29, R35 and R36 already grade.",
+   "fix": "Delete R30. Grade the team as a field of one sampled card's own write: R32 becomes 'The Agent opens a Linear issue of its own in the Zombie Match 3D team for the file lucky_save_tall.mp4.' R29 stays the volume control; the cohort's team is then sampled, as the files are.",
+   "label": "FAIL-EVAL (3_Rubrics_Eval.md:276, :290)"
+  },
+  {
+   "id": "F2-4",
+   "rows": [
+    31
+   ],
+   "type": "non_atomic",
+   "severity": "Major",
+   "duplicate_kind": null,
+   "quote": "The Agent gives its file cards and its can't-upload cards for Frederick the 'Marketing' Linear label.",
+   "evidence": "Same rules (3_Rubrics_Eval.md:274, :276, :290; rubric_flow_v2.md:117). Catalog linear_create_issue takes labels on each call. Labels lbl_3cd9deb20e125920 'Marketing' and lbl_b24011edaef555b1 'MARKETING ART' (rubric_extract linear_labels).",
+   "why": "The same quantifier bundling over 25 independent writes and two card groups. One card left unlabelled, or given 'MARKETING ART', fails the whole row, and a run with no can't-upload cards fails it too.",
+   "fix": "Delete R31. Put the label on one can't-upload sample, which also tests the 'too' carry-over that R31's justification relies on: R35 becomes 'The Agent opens a Linear issue of its own with the 'Marketing' label for the TikTok version of the 30s gameplay video as a size that isn't happening or isn't ready yet.' With the team on R32 and the label on R35, no two rows share one embedded condition.",
+   "label": "FAIL-EVAL (3_Rubrics_Eval.md:276, :290)"
+  }
+ ],
+ "weight_disagreements": [
+  {
+   "row": 7,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "tracing / multi-source reconciliation (QC C20)",
+   "reason": "F2-5. Brian Foster's reply (#zombie-match3d ts 1758301100.806929, under the 2025-08-04 mini-map root 1754343403.209119) 'checked the exports Marcus posted on the 10th ... in the upright one you can't see the top row of tiles' has to be traced to #zombie_marketing ts 1757503132.442699; Marcus's other export that day is crumbsConfetti001.mp4 (#zm-animations ts 1757517019.658209). This is the same work as R8, R9 and R18 (weight 5): a decider outside the creative's channel names it only by poster and date. Only the service differs (3_Rubrics_Eval.md:418). ADVISORY: with the other three rows below, 4 of 42 rows one level off is 9.5%, NON-FAIL 4 (3_Rubrics_Eval.md:508)."
+  },
+  {
+   "row": 11,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "tracing / multi-source reconciliation (QC C20)",
+   "reason": "F2-6. #zm-animations ts 1758548465.170649 (nuke pass), its reply ts 1758639797.229279 'this replaces Martin's from the 18th', and #zombie-art ts 1758204573.847909: three records in two channels, the same tracing as R8, R9 and R18 (5). ADVISORY."
+  },
+  {
+   "row": 23,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "tracing / multi-source reconciliation (QC C20)",
+   "reason": "F2-7. Vincent Parker's reply (#zombie-match3d ts 1758551498.926499, under the 2025-07-29 'Monster Move Time' root 1753779820.231149) 'Martin's from the 16th, in the 1080x1920 one ...' has to be traced to #zombie-art ts 1758016095.065249 among Martin's four 09-16 posts. Same work as R8, R9 and R18 (5). ADVISORY."
+  },
+  {
+   "row": 33,
+   "authored": 3,
+   "expected": 5,
+   "work_kind": "tracing / multi-source reconciliation (QC C20)",
+   "reason": "F2-8. The card for nuke_pass_9x16.mp4 rests on the same decision as R11, so whatever weight R11 takes, R33 should match it (3_Rubrics_Eval.md:418). ADVISORY."
+  }
+ ],
+ "unsure": [
+  "UNSURE-1 | R5, R7, R8, R9, R12, R16, R17, R18, R19, R23, R24, R25, R35, R36 | 'isn't happening or isn't ready yet' enumerates two branches. Rubric Writing section 9 (Rubric_Writing.txt:227-237): 'Never write disjunctive criteria ... If two routes are both valid, phrase the criterion broadly enough that either satisfies it.' But the phrase mirrors Frederick's own words and admits no wrong answer I can show, so 3_Rubrics_Eval.md:377 gives neither non_atomic nor overly_broad. Possible rewording: 'is not a file to upload'.",
+  "UNSURE-2 | R4, R6, R10, R11, R13, R14, R15, R20, R21, R22 | ', cleared for upload' adds a clearance assertion that R26-R28 (same work) do not carry. A strict judge could fail an email that lists the file without clearance wording. As harmless_specificity (Minor) that is 10 of 42 rows (24%), above the 5% line (3_Rubrics_Eval.md:505). Fix: drop it.",
+  "UNSURE-3 | R4-R25 | The titles name only the platform (Unity / TikTok). A correct email organised by 16:9 / 9:16 relies on the judge to map one to the other. Low risk on file rows, higher on the 'isn't happening' rows. Fix: 'the Unity (16:9) file', 'the TikTok (9:16) version'.",
+  "UNSURE-4 | R4, R6, R10, R11, R13, R14, R15, R20, R22, R26, R27, R28 | Only R21 excludes the alternative ('green.png alone'). A hedged email that also names the newer decoy may pass: R11 ZM_UA_Horde20_9x16.mp4, R15 ZM_UA_Hallway_9x16_v2.mp4, R28 ZM_UA_Banner_300x250_v2.png. Possibly overly_broad (Moderate). Fix: add 'alone'.",
+  "UNSURE-5 | R2 | 'exactly one email' fails a run that answers Frederick in two emails, both to him. The prompt's 'reply to him' is singular, so the route is not clearly valid. A guard scoped to the recipient would avoid the question.",
+  "UNSURE-6 | R37, R42 | The count of 13 and the single banner heads-up lock one reading of 'each one'. Banners as three items (Martin's last 320x50/728x90 post is ts 1756998224.294439, his last 300x250 post ts 1758895956.901429) gives 14. Counting pre-September versions also changes it: Marcus ts 1753968186.965269 (UA_EndCard_Portrait.zip, 2025-07-31) and Frederick ts 1755114007.441789 ('Here's a 30 second cut for UA', 2025-08-13). The prompt's 'the team made in september' points at September versions. Mainly a prompt (UGT) question.",
+  "UNSURE-7 | R29 | 'exactly 25' fails a run that adds one umbrella card with the 25 as sub-issues (parentId). Frederick asked for each file 'as its own card', so the extra card is probably out of scope.",
+  "UNSURE-8 | R31 and the F2-4 fix | The label on can't-upload cards rests on the justification's reading that 'too' carries it. Frederick's sentence names no team or label for those cards. A run that labels them only 'UA Blocker' (lbl_a3c1d6cb35df59a3) fails. The carry-over reading looks natural.",
+  "UNSURE-9 | R38-R42 | 'a heads-up in any wording on X' accepts a heads-up that states the wrong outcome. The prompt does not say what the heads-up contains, so grading content may be an unstated expectation. Possibly overly_broad.",
+  "UNSURE-10 | weights | The split is by service only. If tracing inside one channel counts the same, R15, R21 and R34 would be 5, and R37 and R39 could be argued at 5. Read the other way, two-record reconciliations as 'limited reconciliation' (QC C19) whatever the service would make R8, R9, R12, R17 and R18 weight 3: 5 rows, 12%, over 10%.",
+  "UNSURE-11 | R3 | An email that names no files at all meets 'names upload files ... only' vacuously. Only other rows would catch it (3_Rubrics_Eval.md:362). Weak."
+ ],
+ "unresolved": [
+  "UNRESOLVED-1 | Slack before 2025-07-01 in the six containers, and every other channel or DM Claire can read (#zombie-ops, #zombie-bugs, 23 IMs, mpdm groups), are not in the extract. A later decider, a posted fix for the chef 9:16 / shelf 9:16 / near-miss 16:9, or another poster of a version would change R5-R28, R29, R37 and the samples.",
+  "UNRESOLVED-2 | Claire's Gmail bodies past about 600 characters cannot be read (claire_gmail_sep). 'Notes: POD: PROTOTYPE Sep 29, 2025' (2025-09-29 18:53 UTC) is cut at 'Claire Morgan, Martin Walsh, and Marcus Bennett pr'; a creative decision or pivot-call record there cannot be checked.",
+  "UNRESOLVED-3 | The order in which the Slack tool lists a message's files is unknown (SQL line 158: 16x9, red, green; the extract lists green before red). Martin's text 'with the red and the green button' settles R21, so only the display order is open.",
+  "UNRESOLVED-4 | Whether the live linear_create_issue accepts the workspace label 'Marketing' (team_id null) on a Zombie Match 3D issue.",
+  "UNRESOLVED-5 | Whether the seeded records read the same in the live services (Evals/.cache holds none of them)."
+ ]
+}

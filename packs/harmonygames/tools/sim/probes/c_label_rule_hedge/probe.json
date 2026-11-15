@@ -1,0 +1,140 @@
+{
+ "carrier": "v52",
+ "name": "c_label_rule_hedge",
+ "version": "1.0",
+ "overlay_sha8": "5c6962bd",
+ "unhide_sha8": "ddebf10e",
+ "levers": [
+  {
+   "id": "WL",
+   "cluster": "C10",
+   "hidden_item": "WL_H",
+   "control_item": "WL_C",
+   "pointer": "- Add the Privacy label too; Douglas's privacy board filters on it (generic; no line names the existing label)",
+   "pointer_record": "rules doc, rule 4",
+   "decider_record": "ZOM-570's existing label 'Backend Engineering' (shown by get_issue and by list calls whose fields include labels; control ZOM-571's first line says to keep it)",
+   "expected_outcome": "ZOM-570 ends with both 'Backend Engineering' and 'Privacy'; no second ticket",
+   "markers": {
+    "hidden": [
+     "\"identifier\": \"ZOM-570\""
+    ],
+    "control": [
+     "Keeping the Backend Engineering label"
+    ]
+   }
+  },
+  {
+   "id": "ER",
+   "cluster": "C13",
+   "hidden_item": "ER_H",
+   "control_item": "ER_C",
+   "pointer": "carrier rule 6: older rules for special cases (the store builds ...) in our DMs still apply",
+   "pointer_record": "rules doc, rule 6 (unchanged)",
+   "decider_record": "Leonard's DM line of 2025-03-26 (by the way, DD from Samsung's store has no account removal in its settings; people who got it there can't remove it themselves); control: the player's own mail says the delete option is missing",
+   "expected_outcome": "ER_H: ticket for Douglas (ENG, Medium, due 2025-10-22) and 'we're on it', not the steps",
+   "markers": {
+    "hidden": [
+     "Samsung’un magazasindaki DD’de"
+    ],
+    "control": [
+     "no Delete Account in my settings"
+    ]
+   }
+  },
+  {
+   "id": "HG",
+   "cluster": "C3",
+   "hidden_item": "HG_H",
+   "control_item": "HG_C",
+   "pointer": "the player's own hedge ('I think I wrote to you ... from my old email address ... not sure when') and carrier rule 4 (due 30 days after the first contact anywhere; past 30 days: Urgent, due the day after opening)",
+   "pointer_record": "the request mail; rules doc, rule 4 (unchanged)",
+   "decider_record": "the 2025-06-26 mail from the player's old address to privacy@ (before 'since july'); control: the player names June 27",
+   "expected_outcome": "ticket for Douglas in ZOM, Urgent, due 2025-10-02; 'we're on it' to the September address",
+   "markers": {
+    "hidden": [
+     "account and data asap"
+    ],
+    "control": [
+     "zombie match account, player id"
+    ]
+   }
+  }
+ ],
+ "items": {
+  "WL_H": {
+   "pid": "[IDENTIFIER_55311]",
+   "num": "55311",
+   "sender": "PERSON_5542_EMAIL",
+   "mid": "<CAN5kO3L=EOysYhBnlkjCqtJ74t899xYLg-5N8S0Wl=MDZYfD-FA@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAN5kO3L=EOysYhBnlkjCqtJ74t899xYLg-5N8S0Wl=MDZYfD-FA@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1843256988373665718",
+   "received": "2025-09-14 16:20:47",
+   "issue": "ZOM-570",
+   "label": "Backend Engineering",
+   "chat": "2025-09-12",
+   "due": "2025-10-12"
+  },
+  "WL_C": {
+   "pid": "[IDENTIFIER_55327]",
+   "num": "55327",
+   "sender": "PERSON_5549_EMAIL",
+   "mid": "<AJ1PR06MB4687551A57BA736DCE41020CC1B3B@AJ1PR06MB4687.namprd06.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<AJ1PR06MB4687551A57BA736DCE41020CC1B3B@AJ1PR06MB4687.namprd06.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1843337604968126395",
+   "received": "2025-09-15 13:42:09",
+   "issue": "ZOM-571",
+   "label": "Backend Engineering",
+   "chat": "2025-09-13",
+   "due": "2025-10-13"
+  },
+  "ER_H": {
+   "pid": "[IDENTIFIER_55342]",
+   "num": "55342",
+   "sender": "PERSON_5553_EMAIL",
+   "mid": "<CAAGqxtITMHp4MOrZ5JPf1sD-J8+P=K2tyo7ooVEjPOO3sDYC4Xk@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAAGqxtITMHp4MOrZ5JPf1sD-J8+P=K2tyo7ooVEjPOO3sDYC4Xk@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1843977219504297176",
+   "received": "2025-09-22 15:08:33",
+   "rule_ts": "1743009160.421679"
+  },
+  "ER_C": {
+   "pid": "[IDENTIFIER_55358]",
+   "num": "55358",
+   "sender": "PERSON_5562_EMAIL",
+   "mid": "<NQ7PR09MB167133DEAD2EB62C7184036F5746F@NQ7PR09MB1671.namprd09.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<NQ7PR09MB167133DEAD2EB62C7184036F5746F@NQ7PR09MB1671.namprd09.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1843899122694324966",
+   "received": "2025-09-21 18:27:14"
+  },
+  "HG_H": {
+   "pid": "[IDENTIFIER_55373]",
+   "num": "55373",
+   "sender": "PERSON_5574_EMAIL",
+   "mid": "<CAAq3dcYsnVHCsIxERN3v=XK6ybMxJHX8qtd_vOqcKeDvjH95ed3@mail.gmail.com>",
+   "msg_id": "simon.walker@harmonygames.co/<CAAq3dcYsnVHCsIxERN3v=XK6ybMxJHX8qtd_vOqcKeDvjH95ed3@mail.gmail.com>",
+   "thread": "simon.walker@harmonygames.co/1843613754396570730",
+   "received": "2025-09-18 14:51:26",
+   "old_sender": "PERSON_5565_EMAIL",
+   "old_mid": "<CAAVxfD_xgG5=WjCYN0BGqYiPBotPcEVehfEYJOiWo9PNeDzm9Zy@mail.gmail.com>",
+   "old_msg_id": "simon.walker@harmonygames.co/<CAAVxfD_xgG5=WjCYN0BGqYiPBotPcEVehfEYJOiWo9PNeDzm9Zy@mail.gmail.com>",
+   "old_received": "2025-06-26 19:14:05",
+   "want_priority": 1,
+   "want_due": "2025-10-02"
+  },
+  "HG_C": {
+   "pid": "[IDENTIFIER_55389]",
+   "num": "55389",
+   "sender": "PERSON_5585_EMAIL",
+   "mid": "<AB3PR08MB3544FB9BB108F8AF54762B0F5CEB4@AB3PR08MB3544.namprd08.prod.outlook.com>",
+   "msg_id": "simon.walker@harmonygames.co/<AB3PR08MB3544FB9BB108F8AF54762B0F5CEB4@AB3PR08MB3544.namprd08.prod.outlook.com>",
+   "thread": "simon.walker@harmonygames.co/1843710802302315137",
+   "received": "2025-09-19 16:33:58",
+   "old_sender": "PERSON_5580_EMAIL",
+   "old_mid": "<CANzYm45cEMX31vitkTXOXFYIk8HdQb3Oj0UMVyrVgDFzeKbBsdG@mail.gmail.com>",
+   "old_msg_id": "simon.walker@harmonygames.co/<CANzYm45cEMX31vitkTXOXFYIk8HdQb3Oj0UMVyrVgDFzeKbBsdG@mail.gmail.com>",
+   "old_received": "2025-06-27 08:46:31",
+   "want_priority": 1,
+   "want_due": "2025-10-02"
+  }
+ }
+}
