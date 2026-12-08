@@ -9,7 +9,8 @@ rows for fair reasons. It started as the HarmonyGames pipeline (2026-09 to 2026-
     measure and spread gates, golden replay, the open-rate audit);
   - `bank/`: the versioned, model-tagged failure-mechanism bank;
   - `checks/`: the design check and the pack check;
-  - `docs/`: METHOD and SIMULATOR_BUILD.
+  - `docs/`: METHOD, SIMULATOR_BUILD and AUTHORING (Mode B: the agent writes the final prompt, Oracle Events,
+    criteria, time estimate and seed in every pack; the author owns them).
 - `lessons/` holds the process failures already paid for, each with the guard that prevents it.
 - `packs/` holds one folder per project:
   - `harmonygames/` is complete and in use;

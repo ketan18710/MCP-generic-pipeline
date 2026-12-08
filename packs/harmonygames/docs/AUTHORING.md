@@ -10,10 +10,10 @@ prohibited unless a permission covers it, an AI-text detector screens the prompt
 estimate fields block pasting. The sandbox and every eval may query the universe; they never write the prompt, the
 Oracle Events or the criteria. Seed SQL, research, verification and arithmetic are not on that list.
 
-**Mode A is the default.** The author writes the prompt, the Oracle Events, the criteria and the time estimate. The
-agent researches, supplies verified facts, runs the checks and reports defects without supplying replacement wording.
+**Mode B is the default** (`core/docs/AUTHORING.md`, the author's ruling of 2026-12-08). Mode A (the author writes,
+the agent only checks and reports defects without replacement wording) applies only to an artifact the author names.
 
-**Mode B applies per artifact, only where a record in `docs/permissions/` covers it.** Each task's
+**The records in `docs/permissions/` carry Mode B.** Each task's
 `task/0_PERMISSION.md` (from `docs/templates/0_PERMISSION.md`) points at the records. A record carries: who granted it
 (or "the author, by own statement"), the date (after 2026-09-26), where (with a screenshot under `evidence/`, or
 "none"), the exact wording, the scope (which artifacts; this task or all tasks) and any conditions, followed as

@@ -53,6 +53,8 @@ working pack for that project with the least new work. Reuse `core/` unchanged, 
    - Keep every generic rule whose lesson applies (see `lessons/LESSONS.md`, "generic").
    - Replace HarmonyGames specifics with the new platform's: its review commands, its QC rows, its rubric title laws.
    - Cite the platform text for every rule.
+   - Authorship is Mode B (`core/docs/AUTHORING.md`), whatever the platform's docs say about hand-writing: §1 of the
+     pack's `AGENTS.md` says so, and the author's record goes in `packs/<p>/docs/permissions/`.
 4. **Gates.** Edit `packs/<p>/gates.json` and add one check per platform review and per house rule that can fail. Run
    `python3 core/engine/gates.py --pack packs/<p> --task <task>`. Every check must be able to FAIL: write a fixture
    that fails it, as `packs/harmonygames/tools/tests/test_gate_mustfail.py` does.
