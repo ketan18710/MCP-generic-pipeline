@@ -2,7 +2,7 @@
 """Builds eval-pipeline/lessons/lessons.json and LESSONS.md from one data list."""
 import json, os, sys
 
-OUT = os.path.expanduser("~/Desktop/Personal/eval-pipeline/lessons")
+OUT = os.environ.get("LESSONS_OUT") or os.path.dirname(os.path.abspath(__file__))  # this copy's lessons/, never a fixed path
 
 FAMILIES = [
     ("DIFF", "Difficulty decided by paper projections", "Projections, offsets and borrowed rates chose, stopped or hardened designs; measurement replaced them."),

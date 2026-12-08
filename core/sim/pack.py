@@ -39,10 +39,16 @@ def tool_prefix(cfg):
 
 
 def pg_env(cfg):
+    """Environment for psql/createdb/dropdb on the pack's cluster: universe.pg host and port, else PGHOST and PGPORT
+    from the environment. Core has no default cluster: with neither, it refuses instead of guessing one."""
     pg = cfg.get("universe", {}).get("pg", {})
     env = dict(os.environ)
-    env["PGHOST"] = os.path.expanduser(pg.get("host", "~/.hg_localdb/sock"))
-    env["PGPORT"] = str(pg.get("port", 54316))
+    host, port = pg.get("host") or env.get("PGHOST"), pg.get("port") or env.get("PGPORT")
+    if not host or not port:
+        raise SystemExit(f"{cfg.get('_dir', 'the pack')}: no database cluster named; set universe.pg.host and "
+                         "universe.pg.port in project.json (or PGHOST and PGPORT)")
+    env["PGHOST"] = os.path.expanduser(str(host))
+    env["PGPORT"] = str(port)
     env["PGUSER"] = pg.get("user", "postgres")
     return env
 

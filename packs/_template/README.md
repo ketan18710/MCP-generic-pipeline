@@ -28,7 +28,7 @@ Keys marked *req* must be set before the simulator runs. The rest have defaults,
 | `artifacts.seed`, `.prompt`, `.rubric` | req | `engine/gates.py` (`{seed8}`), `sim/measure_task.py` | task artifact file names |
 | `universe.base_db` | req | `measure_task.py`, `rollout.py` | the one permanent local database of the base universe |
 | `universe.clock` | req | `registry.py`, `rollout.py` | ISO UTC time a run starts at; the tools' "now" |
-| `universe.pg.host`, `.port`, `.user`, `.bin` | | `pack.py` | local PostgreSQL 16 |
+| `universe.pg.host`, `.port`, `.user`, `.bin` | | `pack.py`, `db.py`, `pack_check.py --db` | local PostgreSQL 16. Core has no default cluster: without host and port (here or PGHOST/PGPORT) it refuses |
 | `sim.mcp_server_name` | req | `pack.py`, `server.py`, `rollout.py` | server name; tools appear as `mcp__<name>__<tool>` |
 | `sim.platform_tool_prefix_regex` | | `pack.py` | extra prefix form in the platform's trajectories (StarPM: `mcp_mcp<hex>_`) |
 | `sim.services_dir` | req | `registry.py` | folder of `svc_*.py` |
@@ -43,7 +43,8 @@ Keys marked *req* must be set before the simulator runs. The rest have defaults,
 | `rollout.model`, `.effort`, `.permission_mode`, `.builtin_tools` | req | `rollout.py`, `measure_task.py` | the local harness setting; Bash is always removed |
 | `rollout.model_date` | | `rollout.py` | the date the platform's agent sees as today, stated in the system prompt (the CLI otherwise shows the machine's date) |
 | `difficulty.metric` | | `measure_task.py` | `mean_weighted_score` (default) or `pass_at_1_all_rows` |
-| `difficulty.caps` | req | `measure_task.py` | `{mode: cap}`; the band check is value ≤ cap − `band_margin` |
+| `difficulty.caps` | req | `measure_task.py` | `{mode: cap}`; the band check is value ≤ cap − `band_margin`. Not required when `difficulty.engine` is `"pack"` |
+| `difficulty.engine`, `.tool` | | `pack_check.py` | `"pack"` when difficulty is not a score under a cap; `.tool` is the pack's own check (a path inside the pack, which must exist) |
 | `difficulty.band_margin`, `.max_wall_share`, `.tier_min_local_calls`, `.min_valid_runs` | | `measure_task.py` | gate 3.9m thresholds |
 | `difficulty.blocking_checks` | | `measure_task.py` | which of valid, band, spread, walls, tier block gate 3.9m (default all five); the rest are ADVISORY |
 | `gates` | | `engine/gates.py` | the gate file, default `gates.json` |

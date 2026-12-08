@@ -43,7 +43,15 @@ def check(pack, db=False):
     except Exception as e:
         return [f"cannot read {p}: {type(e).__name__}: {e}"]
     errs += [f"placeholder left: {k}" for k in placeholders(c)]
-    errs += [f"missing required key: {k}" for k in REQ if get(c, k) in (None, "", {}, [])]
+    # A pack whose difficulty is not a score cap (BOOTSTRAP.md step 2) sets difficulty.engine = "pack" and names its
+    # own tool in difficulty.tool; it then needs no difficulty.caps.
+    pack_engine = get(c, "difficulty.engine") == "pack"
+    req = [k for k in REQ if not (pack_engine and k == "difficulty.caps")]
+    errs += [f"missing required key: {k}" for k in req if get(c, k) in (None, "", {}, [])]
+    if pack_engine:
+        t = get(c, "difficulty.tool")
+        if not isinstance(t, str) or not os.path.exists(os.path.join(pack, t)):
+            errs.append(f"difficulty.tool: file not found: {t}")
     for k in FILES:
         v = get(c, k)
         if isinstance(v, str) and not v.startswith("<") and not os.path.exists(os.path.join(pack, v)):
@@ -62,8 +70,10 @@ def check(pack, db=False):
         errs.append("difficulty.caps: every cap must be a number")
     if db and not errs:
         pg = get(c, "universe.pg") or {}
-        env = dict(os.environ, PGHOST=os.path.expanduser(pg.get("host", "~/.hg_localdb/sock")),
-                   PGPORT=str(pg.get("port", 54316)), PGUSER=pg.get("user", "postgres"))
+        host, port = pg.get("host") or os.environ.get("PGHOST"), pg.get("port") or os.environ.get("PGPORT")
+        if not host or not port:  # core has no default cluster
+            return errs + ["universe.pg.host / universe.pg.port not set (nor PGHOST / PGPORT): no database cluster named"]
+        env = dict(os.environ, PGHOST=os.path.expanduser(str(host)), PGPORT=str(port), PGUSER=pg.get("user", "postgres"))
         r = subprocess.run([os.path.join(pg.get("bin", "/opt/homebrew/opt/postgresql@16/bin"), "psql"), "-Atc",
                             f"select 1 from pg_database where datname = '{c['universe']['base_db']}'", "postgres"],
                            capture_output=True, text=True, env=env)

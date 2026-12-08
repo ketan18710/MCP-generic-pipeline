@@ -44,7 +44,8 @@ working pack for that project with the least new work. Reuse `core/` unchanged, 
    - the universe date;
    - the budget and cost rules.
 
-   If difficulty is not "a score under a cap", adapt `difficulty.*` and the band check in a pack-level wrapper; do not
+   If difficulty is not "a score under a cap", set `difficulty.engine` to `"pack"` and name the pack's own check in
+   `difficulty.tool` (then `difficulty.caps` is not required), and adapt the band check in that pack-level tool; do not
    edit `core/` for it.
 3. **Write the house rules (`packs/<p>/AGENTS.md`).**
    - Start from `packs/harmonygames/AGENTS.md` as the model of structure: stages, gates, freeze/lock, hand-offs,

@@ -20,7 +20,7 @@ rows for fair reasons. It started as the HarmonyGames pipeline (2026-09 to 2026-
 
 Quick checks:
 ```
-./selftest.sh                                   # every core self-test, the bank, each pack's config and tool list
+EP_SELFTEST_OK=1 ./selftest.sh                  # every core self-test, the bank, each pack's config and tool list (touches ~/.hg_localdb)
 python3 core/checks/pack_check.py packs/<name>  # a pack's project.json is complete
 EP_PACK=$PWD/packs/starpm python3 core/sim/golden.py packs/starpm/sim/golden_12b4.json
 ```

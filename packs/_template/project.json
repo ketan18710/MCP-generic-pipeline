@@ -20,8 +20,8 @@
     "base_db": "<local database name holding the base universe>",
     "loader": "<how the base is loaded: a dump file, JSON per service, or 'none yet'>",
     "pg": {
-      "host": "~/.hg_localdb/sock",
-      "port": 54316,
+      "host": "<this project's own cluster socket folder, e.g. ~/.<project>_pg; never another project's cluster>",
+      "port": "<this project's own cluster port>",
       "user": "postgres",
       "bin": "/opt/homebrew/opt/postgresql@16/bin"
     }
